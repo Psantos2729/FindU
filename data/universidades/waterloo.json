@@ -30,7 +30,8 @@
     "matricula": {
       "valor": 73000,
       "fuente": "https://uwaterloo.ca/future-students/financing/tuition",
-      "verificado_en": "2026-11-14"
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
     "vida": {
       "valor": null,
@@ -38,8 +39,8 @@
       "verificado_en": null
     },
     "moneda": "CAD",
-    "anio_academico": "primer año (página vigente)",
-    "nota": "Libros y materiales: CAD 1,500 aparte; residencia solo con la calculadora."
+    "anio_academico": "2026-27",
+    "nota": "Estimación de tarifas y cuotas para dos términos (ingreso septiembre 2026) para estudiantes internacionales de CS; más unos 1.500 CAD de libros según la búsqueda. Tarifa 2027-28 no publicada."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -75,10 +76,14 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 90,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, PTE, Cambridge o Duolingo",
+      "fuente": "https://uwaterloo.ca/future-students/admissions/english-language-requirements",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": {
       "valor": 93,
@@ -88,9 +93,26 @@
       "verificado_en": "2026-11-14"
     },
     "tipo_admision": "holistica",
-    "nota": "Selección individual con promedio de 90 bajos a medios; el formulario AIF es obligatorio. Co-op de hasta 2 años de trabajo pagado."
+    "nota": "Selección individual con promedio de 90 bajos a medios; el formulario AIF es obligatorio. Co-op de hasta 2 años de trabajo pagado. Requiere Admission Information Form (AIF) además de notas. Promedios de ingreso de CS de bajos a medios 90 (Ontario). No se leyeron requisitos para calificaciones guatemaltecas ni fechas de cierre internacionales. IELTS 6.5 con 6.5 en escritura y habla y 6.0 en lectura y escucha (o 7.0 total sin banda bajo 6.0). TOEFL nueva escala 4.5 con 5 en escritura y habla; antigua 90 con 25 en escritura y habla. PTE 63; Duolingo 120. Se aceptan pruebas desde el 1 mayo 2025."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Facultad de Matemáticas: becas para estudiantes internacionales (hasta 80.000 CAD)",
+      "cobertura": "Hasta 80.000 CAD (nombre oficial no indicado en la página)",
+      "convocatoria": "Fechas y requisitos en página aparte, no leídos",
+      "via_indesgua": false,
+      "url": "https://uwaterloo.ca/future-students/financing/scholarships",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "National and Global Scholarships (Math)",
+      "cobertura": "Hasta 30 premios de 10.000 a 40.000 CAD durante 8 términos",
+      "convocatoria": "Automática, sin solicitud",
+      "via_indesgua": false,
+      "url": "https://uwaterloo.ca/future-students/financing/scholarships",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "riesgo",
@@ -103,6 +125,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La doble titulación con Laurier dura 5 años y solo existe en modalidad co-op (4 a 5 periodos de trabajo)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula estimada de 73.000 CAD por dos términos para internacionales; muy alta."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Ingreso muy competitivo: requiere AIF y notas en los 90."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El programa de doble título Laurier-Waterloo no apareció en la página oficial de CS; verificarlo."
     }
   ],
   "fotos_busqueda": "University of Waterloo campus",
@@ -125,8 +159,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado por límite de llamadas",
-    "costo_anual.vida": "solo con calculadora"
+    "aceptacion.tasa_pct": "Waterloo no publica tasa de aceptación de CS; solo promedios de admisión de bajos a medios 90 para Ontario.",
+    "costo_anual.vida": "Sin total oficial leído. Componentes: residencia 4.127 a 5.492 CAD por término, plan de comidas 2.220 a 4.600, libros 2.476 al año, gastos personales unos 4.000 al año. Un resumen de búsqueda reportó total de 16.950 a 24.480 CAD (sin URL verificada)."
   }
 }

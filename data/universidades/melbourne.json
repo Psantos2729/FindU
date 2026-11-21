@@ -32,11 +32,40 @@
       "verificado_en": "2026-11-14"
     }
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Melbourne International Undergraduate Scholarship",
+      "cobertura": "20% de la matrícula durante toda la carrera (desde 2027)",
+      "convocatoria": "Consideración automática al aplicar; para ciudadanos de países con PIB per cápita de US$10,000 o menos (Banco Mundial); selección por notas finales de secundaria",
+      "via_indesgua": false,
+      "url": "https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Melbourne International Excellence Scholarship (Undergraduate)",
+      "cobertura": "20% de la matrícula durante toda la carrera (al menos 140 becas, desde 2027)",
+      "convocatoria": "Consideración automática; se otorga a quienes tengan mayor puntaje de entrada",
+      "via_indesgua": false,
+      "url": "https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "tomar-en-cuenta",
       "texto": "CS se estudia como especialidad dentro del Bachelor of Science; el nombre exacto no se confirmó."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula entre AUD 55,556 y 65,344 al año (indicativo), más depósito de AUD 17,000."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las becas de 20% no se pueden combinar con otra beca de matrícula; la de ingresos bajos exige que Guatemala esté en la lista de países elegibles (no verificado)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Carrera es Bachelor of Science con especialidad en computación, no un título de Computer Science puro."
     }
   ],
   "fotos": [
@@ -58,25 +87,29 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "la página de cuotas dio error",
-    "costo_anual.vida": "no obtenido",
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado"
+    "costo_anual": "No hay cifra única; rango oficial 55556–65344 AUD.",
+    "aceptacion.tasa_pct": "La página del curso solo da nota de corte nacional (selection rank 91.00 en 2026) y proporción de internacionales (23.1% del grupo), no tasa de aceptación."
   },
   "costo_anual": {
     "matricula": {
       "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 20000,
+      "fuente": "https://study.unimelb.edu.au/student-life/international-students",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "AUD",
-    "anio_academico": "2027",
-    "nota": null
+    "anio_academico": "2027-28",
+    "nota": "Rango indicativo de primer año para 2027 (año calendario) del Bachelor of Science según la tabla oficial de tarifas 2027; el PDF bloqueó la descarga y la cifra se leyó solo en un resumen de búsqueda. Banda de materias de Ciencias: 65,920 por 100 créditos. Se cobra por materia, el monto real varía.",
+    "matricula_rango": {
+      "min": 55556,
+      "max": 65344,
+      "nota": "Rango indicativo de primer año para 2027 (año calendario) del Bachelor of Science según la tabla oficial de tarifas 2027; el PDF bloqueó la descarga y la cifra se leyó solo en un resumen de búsqueda. Banda de materias de Ciencias: 65,920 por 100 créditos. Se cobra por materia, el monto real varía."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -96,14 +129,18 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 81,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 6.5 (mín. 6.0 por componente); TOEFL iBT 81 (escritura 19, habla 19, lectura 16, comprensión 16); PTE, Cambridge C1, LanguageCert y Michigan",
+      "fuente": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements/undergraduate-english-language-requirements",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Rango de selección más bajo en 2026: 91.00 (solo orientativo)."
+    "nota": "Rango de selección más bajo en 2026: 91.00 (solo orientativo). Ingresos en febrero y julio. Depósito mínimo de AUD 17,000 al aceptar la oferta (se acredita a la matrícula). Ruta y equivalencia del bachillerato guatemalteco no verificadas. Fila English Level 1, que cubre Bachelor of Science (confirmada en resumen de búsqueda; página leída muestra IELTS 6.5 y TOEFL 81). Una sola sesión, dentro de 24 meses."
   },
   "fotos_busqueda": "University of Melbourne campus"
 }

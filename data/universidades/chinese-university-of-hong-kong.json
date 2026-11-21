@@ -6,13 +6,13 @@
  "sitio_web": "https://www.cuhk.edu.hk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BSc in Computer Science and Engineering (BCSEN); la página del departamento también lista Computer Science (CSCIN)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.cuhk.edu.hk/"
+   "idioma": "Inglés",
+   "duracion_anios": 4,
+   "url": "https://admission.cuhk.edu.hk/programme/bcsen/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,13 +36,18 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null,
-   "fuente": "https://www.cuhk.edu.hk/",
-   "verificado_en": "2026-11-16"
+   "valor": 230000,
+   "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "HKD",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa para estudiantes no locales; reajuste anual de la cohorte 2027 con tope de 3%. Programas de doble título pueden variar. Caution fee de HK$450 al matricularse.",
+  "vida": {
+   "valor": 45000,
+   "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+   "verificado_en": "2026-11-20"
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -52,7 +57,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 18,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Data Science & AI",
@@ -63,26 +72,56 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": 1190,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 80,
+   "ielts": 6.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic o TOEFL iBT",
+   "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "SAT 1190/1600 más 2 AP con nota 3 aplica como requisito general para calificaciones de EE.UU.; otras vías: IB 30 de 45 o A-Level. Entrevistas solo para preseleccionados. Cada programa tiene requisitos propios (matemáticas) no leídos. Plazos 2027: ronda adelantada 12 nov 2026 (vencida); regular 7 enero 2027. No se verificó cómo evalúan el bachillerato guatemalteco. No acepta IELTS One Skill Retake, IELTS Indicator ni Online, ni TOEFL Home Edition ni Best Scores. Resultados válidos 2 años. SAT EBRW 590 o ACT English 23 también prueban inglés."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas de admisión de CUHK",
+   "cobertura": "Los admitidos a tiempo completo son considerados automáticamente; la oferta llega con la carta de admisión; monto no publicado en la página leída",
+   "convocatoria": "Automática, sin solicitud aparte",
+   "via_indesgua": false,
+   "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Chinese University of Hong Kong campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20University%20of%20Hong%20Kong%20%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8.JPG",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Matrícula no local de HK$230.000 al año y sin ayuda financiera para internacionales."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La ronda adelantada ya cerró (12 nov 2026); queda la regular hasta el 7 enero 2027."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Fuentes del sitio discrepan sobre la ruta de ingreso a CS (BCSEN vs CSCIN); confirmar con admisiones."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: la portada oficial no mostró cifras de costos ni enlaces a costos (30 caracteres útiles)",
-  "becas": "Sin dato: la portada oficial no mostró cifras de costos ni enlaces a costos (30 caracteres útiles)",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "CUHK no publica tasa de aceptación para internacionales en lo hallado."
  }
 }

@@ -32,7 +32,16 @@
       "verificado_en": "2026-11-14"
     }
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas sociales de ETH (Bachelor y Master)",
+      "cobertura": "Costos de estudio y vida, según situación financiera comprobada",
+      "convocatoria": "Sin fecha publicada en la página; elegibilidad de extranjeros no confirmada",
+      "via_indesgua": false,
+      "url": "https://ethz.ch/students/en/studies/financial/scholarships.html",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "riesgo",
@@ -41,6 +50,18 @@
     {
       "nivel": "riesgo",
       "texto": "Con un diploma guatemalteco probablemente se exija un examen de admisión; falta confirmarlo en la lista de países."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El bachelor se enseña en alemán; se exige certificado C1 antes del 31 de marzo."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El diploma guatemalteco probablemente exige el examen de admisión de ETH (no confirmado); su tasa de aprobación no es oficial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Tarifa triple (CHF 4,380/año) para extranjeros desde otoño 2025."
     }
   ],
   "fotos": [
@@ -62,16 +83,14 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "no aparece en las páginas consultadas",
-    "costo_anual.vida": "no obtenido",
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado"
+    "costo_anual.vida": "ETH publica un rango de CHF 20.000 a 26.000 al año, no una cifra única.",
+    "aceptacion.tasa_pct": "ETH no publica tasa de aceptación oficial para extranjeros; solo blogs no verificables."
   },
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 4380,
+      "fuente": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+      "verificado_en": "2026-11-20"
     },
     "vida": {
       "valor": null,
@@ -79,8 +98,8 @@
       "verificado_en": null
     },
     "moneda": "CHF",
-    "anio_academico": "2027",
-    "nota": null
+    "anio_academico": "2026-27",
+    "nota": "Grupo 2 (tarifa triple) = CHF 2,190 por semestre x2 = 4,380/año, para quien no cumple criterios del grupo 1 (suizos, residentes, algunos UE/EFTA). Las tasas de semestre van aparte (grupo 1 paga 804 en total por semestre; el total del grupo 2 no figura). Tarifa vigente desde otoño 2025; no hay tarifa 2027-28 publicada."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -96,18 +115,22 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://ethz.ch/en/studies/registration-application/bachelor/other-certificates.html",
+      "verificado_en": "2026-11-20"
     },
     "ingles": {
-      "examen": null,
       "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "Alemán C1 (idioma de enseñanza; no se pide inglés)",
+      "aceptados": "Alemán C1 (idioma de enseñanza; no se pide inglés)",
+      "fuente": "https://ethz.ch/en/studies/registration-application/bachelor/other-certificates/language-requirements.html",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Solicitudes del 1-dic al 31-mar (23:59 CET); el nivel de alemán debe acreditarse antes del cierre; el país de origen define si se exige examen de admisión (lista no verificada para Guatemala). Idioma: Alemán (certificado)."
+    "nota": "Solicitudes del 1-dic al 31-mar (23:59 CET); el nivel de alemán debe acreditarse antes del cierre; el país de origen define si se exige examen de admisión (lista no verificada para Guatemala). Idioma: Alemán (certificado). Con certificado no suizo, ciertos solicitantes deben aprobar el examen de admisión de ETH (según ETH, se decide por el diploma; no se confirmó el caso de Guatemala). Solicitud 1 dic a 31 mar, ingreso solo en semestre de otoño. Registro al examen en eApply 15 sep a 15 oct y examen 18-28 enero 2027 (fechas publicadas por ETH; confirmar cuál ciclo corresponde a ingreso 2027). Certificado de alemán C1 con antigüedad máxima de 2 años (C2 Goethe/ÖSD hasta 5 años), entregado antes del 31 de marzo; plazo fijo y no negociable. ETH no ofrece cursos de alemán."
   },
   "fotos_busqueda": "ETH Zurich campus"
 }

@@ -68,10 +68,12 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": "TOEFL iBT",
       "minimo": 4.5,
       "escala": "1-6",
       "minimo_escala_anterior": 89,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT",
       "fuente": "https://future.utoronto.ca/apply/english-language-requirements/",
       "verificado_en": "2026-11-14"
     },

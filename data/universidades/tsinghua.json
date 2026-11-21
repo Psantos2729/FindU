@@ -19,8 +19,8 @@
   "costo_anual": {
     "matricula": {
       "valor": 30000,
-      "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm",
-      "verificado_en": "2026-11-14"
+      "fuente": "https://international.join-tsinghua.edu.cn/info/1027/1020.htm",
+      "verificado_en": "2026-11-20"
     },
     "vida": {
       "valor": null,
@@ -28,8 +28,8 @@
       "verificado_en": null
     },
     "moneda": "CNY",
-    "anio_academico": "2027",
-    "nota": "La página de cuotas no da costo de alojamiento ni de vida."
+    "anio_academico": "2027-28",
+    "nota": "Tarifa de programas chino-inglés, que incluyen Computer Science. Cuota de solicitud 800 CNY."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -62,19 +62,40 @@
       "p25": null,
       "p75": null,
       "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm",
-      "verificado_en": "2026-11-14"
+      "verificado_en": "2026-11-20"
     },
     "ingles": {
-      "examen": null,
       "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "HSK nivel 5 o más (mín. 60 en comprensión auditiva, lectura y escritura) más examen de inglés",
+      "aceptados": "HSK nivel 5 o más (mín. 60 en comprensión auditiva, lectura y escritura) más examen de inglés",
+      "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Pasaporte extranjero, diploma de secundaria presencial, 18 años al 1-sep-2027; se evalúa con notas, exámenes nacionales, SAT/ACT/A-Level/IB opcionales y olimpiadas. Idioma: HSK Nivel 5 (más de 60 en comprensión auditiva, lectura y escritura) + prueba de inglés."
+    "nota": "Pasaporte extranjero, diploma de secundaria presencial, 18 años al 1-sep-2027; se evalúa con notas, exámenes nacionales, SAT/ACT/A-Level/IB opcionales y olimpiadas. Idioma: HSK Nivel 5 (más de 60 en comprensión auditiva, lectura y escritura) + prueba de inglés. Evaluación integral: revisión de documentos y evaluación posterior. SAT, ACT, A-level, AP, IB o CSCA son opcionales como evidencia académica. Segunda ronda de solicitud hasta el 28 febrero 2027, resultados a inicios de mayo. Mayores de 18 años al 1 sep 2027. El programa chino-inglés exige HSK 5. Además piden inglés alto con TOEFL o IELTS, sin puntaje mínimo publicado. Solo los programas totalmente en inglés no piden chino."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Tsinghua University International Undergraduate Freshmen Scholarship",
+      "cobertura": "Matrícula completa, mitad o parcial durante el primer año",
+      "convocatoria": "Se solicita en el sistema de admisión; segunda ronda cierra 28 feb 2027",
+      "via_indesgua": false,
+      "url": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Chinese Government Scholarship (CSC, Tipo A)",
+      "cobertura": "Según el CSC; se solicita por la embajada o consulado chino del país, normalmente de noviembre 2026 a abril 2027",
+      "convocatoria": "Varía por país",
+      "via_indesgua": false,
+      "url": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "riesgo",
@@ -83,6 +104,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Hay becas para alumnos de primer ingreso, pero no se verificaron nombres ni montos."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El programa chino-inglés exige HSK 5 con mínimo 60 por habilidad; sin chino no se puede entrar a Computer Science."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La beca CSC se tramita por la embajada china; hasta donde se sabe Guatemala no tiene relaciones diplomáticas con China continental, así que verificar si hay vía alterna."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Opción en inglés: Zijing College, Global Talents in Science and Engineering (4 años, totalmente en inglés, con especialización en ciencia de la información); no es Computer Science y su matrícula no se leyó."
     }
   ],
   "fotos_busqueda": "Tsinghua University campus",
@@ -97,8 +130,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "página de becas de primer ingreso no consultada por límite de llamadas",
-    "costo_anual.vida": "no publicado en la página de cuotas"
+    "aceptacion.tasa_pct": "Tsinghua no publica tasa de aceptación; solo informa que cerca del 45% de los estudiantes internacionales admitidos en 2026 recibió beca de primer año.",
+    "costo_anual.vida": "No se encontró estimación oficial de costo de vida en las páginas de admisión de pregrado."
   }
 }

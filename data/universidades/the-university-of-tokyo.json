@@ -6,13 +6,13 @@
  "sitio_web": "https://www.u-tokyo.ac.jp",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Pregrado regular (Junior Division en Komaba y carrera de ciencia de la información o ingeniería); carrera exacta por confirmar",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Japonés",
    "duracion_anios": null,
-   "url": "https://www.u-tokyo.ac.jp"
+   "url": "https://www.u-tokyo.ac.jp/content/400262143.pdf"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,13 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null,
-   "fuente": "https://www.u-tokyo.ac.jp",
-   "verificado_en": "2026-11-16"
+   "valor": 642960,
+   "fuente": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "JPY",
+  "anio_academico": "2026-27",
+  "nota": "Matrícula anual de pregrado para quien ingresa desde 2025 (535,800 para quien ingresó antes). Cuota de ingreso única 282,000. Es igual para todos, sin tarifa especial para extranjeros. No hay tarifa 2027-28 publicada."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -52,7 +52,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 39,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -63,26 +67,57 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": null,
+   "verificado_en": null
+  },
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": null,
+   "examen": "Japonés de alto nivel (casi todos los cursos son en japonés)",
+   "aceptados": "Japonés de alto nivel (casi todos los cursos son en japonés)",
+   "fuente": "https://www.u-tokyo.ac.jp/content/400262143.pdf",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Quien se graduó de secundaria fuera de Japón entra por la Special Screening Test: revisión de documentos, EJU, TOEFL o IELTS, ensayo corto y entrevista (según una tabla universitaria antigua). En inglés solo existen el Global Science Course (traslado a 3er año de Química) y el nuevo UTokyo College of Design (sept 2027, 5 años, no es Computer Science), cuyo plazo de video y ensayos ya cerró en noviembre 2026. La guía dice que se requiere alto nivel de japonés al matricularse. Según la FAQ de UTokyo (vista por buscador, URL no verificada), la selección especial pide además TOEFL o IELTS sin mínimo, junto con EJU."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Beca del gobierno japonés (MEXT) por recomendación de embajada",
+   "cobertura": "Exención de examen, ingreso y matrícula, más estipendio",
+   "convocatoria": "Se solicita en la embajada o consulado de Japón; fechas varían",
+   "via_indesgua": false,
+   "url": "https://www.u-tokyo.ac.jp/content/400262143.pdf",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "The University of Tokyo campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Yasuda%20Auditorium%20-%20Tokyo%20University%203.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Pregrado de Computer Science en japonés con alto nivel exigido; no hay opción en inglés."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "La ruta de selección especial de extranjeros requiere EJU, ensayo y entrevista; plazos de diciembre para abril 2027, por verificar."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "UTokyo College of Design es en inglés, pero es de diseño y su convocatoria 2027 ya cerró."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: la descarga de la página oficial falló (bloqueo 403, certificado SSL o conexión cerrada); no se buscó otra ruta",
-  "becas": "Sin dato: la descarga de la página oficial falló (bloqueo 403, certificado SSL o conexión cerrada); no se buscó otra ruta",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No se encontró tasa de aceptación oficial para la selección especial de extranjeros.",
+  "costo_anual.vida": "Solo hay un promedio nacional de JASSO (unos JPY 130.000 al mes), no una cifra de UTokyo."
  }
 }

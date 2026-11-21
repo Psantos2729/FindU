@@ -41,11 +41,7 @@
   },
   "rankings": {
     "mundial": {
-      "sistema": "QS WUR",
-      "anio": 2027,
-      "posicion": null,
-      "fuente": null,
-      "verificado_en": null
+      "posicion": null
     },
     "especialidad": {
       "sistema": "QS Computer Science",
@@ -103,7 +99,7 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada.",
-    "rankings.mundial": "No se pudo verificar la posición",
+    "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
     "rankings.especialidad": "No se pudo verificar la posición",
     "costo_anual.vida": "No se encontró una estimación de la universidad"
   }

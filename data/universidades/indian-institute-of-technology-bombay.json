@@ -6,13 +6,13 @@
  "sitio_web": "http://www.iitb.ac.in/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "B.Tech. Computer Science and Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.iitb.ac.in/"
+   "idioma": "Inglés",
+   "duracion_anios": 4,
+   "url": "https://acad.iitb.ac.in/sites/default/files/FeeCircularSpring2026-27.pdf"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 600000,
+   "fuente": "https://acad.iitb.ac.in/sites/default/files/FeeCircularSpring2026-27.pdf",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "INR",
+  "anio_academico": "2026-27",
+  "nota": "Circular de tarifas 2026-27 para pregrado extranjero: matrícula de INR 300,000 por semestre (INR 100,000 para indios). Valor anual = 2 x 300,000. Cargos académicos del primer semestre para extranjeros: INR 334,150 (incluye depósitos y pagos únicos, https://acad.iitb.ac.in/details-fees-payable), hostal INR 19,950 aparte. La circular no nombra CSE; solo B.Tech."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -50,7 +53,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 134,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -64,8 +71,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "La página oficial de tarifas indica que extranjeros sin PIO/OCI entran en cupos supernumerarios admitidos vía JEE (Advanced), examen propio de los IIT. No se confirmó ruta DASA. Docencia en inglés; no se leyó un examen de inglés exigido."
  },
  "becas": [],
  "fotos_busqueda": "Indian Institute of Technology Bombay campus",
@@ -73,14 +80,21 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITBMainBuildingCROP.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Extranjeros sin PIO/OCI pagan matrícula 3 veces mayor (INR 300,000 vs 100,000 por semestre)."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Admisión vía JEE (Advanced); acceso para guatemaltecos no confirmado."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Cifra anual derivada de la tarifa por semestre; revisar circular vigente."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se encontró beca de pregrado de IIT Bombay para extranjeros sin PIO/OCI (la exención de matrícula en la circular es para SC/ST/PwD).",
+  "aceptacion.tasa_pct": "IIT Bombay no publica tasa de aceptación para extranjeros.",
+  "costo_anual.vida": "No se encontró cifra anual oficial; hostal del semestre INR 19,950 y mess adelantado INR 22,500 no son un presupuesto completo."
  }
 }

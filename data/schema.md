@@ -43,7 +43,8 @@ Todo dato numérico es `{ "valor", "fuente", "verificado_en" }`.
 | `rankings.mundial` | ranking | `sistema`, `anio`, `posicion`, `fuente`, `verificado_en` |
 | `rankings.especialidad` | ranking | `posicion` es número o rango (`"201–250"`) |
 | `requisitos.sat` | objeto | `requerido`, `minimo`, `p25`, `p75`, `fuente`, `verificado_en` |
-| `requisitos.ingles` | objeto | `examen`, `minimo`, `escala` (`"1-6"` para el TOEFL nuevo), `minimo_escala_anterior` |
+| `costo_anual.matricula_rango` | objeto | opcional; `min`, `max`, `nota` cuando no hay cifra única |
+| `requisitos.ingles` | objeto | `examen`, `minimo` (TOEFL iBT), `escala` (`"1-6"` para el TOEFL nuevo), `minimo_escala_anterior`, `ielts` (mínimo IELTS), `aceptados` (texto con todos los exámenes válidos) |
 | `requisitos.gpa_referencia` | dato o null | lleva además `escala` |
 | `requisitos.tipo_admision` | texto o null | `numerica`, `holistica`, `prueba-propia`, `abierta` |
 | `requisitos.nota` | texto o null | lo que no cabe en números |

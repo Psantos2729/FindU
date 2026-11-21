@@ -6,13 +6,13 @@
  "sitio_web": "http://www.kyoto-u.ac.jp/en",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Kyoto iUP, Faculty of Engineering, Informatics and Mathematical Science",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.kyoto-u.ac.jp/en"
+   "idioma": "Inglés y japonés (mayormente japonés desde el 3er año)",
+   "duracion_anios": 4.5,
+   "url": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 535800,
+   "fuente": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "JPY",
+  "anio_academico": "2027-28",
+  "nota": "Matrícula anual de pregrado; más 282 000 JPY de cuota de ingreso. Hay exenciones totales o parciales para alumnos iUP. Programa iUP: 6 meses de curso preparatorio (296 000 JPY, exención posible) más 4 años."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -50,7 +52,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 64,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -64,23 +70,42 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Convocatoria iUP para ingreso en octubre 2027: del 2 nov al 3 dic 2026 (5 p.m. JST). Se evalúan documentos y entrevista en línea. Obligatorio entregar al menos un examen estandarizado (SAT, ACT, EJU, IB, AP y otros) con matemáticas y dos ciencias; Ingeniería exige física y química. 12 años de escolaridad. No se acepta aplazamiento. El japonés no se pide al postular. No hay mínimo oficial: son los puntajes típicos de admitidos. No hay mínimo oficial de inglés."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas Kyoto iUP",
+   "cobertura": "Exención total de cuota de ingreso y exención total o parcial de matrícula por 4,5 años; subsidio de hasta 120 000 JPY al mes en el curso preparatorio",
+   "convocatoria": "Para todos los alumnos iUP; convocatoria oct 2027 hasta 3 dic 2026",
+   "via_indesgua": false,
+   "url": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Kyoto University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto%20University%20Clock%20Tower.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "La convocatoria iUP para octubre 2027 cierra el 3 dic 2026."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Los dos últimos años se estudian principalmente en japonés."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Cupo muy bajo: en Informática y Ciencias Matemáticas aprobaron 2 alumnos por año (2024 a 2026)."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Exige examen estandarizado con matemáticas y dos ciencias; para Ingeniería, física y química."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No se publica tasa; en el último ciclo pasaron 2 de 127 solicitantes de primera opción (cupo muy pequeño).",
+  "costo_anual.vida": "No se halló cifra anual oficial; la guía solo menciona alojamiento en International House los primeros 12 meses."
  }
 }

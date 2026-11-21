@@ -20,9 +20,9 @@
     "mundial": {
       "sistema": "QS WUR",
       "anio": 2027,
-      "posicion": null,
-      "fuente": null,
-      "verificado_en": null
+      "posicion": 446,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
     },
     "especialidad": {
       "sistema": "QS Computer Science",
@@ -85,7 +85,6 @@
   "sin_dato": {
     "costo_anual.vida": "Sin cifra oficial.",
     "aceptacion.tasa_pct": "No publicada.",
-    "rankings.mundial": "No aparece en las páginas 1-3 (top 150) y no se revisaron más.",
     "rankings.especialidad": "No está listada en el ranking de CS de España."
   },
   "costo_anual": {

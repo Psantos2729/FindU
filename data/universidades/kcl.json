@@ -65,20 +65,36 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 92,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic u Online y TOEFL iBT; sin MyBest ni IELTS One Skill; una sola sesión; vigencia 2 años",
+      "fuente": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "A-levels A*A*A con A en Matemáticas, o IB 39 con 6 en HL Math AA. No aceptan fundaciones fuera del Reino Unido ni el Year 0 integrado; sí el King's International Foundation Programme, que da progresión garantizada. Los requisitos por país están en un selector que no se pudo leer. Idioma: Banda D de King's Banda D (sin puntaje en la página)."
+    "nota": "A-levels A*A*A con A en Matemáticas, o IB 39 con 6 en HL Math AA. No aceptan fundaciones fuera del Reino Unido ni el Year 0 integrado; sí el King's International Foundation Programme, que da progresión garantizada. Los requisitos por país están en un selector que no se pudo leer. Idioma: Banda D de King's Banda D (sin puntaje en la página). Oferta estándar A*AA con A en Matemáticas, o IB 39 puntos con 6 en Matemáticas Analysis & Approaches HL. Inicio septiembre 2027; fecha límite UCAS en blanco en la página. No hay herramienta de equivalencias para Guatemala. No aceptan cursos fundacionales no británicos ni Year 0 integrado; la ruta es el King's International Foundation Programme. Banda D (indicada en la página del programa): IELTS 6.5 con mínimo 6.0 por habilidad; TOEFL 92 (23 escritura, 20 resto) si se rindió antes del 21 ene 2026; 4.5 total y 4 por habilidad desde esa fecha."
   },
   "becas": [],
   "alertas": [
     {
       "nivel": "riesgo",
       "texto": "Piden un nivel muy alto (A*A*A / IB 39); confirmar en el selector por país si el Bachillerato guatemalteco basta o si se necesita la fundación de King's."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Bachillerato guatemalteco sin equivalencia publicada; no aceptan fundacionales no británicos, probable necesidad del International Foundation Programme (por confirmar)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Oferta muy alta (A*AA o IB 39 con 6 en Matemáticas HL)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula con ambigüedad (42 900 y 35 800 GBP en el código de la página); depósito de 2 000 GBP."
     }
   ],
   "fotos_busqueda": "King's College London Strand campus",
@@ -101,9 +117,9 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Las páginas del curso y de tarifas no mostraron la cifra internacional (2 intentos).",
-    "aceptacion.tasa_pct": "No publicada.",
-    "becas": "La página del curso no menciona becas.",
-    "costo_anual.vida": "Sin cifra oficial."
+    "costo_anual": "La página muestra dos cifras (GBP 42.900 y 35.800) sin año claro; por confirmar.",
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial para el programa.",
+    "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales leídas; solo un fondo de dificultades (International Hardship Fund) para estudiantes ya matriculados.",
+    "costo_anual.vida": "KCL no publicó una cifra anual única en las páginas leídas."
   }
 }

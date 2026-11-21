@@ -68,9 +68,12 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": "TOEFL iBT",
       "minimo": 4.5,
       "escala": "1-6",
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT",
       "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
       "verificado_en": "2026-11-14"
     },

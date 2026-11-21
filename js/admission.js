@@ -1,6 +1,6 @@
 // Estimación orientativa de admisión. Función pura: mismos datos → mismo resultado.
 import CONFIG from '../config/admission.config.js';
-import { normalizarGPA, mismoExamen, contarLineas } from './normalize.js';
+import { normalizarGPA, mismoExamen, minimoIngles, contarLineas } from './normalize.js';
 
 const NIVELES = ['alta', 'media', 'baja'];
 const logit = (p) => Math.log(p / (1 - p));
@@ -77,25 +77,22 @@ export function estimarAdmision(perfil, uni, config = CONFIG) {
     nota('±', 'No exige SAT: tu puntaje no entra en el cálculo.');
   }
 
-  // 4. Inglés frente al mínimo
-  let minimo = req.ingles?.minimo;
-  // TOEFL cambió de escala en 2026 (de 0–120 a 1–6): se compara con la que use el perfil.
-  const escalaVieja = req.ingles?.escala === '1-6' && perfil.ingles_puntaje > 6;
-  if (escalaVieja) minimo = req.ingles.minimo_escala_anterior ?? minimo;
-  if (escalaVieja && !req.ingles.minimo_escala_anterior) {
+  // 4. Inglés frente al mínimo del examen que tiene el perfil (TOEFL o IELTS)
+  const { examen, minimo, escalaDistinta } = minimoIngles(req.ingles, perfil);
+  if (escalaDistinta) {
     bajadas += 1;
-    nota('±', `Pide ${req.ingles.examen} ${minimo} en la escala nueva (1–6); tu puntaje es de la anterior.`);
+    nota('±', `Pide ${examen} ${minimo} en otra escala que la de tu puntaje; no se puede comparar.`);
   } else if (typeof minimo === 'number') {
     if (typeof perfil.ingles_puntaje !== 'number') {
-      nota('±', `Pide ${req.ingles.examen} ${minimo} y aún no tienes puntaje en tu perfil.`);
-    } else if (!mismoExamen(perfil.ingles_examen, req.ingles.examen)) {
+      nota('±', `Pide ${examen} ${minimo} y aún no tienes puntaje en tu perfil.`);
+    } else if (!mismoExamen(perfil.ingles_examen, examen)) {
       bajadas += 1;
-      nota('±', `Pide ${req.ingles.examen} ${minimo}; tu examen es otro y no se puede comparar.`);
+      nota('±', `Pide ${examen} ${minimo}; tu examen es otro y no se puede comparar.`);
     } else if (perfil.ingles_puntaje < minimo) {
       puntos += pesos.bajo_minimo;
-      nota('−', `Tu ${req.ingles.examen} (${perfil.ingles_puntaje}) no llega al mínimo de ${minimo}.`);
+      nota('−', `Tu ${examen} (${perfil.ingles_puntaje}) no llega al mínimo de ${minimo}.`);
     } else {
-      nota('+', `Cumples el mínimo de ${req.ingles.examen} (${minimo}).`);
+      nota('+', `Cumples el mínimo de ${examen} (${minimo}).`);
     }
   }
 

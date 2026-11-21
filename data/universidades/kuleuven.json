@@ -37,6 +37,14 @@
     {
       "nivel": "riesgo",
       "texto": "El bachelor de Informática (Informatica) probablemente se da solo en neerlandés; hay que confirmarlo antes de considerarla."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Idioma del bachelor sin confirmar; el nombre en neerlandés sugiere enseñanza en neerlandés (B2 o C1 requerido)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula no EEE entre 1 181 y 9 494 EUR según tramo; confirmar cuál aplica."
     }
   ],
   "fotos": [
@@ -58,11 +66,11 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "sitio bloqueado",
-    "costo_anual.vida": "sitio bloqueado",
-    "aceptacion.tasa_pct": "No se encontró una cifra, ni oficial ni aproximada",
+    "costo_anual": "La tabla 2026-27 muestra cuatro tramos (1 181,40; 3 093,12; 5 613,12; 9 493,92 EUR por 60 créditos) sin decir cuál aplica a este bachelor para no EEE. Otros programas de KU Leuven muestran 9 493,90 para no EEE, pero no se verificó para este.",
+    "costo_anual.vida": "No se halló cifra oficial de costo de vida.",
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
     "rankings.especialidad": "la página xuanxiao /be dio error",
-    "becas": "sitio bloqueado"
+    "becas": "No se halló beca de pregrado específica en páginas oficiales leídas."
   },
   "costo_anual": {
     "matricula": {
@@ -104,7 +112,7 @@
     },
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": null
+    "nota": "Estudiantes con título fuera de Flandes postulan por la oficina de admisiones. Requisitos específicos de diploma e idioma del bachelor no se pudieron leer en la guía de programas. No se confirmó el idioma del bachelor. La facultad pide a solicitantes de máster IELTS 7.0 (6.5 mínimo) o TOEFL 94 (5 desde 21 ene 2026); si el bachelor es en neerlandés se exige B2 o C1 de neerlandés según el programa. No aplicado al bachelor sin confirmar."
   },
   "fotos_busqueda": "KU Leuven campus"
 }

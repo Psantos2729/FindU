@@ -6,13 +6,13 @@
  "sitio_web": "https://www.mcgill.ca",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "B.Sc. Major Computer Science (Facultad de Ciencias)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Inglés",
    "duracion_anios": null,
-   "url": "https://www.mcgill.ca"
+   "url": "https://www.mcgill.ca/study/2024-2025/faculties/science/undergraduate/programs/bachelor-science-bsc-major-computer-science"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,21 +36,30 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 64785.9,
+   "fuente": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CAD",
+  "anio_academico": "2026-27",
+  "nota": "Matrícula internacional del Bachelor of Science para admitidos en otoño 2026 (tarifa garantizada por la duración del programa). Total estimado con cargos y seguros: CAD 68,322.91. Para ingreso 2027 aún no hay tabla."
  },
  "aceptacion": {
   "tasa_pct": {
-   "valor": null
+   "valor": 44.9,
+   "fuente": "https://www.mcgill.ca/es/admissions-profile",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "ambito": null
+  "ambito": "la universidad"
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 30,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -62,25 +71,56 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 90,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic 6.5 (mín. 6.0 por componente); TOEFL iBT 90 (escala 120) o 4.5 (escala 1-6); no acepta IELTS One Skill Retake ni MyBest",
+   "fuente": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Solicitud hasta 15 ene; documentos hasta 1 mar (página de otros colegios internacionales). Aceptan el Bachillerato de Ciencias y Letras de Guatemala. Matrícula de ingreso 2027 por publicar. Fila que incluye Science. En escala 1-6: lectura, comprensión y escritura 4.5; habla 4.0. Código institucional 0935-00."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "One-year entrance scholarship",
+   "cobertura": "CAD 3,000 (un año, no renovable)",
+   "convocatoria": "Consideración automática si se cumplen los mínimos académicos",
+   "via_indesgua": false,
+   "url": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Major entrance scholarships",
+   "cobertura": "CAD 3,000, 5,000 o 10,000 renovables (la de 12,000 es solo para canadienses)",
+   "convocatoria": "Solicitud por separado, plazo 21 ene",
+   "via_indesgua": false,
+   "url": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "McGill University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Arts%20Building%2C%20McGill%20University%2C%20Aug%2031%202022.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Matrícula internacional de CAD 64,786 al año, sin beca grande para internacionales."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Plazo de solicitud el 15 de enero; documentos el 1 de marzo."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "No se leyó si el bachillerato de Guatemala alcanza para ingreso directo ni la duración (3 o 4 años) del programa."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual.vida": "No se encontró cifra anual oficial de la universidad."
  }
 }

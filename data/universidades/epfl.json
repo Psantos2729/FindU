@@ -41,6 +41,18 @@
     {
       "nivel": "riesgo",
       "texto": "Con un diploma guatemalteco probablemente se necesite el examen de admisión o un año preparatorio (CMS)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Se enseña en francés y piden B2 como mínimo."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Sin diploma suizo, la vía es el año fundacional (con cupo) o el examen de admisión; el primer año tiene límite de 3,000 cupos."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay becas para el primer año; vida estimada CHF 29,000 más matrícula de CHF 4,380."
     }
   ],
   "fotos": [
@@ -62,25 +74,24 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "no aparece en la página consultada",
-    "costo_anual.vida": "no obtenido",
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado"
+    "aceptacion.tasa_pct": "EPFL no publica tasa de aceptación para Bachelor por carrera. Hay un límite de 3,000 cupos de primer año desde 2025.",
+    "becas": "La beca social de EPFL para estudiantes internacionales solo se solicita tras completar al menos un año en EPFL (https://www.epfl.ch/education/studies/en/epfl-social-scholarship/). EPFL indica que el financiamiento de todos los estudios debe estar asegurado antes de entrar."
   },
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 4380,
+      "fuente": "https://www.epfl.ch/education/studies/tuition-fee-other-fees/",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 29000,
+      "fuente": "https://www.epfl.ch/education/studies/en/financing/",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "CHF",
-    "anio_academico": "2027",
-    "nota": null
+    "anio_academico": "2026-27",
+    "nota": "Tarifa triple de CHF 2,190 por semestre (x2) para parte de los estudiantes desde otoño 2025; la factura semestral total es CHF 2,240 (4,480 al año con tasas). EPFL no detalla el grupo exacto; se asume que extranjeros nuevos pagan la tarifa triple, confirmar. Tarifa normal: 730 por semestre. Cuota de solicitud 150 con certificado extranjero."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -100,14 +111,18 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": null,
       "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "Francés B2 (C1 muy recomendado); no se pide inglés",
+      "aceptados": "Francés B2 (C1 muy recomendado); no se pide inglés",
+      "fuente": "https://www.epfl.ch/education/admission/bachelor-admission-criteria-and-application/",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Con diplomas de fuera de UE/AELC/RU: Cours de mathématiques spéciales (CMS, año preparatorio) si se cumplen las condiciones y hay plazas, o examen de admisión; el formulario abre en noviembre. Idioma: Francés B2 (se recomienda mucho C1)."
+    "nota": "Con diplomas de fuera de UE/AELC/RU: Cours de mathématiques spéciales (CMS, año preparatorio) si se cumplen las condiciones y hay plazas, o examen de admisión; el formulario abre en noviembre. Idioma: Francés B2 (se recomienda mucho C1). Con título de secundaria fuera de UE, EFTA y Reino Unido: se acepta al Cours de mathématiques spéciales (año fundacional) si hay cupo y el título es de rama científica con matemáticas y física al nivel más alto, o se puede rendir el examen de admisión (sin límite de cupo, CHF 150, sesión 18-22 enero 2027). Cuota de solicitud a más tardar el 30 de abril. Quien no estudió francés en secundaria debe certificar su nivel al aplicar."
   },
   "fotos_busqueda": "EPFL campus"
 }

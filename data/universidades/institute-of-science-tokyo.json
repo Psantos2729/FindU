@@ -6,13 +6,13 @@
  "sitio_web": "https://www.isct.ac.jp",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Global Scientists and Engineers Program (GSEP), Bachelor of Engineering en Transdisciplinary Science and Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Inglés",
    "duracion_anios": null,
-   "url": "https://www.isct.ac.jp"
+   "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -26,13 +26,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null,
-   "fuente": "https://www.isct.ac.jp",
-   "verificado_en": "2026-11-16"
+   "valor": 635400,
+   "fuente": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "JPY",
+  "anio_academico": "2027-28 (ingreso abril 2027)",
+  "nota": "Más cuota de ingreso de 282.000 JPY y cuota de solicitud de 17.000 JPY; sujeto a cambios. Becarios MEXT no pagan ingreso ni matrícula."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -42,7 +42,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 97,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Electrical & Electronic Engineering",
@@ -53,26 +57,65 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": null,
+   "examen": "TOEFL iBT (incl. Home Edition), TOEIC L&R o IELTS Academic",
+   "aceptados": "TOEFL iBT (incl. Home Edition), TOEIC L&R o IELTS Academic",
+   "fuente": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Selección en dos etapas: revisión de documentos y luego entrevista con profesor más examen escrito de matemáticas, física y química de secundaria. Formulario de evaluación firmado por el director del colegio. SAT, ACT, IB y A-Level son opcionales y se usan como referencia en la entrevista. Reconocimiento del diploma guatemalteco no verificado. No exige puntaje mínimo; el resultado debe tener menos de 2 años. No se acepta IELTS online ni TOEFL ITP."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "MEXT (Gobierno de Japón)",
+   "cobertura": "Matrícula y cuota de ingreso exentas, estipendio de 120.000 JPY/mes hasta 4 años; 8 plazas",
+   "convocatoria": "Ciclo de ingreso abril 2027 ya cerrado; mismo proceso de solicitud que GSEP",
+   "via_indesgua": false,
+   "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "JASSO Honors Scholarship",
+   "cobertura": "48.000 JPY/mes, abril 2027 a marzo 2028; el estudiante sigue pagando matrícula",
+   "convocatoria": "Para financiados con fondos propios que no residan en Japón",
+   "via_indesgua": false,
+   "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Institute of Science Tokyo campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20Building%20-%20Tokyo%20Institute%20of%20Technology.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El plazo para ingreso abril 2027 venció (solicitud 12 a 21 agosto 2026; resultados 13 noviembre 2026)."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "El único grado en inglés es GSEP (Transdisciplinary Science and Engineering), no Ciencias de la Computación; no se halló una carrera de CS en inglés para pregrado."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La selección de GSEP cambia desde el ingreso 2028 (proceso a realizarse en el año académico 2027); revisar las nuevas pautas antes de postular."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: las páginas leídas son noticias; no aparecen tasas de matrícula.",
-  "becas": "Sin dato: las páginas leídas no mencionan becas.",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No publicada. Cupo declarado: 8 becarios MEXT y 10 estudiantes internacionales con fondos propios.",
+  "costo_anual.vida": "Sin estimado oficial anual para pregrado. Página de bienvenida GSEP (antigua) da 50.000 a 60.000 JPY/mes sin alojamiento: https://www.tse.ens.titech.ac.jp/~gsep/welcome-page/"
  }
 }

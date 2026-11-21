@@ -32,7 +32,16 @@
       "verificado_en": "2026-11-14"
     }
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Imperial Inspires Scholarship (pregrado)",
+      "cobertura": "GBP 15,000 por cada año del curso; 150 becas; para cuota Overseas; Computing es elegible",
+      "convocatoria": "Solicitud hasta el 5 febrero 2027 23:59 UK; se invita tras solicitar por UCAS antes del 13 enero 2027",
+      "via_indesgua": false,
+      "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-undergraduate-20272028.php",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "riesgo",
@@ -41,6 +50,18 @@
     {
       "nivel": "riesgo",
       "texto": "Matrícula de £47,800 al año sin beca verificada."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Entrada muy competitiva: 13 solicitudes por plaza y mínimo A*A*A o IB 41."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Aún hay tiempo para ingreso 2027: UCAS cierra el 13 enero 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El bachillerato guatemalteco no aparece listado por nombre en los requisitos; puede exigir IB, A-levels o un programa fundacional."
     }
   ],
   "fotos": [
@@ -53,52 +74,53 @@
       "url_remota": "https://commons.wikimedia.org/wiki/Special:FilePath/Imperial_College_Central_Library%2C_Imperial_College_Road.jpg?width=1280"
     }
   ],
-  "sin_dato": {
-    "costo_anual.vida": "no obtenido",
-    "aceptacion.tasa_pct": "No se encontró una cifra, ni oficial ni aproximada",
-    "becas": "no consultado"
-  },
+  "sin_dato": {},
   "costo_anual": {
     "matricula": {
       "valor": 47800,
-      "fuente": "https://www.imperial.ac.uk/study/courses/undergraduate/computing-beng/",
-      "verificado_en": "2026-11-14"
+      "fuente": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/",
+      "verificado_en": "2026-11-20"
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 16392,
+      "fuente": "https://imperial.ac.uk/study/fees-and-funding/living-costs",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "GBP",
-    "anio_academico": "ingreso 2027",
-    "nota": null
+    "anio_academico": "2027-28",
+    "nota": "Cuota Overseas para ingreso 2027 publicada en la página del curso."
   },
   "aceptacion": {
     "tasa_pct": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 7.7,
+      "fuente": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
-    "ambito": null
+    "ambito": "el programa (13 solicitudes por plaza, 2025)"
   },
   "requisitos": {
     "sat": {
       "requerido": false,
-      "minimo": 1480,
+      "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://www.imperial.ac.uk/study/courses/undergraduate/computing-beng/",
-      "verificado_en": "2026-11-14"
-    },
-    "ingles": {
-      "examen": null,
-      "minimo": null,
       "fuente": null,
       "verificado_en": null
     },
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 92,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic / TOEFL iBT (nivel estándar)",
+      "fuente": "https://www.imperial.ac.uk/study/ug/apply/requirements/english/",
+      "verificado_en": "2026-11-20"
+    },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "TMUA obligatorio; alternativa estilo EE. UU.: SAT 1480 o ACT 33 más APs 5,5,5 con Calculus BC y un diploma de secundaria aceptable. Idioma: Requisito estándar de la universidad."
+    "nota": "TMUA obligatorio; alternativa estilo EE. UU.: SAT 1480 o ACT 33 más APs 5,5,5 con Calculus BC y un diploma de secundaria aceptable. Idioma: Requisito estándar de la universidad. Plazo UCAS 13 enero 2027 a las 18:00 UK (aún abierto); examen de admisión TMUA y entrevista. Mínimo A*A*A o IB 41 puntos. Imperial no tiene año fundacional propio, pero acepta el International Foundation Programme de Warwick en Ciencia e Ingeniería. IELTS 6.5 global con mínimo 6.0 por componente. TOEFL: 92 con mínimo 20 por sección en escala anterior; 4.5 con mínimo 4.5 por sección en la nueva escala. Computing exige nivel estándar. Vigencia 2 años."
   },
   "fotos_busqueda": "Imperial College London campus"
 }

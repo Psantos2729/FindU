@@ -18,26 +18,26 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 46872,
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
+      "verificado_en": "2026-11-20"
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 15960,
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/fees-funding/living-costs",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "GBP",
-    "anio_academico": "2026-27",
-    "nota": null
+    "anio_academico": "2027-28",
+    "nota": "valor = cuota universitaria Overseas de Computer Science (46,872). Se suma cuota de college, que va de 12,500 (Darwin) a 15,950 (Murray Edwards); min/max = cuota + college. Trinity: 21,063 con beca del 30% que deja 14,745."
   },
   "aceptacion": {
     "tasa_pct": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 7.4,
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-05/ug_admissions_statistics_2025_cycle.pdf",
+      "verificado_en": "2026-11-20"
     },
-    "ambito": null
+    "ambito": "el programa (todos los solicitantes, ciclo 2025: 1,739 solicitudes, 163 ofertas, 128 aceptados)"
   },
   "rankings": {
     "mundial": {
@@ -61,20 +61,33 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://www.undergraduate.study.cam.ac.uk/courses/computer-science",
-      "verificado_en": "2026-11-14"
-    },
-    "ingles": {
-      "examen": null,
-      "minimo": null,
       "fuente": null,
       "verificado_en": null
     },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 7.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic",
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
+      "verificado_en": "2026-11-20"
+    },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Oferta típica A-level A*A*A o IB 41-42 (776 HL); TMUA obligatorio, CSAT en Peterhouse y Trinity; MEng 4 años opcional."
+    "nota": "Oferta típica A-level A*A*A o IB 41-42 (776 HL); TMUA obligatorio, CSAT en Peterhouse y Trinity; MEng 4 años opcional. Plazo UCAS 15 oct 2026, 6 pm UK, igual para internacionales; formulario My Cambridge Application hasta 22 oct 2026 (según páginas de colleges). Pruebas de admisión (TMUA) en octubre. Las ofertas piden A*A*A o IB 41-42 con 776 en HL; otros diplomas se evalúan caso por caso. IELTS 7.5 global, normalmente 7.0 o más por componente. Cambridge English C2 (200) o C1 Advanced (193) también valen. La página no lista TOEFL."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Cambridge Trust (becas de pregrado para estudiantes Overseas)",
+      "cobertura": "Casi siempre parcial y según necesidad económica; pocas becas completas",
+      "convocatoria": "Solo se solicita tras recibir oferta de un college; fecha no publicada en lo leído",
+      "via_indesgua": false,
+      "url": "https://www.undergraduate.study.cam.ac.uk/international-students/financial-support",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "riesgo",
@@ -83,6 +96,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El examen TMUA es obligatorio y hay entrevista."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El plazo del ciclo 2027 (15 oct 2026) ya pasó; la siguiente opción es ingreso 2028."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Computer Science es la carrera con menor tasa de éxito en Cambridge (7.4%) y el costo total ronda GBP 59,000 a 63,000 al año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Hay que verificar que el bachillerato guatemalteco sea aceptable; los requisitos se escriben para A-levels e IB."
     }
   ],
   "fotos_busqueda": "University of Cambridge King's College Chapel",
@@ -112,10 +137,5 @@
       "url_remota": "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_King%27s_College_Chapel.jpg?width=1280"
     }
   ],
-  "sin_dato": {
-    "costo_anual": "la página oficial de cuotas no da la cifra internacional y la página de costos internacionales no cargó",
-    "aceptacion.tasa_pct": "No se encontró una cifra, ni oficial ni aproximada",
-    "becas": "no consultado por límite de llamadas",
-    "costo_anual.vida": "no obtenido"
-  }
+  "sin_dato": {}
 }

@@ -44,9 +44,9 @@
     "mundial": {
       "sistema": "QS WUR",
       "anio": 2027,
-      "posicion": null,
-      "fuente": null,
-      "verificado_en": null
+      "posicion": 670,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
     },
     "especialidad": {
       "sistema": "QS Computer Science",
@@ -99,7 +99,6 @@
   ],
   "sin_dato": {
     "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
-    "rankings.mundial": "No se pudo verificar su posición en QS 2027",
     "rankings.especialidad": "No se pudo verificar su posición en QS Computer Science 2026",
     "becas": "Pendiente de investigar"
   }

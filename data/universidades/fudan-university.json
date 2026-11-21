@@ -6,13 +6,13 @@
  "sitio_web": "https://fudan.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Undergraduate International Program in Data Science and Big Data Technology (UIPDB)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://fudan.edu.cn"
+   "idioma": "Inglés",
+   "duracion_anios": 4,
+   "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 80000,
+   "fuente": "https://iso.fudan.edu.cn/_upload/article/files/44/63/7f95ce7f43ba893d49b9d8127ac5/21e4e31c-3c5e-4488-ae63-322dda408127.pdf",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2026-27",
+  "nota": "Tarifa de referencia de la lista 2026 de programas de pregrado en inglés; Fudan indica que el monto exacto se confirma al matricularse. Cifra leída solo en un resumen de búsqueda: el PDF oficial no se pudo descargar. Programa más cercano a CS en inglés; no hay Computer Science en la lista vista."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -50,7 +53,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 26,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Data Science & AI",
@@ -62,25 +69,49 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 90,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT 90 (código C870), IELTS 6.5, Duolingo 110, PTE 61",
+   "fuente": "https://iso.fudan.edu.cn/_upload/article/files/bc/ed/37f712cb4e3f8316f4ec2ebc4ba2/6c9fce5d-d137-4934-b484-1c4630f18aa5.pdf",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "2026: fase 1 hasta 15 ene y fase 2 hasta 6 mar; tarifa de solicitud 800 CNY; la matrícula del primer año se paga a las 2 semanas de la preadmisión. Se exige el examen CSCA (Matemática y Física, en inglés). Datos del ciclo 2026; el de 2027 no está publicado. Leído solo en resumen de búsqueda del folleto oficial UIPDB 2026 (descarga bloqueada); aproximado."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Fudan University International Students Scholarship",
+   "cobertura": "No se leyó el monto",
+   "convocatoria": "Según desempeño académico y evaluación de admisión (ciclo 2026)",
+   "via_indesgua": false,
+   "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Fudan University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fudan%20university.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Se exige examen CSCA de Matemática y Física; fechas para Guatemala sin confirmar."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Cambio de carrera no permitido y se pide muy buena base en Matemática y Física."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Plazos del ciclo 2026 (enero a marzo); confirmar el de ingreso 2027."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa.",
+  "costo_anual.vida": "No se encontró cifra anual oficial."
  }
 }

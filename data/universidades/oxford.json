@@ -18,9 +18,10 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 66580,
+      "fuente": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
     "vida": {
       "valor": null,
@@ -28,8 +29,8 @@
       "verificado_en": null
     },
     "moneda": "GBP",
-    "anio_academico": "2026-27",
-    "nota": null
+    "anio_academico": "2027-28",
+    "nota": "Cuota Overseas para ingreso 2027, leída vía buscador (la página bloqueó la descarga directa); coincide con feesandfunding.uas.ox.ac.uk/feerates.aspx. Rango oficial de todos los cursos: 39,620 a 66,580. No se encontró cuota de college aparte."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -61,18 +62,22 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science",
-      "verificado_en": "2026-11-14"
-    },
-    "ingles": {
-      "examen": null,
-      "minimo": null,
       "fuente": null,
       "verificado_en": null
     },
+    "ingles": {
+      "minimo": 100,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 7.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic / TOEFL iBT (nivel estándar, aplica a Computer Science)",
+      "fuente": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/english-language-requirements",
+      "verificado_en": "2026-11-20"
+    },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Examen MAT y entrevista (19% de candidatos entrevistados en 2019-21); todos aplican al curso de 4 años y eligen en el 3.er año."
+    "nota": "Examen MAT y entrevista (19% de candidatos entrevistados en 2019-21); todos aplican al curso de 4 años y eligen en el 3.er año. Prueba de admisión TMUA y entrevistas. Plazo UCAS del ciclo 2027 era 15 oct 2026 (ya pasó). IELTS 7.0 global con mínimo 6.5 por componente. TOEFL iBT 100 (L22, R24, S25, W24) en escala anterior; Oxford no acepta por ahora TOEFL tomado desde el 21 de enero de 2026 (en revisión). Datos leídos vía buscador; la página bloqueó la descarga."
   },
   "becas": [
     {
@@ -92,6 +97,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La beca Reach Oxford cubre todo y Guatemala califica, pero solo se pide después de recibir oferta."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El plazo UCAS para ingreso 2027 (15 oct 2026) ya pasó; la próxima opción real es ingreso 2028."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Cuota de GBP 66,580 al año, de las más altas del grupo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Oxford no acepta por ahora TOEFL tomado desde enero 2026; conviene IELTS Academic."
     }
   ],
   "fotos_busqueda": "Oxford Radcliffe Camera",
@@ -114,7 +131,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "la página de cuotas solo da un rango antiguo (2020), sin la cifra de CS",
-    "costo_anual.vida": "No se encontró una estimación de la universidad"
+    "costo_anual.vida": "Oxford publica un rango de GBP 1.475 a 2.175 al mes, no una cifra única.",
+    "aceptacion.tasa_pct": "No solicitado; referencia: el departamento reporta 531 solicitudes y 58 ofertas para ingreso 2026 (cs.ox.ac.uk/admissions/undergraduate/admissions_statistics)."
   }
 }

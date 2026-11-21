@@ -31,8 +31,8 @@
   "costo_anual": {
     "matricula": {
       "valor": 58940,
-      "fuente": "https://unienrol.com/study-australia/monash-university/bachelor-of-computer-science-bdv8opvxaz4pxts79buhxi2p",
-      "verificado_en": "2026-11-14",
+      "fuente": "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001?international=true",
+      "verificado_en": "2026-11-20",
       "aproximado": true
     },
     "vida": {
@@ -41,8 +41,8 @@
       "verificado_en": "2026-11-14"
     },
     "moneda": "AUD",
-    "anio_academico": "2027",
-    "nota": null
+    "anio_academico": "2027-28",
+    "nota": "Campo de tarifa internacional de la página del curso (FeeInternationalFullFee); el año exacto no está etiquetado."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -70,22 +70,26 @@
   },
   "requisitos": {
     "sat": {
-      "requerido": null,
+      "requerido": false,
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001?international=true",
+      "verificado_en": "2026-11-20"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 4,
+      "escala": "1-6",
+      "minimo_escala_anterior": 79,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS (Academic, UKVI, One Skill Retake, Online), TOEFL iBT, TOEFL Essentials, PTE, Cambridge C1/C2, LanguageCert",
+      "fuente": "https://www.monash.edu/admissions/entry-requirements/english-language",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "La página remite al buscador de elegibilidad de admisión para calificaciones internacionales."
+    "nota": "La página remite al buscador de elegibilidad de admisión para calificaciones internacionales. Puntaje de ingreso 2027 en la página: ATAR 80, IB 28, SAT 1190 (equivalencias; SAT no es requisito único). Vía alterna Monash Foundation Year. Equivalencia del bachillerato guatemalteco no verificada. El SAT es una vía opcional: equivale a la nota de corte con 1190. Mínimo general de Monash: IELTS 6.5 con 6.0 por banda; TOEFL 79 (13 lectura, 12 escucha, 21 escritura, 18 habla) o 4 en escala 1-6 (3.5, 3, 4.5, 3.5). No se confirmó el nivel de inglés específico del curso; pueden exigir más."
   },
   "becas": [
     {
@@ -133,8 +137,8 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No publicada.",
-    "costo_anual.vida": "Sin dato."
+    "aceptacion.tasa_pct": "Monash no publica tasa de aceptación por curso.",
+    "costo_anual.vida": "No se halló en las páginas leídas una cifra oficial de costo de vida de Monash."
   },
   "alertas": [
     {
@@ -144,6 +148,10 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La matrícula mostrada viene de un portal externo; la página oficial solo publica la tarifa nacional."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Por verificar si el bachillerato guatemalteco alcanza el ingreso directo o requiere Foundation Year."
     }
   ]
 }

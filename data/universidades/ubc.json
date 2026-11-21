@@ -43,11 +43,12 @@
   },
   "aceptacion": {
     "tasa_pct": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 31,
+      "fuente": "https://pair.ubc.ca/wp-content/uploads/sites/145/2026/03/UBC-Annual-Enrolment-Report-2025-26.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
     },
-    "ambito": null
+    "ambito": "la universidad (campus Vancouver, todos los solicitantes de primer año, 2025/26)"
   },
   "rankings": {
     "mundial": {
@@ -75,16 +76,37 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 90,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT o Duolingo",
+      "fuente": "https://vancouver.calendar.ubc.ca/admissions/english-language-admission-standard/english-language-proficiency-tests",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": null
+    "nota": "Clasificación de tipo de admisión no verificada en fuente oficial leída. Cierre general de solicitud 15 enero 2027; Scholars hasta 2 dic 2026. Ciencias exige matemáticas (IB AA SL o HL, o AI HL). Reconocimiento del diploma guatemalteco: Guatemala figura en el menú de países de UBC, requisitos no leídos. IELTS 6.5 sin parte bajo 6.0. TOEFL 90 con 22/22/21/21; nueva escala 4.5 con R 4.5, L 5, W 4.5, S 4. Duolingo 125. Mínimos en una sola sentada; resultados con menos de 2 años."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "International Major Entrance Scholarship (IMES) y Outstanding International Student Award (OIS)",
+      "cobertura": "Monto no hallado",
+      "convocatoria": "Consideración automática al postular antes del cierre; decisiones de marzo a abril 2027",
+      "via_indesgua": false,
+      "url": "https://www.sauder.ubc.ca/programs/bachelors-degrees/bachelor-commerce/life-as-student/international-students",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "International Scholars Program (Vantage One Excellence Award)",
+      "cobertura": "Hasta el costo completo del programa y gastos de vida",
+      "convocatoria": "Solicitud hasta el 2 de diciembre de 2026, 12:00 PT; documentos 31 enero 2027",
+      "via_indesgua": false,
+      "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "tomar-en-cuenta",
@@ -93,6 +115,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El título es un Bachelor of Commerce. Solo se verificaron los requisitos para IB, no para el Bachillerato de Guatemala."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "International Scholars exige nominación del colegio, necesidad financiera comprobada y permiso de estudio canadiense; el plazo es 2 dic 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El 31% es tasa general del campus Vancouver, no de CS ni de internacionales; CS es mucho más selectivo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cierre general de postulación: 15 enero 2027."
     }
   ],
   "fotos_busqueda": "University of British Columbia campus",
@@ -123,8 +157,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado por límite de llamadas",
-    "costo_anual.vida": "no obtenido"
+    "costo_anual.vida": "El estimador de costos oficial de UBC no cargó y no se halló un estimado anual de pregrado. Solo hay alojamiento: Orchard Commons 13.405 CAD por contrato de invierno 2026-27 (https://vancouver.housing.ubc.ca/applications/fees-payments/orchard-commons/).",
+    "costo_anual": "No solicitada en este lote."
   }
 }

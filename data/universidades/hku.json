@@ -50,6 +50,14 @@
     {
       "nivel": "riesgo",
       "texto": "Matrícula indicativa de HK$280,000 al año para STEM."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Fuentes de prensa indican que la tarifa de no locales sube en 2027-28; la carrera es STEM, la categoría más cara."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Hay que confirmar si el bachillerato guatemalteco entra por la International Admissions Scheme y si piden SAT; no se verificó."
     }
   ],
   "fotos": [
@@ -79,8 +87,8 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "no aparece en el folleto",
-    "aceptacion.tasa_pct": "no publicada"
+    "aceptacion.tasa_pct": "HKU no publica solicitudes y admitidos de la carrera por vía internacional.",
+    "costo_anual": "No se pidió; la cifra 2027-28 no era legible en la página."
   },
   "costo_anual": {
     "matricula": {
@@ -89,9 +97,9 @@
       "verificado_en": "2026-11-14"
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 50000,
+      "fuente": "https://www.admissions.hku.hk/fees-and-scholarships/tuition-and-living-expenses",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "HKD",
     "anio_academico": "2027-28 (indicativo, STEM, pendiente de aprobación)",
@@ -115,14 +123,18 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 5.0,
+      "escala": "1-6",
+      "minimo_escala_anterior": 95,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic / TOEFL iBT",
+      "fuente": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Los diplomas nacionales que no están en la lista se evalúan caso por caso."
+    "nota": "Los diplomas nacionales que no están en la lista se evalúan caso por caso. Vías de ingreso: JUPAS, Non-JUPAS, International Admissions Scheme y otras; el ingreso es por 6999 y se elige BEng(CompSc) al final del año 1. Hay becas de entrada de la escuela de HKD 50,000 a 300,000 según resultados de buscador, no leídas en página oficial. IELTS 6.5 global con mínimo 6.0 en Writing y Speaking, en el mismo intento. TOEFL tomado desde el 21 enero 2026: 5.0 global y 5.0 en Writing y Speaking; antes de esa fecha: 95 con mínimo 25 en esas secciones. No aceptan IELTS Online ni TOEFL Home Edition. Vigencia 2 años."
   },
   "fotos_busqueda": "University of Hong Kong campus"
 }

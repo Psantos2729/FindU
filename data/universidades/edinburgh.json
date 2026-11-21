@@ -32,7 +32,16 @@
       "verificado_en": "2026-11-14"
     }
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Global Talent Fund BIG Scholarships",
+      "cobertura": "Hasta 4 años de financiamiento; monto no leído",
+      "convocatoria": "Solo para medallistas de olimpiadas internacionales; hay que haber postulado por UCAS",
+      "via_indesgua": false,
+      "url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-undergraduates/international-and-eu-students/global",
+      "verificado_en": "2026-11-20"
+    }
+  ],
   "alertas": [
     {
       "nivel": "tomar-en-cuenta",
@@ -41,6 +50,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las becas listadas para internacionales son muy específicas (p. ej., medallistas de olimpiadas)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Tarifa internacional 2027-28 no verificada; suele ser muy alta y no se encontró beca general para guatemaltecos."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se requiere cursar Matemáticas con nota alta (IB HL Analysis and approaches 6 en CS); verificar qué pide GN42."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No hay ingreso directo a segundo año."
     }
   ],
   "fotos": [
@@ -62,10 +83,8 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Las páginas de tarifas 2027-28 no mostraron la cifra (2 intentos).",
-    "costo_anual.vida": "Sin cifra en la página oficial.",
-    "aceptacion.tasa_pct": "No publicada.",
-    "becas": "Solo aparecen Global Talent Fund BIG (medallistas de olimpiadas internacionales) y Rosedale OSSD (estudiantes de un colegio concreto); ninguna general para Guatemala."
+    "costo_anual": "La tabla de tarifas es dinámica y no se pudo leer; un agregador mostraba 32.200 GBP para 2023, no válido.",
+    "aceptacion.tasa_pct": "No publicada para este programa."
   },
   "costo_anual": {
     "matricula": {
@@ -74,9 +93,9 @@
       "verificado_en": null
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 18552,
+      "fuente": "https://study.ed.ac.uk/programmes/undergraduate/2027/64-computer-science-and-mathematics",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
@@ -100,14 +119,18 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
       "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic",
+      "fuente": "https://study.ed.ac.uk/programmes/undergraduate/57-computer-science/entry-requirements",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Admisión por UCAS según notas; aceptan 'una amplia gama de calificaciones internacionales' sin detalle para Guatemala. Matrícula internacional fija durante toda la carrera. Idioma: TOEFL iBT 92 (mín. 20 por sección); IELTS 6.5 (5.5 por sección)."
+    "nota": "Admisión por UCAS según notas; aceptan 'una amplia gama de calificaciones internacionales' sin detalle para Guatemala. Matrícula internacional fija durante toda la carrera. Idioma: TOEFL iBT 92 (mín. 20 por sección); IELTS 6.5 (5.5 por sección). Ingreso por UCAS con notas exigidas y declaración personal. En la página de CS (G400): IB con Matemáticas HL (Analysis and approaches) 6; no hay entrada directa a segundo año; no se exige haber programado. No se verificó el requisito para GN42 ni el reconocimiento del bachillerato guatemalteco. IELTS 6.5 con al menos 5.5 en cada componente (leído en la página de BSc Computer Science G400; se asume igual para GN42). No se leyeron mínimos TOEFL. IELTS One Skill Retake no se acepta."
   },
   "fotos_busqueda": "University of Edinburgh Old College"
 }

@@ -45,6 +45,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Confirmar si aceptan el Bachillerato guatemalteco directamente o si piden un año de fundación."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no figura en la guía de entrada; confirmar si el bachillerato basta o se exige año de fundación (INTO/NCUK)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Carrera de gestión de TI para negocios (Alliance MBS), no es Ciencias de la Computación pura."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de 37,000 GBP al año sin beca disponible para Guatemala; puede subir hasta 7% anual."
     }
   ],
   "fotos": [
@@ -66,24 +78,23 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "No se encontró una cifra oficial.",
-    "aceptacion.tasa_pct": "No publicada.",
-    "becas": "La Global Futures Scholarship excluye a Guatemala; no se encontró otra beca general."
+    "aceptacion.tasa_pct": "No hay cifra por programa ni por internacionales en página oficial; solo cifras generales de terceros.",
+    "becas": "Global Futures Scholarship 2027 es solo para residentes de países listados (Guatemala no aparece). GREAT Scholarships son de posgrado."
   },
   "costo_anual": {
     "matricula": {
       "valor": 37000,
       "fuente": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/06246/bsc-information-technology-management-for-business/",
-      "verificado_en": "2026-11-14"
+      "verificado_en": "2026-11-20"
     },
     "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 14840,
+      "fuente": "https://www.manchester.ac.uk/study/undergraduate/fees-and-funding/cost-of-living/",
+      "verificado_en": "2026-11-20"
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Sin cifra en las páginas consultadas."
+    "nota": "Internacional 2027/28. La universidad puede subir hasta 7% anual en años posteriores."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -103,14 +114,18 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 90,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 6.5 (mín. 6.0 por componente); TOEFL iBT 4.5 en escala 1-6 (90 con mín. 22 por componente en escala anterior); PTE Academic 70 (mín. 65 por componente); GCSE/IGCSE English B/6",
+      "fuente": "https://www.alliancembs.manchester.ac.uk/study/undergraduate/entry-requirements/language-requirements/",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Las calificaciones internacionales se evalúan contra los criterios estándar del curso; hay información por país en otra página. Existe una versión de 4 años con año en la industria (código 06247). Idioma: IELTS 6.5 (mín. 6 por sección)."
+    "nota": "Las calificaciones internacionales se evalúan contra los criterios estándar del curso; hay información por país en otra página. Existe una versión de 4 años con año en la industria (código 06247). Idioma: IELTS 6.5 (mín. 6 por sección). Solicitud por UCAS. Oferta típica A-level AAA o IB 36 (6,6,6 HL). La página de requisitos no menciona Guatemala; año de fundación INTO/NCUK aceptado con AAA. Plazos de UCAS no leídos en la página del curso. Requisito del Alliance Manchester Business School (donde se imparte la carrera). Pruebas valen 2 años. TOEFL 4.5 global con 4.5 en una subhabilidad y ninguna bajo 4."
   },
   "fotos_busqueda": "University of Manchester Main Building"
 }

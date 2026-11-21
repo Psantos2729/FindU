@@ -6,13 +6,13 @@
  "sitio_web": "https://polimi.it",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Engineering of Computing Systems (Ingegneria Informatica), Laurea / BSc",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://polimi.it"
+   "idioma": "Italiano (la alternativa en inglés es Engineering Science, no es CS puro)",
+   "duracion_anios": 3,
+   "url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-of-computing-systems"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -37,12 +37,18 @@
  "costo_anual": {
   "matricula": {
    "valor": null,
-   "fuente": "https://polimi.it",
-   "verificado_en": "2026-11-16"
+   "fuente": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "Contribución única según ISEEU (no distingue UE/no UE en licenciatura). Mín y máx son suma calculada de primera cuota 880,04 + tasa regional 130 a 190 + timbre 16 + seguros 11,04 + segunda cuota de 0 a 3.003. Tarifas 2027-28 aún no publicadas. Un estudiante con ingresos en el extranjero debe tramitar el ISEEU parificato; sin él se suele aplicar la tarifa máxima (no verificado en la página).",
+  "matricula_rango": {
+   "min": 1037.08,
+   "max": 4100.08,
+   "nota": "Contribución única según ISEEU (no distingue UE/no UE en licenciatura). Mín y máx son suma calculada de primera cuota 880,04 + tasa regional 130 a 190 + timbre 16 + seguros 11,04 + segunda cuota de 0 a 3.003. Tarifas 2027-28 aún no publicadas. Un estudiante con ingresos en el extranjero debe tramitar el ISEEU parificato; sin él se suele aplicar la tarifa máxima (no verificado en la página)."
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -52,7 +58,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 87,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -63,26 +73,66 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Engineering_BSc_call_for_admission_2026-27__English_.pdf",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": 3.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 59,
+   "ielts": 5,
+   "examen": "TOEFL iBT",
+   "aceptados": "Programas en italiano: el inglés no es requisito, se evalúa dentro del TOL (menos de 24 de 30 correctas = OFA). Programas en inglés: TOEFL iBT o IELTS",
+   "fuente": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Ingreso por test propio TOL (puntaje mínimo 30/100, hasta 2 intentos, tarifa 35 EUR) o test alternativo (CEnT-S o SAT equivalente según el bando 2026/27). Ventana de matrícula anticipada 2026/27 fue 4 mayo a 11 junio 2026; convocatoria 2027/28 se espera hacia enero 2027. Solicitantes no UE en el exterior hacen preinscripción en Universitaly y visa. No se verificó reconocimiento del diploma guatemalteco. Mínimos de inglés aplican solo a programas impartidos en inglés. Para el BSc de Ingeniería Informática (en italiano) se pide italiano B2 con certificado CLIQ para estudiantes de Design and Engineering que no estén exentos."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Beca DSU (Diritto allo Studio Universitario)",
+   "cobertura": "Ayuda económica y de mérito para estudiantes de licenciatura según bando anual; monto no leído",
+   "convocatoria": "Bando anual; el de 2026-27 ya publicado",
+   "via_indesgua": false,
+   "url": "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/DSU_Call_a.y._2026-2027.pdf",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Becas internacionales Polimi para BSc (14 becas)",
+   "cobertura": "Una año académico, renovable; monto no leído",
+   "convocatoria": "Convocatoria 2026/27 cerró el 4 junio 2026 y solo cubría Process Engineering (Cremona) e Industrial Engineering (Piacenza); no se halló convocatoria 2027/28",
+   "via_indesgua": false,
+   "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Call_for_scholarships_for_international_BSc_programs_a.y._26-27.pdf",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Politecnico di Milano campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Polimi%20Leonardo%20campus%20main%20building.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El BSc en Ingeniería Informática se imparte en italiano y exige italiano B2 (certificado CLIQ); sin italiano no es viable. La opción en inglés es Engineering Science (3 años, Milano Leonardo y Bovisa), que incluye ciencias de la computación pero no es CS puro."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "El ingreso depende del test TOL (mínimo 30/100) y del ranking por plazas; no hay garantía aunque se alcance el mínimo."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Las becas Merit-based internacionales de Polimi son solo para maestría; la convocatoria BSc internacional 2026/27 ya cerró y no cubría Informática."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: la descarga de la página oficial falló (bloqueo 403, certificado SSL o conexión cerrada); no se buscó otra ruta",
-  "becas": "Sin dato: la descarga de la página oficial falló (bloqueo 403, certificado SSL o conexión cerrada); no se buscó otra ruta",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "No hay cifra única; rango oficial 1037.08–4100.08 EUR.",
+  "aceptacion.tasa_pct": "Polimi no publica tasa de aceptación; el ingreso es por ranking del test TOL y plazas por programa.",
+  "costo_anual.vida": "Polimi no publica estimado anual total. Solo alojamiento 400 a 700 EUR/mes y transporte unos 22 EUR/mes (https://www.polimi.it/en/information-for/international-prospective-students/life/living-in-italy/useful-information/cost-of-living)."
  }
 }

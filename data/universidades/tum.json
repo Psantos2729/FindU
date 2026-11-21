@@ -18,9 +18,9 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 4000,
+      "fuente": "https://tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
+      "verificado_en": "2026-11-20"
     },
     "vida": {
       "valor": null,
@@ -29,7 +29,7 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "EUR 2,000 por semestre para no UE en este programa (4,000 al año) más tasa de semestre de 97. Para el semestre de invierno 2027/28 TUM sube las tasas de bachelor a 2,300 o 3,400 por semestre; este programa está hoy en el grupo de 2,000, así que probablemente pase a 2,300 (4,600 al año), a confirmar. min/max abarcan ambos escenarios 2027-28. Sube desde el semestre de invierno 2027/28 (monto final por confirmar)."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -61,18 +61,22 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
-      "verificado_en": "2026-11-14"
-    },
-    "ingles": {
-      "examen": null,
-      "minimo": null,
       "fuente": null,
       "verificado_en": null
     },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "Inglés o alemán, comprobado con notas de secundaria (sin certificado)",
+      "aceptados": "Inglés o alemán, comprobado con notas de secundaria (sin certificado)",
+      "fuente": "https://tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
+      "verificado_en": "2026-11-20"
+    },
     "gpa_referencia": null,
-    "tipo_admision": "holistica",
-    "nota": "Procedimiento de evaluación de aptitud (Aptitude Assessment). Plazo de solicitud del 15 may. al 15 jul.; inicio en octubre. La página no dice cómo se tratan los títulos de colegio extranjeros. Idioma: Certificado de alemán o de inglés."
+    "tipo_admision": "numerica",
+    "nota": "Procedimiento de evaluación de aptitud (Aptitude Assessment). Plazo de solicitud del 15 may. al 15 jul.; inicio en octubre. La página no dice cómo se tratan los títulos de colegio extranjeros. Idioma: Certificado de alemán o de inglés. Procedimiento de dos etapas: puntos por promedio y notas de matemáticas, ciencias e idioma (88 o más admite directo; 67 a 87 pasa a prueba de admisión; 66 o menos se rechaza). Solicitud 15 mayo a 15 julio, ingreso solo en semestre de invierno, documentos revisados por uni-assist. La matrícula de estudiantes no UE se paga aunque pasen por Studienkolleg. Quien no tenga notas de inglés de los últimos dos años de secundaria es invitado a una entrevista de admisión en inglés."
   },
   "becas": [
     {
@@ -96,6 +100,18 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Desde el semestre de invierno 2027/28 los no-UE pagan EUR 2,300 o 3,400 por semestre, según el programa."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Management and Technology es 70% administración y 30% ingeniería; no es Computer Science. Informática aparece solo como especialización técnica."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula para no UE sube desde el semestre de invierno 2027/28."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Hay que verificar con uni-assist si el diploma guatemalteco basta o exige Studienkolleg."
     }
   ],
   "fotos_busqueda": "Technische Universität München",
@@ -126,8 +142,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "TUM cobra a los no-UE EUR 2,300 o 3,400 por semestre desde WS 2027/28, pero no se confirmó cuál aplica a este programa.",
-    "aceptacion.tasa_pct": "No publicada.",
-    "costo_anual.vida": "No consultado."
+    "aceptacion.tasa_pct": "TUM no publica solicitudes ni admitidos de este programa.",
+    "costo_anual.vida": "TUM publica un rango de EUR 1.300 a 2.000 al mes, no una cifra única."
   }
 }

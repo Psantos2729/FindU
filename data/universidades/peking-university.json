@@ -6,13 +6,13 @@
  "sitio_web": "https://www.pku.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science (pregrado, carrera exacta por confirmar en la Facultad de Information Science and Technology)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Chino",
    "duracion_anios": null,
-   "url": "https://www.pku.edu.cn"
+   "url": "https://isd.pku.edu.cn/en/detail.php?id=818"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,13 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null,
-   "fuente": "https://www.pku.edu.cn",
-   "verificado_en": "2026-11-16"
+   "valor": 30000,
+   "fuente": "https://isd.pku.edu.cn/en/campus_detail.php?id=700",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2026-27",
+  "nota": "Tarifa de ciencias en la página de gastos fechada 2024-04-09 (humanidades 26,000). La convocatoria 2026 dice que la matrícula se anunciará tras aprobación; no hay cifra 2027-28."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -52,7 +53,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 13,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Data Science & AI",
@@ -63,26 +68,65 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": 1400,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://isd.pku.edu.cn/en/detail.php?id=816",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": null,
+   "examen": "Chino: HSK 6 con 210 o más (el pregrado es en chino)",
+   "aceptados": "Chino: HSK 6 con 210 o más (el pregrado es en chino)",
+   "fuente": "https://isd.pku.edu.cn/en/detail.php?id=816",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Dos vías (ciclo 2026): examen escrito de ingreso (chino, inglés, matemáticas) más examen secundario; o vía sin examen escrito con SAT 1400 o más (más tres AP con 4 o más), IB 36 o más, A-level mínimo ABB o ACT 30 o más con escritura, siempre con HSK 6. Ventana 2026: 1 ene a 28 feb 2026 para el examen, y 19 dic 2025 a 28 feb 2026 para la vía sin examen; la del ciclo 2027 aún no está publicada. Estudios de 4 a 6 años en chino. Requisito del ciclo 2026. El examen escrito de ingreso cubre chino, inglés y matemáticas. Para la vía sin examen, el IB permite 6 o más en chino HL en lugar de HSK 6."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Chinese Government Scholarship (CSC, Tipo A)",
+   "cobertura": "Matrícula, alojamiento, seguro médico y estipendio mensual",
+   "convocatoria": "Se solicita por la embajada o consulado chino y exige examen CSCA; fechas varían por país",
+   "via_indesgua": false,
+   "url": "https://isd.pku.edu.cn/en/detail.php?id=818",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Beca del Gobierno de Pekín / Beca de Peking University para estudiantes internacionales",
+   "cobertura": "Exención total o parcial de matrícula, seguro médico y estipendio mensual (la de PKU)",
+   "convocatoria": "Se otorga por evaluación integral, sin solicitud aparte",
+   "via_indesgua": false,
+   "url": "https://isd.pku.edu.cn/en/detail.php?id=818",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Peking University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/PekingUniversityPic6.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Pregrado en chino con HSK 6 de 210 o más; no hay programa de Computer Science en inglés para pregrado."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "La beca CSC se tramita por la embajada china; hasta donde se sabe Guatemala no tiene relaciones diplomáticas con China continental, así que verificar la vía."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La convocatoria 2027 aún no está publicada; los datos son del ciclo 2026."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: la portada oficial no mostró cifras de costos ni enlaces a costos (28 caracteres útiles)",
-  "becas": "Sin dato: la portada oficial no mostró cifras de costos ni enlaces a costos (28 caracteres útiles)",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "PKU no publica tasa de aceptación de internacionales; los blogs dan cifras contradictorias (4.5% a 40%).",
+  "costo_anual.vida": "No se encontró estimación oficial de costo de vida para pregrado; los becarios CSC reciben estipendio mensual."
  }
 }

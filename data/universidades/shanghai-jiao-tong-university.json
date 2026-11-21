@@ -6,13 +6,13 @@
  "sitio_web": "https://www.sjtu.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "SJTU Undergraduate Engineering Cluster Program in English (incluye cursos de Computer Science and Technology)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Inglés (con cursos obligatorios de chino)",
    "duracion_anios": null,
-   "url": "https://www.sjtu.edu.cn"
+   "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,13 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null,
-   "fuente": "https://www.sjtu.edu.cn",
-   "verificado_en": "2026-11-16"
+   "valor": 150000,
+   "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2027-28",
+  "nota": "RMB 150.000 por año, sujeto a registro ante las autoridades. Un documento de agosto 2025 mostraba 120.000 RMB; usar el valor de la página 2027. Seguro 800 RMB/año; depósito de garantía financiera mínimo 100.000 RMB."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -52,7 +52,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 36,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -63,11 +67,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 90,
+   "ielts": 6.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT, IELTS o Duolingo",
+   "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Evaluación integral: puntajes CSCA con matemáticas, o SAT (código 6563) o ACT (6983), o A-Level o IB; dos cartas de recomendación y expedientes. Tarifa de solicitud USD 75. Early Action 1 noviembre 2026 (vencido); Regular 31 marzo 2027. Deben alcanzar HSK 4 para graduarse. Reconocimiento del diploma guatemalteco no verificado. Duolingo 120. Exento con SAT EBRW 650+, ACT Reading e English 27+ cada una, o 4 años de estudio en países listados."
  },
  "becas": [
   {
@@ -77,6 +97,22 @@
    "via_indesgua": null,
    "url": "https://www.sjtu.edu.cn",
    "verificado_en": "2026-11-16"
+  },
+  {
+   "nombre": "SJTU Scholarship (3 niveles)",
+   "cobertura": "Clase 1: matrícula, estipendio, alojamiento y seguro 4 años; Clase 2: 50% matrícula más alojamiento y seguro; Clase 3: 25% matrícula más seguro",
+   "convocatoria": "Se considera con la solicitud 2027 (plazos 1 nov 2026 o 31 mar 2027)",
+   "via_indesgua": false,
+   "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Chinese Government Scholarship / Shanghai Government Scholarship",
+   "cobertura": "Listadas en la página; detalle de cobertura no leído",
+   "convocatoria": "Ver convocatoria en la misma página",
+   "via_indesgua": false,
+   "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+   "verificado_en": "2026-11-20"
   }
  ],
  "fotos_busqueda": "Shanghai Jiao Tong University campus",
@@ -84,13 +120,20 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai%20Jiao%20Tong%20University%201.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Matrícula de 150.000 RMB/año más depósito financiero de al menos 100.000 RMB; es de las más altas de la lista."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Es un programa en clúster de ingeniería: CS se elige después de los cursos introductorios, o se transfiere a otra escuela."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Early Action (1 nov 2026) ya pasó; queda la ronda regular hasta 31 marzo 2027. Hay que acreditar HSK 4 para graduarse."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: la página principal no muestra tasas de matrícula.",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No publicada por SJTU para internacionales.",
+  "costo_anual.vida": "SJTU no publica un estimado de costo de vida; solo ofrece subsidio de alojamiento de 1.100 RMB/mes y no da alojamiento gratis."
  }
 }

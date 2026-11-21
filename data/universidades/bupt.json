@@ -44,9 +44,9 @@
     "mundial": {
       "sistema": "QS WUR",
       "anio": 2027,
-      "posicion": null,
-      "fuente": null,
-      "verificado_en": null
+      "posicion": "1001-1200",
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
     },
     "especialidad": {
       "sistema": "QS Computer Science",
@@ -66,8 +66,12 @@
       "verificado_en": null
     },
     "ingles": {
-      "examen": "TOEFL iBT",
       "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT",
       "fuente": "https://applyforchina.com/universities/beijing-university-of-posts-and-telecommunications/",
       "verificado_en": "2026-11-14"
     },
@@ -132,7 +136,6 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "no publicada",
-    "rankings.mundial": "fuera de las páginas consultadas",
     "costo_anual.vida": "no obtenido"
   }
 }

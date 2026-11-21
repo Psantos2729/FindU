@@ -54,6 +54,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Confirmar si aceptan el Bachillerato guatemalteco o si piden SAT/AP o un año de Foundation."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Doble titulación Advanced Computing + Commerce: duración y tarifa por confirmar en la página oficial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "De TOEFL solo se acepta la versión Australia; Home Edition no."
     }
   ],
   "fotos": [
@@ -75,8 +83,9 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "No se encontró una cifra oficial.",
-    "aceptacion.tasa_pct": "No publicada."
+    "costo_anual.vida": "Solo hay rangos mensuales por rubro (visto en resumen de búsqueda); el requisito de visa de A$24,505 al año es mínimo migratorio, no un presupuesto oficial.",
+    "aceptacion.tasa_pct": "Sydney no publica tasa de aceptación por programa ni por internacionales.",
+    "costo_anual": "Dato de matrícula ya existente en el proyecto; no se verificó la tarifa de la doble titulación."
   },
   "costo_anual": {
     "matricula": {
@@ -112,14 +121,18 @@
       "verificado_en": "2026-11-14"
     },
     "ingles": {
-      "examen": null,
-      "minimo": null,
-      "fuente": null,
-      "verificado_en": null
+      "minimo": 85,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5 (ninguna banda bajo 6.0); TOEFL iBT 85 (solo versión Australia, no Home Edition); PTE Academic 64; otros",
+      "fuente": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/academic-board/english-language-concordance-table-july-2026.pdf",
+      "verificado_en": "2026-11-20"
     },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Evalúan la equivalencia con el ATAR según el país; la guía no menciona Guatemala. Para EE. UU. el SAT es una opción. Idioma: TOEFL iBT 96 (L/R/S 17, W 19); IELTS 7.0 (6.0 por sección)."
+    "nota": "Evalúan la equivalencia con el ATAR según el país; la guía no menciona Guatemala. Para EE. UU. el SAT es una opción. Idioma: TOEFL iBT 96 (L/R/S 17, W 19); IELTS 7.0 (6.0 por sección). Estándar universitario IELTS 6.5; el nombre del programa es el del proyecto, la página del curso no se pudo leer. Requisito estándar de la universidad; el sitio dice que algunos cursos exigen más y no se leyó una exigencia específica del programa. Pruebas con máximo 2 años."
   },
   "fotos_busqueda": "University of Sydney Quadrangle"
 }

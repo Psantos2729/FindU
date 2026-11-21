@@ -6,13 +6,13 @@
  "sitio_web": "https://tec.mx/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Ingeniería en Tecnologías Computacionales (ITC)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Español",
    "duracion_anios": null,
-   "url": "https://tec.mx/"
+   "url": "https://tec.mx/en/undergraduate"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -50,7 +50,11 @@
  },
  "rankings": {
   "mundial": {
-   "posicion": null
+   "sistema": "QS WUR",
+   "anio": 2027,
+   "posicion": 188,
+   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+   "verificado_en": "2026-11-20"
   },
   "especialidad": {
    "sistema": "QS 2026 Computer Science",
@@ -61,26 +65,53 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://tec.mx/en/undergraduate",
+   "verificado_en": "2026-11-20"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Prueba de Aptitud Académica (PAA) propia; SAT o ACT solo si la lengua materna es inglés. Se piden certificado con promedio, pasaporte, ensayo y currículum; ingreso en olas hasta julio (2026); fechas 2027 por publicar. Reserva de lugar de 5 000 a 8 000 MXN. Becas con ingreso agosto 2027. Sin mínimo de ingreso: A1 o A2 exige cursos de nivelación y todos deben llegar a B2 para graduarse. Programa en español."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Líderes del Mañana (LATAM, incluye Guatemala)",
+   "cobertura": "100% de la colegiatura",
+   "convocatoria": "Registro hasta 26 feb 2027; promedio 90 o más, PAA 1 360 o más, estudio socioeconómico y proyecto comunitario",
+   "via_indesgua": false,
+   "url": "https://tec.mx/es/profesional/becas",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Beca al Talento Académico",
+   "cobertura": "20% a 60% de la colegiatura",
+   "convocatoria": "Admisión hasta 20 ene 2027; promedio 90 o más y PAA 1 360 o más; resultados 18 feb 2027",
+   "via_indesgua": false,
+   "url": "https://tec.mx/es/profesional/becas",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Tecnológico de Monterrey campus",
  "fotos": [],
  "fotos_enlace": "https://tec.mx/",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Colegiatura aprox. 180 000 MXN por semestre según prensa, sin confirmar en tec.mx."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Las mejores becas cierran pronto: Talento Académico con admisión antes del 20 ene 2027."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "No se leyó el simulador oficial de tec.mx. Prensa (resumen de búsqueda, El Imparcial, jul 2026) reporta 180 720 MXN por semestre en carreras estándar como ingenierías (agosto a diciembre 2026). No se anualizó.",
+  "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
+  "costo_anual.vida": "No se halló cifra oficial de costo de vida."
  }
 }
