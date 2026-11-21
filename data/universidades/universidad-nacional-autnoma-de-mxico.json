@@ -6,11 +6,11 @@
  "sitio_web": "http://www.unam.mx",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Licenciatura en Ciencias de la Computación (Facultad de Ciencias)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Español",
    "duracion_anios": null,
    "url": "http://www.unam.mx"
   },
@@ -68,8 +68,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Concurso de selección con examen propio (en línea en 2026) y obtener los aciertos de la carrera. Ciclo 2026-27: registro 23 ene al 3 feb, examen 23 may al 10 jun, resultados 17 jul; para 2027 se espera un calendario parecido (por confirmar). Los extranjeros deben tramitar la revalidación del bachillerato (Forma F-69, promedio mínimo 7.0 o equivalente) ante la DGIRE, con apostilla o legalización consular del certificado, y presentar pasaporte vigente. No hay prórroga para la revalidación. Enseñanza en español; no se pide examen de inglés. La constancia de español del CEPE aplica solo a quien habla otro idioma."
  },
  "becas": [],
  "fotos_busqueda": "Universidad Nacional Autónoma de México campus",
@@ -77,13 +77,22 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Mexico%20city%20Universidad%20Nacional%20Aut%C3%B3noma%20de%20M%C3%A9xico%20UNAM.JPG",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Muy competitivo: la prensa reporta que solo cerca de 4 de cada 10 que fueron convocados al examen de control conservaron lugar, y Ciencias de la Computación pide de los puntajes más altos."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La revalidación del bachillerato guatemalteco (F-69, DGIRE, apostilla) debe estar lista a fines de julio; no hay prórroga."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El proceso 2026 tuvo irregularidades en el examen en línea y un examen de control presencial; el formato de 2027 puede cambiar."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "No se halló una cuota oficial vigente de inscripción para extranjeros; el reglamento de pagos hallado trae montos históricos y no se pudo confirmar que siga vigente.",
+  "becas": "No se investigaron becas específicas para extranjeros de pregrado.",
+  "aceptacion.tasa_pct": "Solo hay cifras de prensa (aprox. 21,000 lugares para unos 159,000 que presentaron el examen en 2026) y no un conteo oficial por carrera hallado.",
+  "costo_anual.vida": "La UNAM no publica una cifra anual oficial de costo de vida."
  }
 }

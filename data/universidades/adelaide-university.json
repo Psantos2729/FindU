@@ -6,13 +6,13 @@
  "sitio_web": "https://adelaide.edu.au",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor of Computer Science",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://adelaide.edu.au"
+   "idioma": "Inglés",
+   "duracion_anios": 3,
+   "url": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-computer-science/int/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 55400,
+   "fuente": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-computer-science/int/",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "AUD",
+  "anio_academico": "2027-28",
+  "nota": "Cifra 'Indicative annual fees' de la pagina 2027 del programa (la pagina no escribe el codigo de moneda; el resto de tarifas esta en AUD). Sujeta a cambio anual. Solicitud: AUD 150 no reembolsable."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +68,57 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-computer-science/int/",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "IELTS",
+   "aceptados": "IELTS Academic (global 6.5, cada banda minimo 6.0); la pagina remite a una lista de calificaciones equivalentes sin dar el minimo TOEFL; IB en ingles tambien cumple (resumen de busqueda).",
+   "fuente": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-computer-science/int/",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "La pagina dice que si hay mas elegibles que plazas el ingreso es competitivo con ranking por criterios de entrada. La tabla internacional lista SAT 1130 solo para USA/Global (via de equivalencia, no requisito). Guatemala NO aparece en la tabla por paises (https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf); IB diploma minimo 25. Inicios: febrero y julio. No encontre fecha limite de postulacion. Minimo de TOEFL iBT no listado en la pagina del programa."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Adelaide Academic Excellence Scholarship (50%)",
+   "cobertura": "50% de reduccion de matricula; limitada; pregrado: ATAR 99 o equivalente internacional",
+   "convocatoria": "Solicitudes abiertas desde el 24 agosto 2026 (cierre no leido)",
+   "via_indesgua": false,
+   "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Adelaide University campus",
  "fotos": [],
  "fotos_enlace": "https://adelaide.edu.au",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Guatemala no figura en la tabla oficial de equivalencias de paises; el bachillerato podria requerir IB, año fundacional o via pathway: confirmar con admisiones."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Inicio febrero 2027: la fecha limite no fue localizada; puede estar cerca o vencida, o apuntar a julio 2027."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Matricula alta (AUD 55,400/año) y universidad nueva (fusion 2026); cifras 2027 son indicativas."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Adelaide University (fusion 2026) no publica tasa de aceptacion ni conteos admitidos/postulantes.",
+  "costo_anual.vida": "No hay una cifra anual oficial unica. Resultados de busqueda (no leidos en pagina) citan un rango semanal de AUD 350-700 y alojamiento universitario 2027 de AUD 19,760-21,840 al año; no se usa como valor."
  }
 }

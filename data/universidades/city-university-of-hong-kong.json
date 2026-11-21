@@ -6,13 +6,13 @@
  "sitio_web": "https://www.cityu.edu.hk",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor of Science in Computer Science (1561A)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Inglés",
    "duracion_anios": null,
-   "url": "https://www.cityu.edu.hk"
+   "url": "https://www.cs.cityu.edu.hk/academic-programmes/bsc-computer-science/admissions/admissions-direct-non-jupas"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 240000,
+   "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "HKD",
+  "anio_academico": "2027-28",
+  "nota": "Folleto 2027 para internacionales: matricula HKD 240,000/año (la pagina del departamento aun muestra HKD 190,000 para 2026). La lectura del PDF es por extraccion de texto con maquetacion desordenada: 240,000 HKD coincide con USD 30,770."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +68,65 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT 4.5 o mas (escala nueva 1-6), IELTS global 6.5 o mas.",
+   "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Folleto 2027: SAT 1190 o 2 AP grado 3 aplica a quienes tienen high school diploma de EE. UU. (no es requisito general); IB minimo 30/45; GCE 3 materias A-level. Solicitud abierta 24/09/2026; plazo temprano 15/11/2026 (vencido); plazo regular 15/01/2027; cuota de solicitud HKD 600. La pagina del departamento indica entrevista a preseleccionados. El folleto no da el equivalente en escala 0-120."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Top / Full Tuition / Half Tuition Scholarship",
+   "cobertura": "Top: 100% matricula + mesada; Full: 100%; Half: 50%; renovable con CGPA >= 2.5",
+   "convocatoria": "Automatica para todos los solicitantes no locales; plazo regular 15/01/2027",
+   "via_indesgua": false,
+   "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Diversity Grant",
+   "cobertura": "HKD 30,000 al año (no compatible con Top Scholarship)",
+   "convocatoria": "Solo para internacionales de nacionalidades subrepresentadas; elegibilidad de Guatemala no verificada",
+   "via_indesgua": false,
+   "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "City University of Hong Kong campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/C01-086.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El folleto habla de ingreso con calificacion de 13 años de escolaridad (IB, GCE) o diploma de EE. UU.; verificar si el bachillerato guatemalteco es aceptado (podria requerir IB, A-levels o SAT/AP)."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Matricula subio a HKD 240,000 para 2027; sin beca el costo total supera USD 39,000/año segun el folleto."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Plazo temprano ya vencido; queda el plazo regular 15/01/2027."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "CityU no publica tasa de aceptacion ni conteos para internacionales.",
+  "costo_anual.vida": "CityU publica HKD 50.000 de gastos personales sin contar alojamiento; no es un costo de vida completo."
  }
 }

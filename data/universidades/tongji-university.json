@@ -65,25 +65,57 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": null,
+   "verificado_en": null
+  },
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Pregrado 2027 (otoño): solicitud para la beca del Gobierno Municipal de Shanghai y autofinanciada del 10/12/2026 al 31/03/2027 (pagina oficial leida; un resumen de busqueda decia 10/01-20/03/2027). Guia 2026: CSCA obligatorio, HSK 5 >=180, edad 18-25 (becarios), primer año a prueba (25 creditos o expulsion). No encontre un programa de Computer Science en ingles; el nombre exacto del programa en chino no esta confirmado (catalogo no leido)."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Shanghai Municipal Government Scholarship (solo programas en chino)",
+   "cobertura": "No leida (pagina de detalle no accesible)",
+   "convocatoria": "10/12/2026 a 31/03/2027",
+   "via_indesgua": false,
+   "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+   "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Beca del Gobierno Chino bilateral Type A (solo programas en chino)",
+   "cobertura": "Completa o parcial segun acuerdo bilateral",
+   "convocatoria": "Via embajada china, usualmente nov-mar",
+   "via_indesgua": false,
+   "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Tongji University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongjidaxue%20Tushuguan.JPG",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Computer Science se imparte en chino: HSK 5 (180+) obligatorio salvo educacion previa en chino."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Guatemala no tiene relaciones diplomaticas con la RPC (reconoce a Taiwan): verificar como se tramita la visa de estudiante y si hay embajada o consulado que atienda el tramite; las becas CSC bilaterales via embajada probablemente no aplican."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "CSCA obligatorio y primer año a prueba; plazo 31/03/2027."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La guia 2026 de programas en chino remite a un catalogo con la matricula que no pude abrir; no hay cifra para Computer Science. La unica carrera de pregrado en ingles localizada (Civil Engineering, clase internacional) cuesta CNY 35,000/año (guia 2026), no es CS.",
+  "aceptacion.tasa_pct": "Tongji no publica tasa de aceptacion de internacionales.",
+  "costo_anual.vida": "Tongji no publica cifra anual oficial de costo de vida."
  }
 }

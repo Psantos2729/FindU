@@ -6,13 +6,13 @@
  "sitio_web": "https://www.ntu.edu.tw/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Department of Computer Science and Information Engineering (College of Electrical Engineering and Computer Science)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "Chino",
    "duracion_anios": null,
-   "url": "https://www.ntu.edu.tw/"
+   "url": "https://admissions.ntu.edu.tw/apply/international-applications/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 117880,
+   "fuente": "https://admissions.ntu.edu.tw/apply/tuition-fees/",
+   "verificado_en": "2026-11-20",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "TWD",
+  "anio_academico": "2026-27",
+  "nota": "La página oficial lista TWD 58,940 por semestre para el área Engineering, Electrical Engineering & Computer Science; el anual es 2 x 58,940 (aproximado). La página no indica el año académico; se asumió el vigente."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -69,21 +72,37 @@
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Postulación en línea con hasta 5 departamentos; cada comité decide según documentos y algunos piden examen o entrevista. Septiembre 2027: 1.ª ronda 29 sep al 19 nov 2026 (cerrada), 2.ª ronda 1 dic 2026 al 28 ene 2027 (resultados 22 abr 2027). Se piden 2 cartas de recomendación, diploma de secundaria reconocido por el Ministerio de Educación de Taiwán (si no es reconocido, se cancela la oferta) y fondos demostrables. La carrera se dicta en chino. La guía 2024 pide certificado de chino nivel CEFR A2 o más para programas en chino (TOCFL nivel 2 o HSK 4 según una convocatoria hermana); cada departamento puede exigir más y un resumen de búsqueda menciona B1 para esta carrera sin confirmarlo en la fuente oficial. El inglés (CEFR B2) solo aplica a programas en inglés."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas NTU para estudiantes internacionales de grado",
+   "cobertura": "Montos no publicados en la página consultada",
+   "convocatoria": "Se solicita dentro de la postulación en línea, sin documentos extra",
+   "via_indesgua": false,
+   "url": "https://admissions.ntu.edu.tw/apply/scholarships/",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "National Taiwan University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Taiwan%20University%20Library%2020060802.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "La carrera se enseña en chino: hay que acreditar chino (mínimo A2 en la guía general; el departamento puede pedir más), o aceptar una oferta condicionada con un año de chino en NTU."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La 1.ª ronda para ingreso 2027 cerró el 19 nov 2026; queda la 2.ª ronda hasta el 28 ene 2027."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El diploma de secundaria debe estar reconocido por el Ministerio de Educación de Taiwán; confirmar el caso del bachillerato guatemalteco."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; solo el cupo general de pregrado internacional (346 en la guía 2024, por confirmar).",
+  "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida. La guía pide demostrar fondos de TWD 200,000 en el banco (autofinanciado)."
  }
 }

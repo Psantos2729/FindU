@@ -6,13 +6,13 @@
  "sitio_web": "https://www.polyu.edu.hk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BSc (Hons) Scheme in Computing and AI (Computer Science / Artificial Intelligence / Information Security)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.polyu.edu.hk/"
+   "idioma": "Inglés",
+   "duracion_anios": 4,
+   "url": "https://www.polyu.edu.hk/study/ug/admissions/international-other-qualifications/international-other-qualifications-tuition-fees"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 240000,
+   "fuente": "https://www.polyu.edu.hk/study/ug/admissions/international-other-qualifications/international-other-qualifications-tuition-fees",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "HKD",
+  "anio_academico": "2027-28",
+  "nota": "Matrícula anual de programas de pregrado financiados por el gobierno en 2027-28, pagadera en dos cuotas. Los no locales pagan además HK$20,000 de cuota inicial no reembolsable que se acredita al primer semestre. Una hoja informativa para estudiantes locales muestra HK$49,500, que no aplica a extranjeros."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,57 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.polyu.edu.hk/study/ug/admissions/international-other-qualifications/international-other-qualifications-general",
+   "verificado_en": "2026-11-20"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 80,
+   "ielts": 6.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT (80/120 si se rindió antes del 21 ene 2026; 4.5/6.0 desde esa fecha; no Home Edition), IELTS Academic 6.0 en una sesión, SAT lectura y escritura 590+, ACT, AP, IB y otros",
+   "fuente": "https://www.polyu.edu.hk/study/ug/admissions/international-other-qualifications/international-other-qualifications-english",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "El SAT es solo una de las vías: SAT 1190/1600 o ACT 24 más 2 materias AP en 3+, o 5 materias AP en 3+, con promedio de secundaria de 80% o más. También se aceptan A-Level (B en 3 materias) e IB (admitidos suelen tener 32+/45). Los bachilleratos de Latinoamérica listados son los de Brasil, Chile y México; los no listados (como el guatemalteco) se evalúan caso por caso. Se avisa por correo de entrevista o prueba a los preseleccionados. Ronda tardía hasta el 14 may 2027 (según el FAQ), sujeto a cupo. El examen debe haberse rendido en los 2 años previos al inicio; para ingreso de septiembre 2027, desde septiembre 2025. Cada programa puede fijar otros requisitos."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Cultural Ambassador Scholarship for Non-Local Students",
+   "cobertura": "Hasta HK$60,000 al año, renovable",
+   "convocatoria": "Sin solicitud; se considera automáticamente a quien tenga IB, A-Level u otra calificación internacional",
+   "via_indesgua": false,
+   "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/entry-scholarships",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Hong Kong Polytechnic University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Hkpolyu.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La ronda temprana de la hoja informativa terminó el 17 nov 2026; ronda principal en febrero 2027 y tardía hasta el 14 may 2027 (fechas de esa hoja eran para la vía local, confirmar para internacionales)."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El bachillerato guatemalteco no figura entre los diplomas listados; se evalúa caso por caso y conviene tener SAT/AP/IB."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Los no locales pagan una cuota inicial de HK$20,000 para asegurar el lugar, acreditada al primer semestre."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No se halló tasa de aceptación ni conteos oficiales.",
+  "costo_anual.vida": "La página da un estimado total de HK$330,272 al año (2026-27) que incluye la matrícula de HK$240,000; sin matrícula salen alojamiento HK$18,515 (solo primer año en residencia), comidas HK$53,040 y gastos personales HK$18,717, pero no es una cifra única de vida."
  }
 }

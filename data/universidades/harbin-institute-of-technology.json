@@ -6,13 +6,13 @@
  "sitio_web": "https://www.hit.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science and Technology",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hit.edu.cn"
+   "idioma": "Inglés",
+   "duracion_anios": 4,
+   "url": "https://studyathit.hit.edu.cn/18358/list.htm"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 26000,
+   "fuente": "https://studyathit.hit.edu.cn/18358/list.htm",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2027-28",
+  "nota": "Matrícula anual de programas de pregrado en inglés (los de chino cuestan CNY 20,000). La página no fecha la cifra, pero está junto a las fechas de postulación para el ingreso de 2027. El programa dura de 4 a 5 años según la página. Seguro médico aparte: CNY 1,000/año. El nombre del programa en inglés sale de la lista de programas en inglés del folleto 2026 en un sitio no oficial (newpages.asia); el archivo oficial '2027 Major List' no se pudo leer."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,24 +68,45 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 80,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT 80+, IELTS Academic 6.0+ (ninguna banda bajo 5.5) o credencial equivalente; certificado de instrucción previa en inglés también sirve",
+   "fuente": "https://studyathit.hit.edu.cn/18338/list.htm",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Hay que presentar el examen CSCA (China Scholastic Competency Assessment) con sus materias según la carrera; luego entrevista a los preseleccionados. Diploma de secundaria completo y notas; si no están en chino o inglés se piden copias notariadas. Edad menor de 30 años (menor de 25 para la beca HIT). Plazo con beca HIT: 1 nov 2026 al 20 abr 2027; sin beca: hasta 31 may 2027. Los programas en inglés necesitan un mínimo de 20 estudiantes para abrirse. Solo para programas en inglés. Los programas en chino piden HSK 4 con 210 puntos o más."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Beca HIT para estudiantes internacionales (pregrado)",
+   "cobertura": "Exención de matrícula: 100% (Elite), 50% (Primera), 30% (Segunda) o 20% (Tercera); no se acumula con otra beca",
+   "convocatoria": "1 nov 2026 al 20 abr 2027",
+   "via_indesgua": false,
+   "url": "https://studyathit.hit.edu.cn/18367/list.htm",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "Harbin Institute of Technology campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbin%20Institute%20of%20Technology%20-%20Main%20Bldg.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Los programas en inglés solo abren si hay al menos 20 estudiantes inscritos."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Exige presentar el examen CSCA y pasar entrevista; hay que confirmar fechas de examen y cómo rendirlo desde Guatemala."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No se encontró tasa de aceptación ni conteo de admitidos/postulantes en fuentes oficiales.",
+  "costo_anual.vida": "La universidad solo publica alojamiento de CNY 800-1,000 por mes por cama (sin luz, agua ni internet); no hay una cifra anual oficial de costo de vida."
  }
 }
