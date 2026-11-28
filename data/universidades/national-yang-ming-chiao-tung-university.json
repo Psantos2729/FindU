@@ -6,13 +6,13 @@
  "sitio_web": "https://www.nycu.edu.tw/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor, Department of Computer Science (College of Computer Science)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "chino con algunos cursos en inglés (no confirmado programa completo en inglés)",
    "duracion_anios": null,
-   "url": "https://www.nycu.edu.tw/"
+   "url": "https://www.cs.nycu.edu.tw/admission/undergraduate?locale=en"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,19 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": null,
+   "fuente": "https://oia.nycu.edu.tw/oia/en/app/artwebsite/view?module=artwebsite&id=793&serno=956748ed-280d-465c-a69e-c9ce53c2561e",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "TWD",
+  "anio_academico": "2026-27",
+  "nota": "Estimado oficial 'solo referencia': NT$49,540-60,220 por semestre (campus Yangming, otras facultades) y NT$49,540-57,890 (campus Chiaotung, todos los departamentos); multiplicado por 2 semestres. No lista Ciencias de la Computación por separado.",
+  "matricula_rango": {
+   "min": 99080,
+   "max": 120440,
+   "nota": "Estimado oficial 'solo referencia': NT$49,540-60,220 por semestre (campus Yangming, otras facultades) y NT$49,540-57,890 (campus Chiaotung, todos los departamentos); multiplicado por 2 semestres. No lista Ciencias de la Computación por separado."
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -68,8 +76,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Postulación internacional por la Oficina de Asuntos Internacionales: ingreso otoño 2027 con sistema en línea del 20-dic-2026 al 15-mar-2027, resultados a mediados de mayo; tasa NT$2,000 por departamento, máximo 3 departamentos. Departamentos en chino piden TOCFL A2; diploma y notas deben autenticarse en una oficina de Taiwán. No se verificó si se aceptan bachilleratos guatemaltecos ni el programa de CS en inglés."
  },
  "becas": [],
  "fotos_busqueda": "National Yang Ming Chiao Tung University campus",
@@ -77,13 +85,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Yin%20Shui%20Si%20Yuan%20in%20NCTU.JPG",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "No está confirmado que el pregrado de CS se imparta completo en inglés; solo se indica que hay cursos en inglés. Los departamentos en chino exigen al menos TOCFL A2."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La cifra de matrícula es un estimado oficial 'solo para referencia'; el anuncio vigente de la oficina de registro manda."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "No hay cifra única; rango oficial 99080–120440 TWD.",
+  "becas": "Se buscó becas de pregrado para internacionales en las páginas de NYCU consultadas; solo se vio mención a becas para intercambio.",
+  "aceptacion.tasa_pct": "Se buscó tasa de aceptación en el sitio de NYCU y su departamento de CS; no publican tasa para pregrado internacional."
  }
 }

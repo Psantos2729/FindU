@@ -6,13 +6,13 @@
  "sitio_web": "https://web.ncku.edu.tw/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science and Information Engineering (bachelor)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ncku.edu.tw/"
+   "idioma": "chino con materiales en inglés (no confirmado en fuente oficial)",
+   "duracion_anios": 4,
+   "url": "https://oia.ncku.edu.tw/p/404-1032-229816.php?Lang=en"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -68,22 +68,34 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Solicitud en línea del 11 de diciembre de 2026 al 3 de marzo de 2027 (ingreso otoño 2027), cuota de solicitud NT$2,000, dos cartas de recomendación y hasta tres departamentos por solicitud. Idioma: TOCFL A2 si el programa es en chino; CEFR B1 si es en inglés. No se confirmó si CSIE de pregrado se imparte en inglés. Validez del bachillerato guatemalteco no aclarada; contactar overseas@ncku.edu.tw."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "NCKU Distinguished International Student Scholarship",
+   "cobertura": "Exención de matrícula más estipendio mensual fijado por cada colegio (desde 2026-27).",
+   "convocatoria": "Sin solicitud aparte en primer año; se asigna en la revisión de admisión y se informa con la carta de admisión.",
+   "via_indesgua": false,
+   "url": "https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "National Cheng Kung University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8%20026.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Es probable que la carrera de pregrado se enseñe mayormente en chino (dato de fuente no oficial); no se pudo confirmar un programa en inglés."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La matrícula internacional no se pudo verificar; el PDF oficial no fue legible."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La tabla oficial de matrícula internacional está en un PDF del Registrar (reg-acad.ncku.edu.tw, 114for_fee.pdf) que no se pudo leer como texto; no hay cifra verificada.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
  }
 }

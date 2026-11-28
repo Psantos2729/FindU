@@ -19,10 +19,11 @@
     "BRL": 5.6637,
     "TWD": 32.838,
     "TRY": 50.368,
-    "CLP": 992.48
+    "CLP": 992.48,
+    "MYR": 4.0875
   },
   "fuente": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
   "fecha_tasas": "2026-11-13",
   "verificado_en": "2026-11-14",
-  "nota": "Tipos de referencia del BCE por euro del 13 de noviembre de 2026, convertidos a unidades por dólar. INR y MXN agregados el 2026-11-20 con la misma fecha de tasas (histórico CSV del BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip). BRL agregado el 2026-11-20 con el mismo CSV del BCE. TWD no lo publica el BCE: cierre interbancario del Banco Central de Taiwán del 2026-11-13 (https://www.cbc.gov.tw/tw/lp-645-1.html). TRY agregado el 2026-11-20 con el mismo CSV del BCE. CLP agregado el 2026-11-28: dólar observado del 2026-11-13 publicado por el SII de Chile (https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm); el BCE no lo publica."
+  "nota": "Tipos de referencia del BCE por euro del 13 de noviembre de 2026, convertidos a unidades por dólar. INR y MXN agregados el 2026-11-20 con la misma fecha de tasas (histórico CSV del BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip). BRL agregado el 2026-11-20 con el mismo CSV del BCE. TWD no lo publica el BCE: cierre interbancario del Banco Central de Taiwán del 2026-11-13 (https://www.cbc.gov.tw/tw/lp-645-1.html). TRY agregado el 2026-11-20 con el mismo CSV del BCE. CLP agregado el 2026-11-28: dólar observado del 2026-11-13 publicado por el SII de Chile (https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm); el BCE no lo publica. MYR agregado el 2026-11-28 con el mismo CSV histórico del BCE (4,5175 MYR por EUR y 1,1052 USD por EUR el 2026-11-13)."
 }

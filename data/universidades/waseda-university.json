@@ -6,13 +6,13 @@
  "sitio_web": "https://www.waseda.jp/top/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "School of Fundamental Science and Engineering, English-based Undergraduate Program (major: Computer Science and Communications Engineering)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.waseda.jp/top/"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://www.waseda.jp/fsci/en/about/education/english-based/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 1584000,
+   "fuente": "https://www.waseda.jp/fsci/assets/uploads/2026/09/202709_EBSE_Application-Guide-.pdf",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "JPY",
+  "anio_academico": "2027-28",
+  "nota": "Matrícula de primer año (JPY 792,000 por semestre) según la guía de septiembre 2027; además cuota de admisión única de JPY 200,000 y otras cuotas (total primer año aprox. JPY 1,889,000). Cifra leída vía resumen de búsqueda porque el PDF devolvió 403."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +68,52 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 80,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT 80, IELTS Academic 6.5, TOEIC 730; no se acepta TOEFL Home Edition",
+   "fuente": "https://www.waseda.jp/inst/cie/assets/uploads/2025/12/02_01_List-of-Schools_UndergraduateEnglish-based-Program_20251217.pdf",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Haber completado 12 años de educación fuera de Japón, GPA mínimo 3.0/4.0, carta de recomendación y expediente. Evaluación de documentos y entrevista. Solicitud del 7 al 28 de enero de 2027, ingreso en septiembre 2027; no se exige japonés. Valores de la lista de programas en inglés (2025); confirmar en la guía 2027."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Waseda University Scholarships y becas externas para estudiantes internacionales",
+   "cobertura": "Varía cada año; detalle no verificado",
+   "convocatoria": "Para estudiantes regulares con visa de estudiante; plazo 2027 no verificado",
+   "via_indesgua": false,
+   "url": "https://www.waseda.jp/fsci/en/students/tuition/",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Waseda University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Okuma%20Auditorium.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Solo 30 plazas en la escuela, ingreso selectivo (documentos y entrevista) y plazo único en enero de 2027."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Waseda estudia cobrar cuotas adicionales a internacionales que no hayan aprendido japonés; no hay decisión. Las cuotas de laboratorio y seminario 2027 no estaban definidas."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Waseda no publica tasa de aceptación; solo informa 30 plazas en esta escuela del programa en inglés."
  }
 }

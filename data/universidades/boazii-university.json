@@ -6,13 +6,13 @@
  "sitio_web": "https://bogazici.edu.tr",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Engineering (B.S.), Faculty of Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://bogazici.edu.tr"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://globalstudents.bogazici.edu.tr/en/pages/undergraduate-applications/5659"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 10000,
+   "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "USD",
+  "anio_academico": "2026-27",
+  "nota": "Facultad de Ingeniería: 10,000 USD por año (5,000 USD por semestre en el PDF oficial de cuotas 2026-2027). Otras facultades 4,000 por semestre."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,11 +67,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": true,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://intl.bogazici.edu.tr/admission-international-students-undergraduate-programs-required-documents",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT, IELTS Academic (equivalentes a BÜYES/BUEPT; resultados vigentes 2 años; no se aceptan Home Edition, IELTS Online ni ITP)",
+   "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/english-proficiency-and-exemption/3020",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Internacionales entran con exámenes internacionales (SAT, IB, A Level, etc.). Ingeniería exige SAT mínimo 700 en Math y 1350 total (Math + EBRW); código SAT 0796; puntajes válidos 2 años. Cupos por programa; plazos y cupo de Computer Engineering 2027 no verificados. IELTS 6.5 general con 6.5 en Writing (o examen TWE). TOEFL nuevo: 4.5 general (escala 1-6) vigente desde 12-jun-2026; la equivalencia en la escala 0-120 no aparece en la página. Quien no cumpla toma el examen de ingreso de la universidad y puede ir a un año preparatorio de inglés."
  },
  "becas": [],
  "fotos_busqueda": "Boğaziçi University campus",
@@ -77,13 +95,16 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Bogazici%20University.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "SAT obligatorio y alto para Ingeniería (700 Math y 1350 total) con cupos limitados para internacionales."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Sin becas para internacionales; el año preparatorio de inglés puede alargar la carrera si no se acredita el nivel."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "Boğaziçi indica que no ofrece becas ni ayuda financiera a estudiantes internacionales.",
+  "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada por Boğaziçi; el ingreso de internacionales va por cupos por programa."
  }
 }

@@ -6,13 +6,13 @@
  "sitio_web": "https://www.usm.my",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor of Computer Science with Honours (Intelligent Computing / Computing Infrastructure)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.usm.my"
+   "idioma": "inglés (no confirmado en el folleto)",
+   "duracion_anios": 4,
+   "url": "https://admission.usm.my/index.php/course-ug-international/bachelor-of-computer-science-intelligent-computing-with-honours"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,19 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 3750,
+   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "USD",
+  "anio_academico": "2024-25",
+  "nota": "Folleto internacional 2024-25: 1,875 USD por semestre (15,000 USD por 4 años) más 1,325 USD de registro único; el folleto 2027 no se obtuvo. Software Engineering cuesta 2,500 USD por semestre. Cifra del folleto internacional 2024-25; no se halló la del ciclo 2027.",
+  "vida": {
+   "valor": 2840,
+   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+   "verificado_en": "2026-11-28"
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,11 +73,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 40,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 5.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS 5.0, TOEFL iBT 40, TOEFL Essentials 7.5, Cambridge 154, PTE 47, MUET 3.5",
+   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "12 años de educación primaria y secundaria con certificado de secundaria (A-level, IB, etc.) o diploma afín; algunos programas piden entrevista. Ingresos octubre (cierre 15 julio) y marzo (cierre 15 enero). Tasa de solicitud RM100. Folleto 2024-25; pueden no coincidir con el ciclo 2027."
  },
  "becas": [],
  "fotos_busqueda": "Universiti Sains Malaysia campus",
@@ -78,12 +102,15 @@
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Cifras de matrícula y requisitos provienen del folleto 2024-25; verificar para 2027."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El sitio de admisiones bloqueó la lectura de las páginas del programa, por lo que no se verificó el idioma de enseñanza."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se encontró beca de pregrado para internacionales en las páginas consultadas.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación."
  }
 }

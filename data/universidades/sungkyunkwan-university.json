@@ -6,13 +6,13 @@
  "sitio_web": "https://skku.edu",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science and Engineering (pista de inglés, vía College of Engineering)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://skku.edu"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://admission-global.skku.edu"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 14240000,
+   "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "KRW",
+  "anio_academico": "2026 (referencia, sujeto a cambio para 2027)",
+  "nota": "2 semestres de 7,219,000 KRW (ingeniería/CSE, 1.er semestre 2026) menos la cuota de ingreso única de 198,000 KRW; calculado por mí."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +68,59 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "100% evaluación de documentos (notas de bachillerato, idioma, extracurriculares). Postulante y padres sin nacionalidad coreana (ni doble). Ciclo primavera 2027: postulación 12-21 ago 2026, resultados 23 oct 2026; segunda ronda 4-13 nov 2026, resultados 8 ene 2027, inicio 1 mar 2027. Ingreso otoño 2027 no verificado. Documentos con apostilla o consularización."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas de admisión SKKU (10% a 100%)",
+   "cobertura": "10%-100% de matrícula, solo 1.er semestre, automática según resultado",
+   "convocatoria": "Se informa con el resultado de admisión",
+   "via_indesgua": false,
+   "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+   "verificado_en": "2026-11-28"
+  },
+  {
+   "nombre": "Scholarship for Excellent English Language Professionals",
+   "cobertura": "50% con IELTS 7.0/TOEFL 5.0; 100% con IELTS 8.0/TOEFL 5.5 (1.er semestre)",
+   "convocatoria": "Al cumplir el puntaje",
+   "via_indesgua": false,
+   "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+   "verificado_en": "2026-11-28"
+  },
+  {
+   "nombre": "SKKU Global Leader / Samsung Global Sungkyun",
+   "cobertura": "50% de matrícula durante estudios regulares con GPA 3.5+ y 12 créditos; el tipo Samsung incluye otros apoyos (detalle en guía)",
+   "convocatoria": "Nominación entre los mejores ingresantes",
+   "via_indesgua": false,
+   "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Sungkyunkwan University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/600%20Anniversary%20Hall%20%283%29.JPG",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Se entra por la facultad de ingeniería y se pasa al departamento de CSE al empezar el 2.º año; la cuota de 2027 puede cambiar."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "La cifra anual es mi cálculo a partir de la tarifa semestral de 2026."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No publica tasa de aceptación."
  }
 }

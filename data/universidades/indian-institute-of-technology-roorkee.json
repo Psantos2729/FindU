@@ -6,12 +6,12 @@
  "sitio_web": "https://www.iitr.ac.in/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "B.Tech. en Computer Science and Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
+   "idioma": "inglés",
+   "duracion_anios": 4,
    "url": "https://www.iitr.ac.in/"
   },
   {
@@ -65,25 +65,44 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": null,
+   "verificado_en": null
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Pregrado de extranjeros por JEE Advanced (o DASA, sin confirmar para IIT Roorkee: la tabla DASA 2026 consultada no lista a IIT Roorkee). Matrícula = 200% de la de estudiantes indios; hostal y comida según tarifa para indios o la del patrocinador, la mayor. Plazos 2027 no verificados."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Cuota igual a la de indios para el top 20 de países listados",
+   "cobertura": "Matrícula al nivel de estudiantes indios (en lugar de 200%)",
+   "convocatoria": "Según ranking al ingresar",
+   "via_indesgua": false,
+   "url": "https://www.iitr.ac.in/internationalrelations/Fee.html",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Indian Institute of Technology Roorkee campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/ThomasonCollegeOfEngineeringRoorkeeEst1847.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Ruta de admisión para guatemaltecos incierta: JEE Advanced es muy competitivo y no se confirmó que IIT Roorkee participe en DASA 2026."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Matrícula para extranjeros es 200% de la de indios, pero el monto en rupias no se verificó en fuente oficial."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "IIT Roorkee solo publica que extranjeros pagan 200% de la cuota de estudiantes indios (top 20 de países listados pagan igual que indios); la cifra en rupias no aparece en la página oficial consultada y los agregadores no coinciden.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación; el ingreso es por ranking de examen (JEE Advanced)."
  }
 }

@@ -6,13 +6,13 @@
  "sitio_web": "https://upm.edu.my",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor of Computer Science with Honours (UP6481001)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://upm.edu.my"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 24000,
+   "fuente": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "MYR",
+  "anio_academico": "2026-27",
+  "nota": "MYR 12,000 por semestre (8 semestres, total MYR 96,000) según la tabla de la tesorería de UPM subida en abril de 2026; hay además cuotas de registro y seguro. No se halló tabla específica 2027-28."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,10 +68,19 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 60,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 5.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS 5.5, TOEFL iBT 60, PTE 43, Cambridge 154, MUET Band 3",
+   "fuente": "https://akademik.upm.edu.my/international_student_admission/bachelor/english_language_proficiency-66331",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Para A-Level o equivalente piden promedio mínimo 80% (o C en tres materias); IB y bachillerato guatemalteco no verificados para este programa; podría exigirse año de fundación o matriculación. Plazos 2027 no verificados. Mínimo general de la universidad; algunos programas piden más y no se verificó el de Computer Science."
  },
  "becas": [],
  "fotos_busqueda": "Universiti Putra Malaysia campus",
@@ -78,12 +89,11 @@
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Programa de 4 años; la matrícula internacional subió de MYR 8,225 a 12,000 por semestre entre tablas sucesivas, así que puede volver a cambiar para 2027."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales consultadas.",
+  "aceptacion.tasa_pct": "UPM no publica tasa de aceptación para internacionales; no apareció en dos búsquedas."
  }
 }

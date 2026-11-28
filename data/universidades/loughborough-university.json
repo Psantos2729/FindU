@@ -6,13 +6,13 @@
  "sitio_web": "https://www.lboro.ac.uk",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc (Hons) (G400, o G401 con año de prácticas)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.lboro.ac.uk"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.lboro.ac.uk/study/undergraduate/courses/computer-science-bsc/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 31500,
+   "fuente": "https://lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Por año académico; con año de prácticas (G401) son 4 años."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,11 +67,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.lboro.ac.uk/international/apply/entry-requirements/undergraduate/countries/",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 88,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic (incl. Online), TOEFL iBT, Cambridge CPE/CAE/CFE, LanguageCert, PTE, Trinity ISE III, Duolingo, OCTOE",
+   "fuente": "https://www.lboro.ac.uk/international/apply/english-language-requirements/undergraduate/",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Oferta típica AAA (con Matemáticas) o AAB (con Matemáticas e Informática); IB 37 (6,6,6 HL con Matemáticas HL). Guatemala no aparece en la tabla de países; consultar a Global Engagement. Hay año de fundación con ONCAMPUS. Inicio septiembre 2027. IELTS 6.5 global con 6.0 por habilidad. TOEFL desde 21-ene-2026: 4.5 global, 4.5 en escritura y escucha, 4.0 en habla y lectura (antes 88 con 21 por sección). Sin requisito mayor para CS."
  },
  "becas": [],
  "fotos_busqueda": "Loughborough University campus",
@@ -77,13 +95,16 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Loughborough%20University%20Entrance.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Guatemala no figura en los requisitos por país: el bachillerato podría exigir año de fundación (ONCAMPUS), que añade un año de costo."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Cuota internacional de 31,500 GBP al año."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se encontró beca de pregrado para internacionales en las páginas consultadas.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación."
  }
 }

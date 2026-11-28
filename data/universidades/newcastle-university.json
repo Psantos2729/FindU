@@ -6,13 +6,13 @@
  "sitio_web": "https://www.ncl.ac.uk",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc Honours (G400)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ncl.ac.uk"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 31500,
+   "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Cuota internacional del año 1; las cuotas pueden subir cada año."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,52 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 90,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic, TOEFL iBT, PTE Academic, Cambridge C1/C2, Duolingo (125), Trinity ISE III/IV, IB English A/B",
+   "fuente": "http://www.ncl.ac.uk/international/language/",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Oferta típica AAB en A-level o 34 puntos IB. No se verificó si aceptan el bachillerato guatemalteco directamente; probablemente piden año de fundación o IB/A-level. Inicio septiembre 2027. IELTS 6.5 global con mínimo 5.5 por habilidad; TOEFL nuevo 4.5 global (lectura 3.5, escritura 3, escucha 3, habla 3). La página del programa no pide más."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Vice-Chancellor's International Scholarships",
+   "cobertura": "Monto no verificado para 2027",
+   "convocatoria": "Automática, por mérito académico",
+   "via_indesgua": false,
+   "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Newcastle University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ncle%20Union%202012.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Cuota internacional de 31,500 GBP al año, unos 94,500 GBP en 3 años sin contar vivienda."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "No se verificó equivalencia del bachillerato guatemalteco; podría requerir año de fundación o IB/A-level."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No publica tasa de aceptación."
  }
 }

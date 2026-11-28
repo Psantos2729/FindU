@@ -6,13 +6,13 @@
  "sitio_web": "https://www.uc3m.es",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Grado en Ingeniería Informática (opción bilingüe/inglés en Leganés)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uc3m.es"
+   "idioma": "español, con grupo bilingüe donde más de la mitad de las asignaturas son en inglés",
+   "duracion_anios": 4,
+   "url": "https://www.uc3m.es/grado/informatica"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 7714.2,
+   "fuente": "https://uc3m.es/grado/admision/solicitud/matricula/precios-matricula/precios-no-ue",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "Tipo 2: 128,57 EUR por crédito x 60 créditos en primera matrícula. Se suman tasas (apertura de expediente 27,54; seguro escolar 1,12; gastos de secretaría 6,11). Precio de 2027-28 aún no verificado."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,11 +67,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.uc3m.es/grado/informatica",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Bachillerato no europeo requiere homologación del Ministerio de Educación español (o haberla solicitado); si es UE o de convenio, credencial UNED. Hay admisión anticipada para internacionales del 5-oct-2026 al 2-abr-2027 (plazas se llenan por orden). Vía alternativa: International Foundation Program (B2 de inglés o español). La nota de corte orientativa de Informática en Leganés es 11,275 sobre 14. No se confirmó que el Foundation Program ofrezca Informática en inglés. Estudiantes extranjeros de países no hispanohablantes tienen plaza garantizada en grupos en inglés los dos primeros años (según página de UC3M)."
  },
  "becas": [],
  "fotos_busqueda": "Universidad Carlos III de Madrid campus",
@@ -77,13 +86,16 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Campuscolmenarejo.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El grado es en español con opción bilingüe; la homologación del bachillerato y la nota de corte alta (11,275) pueden dificultar la admisión."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Si se elige el grupo en inglés, hay que acreditar B2 de inglés durante el primer año; las plazas en inglés se asignan por nota si hay exceso de solicitantes."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se encontró en las páginas de UC3M consultadas ninguna beca específica de pregrado para internacionales.",
+  "aceptacion.tasa_pct": "UC3M publica notas de corte, no tasa de aceptación."
  }
 }

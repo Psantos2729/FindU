@@ -6,13 +6,13 @@
  "sitio_web": "https://ksu.edu.sa",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science (beca externa, estudiantes académicamente distinguidos)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "sin dato (la página oficial no lo indica)",
    "duracion_anios": null,
-   "url": "https://ksu.edu.sa"
+   "url": "https://dar.ksu.edu.sa/en/overseas"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -65,25 +65,48 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": true,
+   "minimo": 1010,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://dar.ksu.edu.sa/en/overseas",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Beca externa: bachillerato reconocido obtenido en los últimos 5 años, edad 17 a 25 años, SAT mínimo 1010, no tener título universitario ni otra beca saudí, examen médico y documentos legalizados. Computer Science, Software Engineering e Information Systems abiertos a hombres y mujeres. Se debe mantener promedio acumulado de 4.0/5 en primer año. Plazos 2027 no verificados en fuente oficial; sitios no oficiales mencionan convocatoria abril-junio. Solicitud por el portal externo studyinsaudi.sa."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Beca externa de pregrado KSU (Admission to Bachelor's Programs for International Students on Scholarships)",
+   "cobertura": "Los beneficios no aparecen en las páginas oficiales consultadas (sitios no oficiales hablan de matrícula, alojamiento y estipendio, sin verificar).",
+   "convocatoria": "Anual vía portal de becas externas; fechas 2027 sin confirmar.",
+   "via_indesgua": false,
+   "url": "https://dar.ksu.edu.sa/en/overseas",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "King Saud University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20saud%20university%20entrance.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El idioma de enseñanza de Computer Science no está confirmado en la fuente oficial; puede exigir árabe."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Requiere SAT mínimo 1010 y bachillerato obtenido hace menos de 5 años, con edad máxima de 25 años."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Desde 2026/2027 KSU pasó del Año Común al ingreso directo a la carrera (según su página de admisión)."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La vía para extranjeros desde el exterior es por beca externa; la página oficial no publica matrícula ni cuota para la carrera de Computer Science.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
  }
 }
