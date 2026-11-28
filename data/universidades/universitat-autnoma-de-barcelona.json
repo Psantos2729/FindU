@@ -6,13 +6,13 @@
  "sitio_web": "https://www.uab.cat",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Grau en Enginyeria Informàtica (Bachelor's Degree in Computer Engineering)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uab.cat"
+   "idioma": "catalán y español (algunas optativas en inglés)",
+   "duracion_anios": 4,
+   "url": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -65,11 +65,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Acceso por nota (nota de admisión 9,182 en la página). Requisitos para estudiantes extranjeros (homologación del bachillerato, credencial UNEDasiss) no verificados en la página consultada."
  },
  "becas": [],
  "fotos_busqueda": "Universitat Autònoma de Barcelona campus",
@@ -77,13 +84,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20cuatro%20columnas%20en%20la%20UAB.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Programa impartido en catalán y español, no en inglés; solo algunas optativas en inglés."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Precio para no comunitarios sin residencia no verificado: hay un PDF 'Fees for university academic and administrative services 2026-2027' en uab.cat que no se pudo leer."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La página del grado solo muestra 17,69 EUR por crédito sin indicar a qué grupo aplica (probablemente tarifa comunitaria); no se encontró el precio para no comunitarios sin residencia en dos intentos.",
+  "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas."
  }
 }

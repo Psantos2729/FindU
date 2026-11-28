@@ -65,11 +65,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": true,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Solo ingreso en septiembre. Plazos septiembre 2027: periodo I 21-oct-2026 a 2-dic-2026; periodo II 4-dic-2026 a 27-ene-2027; periodo III 24-feb-2027 a 7-abr-2027. Elegibilidad del bachillerato guatemalteco no verificada (está en la guía de solicitud PEARL, PDF no legible). Keio indica que no hay puntaje mínimo de corte."
  },
  "becas": [],
  "fotos_busqueda": "Keio University campus",
@@ -77,13 +84,21 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Keio%20University%20from%20Tokyo%20Tower.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "No se encontró ningún bachelor de Computer Science o Ciencia y Tecnología impartido en inglés en Keio; el único programa de pregrado en inglés encontrado (PEARL) es de Economía, no de CS."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Matrícula de PEARL no verificada: revisar el PDF oficial AY2027 Academic Fees en keio.ac.jp/en/admissions/fee/faculty/."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "No se encontró pregrado de Computer Science en inglés; el único programa en inglés hallado (PEARL) es de Economía."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "Las páginas de Keio solo enlazan PDFs de tarifas (AY2027 Academic Fees) que no se pudieron leer con herramientas web; no hay cifra verificada.",
+  "becas": "Keio ofrece becas propias (página de Scholarships no leída en detalle); las becas MEXT no están disponibles para estudiantes PEARL.",
+  "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
  }
 }

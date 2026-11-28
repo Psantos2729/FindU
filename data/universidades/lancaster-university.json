@@ -6,13 +6,13 @@
  "sitio_web": "https://www.lancaster.ac.uk",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc Hons (G400)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.lancaster.ac.uk"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 31700,
+   "fuente": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa internacional 2027-28; se revisa cada año y no está fija durante la carrera."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,24 +68,44 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.0,
+   "examen": "IELTS",
+   "aceptados": "IELTS Academic 6.0 global con mínimo 5.5 en cada componente; la página no lista otras pruebas",
+   "fuente": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Oferta estándar A-levels AAB (menor si hay Computing, Computer Science o Matemáticas) o IB 35 puntos con 16 en tres HL; GCSE Matemáticas 6 e Inglés 4. La página no menciona el bachillerato guatemalteco: hay que consultar a admisiones sobre calificaciones internacionales o usar un año fundación internacional con Lancaster University International Study Centre. La página no da cifra de TOEFL; habría que consultar la página de requisitos de inglés de Lancaster."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Undergraduate International Excellence Scholarship",
+   "cobertura": "Reducción de matrícula de GBP 3,000 al año",
+   "convocatoria": "Para internacionales de alto rendimiento que eligen Lancaster como primera opción firme",
+   "via_indesgua": false,
+   "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/data/index.xml",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Lancaster University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Lancaster%20University%20Courtyard.JPG",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Equivalencia del bachillerato guatemalteco con A-levels/IB no confirmada; puede pedirse año fundación o curso preparatorio."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "La beca regional de GBP 3,000 de Lancaster lista países (Canadá, Egipto, Ghana, Indonesia, Kenia, Malasia, Nigeria, Pakistán, Taiwán, Tailandia, Turquía, Vietnam) y no incluye Guatemala."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Buscado en la página del curso y en Lancaster: no publica tasa de aceptación del programa."
  }
 }

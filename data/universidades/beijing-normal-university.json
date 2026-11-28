@@ -6,13 +6,13 @@
  "sitio_web": "https://www.bnu.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Licenciatura (pregrado) en ciencias e ingeniería para estudiantes internacionales; no encontré Computer Science específico en inglés",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bnu.edu.cn"
+   "idioma": "chino",
+   "duracion_anios": 4,
+   "url": "https://admission-is.bnu.edu.cn/english/faq/faq22/bk22/index.html"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 27700,
+   "fuente": "https://admission-is.bnu.edu.cn/english/faq/faq22/bk22/index.html",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "año no publicado en la página",
+  "nota": "Tarifa anual para ciencias, ingeniería y arte (CNY 14,250 por semestre); la página no indica año académico. Humanidades y ciencias sociales: CNY 24,000 al año. Si CS cae en ciencias o ingeniería aplicaría esta tarifa; no lo verifiqué."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -69,21 +71,32 @@
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "La FAQ oficial indica que no hay cursos de pregrado en inglés; todas las clases son en chino. Exige HSK nivel 5 con al menos 180 puntos (HSK 4 solo para dos carreras de chino). El tipo de admisión (examen propio, entrevista) no se confirmó; es una suposición sin verificar. La alternativa en inglés es BNBU en Zhuhai, otra institución conjunta con Hong Kong Baptist University."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Chinese Government Scholarship, Tipo B (Chinese University Program, CSC)",
+   "cobertura": "Matrícula, alojamiento en residencia o subsidio, y estipendio",
+   "convocatoria": "Postulación entre noviembre y marzo; instrucción en chino o inglés según programa",
+   "via_indesgua": false,
+   "url": "https://admission-is.bnu.edu.cn/english/international/chineseovernment/typebchinese/index.html",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Beijing Normal University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/BNU%20Gate.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El pregrado de BNU en Beijing se imparte solo en chino y exige HSK 5 (180 puntos); sin chino avanzado no es viable, y no hay programa de Computer Science en inglés a nivel pregrado."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La beca CSC Tipo B para pregrado no se confirmó oficialmente para guatemaltecos; verificar en la web de BNU y en el portal de CSC."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Buscado en el sitio de admisión internacional de BNU: no publica tasa de aceptación."
  }
 }

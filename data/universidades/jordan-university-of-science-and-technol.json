@@ -6,13 +6,13 @@
  "sitio_web": "https://www.just.edu.jo/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BSc Computer Science (Facultad de Computación y Tecnologías de la Información)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.just.edu.jo/"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/SiteAssets/Pages/Programs/CS%20Study%20Plan%202017%20-%20English%20updated%20for%20ABET%20and%20IET-6-OCT-2020_NEW.pdf"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -68,8 +68,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "El plan de estudios de CS exige 132 créditos. Los no jordanos pagan tasa de solicitud de 30 JD, admisión de 45 JD, depósito reembolsable de 20 JD y examen de inglés/computación de 15 JD (según documento oficial de JUST visto en búsqueda). No se verificó la equivalencia del bachillerato guatemalteco ni plazos 2027."
  },
  "becas": [],
  "fotos_busqueda": "Jordan University of Science and Technology campus",
@@ -78,12 +78,16 @@
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Matrícula para internacionales sin verificar en fuente oficial; confirmar con admisiones de JUST antes de decidir."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Parte de la documentación oficial puede estar en árabe; verificar el idioma de enseñanza con la facultad."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "Se buscó la tabla oficial de tarifas por hora crédito para no jordanos (Fees_En.pdf de services.just.edu.jo, 132 créditos) pero el servidor bloqueó la lectura y las cifras de portales no oficiales son contradictorias (125 USD/crédito vs 260 USD/crédito).",
+  "becas": "No se encontraron becas de pregrado para internacionales en fuentes oficiales de JUST en la búsqueda realizada.",
+  "aceptacion.tasa_pct": "JUST no publica tasa de aceptación; no apareció en dos búsquedas."
  }
 }

@@ -6,13 +6,13 @@
  "sitio_web": "https://www.ku.edu.tr",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BSc Computer Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ku.edu.tr"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 38000,
+   "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "USD",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa publicada para el ingreso de otoño 2027/28. Además: tasa de solicitud de 1.000 TRY no reembolsable y depósito único de 1.500 USD. Las becas de mérito rebajan solo la matrícula."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,56 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 80,
+   "ielts": null,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL iBT, Cambridge CAE (C, 180+), CPE (C, 200+), PTE Academic (67); IELTS no es aceptado por el Consejo de Educación Superior de Turquía",
+   "fuente": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Se pide un examen estándar internacional o calificación de diploma internacional (no aceptan resultados de más de 2 años), expediente de secundaria (o promedio previsto), carta de motivación en inglés y dos cartas de recomendación. Solicitud abierta del 15-12-2026 al 30-06-2027; clases inician 4-10-2027. No se verificó si el bachillerato guatemalteco se acepta directamente. 4.5/6 para exámenes desde el 21-01-2026; antes se pedía 80 con 20 en Writing. Quien no llegue puede entrar al año de inglés (ELC). Exentos quienes cursaron los últimos 3 años de secundaria en país de inglés oficial. IELTS no se acepta, por eso no hay cifra."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas de mérito de Koç University para internacionales",
+   "cobertura": "Evaluación automática para beca de matrícula completa (100%) o parcial (25%, 50% o 75%); solo cubre matrícula",
+   "convocatoria": "Automática al solicitar, ingreso 2027",
+   "via_indesgua": false,
+   "url": "https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Koç University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ko%C3%A7University2.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La matrícula de 38.000 USD/año es alta; depende de lograr una beca de mérito, que no está garantizada y no cubre vivienda ni manutención."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El depósito único de 1.500 USD y la tasa de solicitud de 1.000 TRY se pagan aparte."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "IELTS no es aceptado; hay que presentar TOEFL iBT (o PTE/Cambridge)."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Koç no publica tasa de aceptación; no apareció en la ficha del programa ni en la búsqueda en ku.edu.tr."
  }
 }

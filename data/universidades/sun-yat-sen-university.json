@@ -6,13 +6,13 @@
  "sitio_web": "https://www.sysu.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science and Technology (Guangzhou School of Computer Science and Engineering)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sysu.edu.cn"
+   "idioma": "chino",
+   "duracion_anios": 4,
+   "url": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 33800,
+   "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2025-26",
+  "nota": "Tarifa para ciencias naturales, ingeniería y agricultura según la guía de ingreso 2025 para licenciatura; no se encontró guía 2027. Seguro adicional 800 CNY/año."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,43 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Bachillerato o equivalente, pasaporte vigente, 2 cartas de recomendación, plan de estudios, examen médico, antecedentes penales, prueba de fondos de 100.000 CNY o más; revisión de documentos y entrevista (a veces examen escrito). Plazo guía 2025: 25 de abril de 2025 (plazo 2027 no publicado)."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Chinese Government Scholarship (Bilateral Program)",
+   "cobertura": "Total o parcial",
+   "convocatoria": "Normalmente enero a principios de abril, vía embajada o consulado chino",
+   "via_indesgua": false,
+   "url": "https://iso.sysu.edu.cn/en/application/scholarship/1417807.htm",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Sun Yat-sen University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhongda%20ZH3.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El grado de Computer Science es solo en chino; exige HSK V (180+), lo que implica años previos de estudio de chino."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Las cifras corresponden a la guía de ingreso 2025; confirmar la guía de ingreso 2027 cuando se publique."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No publica tasa de aceptación para internacionales."
  }
 }

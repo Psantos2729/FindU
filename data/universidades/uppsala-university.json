@@ -6,13 +6,13 @@
  "sitio_web": "https://www.uu.se/en/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor's Programme in Computer Science (código UU-P1100)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uu.se/en/"
+   "idioma": "sueco",
+   "duracion_anios": 3,
+   "url": "https://www.uu.se/en/study/programme/bachelors-programme-computer-science"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 150000,
+   "fuente": "https://www.uu.se/en/study/programme/bachelors-programme-computer-science",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "SEK",
+  "anio_academico": "2027-28",
+  "nota": "La página oficial indica total SEK 450,000 por 180 créditos (3 años) con primera cuota de SEK 75,000 (un semestre); el valor anual de 150,000 es el total dividido entre tres. Cifra publicada en la página del programa; no confirmé que sea la de 2027. Además hay tasa de solicitud en University Admissions (cerca de SEK 900, sin confirmar en página oficial)."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,43 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.uu.se/en/study/programme/bachelors-programme-computer-science",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Requisitos generales de ingreso más Matemática 4 / Matemática D (Matemáticas avanzadas nivel 2); el programa se imparte en sueco y exige sueco. Plazo para otoño 2027: 15 de abril de 2027 vía universityadmissions.se. No se verificó si el bachillerato guatemalteco cubre el ingreso general sueco ni el nivel de sueco exigido."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Becas de pregrado de Uppsala University",
+   "cobertura": "Matrícula completa, no vivienda; muy pocas plazas y solo para países seleccionados",
+   "convocatoria": "Competitiva; ver página oficial (no confirmé si Guatemala es elegible)",
+   "via_indesgua": false,
+   "url": "https://www.uu.se/en/study/bachelors-studies/scholarships/uppsala-university-scholarships",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Uppsala University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitas%20Regia%20Upsaliensis.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El bachelor en Computer Science de Uppsala se enseña en sueco y exige conocimientos de sueco; no hay versión en inglés. Hay otros bachelors en inglés (por ejemplo Information Systems - Software Engineering), pero no son Computer Science."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "El Global Scholarship cubre solo máster; para pregrado hay muy pocas becas de matrícula y para países seleccionados."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Buscado en uu.se y en la ficha del programa: Uppsala no publica tasa de aceptación."
  }
 }

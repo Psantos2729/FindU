@@ -6,13 +6,13 @@
  "sitio_web": "https://scu.edu.cn",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Software Engineering (Facultad de Ciencias de la Computación, en inglés)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://scu.edu.cn"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://global.scu.edu.cn/oso/article/index/1096"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 22000,
+   "fuente": "https://www.bachelorsportal.com/studies/311067/software-engineering.html",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "CNY",
+  "anio_academico": "2026-27",
+  "nota": "Cifra de Studyportals para Software Engineering en inglés (no es Computer Science puro); no se encontró tarifa en la web oficial de SCU."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +68,47 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Los programas de ciencias/ingeniería en inglés piden el examen CSCA (Matemáticas y Física). Solicitudes de pregrado 2026 estuvieron abiertas del 1-ene al 30-may; para 2027 se espera ciclo similar (sin confirmar). No se verificó requisito de secundaria ni edad. No se encontró puntaje mínimo en la fuente oficial leída."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Chinese Government Scholarship (CSC)",
+   "cobertura": "Beca completa: matrícula, alojamiento en campus, seguro médico y estipendio mensual (según descripción del programa China Link de SCU)",
+   "convocatoria": "Ciclo anual; confirmar si aplica a pregrado en la convocatoria 2027",
+   "via_indesgua": false,
+   "url": "https://global.scu.edu.cn/oso/article/details/caf722e1-9e76-4376-b9a9-8f3eaa47e5c6?lang=en",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Sichuan University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Scuhuaxi.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "El programa en inglés del área es Software Engineering, no Computer Science; el CS puro probablemente se enseña en chino."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Se exige el examen CSCA (Matemáticas y Física), que implica preparación y fechas de examen adicionales."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Matrícula y detalles de beca de pregrado no confirmados en fuente oficial; la guía de CSC encontrada parece orientada a posgrado."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "SCU no publica tasa de aceptación para internacionales; no apareció en global.scu.edu.cn."
  }
 }
