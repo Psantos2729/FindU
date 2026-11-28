@@ -38,11 +38,12 @@
   "matricula": {
    "valor": 27700,
    "fuente": "https://admission-is.bnu.edu.cn/english/faq/faq22/bk22/index.html",
-   "verificado_en": "2026-11-28"
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
   "moneda": "CNY",
   "anio_academico": "año no publicado en la página",
-  "nota": "Tarifa anual para ciencias, ingeniería y arte (CNY 14,250 por semestre); la página no indica año académico. Humanidades y ciencias sociales: CNY 24,000 al año. Si CS cae en ciencias o ingeniería aplicaría esta tarifa; no lo verifiqué."
+  "nota": "Tarifa anual para ciencias, ingeniería y arte (CNY 14,250 por semestre); la página no indica año académico. Humanidades y ciencias sociales: CNY 24,000 al año. Si CS cae en ciencias o ingeniería aplicaría esta tarifa; no lo verifiqué. Ojo: 2 × 14,250 = 28,500, no 27,700; la cifra anual no cuadra con la semestral."
  },
  "aceptacion": {
   "tasa_pct": {
