@@ -6,13 +6,13 @@
  "sitio_web": "https://web.ub.edu",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Grau en Enginyeria Informàtica",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ub.edu"
+   "idioma": "catalán (67,5 %), español (22,8 %) e inglés (9,7 %)",
+   "duracion_anios": 4,
+   "url": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -65,11 +65,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Acceso por nota del bachillerato homologado o UNEDasiss; nota de corte 10,246 en junio de 2025 con 70 plazas. No se verificó si se acepta el bachillerato guatemalteco ni el trámite exacto de homologación. Clases mayormente en catalán."
  },
  "becas": [],
  "fotos_busqueda": "Universitat de Barcelona campus",
@@ -77,13 +84,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitat%20de%20Barcelona%20-%20panoramio%20%281%29.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Más de dos tercios de las clases son en catalán (67,5 %) y solo 9,7 % en inglés; hace falta dominio del catalán o español."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "El título de bachillerato extranjero debe homologarse y se compite por nota de corte con solo 70 plazas."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La UB fija el precio por el decreto 96/2026 de la Generalitat; no se pudo leer el precio por crédito del grado de informática ni si hay recargo para no comunitarios (las páginas de precios solo dieron la referencia del decreto).",
+  "becas": "No se encontró en fuentes oficiales una beca de pregrado específica para estudiantes extracomunitarios en la UB; se revisaron las páginas de matrícula.",
+  "aceptacion.tasa_pct": "La UB no publica tasa de aceptación; solo nota de corte (10,246 en junio de 2025, 70 plazas) según el folleto de grados 2026-27."
  }
 }

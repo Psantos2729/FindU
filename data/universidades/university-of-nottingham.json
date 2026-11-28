@@ -6,13 +6,13 @@
  "sitio_web": "https://www.nottingham.ac.uk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc (Hons) (G400), campus de Reino Unido",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.nottingham.ac.uk/"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-BSc-Hons.html"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 33500,
+   "fuente": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa internacional 2027/28 según la tabla oficial; la universidad se reserva el derecho de subirla cada año."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,24 +68,44 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "IELTS",
+   "aceptados": "IELTS 6.5 global (mínimo 6.0 por componente), TOEFL iBT, Pearson PTE, GCSE/IB/O-level en inglés",
+   "fuente": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Computer-Science-BSc-Hons.html",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "A-levels AAA, o AAB con A en Computer Science; IB 34 puntos (666 en HL) o 32 con HL6 en Computer Science. GCSE Matemáticas 5 e inglés 4. No se encontró página específica de Guatemala: la de México exige un año de fundación tras el bachillerato, por lo que probablemente Guatemala también, pero no está confirmado. No se encontró el mínimo numérico de TOEFL iBT en la página del curso. Hay curso presessional."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "International Undergraduate Excellence Scholarship",
+   "cobertura": "5,000 GBP descontados de la matrícula del primer año",
+   "convocatoria": "Automática con AAA o equivalente internacional, sin solicitud aparte; solo estudiantes autofinanciados",
+   "via_indesgua": false,
+   "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-undergraduate-excellence-scholarship.aspx",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "University of Nottingham campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Nottingham%2C%20Trent%20Building.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "No se confirmó si el bachillerato guatemalteco es aceptado; la página de México indica que el bachillerato requiere curso de fundación, lo que podría añadir un año. Confirmar con Nottingham."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La beca de 5,000 GBP solo se aplica al primer año y no es combinable con otras becas competitivas de la universidad."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Nottingham no publica tasa de aceptación por programa; no aparece en la página del curso ni en la búsqueda."
  }
 }

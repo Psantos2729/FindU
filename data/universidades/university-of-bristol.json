@@ -6,13 +6,13 @@
  "sitio_web": "https://www.bristol.ac.uk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BSc Computer Science (G400)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bristol.ac.uk/"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 34700,
+   "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Cifra del año 1; Bristol indica que sube cada año con la inflación."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,24 +68,44 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.5,
+   "examen": "IELTS",
+   "aceptados": "IELTS 6.5 global con 6.0 en cada habilidad, GCSE English C/4, u otra calificación del perfil E",
+   "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Oferta estándar A*AA con A* en Matemáticas, o IB 38 puntos (18 en HL, 7 en HL Matemáticas). Para Guatemala: IB o A-levels, base nacional más 3 AP o 3 IB HL, primer año de licenciatura completado, o Foundation Programme. Solicitud por UCAS código G400; la página no da fecha límite. La página no menciona TOEFL."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Think Big scholarships",
+   "cobertura": "Ayudan a cubrir matrícula (monto no leído)",
+   "convocatoria": "Ver página de becas internacionales de Bristol",
+   "via_indesgua": false,
+   "url": "https://www.bristol.ac.uk/international/countries/guatemala.html",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "University of Bristol campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Bristol.jpg",
  "alertas": [
   {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "nivel": "riesgo",
+   "texto": "El bachillerato guatemalteco solo no basta: se necesita IB, A-levels, 3 AP/IB HL, 1 año universitario o Foundation Programme."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Matrícula de GBP 34.700 al año más costo de vida, sin becas de pregrado específicas para Guatemala (Guatefuturo es solo posgrado)."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Bristol no publica tasa de aceptación para este programa en la página leída."
  }
 }

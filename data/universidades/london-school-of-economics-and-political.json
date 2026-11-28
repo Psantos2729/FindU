@@ -18,11 +18,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 37500,
+   "fuente": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa Overseas por año de estudio indicada en la página del programa; LSE puede cambiar tarifas por cohorte."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -48,24 +50,56 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 5.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 100,
+   "ielts": 7.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic, TOEFL iBT, PTE Academic (solo presencial), Trinity ISE, Cambridge CAE/CPE, IB English, entre otros; Duolingo no aparece",
+   "fuente": "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Postulación por UCAS, plazo 13 de enero de 2027, inicio 27 de septiembre de 2027. A-levels A*AA con A* en Matemáticas (IB 39 puntos, 7 en Math AA). TMUA recomendado, no obligatorio. No se verificó cómo evalúa el bachillerato guatemalteco ni si pide SAT; podría requerirse un año de fundación u otras pruebas. Nivel general de pregrado: IELTS 7.0 con 7.0 en cada parte; TOEFL iBT 100 (mín. 27 escritura, 25 lectura, 24 comprensión auditiva, 24 oral) o escala nueva 5.5 con mín. 5 por parte; todo en un solo examen. No se pide al postular, solo para la oferta condicional."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "LSE Undergraduate Support Scheme",
+   "cobertura": "Ayuda por necesidad económica para estudiantes Overseas, normalmente 15.000 a 25.000 GBP por año, renovable",
+   "convocatoria": "Solicitud aparte de UCAS; fecha 2027 no confirmada",
+   "via_indesgua": false,
+   "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/undergraduate-support-scheme",
+   "verificado_en": "2026-11-28"
+  },
+  {
+   "nombre": "Uggla Family Scholarships",
+   "cobertura": "Cubre matrícula y manutención (total publicado 32.197 GBP por año en 2026)",
+   "convocatoria": "Datos de la edición 2026; confirmar 2027",
+   "via_indesgua": false,
+   "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/uggla-family-scholarships/Uggla-Family-Scholarship-details",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "London School of Economics and Political Science campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/LondonSchoolofEconomics%20cford.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Matrícula de 37.500 GBP por año (unas 112.500 GBP en 3 años), más costo de vida en Londres."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Piden A* en Matemáticas (o IB 39); el bachillerato guatemalteco no figura como equivalencia verificada."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Inglés alto: IELTS 7.0 en cada parte o TOEFL 100 / 5.5 en la escala nueva."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "LSE no publica tasa de aceptación específica de este programa; no se halló cifra oficial."
  }
 }

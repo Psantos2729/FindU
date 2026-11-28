@@ -6,13 +6,13 @@
  "sitio_web": "https://www.unicamp.br",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bacharelado em Ciência da Computação",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "portugués",
    "duracion_anios": null,
-   "url": "https://www.unicamp.br"
+   "url": "https://ic.unicamp.br/en/graduacao/ciencia-da-computacao/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -68,8 +68,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Ingreso por Vestibular Unicamp (inscripción 2027: 3 a 31 ago 2026, ya cerrada; la de 2028 aún no está publicada). Quien terminó el bachillerato en el exterior debe presentar equivalencia emitida por la secretaría de educación brasileña. Extranjeros con CRNM deben dar CPF y regularizar su situación migratoria con la Policía Federal en 90 días."
  },
  "becas": [],
  "fotos_busqueda": "Universidade Estadual de Campinas (UNICAMP) campus",
@@ -77,13 +77,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrada%20Unicamp%202.jpg",
  "alertas": [
   {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "nivel": "riesgo",
+   "texto": "Programa solo en portugués y pruebas del vestibular regular en portugués."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Requiere equivalencia del bachillerato extranjero y regularización migratoria (CRNM, CPF)."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "No encontré cifra de matrícula en las páginas leídas de UNICAMP; no vi declaración explícita de gratuidad.",
+  "becas": "Solo vi auxilios estudiantiles (vivienda y alimentación) vía DEAPE, sin becas específicas para internacionales.",
+  "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno)."
  }
 }

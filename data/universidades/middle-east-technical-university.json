@@ -6,13 +6,13 @@
  "sitio_web": "https://www.metu.edu.tr",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "BS in Computer Engineering (campus Ankara)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "inglés",
    "duracion_anios": null,
-   "url": "https://www.metu.edu.tr"
+   "url": "https://iso.metu.edu.tr/en/computer-engineering"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 2400,
+   "fuente": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
+   "verificado_en": "2026-11-28",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "USD",
+  "anio_academico": "2026-27",
+  "nota": "Equivale a USD 1.200 por semestre en ingeniería para cuota internacional, según un extracto de búsqueda del PDF oficial; no pude leer el PDF directamente. Verificar. Cifra de 2027-28 aún no publicada."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,11 +68,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": true,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://iso.metu.edu.tr/en/application-requirements",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": 75,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": null,
+   "examen": "TOEFL iBT",
+   "aceptados": "TOEFL, IELTS, PTE Academic, examen de inglés de ODTÜ",
+   "fuente": "https://oidb.metu.edu.tr/en/equivalence-table-english-language-exams-recognized-metu-undergraduate-and-graduate-students",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "holistica",
+  "nota": "Cumplir el mínimo no garantiza ingreso: hay cupo y revisión holística de documentos. Sin examen de inglés válido se rinde el examen de ODTÜ y, si no se aprueba, se cursa un año de preparatoria. Plazo 2026-27: 1 jun a 12 jul 2026; fechas 2027-28 no publicadas. No se exige puntaje para postular; TOEFL iBT 75 exime del año de preparatoria de inglés. IELTS rendido desde el 24 dic 2022 ya no se acepta según la página, y no apareció el mínimo IELTS."
  },
  "becas": [],
  "fotos_busqueda": "Middle East Technical University campus",
@@ -78,12 +97,15 @@
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Sin TOEFL iBT 75 válido hay riesgo de un año de preparatoria de inglés."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Mínimos de SAT/IB/A-level no verificados; el cupo internacional de Ingeniería Informática es solo 22."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "Solo vi descuento de 25% por familia con residencia en Turquía; ODTÜ puede dar descuento o exención al 10% de estudiantes internacionales, sin convocatoria concreta leída.",
+  "aceptacion.tasa_pct": "METU no publica tasa de aceptación; solo cupo de 22 plazas internacionales en Ingeniería Informática (2026-27)."
  }
 }

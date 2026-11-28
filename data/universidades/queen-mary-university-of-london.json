@@ -6,13 +6,13 @@
  "sitio_web": "https://www.qmul.ac.uk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc (Hons), código UCAS G400",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.qmul.ac.uk/"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 34750,
+   "fuente": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa de estudiante internacional para entrada de septiembre de 2027. La versión con año de fundación (Foundation, 4 años) cuesta 26 750 GBP."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,52 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/",
+   "verificado_en": "2026-11-28"
+  },
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 6.0,
+   "examen": "IELTS",
+   "aceptados": "IELTS Academic 6.0 en total con 5.5 en cada habilidad; otros exámenes equivalentes en su lista de pruebas aceptadas",
+   "fuente": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/undergraduate-and-postgraduate-programmes/index.html",
+   "verificado_en": "2026-11-28"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Oferta típica AAA en A-level incluyendo Matemáticas, Computer Science o Física; IB 36 puntos con 6,6,6 en Higher Level incluyendo una de esas materias. GCSE inglés 4 y matemáticas 5. Se aplica por UCAS (código Q50). No se verificó si se acepta el bachillerato guatemalteco; el plazo de solicitud no aparece en la página. Es la banda 3 para la Escuela de Electronic Engineering and Computer Science. El mínimo TOEFL iBT no se pudo leer."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Global Talent Scholarship (Undergraduate)",
+   "cobertura": "Hasta 20 000 GBP para quienes tengan oferta y tarifa internacional (UCAS indica 12 000 GBP; confirmar)",
+   "convocatoria": "Entrada septiembre 2027",
+   "via_indesgua": false,
+   "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship-ug-2027.html",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Queen Mary University of London campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Queens%27%20Building%20%282899476115%29.jpg",
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "La oferta se expresa en A-level o IB; el bachillerato guatemalteco no figura, así que podría pedirse año de fundación (4 años) o IB."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "La matrícula internacional de 34 750 GBP al año es la más alta del lote, y el costo de vida en Londres no está publicado en esta página."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "QMUL no publica la tasa de aceptación del programa en su página de curso."
  }
 }

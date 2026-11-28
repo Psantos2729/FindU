@@ -6,13 +6,13 @@
  "sitio_web": "https://www.aalto.fi",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Digital Systems and Design, Bachelor of Science and Master of Science (Technology)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.aalto.fi"
+   "idioma": "inglés",
+   "duracion_anios": 3,
+   "url": "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-technology-master-of-science"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 12000,
+   "fuente": "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-technology-master-of-science",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2027-28 (año no definido en la página)",
+  "nota": "Para estudiantes no UE/EEE en la parte de licenciatura (3 años); la maestría de 2 años cuesta 17 000 EUR/año. La página no indica el año académico exacto. Más 100 EUR de cuota de solicitud no reembolsable."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -65,25 +67,43 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": true,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+   "verificado_en": "2026-11-28"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Con diploma de colegio no finlandés se entra en ronda A, ordenada por puntaje SAT/ACT. Plazo 7-22 ene 2027; documentos y SAT hasta 29 ene 2027; resultados antes del 14 abr 2027; aceptar oferta antes del 13 jul 2027. Hay que tener elegibilidad general para educación superior de su país. La página indica que no se requiere resultado de prueba de idioma."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "Exención de matrícula de Aalto",
+   "cobertura": "Número muy limitado; se otorga a los solicitantes con mejores resultados según los criterios del programa",
+   "convocatoria": "Se decide en el proceso de admisión; sin plazo adicional encontrado",
+   "via_indesgua": false,
+   "url": "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-technology-master-of-science",
+   "verificado_en": "2026-11-28"
+  }
+ ],
  "fotos_busqueda": "Aalto University campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto%20yliopisto%20Otaniemi%202018.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Se admite solo por SAT/ACT con mínimos 1350 total y 700 en matemáticas; sin esos puntajes no hay elegibilidad."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "El programa es 3+2 años (licenciatura y maestría integradas); la matrícula sube a 17 000 EUR/año en la maestría."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "Aalto no publica la tasa de aceptación en las páginas de admisión consultadas; remiten a estadísticas aparte."
  }
 }

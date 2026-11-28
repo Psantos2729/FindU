@@ -6,13 +6,13 @@
  "sitio_web": "https://www.lmu.de",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Informatik B.Sc. (Bachelor)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
+   "idioma": "alemán",
    "duracion_anios": null,
-   "url": "https://www.lmu.de"
+   "url": "https://www.ifi.lmu.de/studium/bewerbung/index.html"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -27,11 +27,18 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 0,
+   "fuente": "https://www.med.lmu.de/en/faculty/global-engagement-alumni-career-development/pulse/standort-muenchen/",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "LMU no cobra matrícula a no UE en carreras regulares (página de LMU). Solo cuota de semestre de 97 EUR (Studentenwerk), ver https://www.lmu.de/en/workspace-for-students/international-student-guide/living-costs/. No se confirmó explícitamente para 2027-28.",
+  "vida": {
+   "valor": 18000,
+   "fuente": "https://www.lmu.de/en/workspace-for-students/international-student-guide/living-costs/",
+   "verificado_en": "2026-11-28"
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -59,8 +66,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Informatik tiene NC local desde WS 22/23; se postula directo a la Studentenkanzlei, plazo habitual 15 de julio (inicio solo en semestre de invierno). Se necesita certificado equivalente al Abitur (verificar en ANABIN/DAAD); si no lo es, un año de Studienkolleg (requiere alemán B2). Alemán C1 para matricularse: DSH-2, TestDaF 4x4, telc C1 Hochschule, DSD II o Goethe C2. Para carreras con NC, el comprobante de alemán de no UE debe estar al cierre del plazo. No se verificó el bachillerato guatemalteco."
  },
  "becas": [],
  "fotos_busqueda": "Ludwig-Maximilians-Universität München campus",
@@ -68,13 +75,20 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Facultad%20de%20Derecho%20de%20la%20Universidad%20Ludwig-Maximilian%2C%20M%C3%BAnich%2C%20Alemania%2C%202012-04-30%2C%20DD%2002.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Carrera impartida en alemán: se exige C1 (DSH-2, TestDaF 4x4 o equivalente) y no hay alternativa en inglés para el bachelor."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Probablemente el bachillerato guatemalteco no equivalga al Abitur y haga falta Studienkolleg (un año extra); verificar en ANABIN."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Informatik tiene NC local: la admisión depende de la nota y de la competencia de cada año."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "Se buscó becas de pregrado para internacionales en LMU; no se halló programa propio verificado.",
+  "aceptacion.tasa_pct": "Se buscó tasa de aceptación; LMU no la publica y Informatik tiene NC local (el corte varía cada año)."
  }
 }

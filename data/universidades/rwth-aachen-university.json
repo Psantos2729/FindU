@@ -6,13 +6,13 @@
  "sitio_web": "https://www.rwth-aachen.de/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Informatik B.Sc. (Computer Science)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.rwth-aachen.de/"
+   "idioma": "alemán e inglés (mixto)",
+   "duracion_anios": 3,
+   "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnzs/informatik-b-sc-/?lidx=1"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 0,
+   "fuente": "https://www.rwth-aachen.de/go/id/bqmn/lidx/1",
+   "verificado_en": "2026-11-28"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "RWTH indica que no cobra matrícula adicional a estudiantes no UE; solo cuota de semestre (monto no oficial visto, unos 375 EUR). La página no tiene fecha clara; la política de NRW sobre tasas a no UE podría cambiar."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -68,8 +70,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "abierta",
+  "nota": "Admisión abierta (sin NC), inicio solo en semestre de invierno. Título de secundaria con promedio equivalente a 2,5 alemán o mejor (si no, TestAS); si no habilita estudiar en Alemania, Studienkolleg o años de estudio en el país. Alemán C1 al matricularse e inglés B2. Para matricularse hay que acreditar la autoevaluación de Ingeniería Eléctrica e Informática. Plazo 2027 no hallado. No se verificó el bachillerato guatemalteco."
  },
  "becas": [],
  "fotos_busqueda": "RWTH Aachen University campus",
@@ -77,13 +79,20 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/1196-18-rwth-aachen-hg-von-hendrik-brixius.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Se exige alemán C1 aunque parte de los cursos son en inglés; no hay ruta del bachelor solo en inglés."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Probable Studienkolleg (un año extra) si el bachillerato guatemalteco no equivale al Abitur; verificar en ANABIN. Promedio mínimo 2,5 alemán o TestAS."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Sin matrícula hoy, pero la política de tasas a no UE en NRW está en revisión; confirmar antes de postular."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "Se buscó becas de pregrado en rwth-aachen.de; solo aparece el Deutschlandstipendium, sin condiciones verificadas para internacionales.",
+  "aceptacion.tasa_pct": "Se buscó tasa de aceptación; RWTH no la publica (Informatik es de admisión abierta, sin NC)."
  }
 }
