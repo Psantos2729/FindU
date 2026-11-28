@@ -6,13 +6,13 @@
  "sitio_web": "https://www.sorbonne-universite.fr",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Licence d'Informatique (Faculté des Sciences et Ingénierie)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sorbonne-universite.fr"
+   "idioma": "Francés",
+   "duracion_anios": 3,
+   "url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/les-l2-l3-nos-huit-disciplines-de-licence/licence-4"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -59,7 +59,7 @@
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Candidatura a L1 entre el 1 de octubre de 2026 y el 15 de enero de 2027, respuestas hacia el 30 de abril de 2027. Titulares de diploma extranjero presentan una Demande d'Admission Préalable (DAP) vía Études en France / Campus France o dossier blanc en la embajada; no necesitan el baccalauréat francés, aunque la página no explica cómo se evalúa el bachillerato guatemalteco (confirmar con la facultad). Se exige B2 de francés. Licence enseñada en francés: se exige nivel B2 con certificado (TEF, TCF o DELF). No se pide examen de inglés en la página."
  },
  "becas": [],
  "fotos_busqueda": "Sorbonne Université campus",
@@ -67,13 +67,26 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapelle%20Sainte-Ursule%20de%20la%20Sorbonne%2C%20Paris%20001.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Enseñanza en francés: se exige B2 certificado (TEF, TCF o DELF)."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Plazo de candidatura 15 de enero de 2027; hay que pasar por Études en France/Campus France o la embajada francesa."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Derechos diferenciados para no UE solo se evitan solicitando la exoneración (plataforma de ayudas)."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Equivalencia del bachillerato guatemalteco no confirmada en la página."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "Los 178 EUR son la tarifa nacional. A estudiantes no UE se les cobra la tarifa diferenciada (unos 2.895 EUR según prensa) salvo exoneración que Sorbonne concede a pedido; no se leyó en página oficial.",
+  "becas": "No se halló beca de licence abierta a guatemaltecos en las páginas leídas; la exoneración de derechos diferenciados reduce el costo.",
+  "aceptacion.tasa_pct": "La facultad no publica criterios ni tasa de aceptación.",
+  "costo_anual.vida": "No se halló cifra anual oficial única que incluya alojamiento."
  }
 }

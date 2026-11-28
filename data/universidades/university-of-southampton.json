@@ -6,13 +6,13 @@
  "sitio_web": "https://www.southampton.ac.uk/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc (G400)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.southampton.ac.uk/"
+   "idioma": "Inglés",
+   "duracion_anios": 3,
+   "url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 33000,
+   "fuente": "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "GBP",
+  "anio_academico": "2027-28",
+  "nota": "Tarifa overseas 2027/28 de Computer Science BSc (G400), a tiempo completo."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -66,24 +68,49 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 92,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic (UKVI, Online), TOEFL iBT y Home Edition, PTE Academic, Cambridge C1/C2, LANGUAGECERT, Oxford ELLT/OTE, Duolingo, Trinity ISE",
+   "fuente": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Oferta típica AAB con Matemáticas en A, o IB 34 puntos (17 en HL, 6 en HL Mathematics); GCSE English y Maths grado 4. La página no menciona Guatemala; el bachillerato requeriría equivalencia (international@southampton.ac.uk); hay años de fundación. Solicitud por UCAS con plazo de enero (fecha exacta no confirmada). Datos de curso con encabezado de 2023 y requisitos de 2027/28 en la misma página. La página del curso pide IELTS 6.5 con 6.0 por sección. La tabla de TOEFL para IELTS 6.5 da 4.5 global (escala nueva) y 92 (0-120) en las bandas C-E; las subpuntuaciones dependen de la banda del curso (no confirmada)."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "75th Anniversary Undergraduate Excellence Scholarship (internacional)",
+   "cobertura": "Reducción de matrícula de GBP 3,000 por año hasta 4 años (máximo GBP 12,000); monto según resumen de búsqueda",
+   "convocatoria": "Para ingreso 2027; automática con oferta y cuota overseas autofinanciada",
+   "via_indesgua": false,
+   "url": "https://www.southampton.ac.uk/study/fees-funding/undergraduate/scholarships",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "University of Southampton campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HartleyLibraryFront.JPG",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Bachillerato guatemalteco no figura en la página de países; puede exigirse año de fundación (por confirmar con admisiones)."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Plazo UCAS de enero de 2027 (fecha exacta sin confirmar)."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Matrícula 2027/28: GBP 33,000 al año, sin incluir alojamiento."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "aceptacion.tasa_pct": "No se halló tasa de oferta o aceptación oficial.",
+  "costo_anual.vida": "Solo hay rangos y el mínimo de visa, no una cifra anual oficial con alojamiento."
  }
 }

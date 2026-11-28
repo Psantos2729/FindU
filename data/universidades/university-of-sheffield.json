@@ -6,13 +6,13 @@
  "sitio_web": "https://www.sheffield.ac.uk",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science BSc (G402)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sheffield.ac.uk"
+   "idioma": "Inglés",
+   "duracion_anios": 3,
+   "url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -66,24 +66,50 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": 4.5,
+   "escala": "1-6",
+   "minimo_escala_anterior": 88,
+   "ielts": 6.5,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS Academic (UKVI, Online), TOEFL iBT y Home Edition, Cambridge C1, LanguageCert, Oxford ELLT/OTE, PTE Academic, Trinity ISE; no aceptan MyBest ni PTE Online; vigencia menor a 2 años",
+   "fuente": "https://sheffield.ac.uk/undergraduate/apply/english-language",
+   "verificado_en": "2026-11-20"
+  },
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Oferta estándar AAA (o AAB) en A-Level; IB 36 con 6 en HL Maths (o 34 con extras). La página de países no menciona Guatemala ni Bachillerato; quien no cumpla puede entrar por el International Foundation Year en Ciencias e Ingeniería. Solicitud por UCAS con plazo de enero (fecha exacta no confirmada). La beca automática exige elegir Sheffield como opción firme o de seguro antes del 2 de junio de 2027. IELTS 6.5 con 6.0 por sección. TOEFL nuevo: 4.5 global con 4.5 en Listening y Speaking y 4.0 en Reading y Writing; antiguo 88 (19/20/22/19)."
  },
- "becas": [],
+ "becas": [
+  {
+   "nombre": "International Undergraduate Scholarship 2027",
+   "cobertura": "GBP 2,500 por año (máximo GBP 10,000), descuento de matrícula con promedio mínimo de 60%",
+   "convocatoria": "Automática; ingreso septiembre 2027; Sheffield como elección firme o seguro antes del 2 de junio de 2027",
+   "via_indesgua": false,
+   "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
+   "verificado_en": "2026-11-20"
+  }
+ ],
  "fotos_busqueda": "University of Sheffield campus",
  "fotos": [],
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Frederick%20Mappin%20Building.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Equivalencia del bachillerato guatemalteco con A-Level no confirmada; posible año de fundación (International Foundation Year)."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Matrícula 2027/28 estimada solo por rango: GBP 27,650-34,670 para grados overseas."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Plazo UCAS de enero de 2027 sin fecha confirmada."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La página solo da un rango para todos los grados overseas excepto Medicina y Odontología: GBP 27,650-34,670 en 2027/28 (25,000-32,100 en 2026/27); la cifra de Computer Science depende de una herramienta de consulta no accesible.",
+  "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
+  "costo_anual.vida": "Solo hay alojamiento por separado y referencias de visa, no una cifra anual oficial con todo incluido."
  }
 }

@@ -69,7 +69,7 @@
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "nota": "Bachelor en sueco con prueba de sueco (Svenska 3 o Tisus). Chalmers ofrece año preparatorio de ingeniería (presencial o a distancia). Plazos 2027, requisitos para títulos extranjeros y SweSAT no figuran en la página leída (guidance@chalmers.se). Admisión condicionada al pago íntegro de la primera tasa; no hay pago en cuotas. Los bachelor se enseñan en sueco; se exige Svenska 3 (Svenska nivå 3) o el test Tisus. El requisito de inglés no figura en la página leída."
  },
  "becas": [],
  "fotos_busqueda": "Chalmers University of Technology campus",
@@ -77,13 +77,22 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chalmers%20University%20of%20Technology%202026.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Los bachelor de Chalmers se imparten en sueco y exigen Svenska 3 o Tisus; no hay CS de pregrado en inglés confirmado."
+  },
+  {
+   "nivel": "riesgo",
+   "texto": "Matrícula de bachelor para no UE no publicada; la de master es SEK 80,000 por semestre en 2026-27."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Existe un año preparatorio de ingeniería; fechas 2027 sin confirmar."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "Chalmers no publica el monto de bachelor; se informa en julio a los admitidos (tuitionfees@chalmers.se).",
+  "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
+  "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
+  "costo_anual.vida": "No se halló cifra anual oficial que incluya alojamiento."
  }
 }

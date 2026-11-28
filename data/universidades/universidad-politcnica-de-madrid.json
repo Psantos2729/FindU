@@ -6,13 +6,13 @@
  "sitio_web": "https://www.upm.es",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Grado en Ingeniería Informática (ETSI Informáticos)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.upm.es"
+   "idioma": "Español",
+   "duracion_anios": 4,
+   "url": "https://www.upm.es/FuturosEstudiantes/Ingresar/AccesoAdmision/PGrado"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 7714.2,
+   "fuente": "https://www.upm.es/gsfs/SFS50990",
+   "verificado_en": "2026-11-20"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "UPM aplica a extranjeros mayores de 18 años no residentes (no UE) el precio de cuarta matrícula: 128.57 EUR por crédito, 7,714.20 EUR por 60 ECTS en nivel de experimentalidad 2 (todos los grados UPM salvo excepciones que no incluyen Informática). Sin tasas de apertura de expediente (34.77 EUR) ni seguros. Un residente UE paga 1,165.80 EUR. Duración de 4 años no verificada en página de titulación."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -68,8 +70,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Solicitud única por preinscripción en línea (6 universidades públicas de Madrid), vía de acceso SEEx para sistemas educativos extranjeros; admisión por nota (notas de corte y tabla de ponderaciones UPM 2027-28). Según resumen de búsqueda de páginas UPM, alumnos de sistemas no UE con estudios homologables a Bachiller deben presentar la acreditación UNEDasiss (credencial de acceso/homologación). Plazos 2027-28 no publicados: para 2026-27 hubo calendario de preinscripción en la primavera; contacto admisiongrado@upm.es. Grado en español: no se pide examen de inglés."
  },
  "becas": [],
  "fotos_busqueda": "Universidad Politécnica de Madrid campus",
@@ -77,13 +79,21 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Rectorado%20de%20la%20Universidad%20Polit%C3%A9cnica%20de%20Madrid%2001.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Título guatemalteco: necesita acreditación UNEDasiss (homologación) antes de la preinscripción; tramitarla con meses de antelación."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "No residentes no UE pagan precio de cuarta matrícula (7,714.20 EUR/año) frente a 1,165.80 EUR de UE."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Calendario de preinscripción 2027-28 sin publicar; revisar admision.upm.es."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se halló beca de grado de UPM para extranjeros que vengan a Madrid; las becas Magalhães/SMILE son de movilidad saliente.",
+  "aceptacion.tasa_pct": "Solo se hallaron notas de corte, no tasa de aceptación.",
+  "costo_anual.vida": "UPM solo da un rango mensual (600-900 EUR, alojamiento y comida) en guías; no hay cifra anual oficial única."
  }
 }
