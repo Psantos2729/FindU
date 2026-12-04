@@ -42,6 +42,20 @@ universidades que te gustaron, y marca en rojo lo que vence en dos semanas. "Agr
 calendario" descarga un archivo `.ics` con recordatorio una semana antes de cada fecha.
 Las fechas del año pasado o sin año en la fuente se muestran aparte, como "por confirmar".
 
+## Presupuesto
+
+La pestaña "Presupuesto" pasa a dólares el costo anual (matrícula más vida) de cada
+universidad que te gustó y lo compara con tu presupuesto anual, que puedes cambiar ahí mismo.
+Muestra cuáles alcanzan, cuánto falta al año en las demás, el total de la carrera y cuántas
+becas tiene cada una. No incluye pasaje, seguro ni visa.
+
+## Becas
+
+La pestaña "Becas" junta las becas de las universidades que te gustaron (o de todas) y une
+las que son el mismo programa de gobierno aunque cada ficha lo llame distinto (CSC, MEXT,
+GKS, ICCR…). Cada tarjeta dice qué cubre, cómo se postula, si pasa por INDESGUA y en qué
+universidades sirve; las tuyas van resaltadas.
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la
