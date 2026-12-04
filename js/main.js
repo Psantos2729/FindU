@@ -8,6 +8,7 @@ import { montarComparar } from './compare.js';
 import { montarChecklist } from './checklist.js';
 import { montarCalendario } from './calendar.js';
 import { montarPresupuesto } from './budget.js';
+import { montarBecas } from './becas.js';
 
 /** Las vistas que dependen del perfil mandan al formulario si aún no existe. */
 function conPerfil(montar) {
@@ -24,4 +25,5 @@ registrar('comparar', conPerfil(montarComparar));
 registrar('checklist', conPerfil(montarChecklist));
 registrar('calendario', conPerfil(montarCalendario));
 registrar('presupuesto', conPerfil(montarPresupuesto));
+registrar('becas', conPerfil(montarBecas));
 iniciar();

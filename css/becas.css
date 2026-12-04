@@ -1,0 +1,25 @@
+/* Vista Becas: una tarjeta por programa de beca. */
+.becas__cuerpo { display: grid; gap: var(--e-4); }
+.becas__resumen { margin: 0; font-size: var(--t-l); }
+
+.becas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--e-3); }
+.beca {
+  display: grid; gap: var(--e-2); padding: var(--e-4);
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta);
+}
+.beca p { margin: 0; }
+.beca__cabeza { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: var(--e-2) var(--e-4); }
+.beca__nombre { flex: 1 1 16rem; margin: 0; font-size: var(--t-l); line-height: 1.25; }
+.beca__marcas { display: flex; gap: var(--e-2); align-items: center; }
+.beca__marcas .marca { margin-left: 0; }
+.beca__indesgua {
+  padding: 2px var(--e-2); border-radius: 4px; white-space: nowrap;
+  font-size: var(--t-xs); font-weight: 700; background: var(--quetzal-fondo); color: var(--quetzal);
+}
+
+.beca__convocatoria > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
+.beca__convocatoria p { font-size: var(--t-s); }
+
+.beca__unis { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--e-1) var(--e-2); }
+.beca__uni { padding: 2px var(--e-2); border-radius: 4px; background: var(--sobre); font-size: var(--t-s); }
+.beca__uni--tuya { background: var(--tinta); color: var(--papel); }
