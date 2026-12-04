@@ -1,0 +1,38 @@
+/* Vista Checklist: una sección plegable por universidad con sus pasos. */
+.pasos__grupo { display: grid; gap: var(--e-3); margin-top: var(--e-4); }
+
+.pasos { background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta); }
+.pasos > summary {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e-2) var(--e-4);
+  min-height: 56px; padding: var(--e-4);
+  cursor: pointer; list-style: none;
+}
+.pasos > summary::-webkit-details-marker { display: none; }
+.pasos > summary::before { content: "▸"; color: var(--tinta-suave); transition: transform var(--mov-rapido); }
+.pasos[open] > summary::before { transform: rotate(90deg); }
+.pasos__nombre { flex: 1 1 14rem; font-family: var(--fuente-titulo); font-size: var(--t-l); font-weight: 700; }
+.pasos__nombre .nota { display: block; font-family: var(--fuente-texto); font-weight: 400; }
+
+.pasos__progreso { display: flex; align-items: center; gap: var(--e-2); font-size: var(--t-s); color: var(--tinta-suave); }
+.pasos__barra { width: 6rem; height: 8px; border-radius: 4px; background: var(--sobre-oscuro); overflow: hidden; }
+.pasos__barra span { display: block; height: 100%; background: var(--quetzal); transition: width var(--mov-medio); }
+
+.pasos__lista { list-style: none; margin: 0; padding: 0 var(--e-4) var(--e-4); display: grid; gap: var(--e-1); }
+.paso {
+  display: grid; grid-template-columns: auto 1fr; gap: var(--e-3); align-items: start;
+  padding: var(--e-3); border-radius: var(--radio-control);
+}
+.paso:hover { background: var(--sobre); }
+.paso input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--quetzal); cursor: pointer; }
+.paso__titulo { font-weight: 700; cursor: pointer; }
+.paso--hecho .paso__titulo { text-decoration: line-through; color: var(--tinta-suave); }
+.paso .nota { margin-top: var(--e-1); }
+.paso p { margin: var(--e-1) 0 0; }
+
+.paso__perfil { font-size: var(--t-s); font-weight: 700; }
+.paso__perfil--ok { color: var(--quetzal); }
+.paso__perfil--falta { color: var(--carmesi); }
+
+@media (prefers-reduced-motion: reduce) {
+  .pasos > summary::before, .pasos__barra span { transition: none; }
+}

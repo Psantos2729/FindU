@@ -1,4 +1,4 @@
-// Persistencia en localStorage: perfil y decisiones. Nada más toca localStorage.
+// Persistencia en localStorage: perfil, decisiones, comparador y checklist. Nada más toca localStorage.
 
 const CLAVE_PERFIL = 'universidades.perfil.v1';
 const CLAVE_DECISIONES = 'universidades.decisiones.v1';
@@ -42,6 +42,20 @@ export function alternarComparar(id) {
   return true;
 }
 
+/** Pasos marcados del checklist: { [idUniversidad]: { [idPaso]: true } }. */
+const CLAVE_CHECKLIST = 'universidades.checklist.v1';
+export const leerChecklist = () => leer(CLAVE_CHECKLIST, {});
+
+export function marcarPaso(uniId, pasoId, hecho) {
+  const todo = leerChecklist();
+  const pasos = { ...(todo[uniId] ?? {}) };
+  if (hecho) pasos[pasoId] = true;
+  else delete pasos[pasoId];
+  if (Object.keys(pasos).length) todo[uniId] = pasos;
+  else delete todo[uniId];
+  escribir(CLAVE_CHECKLIST, todo);
+}
+
 /** Devuelve { [idUniversidad]: { voto, fecha } } */
 export const leerDecisiones = () => leer(CLAVE_DECISIONES, {});
 
@@ -68,6 +82,8 @@ export function crearRespaldo() {
     exportado_en: new Date().toISOString(),
     perfil: leerPerfil(),
     decisiones: leerDecisiones(),
+    comparar: leerComparar(),
+    checklist: leerChecklist(),
   };
 }
 
@@ -81,4 +97,7 @@ export function restaurarRespaldo(datos) {
   }
   if (datos.perfil) guardarPerfil(datos.perfil);
   escribir(CLAVE_DECISIONES, datos.decisiones);
+  // Respaldos viejos no traen estas dos claves: se dejan como están.
+  if (Array.isArray(datos.comparar)) escribir(CLAVE_COMPARAR, datos.comparar.slice(0, MAX_COMPARAR));
+  if (datos.checklist && typeof datos.checklist === 'object') escribir(CLAVE_CHECKLIST, datos.checklist);
 }

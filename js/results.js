@@ -130,7 +130,7 @@ export async function montarResultados(contenedor) {
       el('input', { type: 'file', accept: 'application/json', class: 'oculto-visual', id: 'respaldo',
         onChange: alImportar })),
     el('p', { class: 'nota',
-      text: 'El respaldo incluye tu perfil y tus votos. Guárdalo para pasar la app a otro dispositivo.' }));
+      text: 'El respaldo incluye tu perfil, tus votos, el comparador y el checklist. Guárdalo para pasar la app a otro dispositivo.' }));
   pintar();
   return null;
 }

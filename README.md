@@ -28,6 +28,13 @@ En "Lista final" toca "Comparar" en 2 o 3 universidades y abre la pestaña "Comp
 verás lado a lado: admisión, costo en dólares, rankings, inglés, SAT, becas y riesgos. La
 cifra más favorable de cada fila lleva la etiqueta "Mejor".
 
+## Checklist
+
+La pestaña "Checklist" arma, para cada universidad que te gustó, los pasos para aplicar:
+examen de inglés o idioma local, SAT, documentos, solicitud, becas y visa. Marca lo que
+ya hiciste; la barra muestra cuánto te falta. Los plazos y documentos cambian cada año:
+confírmalos siempre en el enlace oficial.
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la
