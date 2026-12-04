@@ -1,0 +1,13 @@
+{
+  "nombre": "Tailandia",
+  "moneda": "THB",
+  "vida": {
+    "razon": "Se buscó monto oficial en baht (Cancillería de Tailandia, visa ED) y solo aparecieron guías no oficiales en USD (382 a 765 USD/mes) y una prueba de fondos de 20.000 THB por persona que no es costo anual. No se pudo verificar el documento oficial de la Cancillería (PDF ilegible)."
+  },
+  "becas": [],
+  "becas_razon": "Se buscó beca de gobierno tailandesa de pregrado para extranjeros; las convocatorias halladas (TICA, cursos) son de capacitación o posgrado.",
+  "alertas": [],
+  "alias": [
+    "Thailand"
+  ]
+}

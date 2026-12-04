@@ -38,9 +38,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "EUR",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 10530,
+      "fuente": "https://france-visas.gouv.fr/accueil",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -116,12 +123,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Ventana de postulación 2027 sin confirmar; la anterior cerró el 7 jul 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Tarifas 2026-27 aún no publicadas. En 2025-26 la licence cuesta 178 EUR por año; los no UE con tarifa diferenciada reciben exención parcial que los iguala a la tarifa nacional (resolución CA-2026-013). Campus France cita 2 902 EUR como tarifa diferenciada nacional para licence 2026/27 (resumen de búsqueda). CVEC 105 EUR.",
     "becas": "No se halló beca de pregrado para internacionales en páginas oficiales leídas.",
-    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-    "costo_anual.vida": "No se halló cifra oficial de costo de vida."
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
   }
 }

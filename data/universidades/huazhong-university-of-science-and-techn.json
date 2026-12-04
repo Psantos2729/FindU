@@ -32,7 +32,15 @@
     },
     "moneda": "CNY",
     "anio_academico": "2026-27",
-    "nota": "Tarifa oficial para ingeniería y ciencias en programas en chino (4-5 años). Los programas en inglés cuestan 28,000-35,000 CNY pero ninguno es Computer Science. Cifra de la guía 2026; la de 2027 aún no se publica."
+    "nota": "Tarifa oficial para ingeniería y ciencias en programas en chino (4-5 años). Los programas en inglés cuestan 28,000-35,000 CNY pero ninguno es Computer Science. Cifra de la guía 2026; la de 2027 aún no se publica.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -80,6 +88,15 @@
       "via_indesgua": false,
       "url": "https://iso.hust.edu.cn/info/1194/3858.htm",
       "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Beca del Gobierno Chino (CSC / Chinese Government Scholarship) de pregrado",
+      "cobertura": "Matrícula, alojamiento, seguro y estipendio mensual según la convocatoria CSC (monto no verificado en esta búsqueda). Para pregrado se exige el examen CSCA y, en programas en chino, nivel HSK 3.",
+      "convocatoria": "Solicitud por el sistema en línea de CSC y recomendación de la embajada del país del solicitante; abre normalmente a inicios de año INDESGUA: Tipos A, B y C; ingreso otoño 2027. INDESGUA recomienda tipo B (directo a la universidad) para Guatemala; cierres típicos dic 2026 a feb 2027. Licenciatura: menos de 25 años y CSCA. Sin pasaje aéreo en general. (https://indesgua.org.gt/chinese-government-scholarship/)",
+      "via_indesgua": true,
+      "url": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/202501/t20250104_11527005.htm",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Huazhong University of Science and Technology campus",
@@ -122,6 +139,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La guía de 2027 aún no está publicada; las cifras y fechas son de la guía 2026 y deben reconfirmarse en iso.hust.edu.cn o apply@hust.edu.cn."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

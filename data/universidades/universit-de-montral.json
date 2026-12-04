@@ -43,7 +43,14 @@
     },
     "moneda": "CAD",
     "anio_academico": "2025-26",
-    "nota": "La página del programa estima 16 082,02 CAD por trimestre completo de 15 créditos (matrícula 15 386,40 más 695,62 de otros cargos), cifra de 2025-26; el valor anual son 2 trimestres. No se encontró la tarifa 2027-28. La bolsa de exención de UdeM puede reducirla."
+    "nota": "La página del programa estima 16 082,02 CAD por trimestre completo de 15 créditos (matrícula 15 386,40 más 695,62 de otros cargos), cifra de 2025-26; el valor anual son 2 trimestres. No se encontró la tarifa 2027-28. La bolsa de exención de UdeM puede reducirla.",
+    "vida": {
+      "valor": 23448,
+      "fuente": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fondos de manutención que IRCC exige a un solicitante soltero de permiso de estudio (fuera de Quebec), por año y sin contar matrícula ni transporte. 22.895 CAD aplica a solicitudes del 1 de enero de 2025 al 31 de agosto de 2026; desde el 1 de septiembre de 2026 sube a 23.448 CAD (monto vigente hoy, diciembre de 2026). Quebec tiene requisito propio fijado por su ministerio de inmigración. Se usa 23.448 CAD, el monto vigente desde el 1 de septiembre de 2026."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -131,6 +138,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las fechas límite publicadas son contradictorias entre páginas (1 abr, 1 feb); confirmar con el programa antes de aplicar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

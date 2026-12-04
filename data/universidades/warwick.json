@@ -50,6 +50,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La beca Global Excellence exige solicitar admisión temprano (a mediados de enero)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -72,7 +77,6 @@
   ],
   "sin_dato": {
     "costo_anual": "La página da 3 bandas para 2027-28 (GBP 21,950 / 29,260 / 37,310) sin decir cuál aplica a este curso.",
-    "costo_anual.vida": "No se encontró una cifra oficial.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
@@ -81,14 +85,16 @@
       "fuente": null,
       "verificado_en": null
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Sin cifra en las páginas consultadas."
+    "nota": "Sin cifra en las páginas consultadas.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

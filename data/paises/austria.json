@@ -1,0 +1,17 @@
+{
+  "nombre": "Austria",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 8670.96,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201",
+    "nota": "Para estudiantes de hasta 24 años: 722,58 EUR por mes de estancia (2026) × 12 = 8.670,96. Desde los 24 años: 1.308,39 EUR/mes (15.700,68 al año). Aparte se debe probar alojamiento por encima de 386,43 EUR/mes y seguro médico. La prueba cubre máximo 12 meses.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Búsqueda general de becas del gobierno austriaco para pregrado de extranjeros sin resultado verificado (OeAD no se revisó a fondo).",
+  "alertas": [],
+  "alias": []
+}

@@ -38,9 +38,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "MXN",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 158425.44,
+      "fuente": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Manutención mensual que el gobierno de México fija a becarios extranjeros: 4 UMA = 13.202,12 MXN (convocatoria 2024) × 12 = 158.425,44 MXN. Es un estipendio, no un costo medido; la UMA sube cada año, así que la cifra actual es mayor. La visa de residente temporal estudiante no da un monto anual: pide ingresos o saldo expresados en días de salario mínimo (texto SRE de 2015) y la cifra varía por consulado.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -116,12 +124,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El proceso 2026 tuvo irregularidades en el examen en línea y un examen de control presencial; el formato de 2027 puede cambiar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con la visa de residente temporal estudiante, trabajar requiere autorización aparte del Instituto Nacional de Migración. La visa cuesta 54 USD en el consulado de Petén y la tarjeta de residente se tramita en los 30 días siguientes a la entrada.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No se halló una cuota oficial vigente de inscripción para extranjeros; el reglamento de pagos hallado trae montos históricos y no se pudo confirmar que siga vigente.",
     "becas": "No se investigaron becas específicas para extranjeros de pregrado.",
-    "aceptacion.tasa_pct": "Solo hay cifras de prensa (aprox. 21,000 lugares para unos 159,000 que presentaron el examen en 2026) y no un conteo oficial por carrera hallado.",
-    "costo_anual.vida": "La UNAM no publica una cifra anual oficial de costo de vida."
+    "aceptacion.tasa_pct": "Solo hay cifras de prensa (aprox. 21,000 lugares para unos 159,000 que presentaron el examen en 2026) y no un conteo oficial por carrera hallado."
   }
 }

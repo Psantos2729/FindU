@@ -40,9 +40,16 @@
       "fuente": "https://www.snu.ac.kr",
       "verificado_en": "2026-11-16"
     },
-    "moneda": null,
+    "moneda": "KRW",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 12000000,
+      "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -87,7 +94,7 @@
       "nombre": "Global Korea Scholarship (GKS)",
       "cobertura": "Matrícula 8 semestres, 1.200.000 KRW/mes, pasaje aéreo y 1 año de coreano obligatorio (TOPIK 3 en un año)",
       "convocatoria": "Septiembre, vía embajada de Corea en el país de origen",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
       "verificado_en": "2026-11-20"
     },
@@ -144,11 +151,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La Global Talent Division (otoño 2027, solo extranjeros) aún no tiene fechas, idioma ni matrícula definidos; sus becas están en consideración."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes D-2 necesitan permiso de inmigración antes de trabajar; el tope depende del nivel de TOPIK y llega hasta 30 horas por semana según Study in Korea (las universidades reportan tramos distintos).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No se halló tabla de matrícula oficial 2026 o 2027 para Ingeniería.",
-    "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado.",
-    "costo_anual.vida": "SNU no publica estimado oficial de costo de vida para pregrado internacional en lo hallado."
+    "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado."
   }
 }

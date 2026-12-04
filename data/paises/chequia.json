@@ -1,0 +1,34 @@
+{
+  "nombre": "Chequia",
+  "moneda": "CZK",
+  "vida": {
+    "valor": 115810,
+    "moneda": "CZK",
+    "tipo": "requisito-visa",
+    "fuente": "https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances",
+    "nota": "Fórmula oficial: 15 × 3.130 CZK el primer mes + 2 × 3.130 por cada mes adicional. Para 12 meses: 46.950 + 11 × 6.260 = 115.810 CZK. El mínimo de subsistencia de 3.130 CZK rige desde el 1 de enero de 2023; no se confirmó si cambió en 2026. Menores de 18 años muestran la mitad.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [
+    {
+      "nombre": "Becas del Gobierno Checo para países en desarrollo (MŠMT), incluye pregrado",
+      "cobertura": "Becas de gobierno con programas de grado en checo (áreas selectas) y en inglés. No se verificó el monto exacto.",
+      "convocatoria": "Convocatoria anual del MŠMT para el curso 2026/2027; fechas no verificadas",
+      "elegible_guatemala": null,
+      "via_indesgua": false,
+      "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+      "claves": [
+        "Government Scholarships Developing Countries",
+        "MŠMT",
+        "Czech Government Scholarship"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [],
+  "alias": [
+    "Czechia",
+    "Czech Republic"
+  ]
+}

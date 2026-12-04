@@ -32,7 +32,15 @@
     },
     "moneda": "CNY",
     "anio_academico": "2027-28",
-    "nota": "Programas en inglés: 30,000 CNY por año (80,000 CNY solo en el Instituto Politécnico Beihang-Valencia). Aparte: seguro 3,200 CNY por los 4 años y dormitorio doble 30 CNY por cama por día en Beijing. La cifra 2027 está en la página de pregrado 2027; la lista de carreras en inglés con CS está en la página de la admisión 2025."
+    "nota": "Programas en inglés: 30,000 CNY por año (80,000 CNY solo en el Instituto Politécnico Beihang-Valencia). Aparte: seguro 3,200 CNY por los 4 años y dormitorio doble 30 CNY por cama por día en Beijing. La cifra 2027 está en la página de pregrado 2027; la lista de carreras en inglés con CS está en la página de la admisión 2025.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -103,6 +111,15 @@
       "via_indesgua": false,
       "url": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
       "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Beca del Gobierno Chino (CSC / Chinese Government Scholarship) de pregrado",
+      "cobertura": "Matrícula, alojamiento, seguro y estipendio mensual según la convocatoria CSC (monto no verificado en esta búsqueda). Para pregrado se exige el examen CSCA y, en programas en chino, nivel HSK 3.",
+      "convocatoria": "Solicitud por el sistema en línea de CSC y recomendación de la embajada del país del solicitante; abre normalmente a inicios de año INDESGUA: Tipos A, B y C; ingreso otoño 2027. INDESGUA recomienda tipo B (directo a la universidad) para Guatemala; cierres típicos dic 2026 a feb 2027. Licenciatura: menos de 25 años y CSCA. Sin pasaje aéreo en general. (https://indesgua.org.gt/chinese-government-scholarship/)",
+      "via_indesgua": true,
+      "url": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/202501/t20250104_11527005.htm",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Beihang University campus",
@@ -149,10 +166,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El requisito de edad (18 a 22) y la exigencia de ser 'amigable con China' vienen de la convocatoria 2025."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Beihang no publica tasa de aceptación; se buscó en is.buaa.edu.cn y en búsquedas generales sin encontrar cifra oficial ni de ranking.",
-    "costo_anual.vida": "La universidad no publica un estimado de costo de vida; solo dormitorio (30 CNY por cama por día) y seguro. Se buscó en is.buaa.edu.cn (páginas de pregrado 2025 y 2027)."
+    "aceptacion.tasa_pct": "Beihang no publica tasa de aceptación; se buscó en is.buaa.edu.cn y en búsquedas generales sin encontrar cifra oficial ni de ranking."
   }
 }

@@ -23,14 +23,16 @@
       "fuente": null,
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": "2026-11-14"
-    },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

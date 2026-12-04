@@ -38,9 +38,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "EGP",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 96000,
+      "fuente": "https://www.study-abroad.org/blog/eg-scholarships-guide/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía comercial: El Cairo 8.000 a 15.000 EGP/mes. Se usó el límite bajo: 8.000 × 12 = 96.000 EGP; el alto daría 180.000. No hallé estimación oficial ni requisito de fondos de visa. Referencia en USD de la American University in Cairo 2026-27: alojamiento 2.780, comida 4.300, apartamento fuera del campus 4.000 (https://www.aucegypt.edu/students/consumer-information/cost-attendance); es universidad privada cara, no representativa de una pública.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -71,7 +79,17 @@
     "tipo_admision": null,
     "nota": "Sin datos verificados de admisión para estudiantes internacionales de pregrado en Computer Science. La página oficial remite a la oficina de relaciones internacionales (http://cu.edu.eg/IRO) y a la facultad (http://fci.cu.edu.eg/Home)."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas del gobierno egipcio para extranjeros (Wafedeen / Oficina de Asuntos Culturales y Educativos)",
+      "cobertura": "Según guías de terceros: matrícula en universidad pública egipcia, estipendio modesto (1.500 a 3.000 EGP/mes) y a veces residencia. Los datos se contradicen entre fuentes; no se confirmaron en página oficial.",
+      "convocatoria": "Postulación vía el portal de estudiantes extranjeros (wafeden.gov.eg) y nominación del gobierno de origen o de la embajada egipcia; ciclo anual, fechas no confirmadas. (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "http://www.wafeden.gov.eg",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Cairo University campus",
   "fotos": [
     {
@@ -108,11 +126,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No se pudo verificar programa en inglés, costos ni requisitos de admisión; hay que contactar directamente a la oficina internacional."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La información sobre las becas egipcias viene de guías de terceros; confirmar con la Embajada de Egipto en Guatemala o el sitio wafeden.gov.eg. Al-Azhar da becas, pero orientadas a estudiantes musulmanes y por nominación oficial.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Se buscó tarifa para extranjeros en cu.edu.eg y en buscadores; no hay tabla oficial de la facultad y la página de la facultad dio error de certificado.",
-    "becas": "Las páginas consultadas no listan becas de pregrado específicas para internacionales.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
 }

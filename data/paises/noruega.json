@@ -1,0 +1,25 @@
+{
+  "nombre": "Noruega",
+  "moneda": "NOK",
+  "vida": {
+    "valor": 170368,
+    "moneda": "NOK",
+    "tipo": "requisito-visa",
+    "fuente": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/",
+    "nota": "170.368 NOK por año académico (15.488 NOK/mes × 11), según UDI. La página no indica el año académico; una guía de UDI lo ubica en 2026-27.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en udi.no y en la web becas del gobierno noruego para pregrado de extranjeros. El programa de cuotas es de máster y doctorado; no se encontró ninguna de pregrado.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar hasta 20 horas por semana (incluido trabajo remoto) y tiempo completo en vacaciones. No se permite trabajo por cuenta propia.",
+      "fuente": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/"
+    }
+  ],
+  "alias": [
+    "Norway"
+  ]
+}

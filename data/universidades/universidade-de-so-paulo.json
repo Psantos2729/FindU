@@ -42,7 +42,14 @@
     },
     "moneda": "BRL",
     "anio_academico": "2026-27",
-    "nota": "La pagina del IAG-USP dice que los programas de grado no cobran matricula ni mensualidad a estudiantes brasileños ni extranjeros (pagina leida; es de un instituto de la USP, no de la rectoria)."
+    "nota": "La pagina del IAG-USP dice que los programas de grado no cobran matricula ni mensualidad a estudiantes brasileños ni extranjeros (pagina leida; es de un instituto de la USP, no de la rectoria).",
+    "vida": {
+      "valor": 20389,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El PEC-G (edital SESU n.º 22 de 2026) exige un responsable financiero que garantice al menos 300 USD por mes para alojamiento y manutención: 300 × 12 = 3.600 USD (en USD, no en BRL). Es el mínimo del programa para estudiantes PEC-G, no un requisito de la visa VITEM IV, cuyo monto no aparece en fuente oficial accesible (páginas del Itamaraty bloqueadas por CAPTCHA). Convertido de USD 3,600 con data/tipos_cambio.json."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -83,7 +90,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Ingreso por el vestibular FUVEST (prueba propia). FUVEST 2027: inscripcion 17/08/2026 a 09/10/2026 (ya cerrada); el siguiente ciclo seria FUVEST 2028 (fechas no publicadas). Estudios en el exterior solo participan con certificado de equivalencia al Ensino Médio emitido por la Secretaría de Educación (no vale el protocolo de solicitud) y documentos apostillados, mas documento de identidad de extranjero que acredite condicion temporal o permanente en Brasil (resolucion FUVEST 2027: https://www.fuvest.br/wp-content/uploads/fuvest2027-resolucao-DOE.pdf). Las clases son en portugues; la pagina IAG dice que no se exige comprobante de idioma para postular, pero el examen FUVEST es en portugues. No hay minimo de TOEFL/IELTS."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "PEC-G (Programa de Estudantes-Convênio de Graduação)",
+      "cobertura": "Cupo gratuito de pregrado a tiempo completo en instituciones de educación superior brasileñas participantes, sin examen de ingreso y con atención del sistema público de salud (SUS). Ayudas económicas solo en algunos casos y no garantizadas. Requiere mayoría de edad al 1 de enero de 2027, secundaria con 60% de promedio, responsable financiero (mínimo 300 USD al mes) y certificado de portugués Celpe-Bras o curso previo (PEC-PLE).",
+      "convocatoria": "Edital anual del MEC/Itamaraty: el proceso 2026 (ingreso en 2027) se publicó el 25 de marzo de 2026 con preinscripción del 31 de marzo al 9 de mayo; la inscripción se hace en la embajada de Brasil en Guatemala.",
+      "via_indesgua": false,
+      "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-g/pec-g-selection-process",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Universidade de São Paulo campus",
   "fotos": [
     {
@@ -134,8 +151,5 @@
       "texto": "Competencia alta: unos 13 inscritos por vaga en Computação (FUVEST 2027, todos los candidatos)."
     }
   ],
-  "sin_dato": {
-    "becas": "Fuentes USP (ICB y PRPG, vistas solo en resumen de busqueda) indican que no ofrece becas a extranjeros por no cobrar matricula. No verifique apoyos de permanencia para extranjeros.",
-    "costo_anual.vida": "USP no publica una cifra anual unica de costo de vida."
-  }
+  "sin_dato": {}
 }

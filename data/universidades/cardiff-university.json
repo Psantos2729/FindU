@@ -33,7 +33,14 @@
     },
     "moneda": "GBP",
     "anio_academico": "2026-27",
-    "nota": "Cifra de entrada 2026 según la página del curso (vista vía buscador, la página dio 403 al abrirla). Para 2027 la página aún dice que espera confirmar tarifas; el MSci 2027 figura en 31,700 GBP."
+    "nota": "Cifra de entrada 2026 según la página del curso (vista vía buscador, la página dio 403 al abrirla). Para 2027 la página aún dice que espera confirmar tarifas; el MSci 2027 figura en 31,700 GBP.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -131,10 +138,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No se pudo abrir la página oficial del curso (403); la cifra de matrícula viene del buscador. Verificar en cardiff.ac.uk antes de decidir."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Cardiff no publica tasa de aceptación del programa; no apareció en fuentes oficiales.",
-    "costo_anual.vida": "Cardiff no publicó una cifra anual de costo de vida en las páginas que se pudieron abrir; las páginas oficiales dieron 403."
+    "aceptacion.tasa_pct": "Cardiff no publica tasa de aceptación del programa; no apareció en fuentes oficiales."
   }
 }

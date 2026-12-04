@@ -33,7 +33,14 @@
     },
     "moneda": "BRL",
     "anio_academico": "2026-27",
-    "nota": "Gratuito en universidad federal; la vía para extranjeros es el programa PEC-G (vagas gratuitas). La duración de 9 semestres viene de un resultado de buscador de la Pró-Reitoria de Graduação."
+    "nota": "Gratuito en universidad federal; la vía para extranjeros es el programa PEC-G (vagas gratuitas). La duración de 9 semestres viene de un resultado de buscador de la Pró-Reitoria de Graduação.",
+    "vida": {
+      "valor": 20389,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El PEC-G (edital SESU n.º 22 de 2026) exige un responsable financiero que garantice al menos 300 USD por mes para alojamiento y manutención: 300 × 12 = 3.600 USD (en USD, no en BRL). Es el mínimo del programa para estudiantes PEC-G, no un requisito de la visa VITEM IV, cuyo monto no aparece en fuente oficial accesible (páginas del Itamaraty bloqueadas por CAPTCHA). Convertido de USD 3,600 con data/tipos_cambio.json."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -64,7 +71,17 @@
     "tipo_admision": "numerica",
     "nota": "Vía PEC-G: ser de un país participante, secundaria completa, promedio mínimo de 60 % según el edital 1/2025, y certificado Celpe-Bras (quien no lo tiene entra por PEC-PLE y estudia portugués un año). Si Guatemala participa en PEC-G y cuántos cupos hay en Computação no se confirmó; consultar acessograduacao@ufrj.br. El programa es en portugués."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "PEC-G (Programa de Estudantes-Convênio de Graduação)",
+      "cobertura": "Cupo gratuito de pregrado a tiempo completo en instituciones de educación superior brasileñas participantes, sin examen de ingreso y con atención del sistema público de salud (SUS). Ayudas económicas solo en algunos casos y no garantizadas. Requiere mayoría de edad al 1 de enero de 2027, secundaria con 60% de promedio, responsable financiero (mínimo 300 USD al mes) y certificado de portugués Celpe-Bras o curso previo (PEC-PLE).",
+      "convocatoria": "Edital anual del MEC/Itamaraty: el proceso 2026 (ingreso en 2027) se publicó el 25 de marzo de 2026 con preinscripción del 31 de marzo al 9 de mayo; la inscripción se hace en la embajada de Brasil en Guatemala.",
+      "via_indesgua": false,
+      "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-g/pec-g-selection-process",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Universidade Federal do Rio de Janeiro campus",
   "fotos": [
     {
@@ -108,8 +125,6 @@
     }
   ],
   "sin_dato": {
-    "becas": "No se halló beca específica; la matrícula ya es gratuita y PEC-G puede dar apoyo (PROMISAES) sin verificar.",
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación; el SiSU ofrece 50 vagas por semestre en la carrera y los cupos PEC-G no se detallaron.",
-    "costo_anual.vida": "UFRJ no publica un costo de vida anual para estudiantes extranjeros."
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación; el SiSU ofrece 50 vagas por semestre en la carrera y los cupos PEC-G no se detallaron."
   }
 }

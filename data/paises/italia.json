@@ -1,0 +1,19 @@
+{
+  "nombre": "Italia",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 10179.85,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+    "nota": "Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "El bando MAECI 2026-2027 solo ofrece becas de laurea magistrale, AFAM, doctorado, investigación e italiano; la beca de laurea triennale 'Costruiamo il futuro' existe solo para renovación de quienes ya la tenían. https://iicmadrid.esteri.it/wp-content/uploads/2026/03/BANDO-BORSE-2026-2027.pdf",
+  "alertas": [],
+  "alias": [
+    "Italy"
+  ]
+}

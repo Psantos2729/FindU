@@ -42,7 +42,15 @@
     },
     "moneda": "EUR",
     "anio_academico": "2027-28 (año no definido en la página)",
-    "nota": "Para estudiantes no UE/EEE en la parte de licenciatura (3 años); la maestría de 2 años cuesta 17 000 EUR/año. La página no indica el año académico exacto. Más 100 EUR de cuota de solicitud no reembolsable."
+    "nota": "Para estudiantes no UE/EEE en la parte de licenciatura (3 años); la maestría de 2 años cuesta 17 000 EUR/año. La página no indica el año académico exacto. Más 100 EUR de cuota de solicitud no reembolsable.",
+    "vida": {
+      "valor": 9600,
+      "fuente": "https://migri.fi/en/income-requirement-for-students",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 800 EUR/mes × 12 = 9.600 EUR en cuenta al solicitar para estudios de un año o más. Baja a 400 EUR/mes con alojamiento gratis y 270 EUR/mes si también hay comida. La página de Migri dio error 403 al abrirla; la cifra se leyó en el resumen del buscador de esa misma página. La página oficial dio 403; cifra leída en el resumen del buscador.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -130,6 +138,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El programa es 3+2 años (licenciatura y maestría integradas); la matrícula sube a 17 000 EUR/año en la maestría."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar en cualquier área un promedio de 30 horas por semana.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

@@ -141,6 +141,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Alojamiento en campus 606 EUR/mes (ingreso 2026), revisado cada año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

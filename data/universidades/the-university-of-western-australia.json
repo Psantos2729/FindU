@@ -42,7 +42,14 @@
     },
     "moneda": "AUD",
     "anio_academico": "2026",
-    "nota": "Tarifa anual 2026 del Bachelor of Science (48 puntos de crédito al año); la de 2027 aún no estaba publicada y UWA puede subirla hasta 7.5% al año."
+    "nota": "Tarifa anual 2026 del Bachelor of Science (48 puntos de crédito al año); la de 2027 aún no estaba publicada y UWA puede subirla hasta 7.5% al año.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -136,6 +143,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula alta (AUD 52,000 al año en 2026) y visa de estudiante australiana; el International Student Award puede bajarla 10%."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

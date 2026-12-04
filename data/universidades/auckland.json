@@ -50,6 +50,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Es un grado conjunto; la combinación CS + Business/IS se confirma con un asesor."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes pueden trabajar hasta 25 horas por semana en período lectivo en visas otorgadas desde el 3 de noviembre de 2025 (antes 20); quien tenga visa anterior debe pedir cambio de condiciones.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -72,7 +77,6 @@
   ],
   "sin_dato": {
     "costo_anual": "Solo dan un rango indicativo para 2027 de NZ$54,479.25 a 68,523 por año, más la cuota de servicios.",
-    "costo_anual.vida": "Sin cifra oficial.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
@@ -81,14 +85,16 @@
       "fuente": null,
       "verificado_en": null
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "NZD",
     "anio_academico": "2027",
-    "nota": "Sin cifra en las páginas consultadas."
+    "nota": "Sin cifra en las páginas consultadas.",
+    "vida": {
+      "valor": 20000,
+      "fuente": "https://immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fondos de manutención que Immigration New Zealand exige para estudio terciario de un año o más: 20.000 NZD por año (1.667 NZD/mes en cursos más cortos). Se suman a matrícula y pasaje de salida."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

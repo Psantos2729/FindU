@@ -1,0 +1,34 @@
+{
+  "nombre": "Turquía",
+  "moneda": "TRY",
+  "vida": {
+    "razon": "Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
+  },
+  "becas": [
+    {
+      "nombre": "Becas Türkiye Burslari (pregrado, pregrado asociado, máster y doctorado)",
+      "cobertura": "Beca del gobierno turco (YTB). El detalle de cobertura (matrícula, alojamiento, estipendio) no se verificó en esta búsqueda.",
+      "convocatoria": "Convocatoria anual de enero a febrero (la de 2026 fue del 10 de enero al 20 de febrero); no se confirmó la fecha de 2027",
+      "elegible_guatemala": true,
+      "via_indesgua": false,
+      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "claves": [
+        "Türkiye Burslari",
+        "Türkiye Scholarships",
+        "YTB"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
+      "fuente": "https://www.istinye.edu.tr/en/ikamet/announcements/regarding-work-rights-international-students"
+    }
+  ],
+  "alias": [
+    "Türkiye",
+    "Turkey"
+  ]
+}

@@ -43,7 +43,15 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Tarifa oficial 2026-27 para Freshmen de la Facultad de Artes y Ciencias: USD 881 por crédito (Ciencias, años posteriores: USD 907). Se cobran como máximo los primeros 15 créditos por semestre, así que el tope anual es 881 x 30 = 26,430; es un cálculo propio, no cifra publicada. No hay tarifa distinta para internacionales."
+    "nota": "Tarifa oficial 2026-27 para Freshmen de la Facultad de Artes y Ciencias: USD 881 por crédito (Ciencias, años posteriores: USD 907). Se cobran como máximo los primeros 15 créditos por semestre, así que el tope anual es 881 x 30 = 26,430; es un cálculo propio, no cifra publicada. No hay tarifa distinta para internacionales.",
+    "vida": {
+      "valor": 18267,
+      "fuente": "https://www.aub.edu.lb/faid/Pages/Cost-of-Attendance.aspx",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Estimación de la American University of Beirut 2026-27 (9 meses, USD): comida 2.700, vivienda fuera del campus 5.400, transporte 4.000, varios 1.600 = 13.700 (límites bajos; excluye libros 1.200 y cuotas 881 a 975). Pasado a 12 meses: 13.700 × 12 / 9 ≈ 18.267 USD (extrapolación propia). Comida llega a 5.900 y vivienda a 6.000. Líbano usa dólares en la práctica; no se halló requisito oficial de fondos.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -141,6 +149,11 @@
       "nivel": "tomar-en-cuenta",
       "texto": "Costo no matrícula 2026-27 estimado por AUB: unos USD 14,400 a 19,700 al año (cuotas, comida, vivienda, libros, transporte); además conviene valorar la situación de seguridad en Líbano antes de decidir.",
       "aproximado": true
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El Departamento de Estado de EE.UU. mantiene a Líbano en Nivel 4 (No viajar): terrorismo, secuestro, disturbios, minas y conflicto armado. Consultar la página para el estado más reciente.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

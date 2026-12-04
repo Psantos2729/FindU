@@ -108,6 +108,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Hay que verificar que el bachillerato guatemalteco sea aceptable; los requisitos se escriben para A-levels e IB."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "University of Cambridge King's College Chapel",

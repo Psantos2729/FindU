@@ -32,7 +32,14 @@
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Banda 3 (ciencias, ingeniería, salud y psicología) para estudiantes de tarifa overseas; la página no nombra Computer Science explícitamente. Presupuestar aumentos de hasta 8% por año de carrera. Existe versión con prácticas o estudio en el extranjero."
+    "nota": "Banda 3 (ciencias, ingeniería, salud y psicología) para estudiantes de tarifa overseas; la página no nombra Computer Science explícitamente. Presupuestar aumentos de hasta 8% por año de carrera. Existe versión con prácticas o estudio en el extranjero.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -125,10 +132,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Exigencia académica muy alta (A*A*A, o IB 36 con Matemáticas HL) y la tarifa sube hasta 8% anual."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No encontré una tasa de aceptación oficial de Bath para este programa.",
-    "costo_anual.vida": "No encontré una estimación de costo de vida de Bath en las páginas consultadas."
+    "aceptacion.tasa_pct": "No encontré una tasa de aceptación oficial de Bath para este programa."
   }
 }

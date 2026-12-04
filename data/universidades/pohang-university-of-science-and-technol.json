@@ -43,7 +43,14 @@
   },
   "moneda": "KRW",
   "anio_academico": "2026-27",
-  "nota": "Estimado oficial 2026 de matrícula anual (KRW 5,580,000). Los admitidos internacionales reciben exención total de matrícula por 8 semestres si mantienen promedio de 3.0 sobre 4.3, así que el costo neto de matrícula es cercano a cero. Es un estimado de la página de costos, no una tarifa de 2027."
+  "nota": "Estimado oficial 2026 de matrícula anual (KRW 5,580,000). Los admitidos internacionales reciben exención total de matrícula por 8 semestres si mantienen promedio de 3.0 sobre 4.3, así que el costo neto de matrícula es cercano a cero. Es un estimado de la página de costos, no una tarifa de 2027.",
+  "vida": {
+   "valor": 12000000,
+   "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -82,6 +89,15 @@
    "via_indesgua": false,
    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do",
    "verificado_en": "2026-11-20"
+  },
+  {
+   "nombre": "Global Korea Scholarship para pregrado (GKS-U)",
+   "cobertura": "Un año de coreano, matrícula de pregrado, pasaje de ida y vuelta, seguro médico y estipendio (13,56 millones KRW/año en el idioma y 14,4 millones en el pregrado, según prensa).",
+   "convocatoria": "Vía embajada: 15 al 30 de septiembre de 2026 (cerrada); resultado final 7 de enero de 2027; la próxima abre hacia septiembre de 2027. Vía universidad: septiembre a noviembre según cada una INDESGUA: Boletín 12-2026: beca completa más estipendio; solicitud 10 nov 2026 a 14 ene 2027 (otoño). Universidad, no gobierno. URL propia no vista; listado en el catálogo. (https://indesgua.org.gt/catalogo-de-becas-de-licenciatura-para-latinoamericanos/)",
+   "via_indesgua": true,
+   "url": "https://www.mofa.go.kr/mx-es/brd/m_5839/view.do?seq=761450",
+   "verificado_en": "2026-12-04",
+   "origen": "pais"
   }
  ],
  "fotos_busqueda": "Pohang University of Science and Technology campus",
@@ -95,10 +111,14 @@
   {
    "nivel": "tomar-en-cuenta",
    "texto": "Programa de pregrado internacional recién creado: sin cifras de cupo, aceptación ni mínimo de inglés publicados."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Los estudiantes D-2 necesitan permiso de inmigración antes de trabajar; el tope depende del nivel de TOPIK y llega hasta 30 horas por semana según Study in Korea (las universidades reportan tramos distintos).",
+   "origen": "pais"
   }
  ],
  "sin_dato": {
-  "aceptacion.tasa_pct": "Programa internacional de pregrado nuevo; no hay datos oficiales de aceptación.",
-  "costo_anual.vida": "La página da gastos esenciales de KRW 13,766,840 al año, pero incluye la matrícula (5,580,000), alojamiento 1,400,000, comida 5,475,000, teléfono 360,000 y seguro 951,840; no hay una cifra de vida sin matrícula."
+  "aceptacion.tasa_pct": "Programa internacional de pregrado nuevo; no hay datos oficiales de aceptación."
  }
 }

@@ -38,9 +38,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "USD",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 4800,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -78,7 +86,17 @@
     "tipo_admision": "numerica",
     "nota": "B.Tech se admite una vez al año (julio) via JEE Advanced y JoSAA (https://www.iitk.ac.in/doaa/admission-procedure). Extranjeros y OCI-PIO(F) se registran directo en JEE Advanced sin JEE Main; en 2026 el registro fue 6/04-2/05 (resumen de busqueda); fechas 2027 pendientes (jeeadv.ac.in dice que se actualizara). DASA no incluye IITs (brochure DASA 2026 lista NITs, IIEST, IIITs y otros). Nombre exacto del programa tomado de portales, no de pagina oficial leida. No encontre requisito oficial de TOEFL/IELTS; ingreso por JEE Advanced."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Indian Institute of Technology Kanpur campus",
   "fotos": [
     {
@@ -102,12 +120,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matricula para extranjeros no verificada; no usar cifras de portales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "IIT Kanpur no publica en paginas accesibles la tabla de matricula para extranjeros de B.Tech; la pagina de DoSA remite a un portal interno. Cifras de portales (INR 8-9 lakh por 4 años) no son oficiales y no se usan.",
-    "becas": "No encontre becas de pregrado para extranjeros en IIT Kanpur; un resumen de busqueda cita una beca de instituto sin confirmar elegibilidad de pregrado.",
-    "aceptacion.tasa_pct": "No hay tasa de aceptacion oficial de extranjeros.",
-    "costo_anual.vida": "IIT Kanpur no publica cifra anual unica de costo de vida accesible."
+    "aceptacion.tasa_pct": "No hay tasa de aceptacion oficial de extranjeros."
   }
 }

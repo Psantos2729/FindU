@@ -22,14 +22,17 @@
       "fuente": "https://international.join-tsinghua.edu.cn/info/1027/1020.htm",
       "verificado_en": "2026-11-20"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "CNY",
     "anio_academico": "2027-28",
-    "nota": "Tarifa de programas chino-inglés, que incluyen Computer Science. Cuota de solicitud 800 CNY."
+    "nota": "Tarifa de programas chino-inglés, que incluyen Computer Science. Cuota de solicitud 800 CNY.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -91,7 +94,7 @@
       "nombre": "Chinese Government Scholarship (CSC, Tipo A)",
       "cobertura": "Según el CSC; se solicita por la embajada o consulado chino del país, normalmente de noviembre 2026 a abril 2027",
       "convocatoria": "Varía por país",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
       "verificado_en": "2026-11-20"
     }
@@ -116,6 +119,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Opción en inglés: Zijing College, Global Talents in Science and Engineering (4 años, totalmente en inglés, con especialización en ciencia de la información); no es Computer Science y su matrícula no se leyó."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Tsinghua University campus",
@@ -130,7 +138,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Tsinghua no publica tasa de aceptación; solo informa que cerca del 45% de los estudiantes internacionales admitidos en 2026 recibió beca de primer año.",
-    "costo_anual.vida": "No se encontró estimación oficial de costo de vida en las páginas de admisión de pregrado."
+    "aceptacion.tasa_pct": "Tsinghua no publica tasa de aceptación; solo informa que cerca del 45% de los estudiantes internacionales admitidos en 2026 recibió beca de primer año."
   }
 }

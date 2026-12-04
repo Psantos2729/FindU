@@ -32,7 +32,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28",
-    "nota": "Matrícula anual de 535,800 JPY (267,900 por semestre) más cuota de registro única de 282,000 JPY y 10,000 JPY de cuota de solicitud (la guía G30 indica 10,000; otra página indica 17,000). Los estudiantes con beca MEXT no pagan matrícula."
+    "nota": "Matrícula anual de 535,800 JPY (267,900 por semestre) más cuota de registro única de 282,000 JPY y 10,000 JPY de cuota de solicitud (la guía G30 indica 10,000; otra página indica 17,000). Los estudiantes con beca MEXT no pagan matrícula.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -94,7 +101,7 @@
       "nombre": "MEXT (Gobierno de Japón)",
       "cobertura": "Exención de matrícula (según Nagoya); detalles no verificados",
       "convocatoria": "No verificada para pregrado desde Guatemala",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://life.gmc.nagoya-u.ac.jp/en/life-at-nu/tuition/",
       "verificado_en": "2026-12-04"
     }
@@ -139,9 +146,12 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No hay carrera llamada Computer Science en G30; la más cercana es Electrical, Electronic and Information Engineering. El bachillerato guatemalteco requiere revisión individual de elegibilidad."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
-  "sin_dato": {
-    "costo_anual.vida": "No encontré en las páginas G30 consultadas un costo de vida anual estimado por la universidad; solo el requisito de fondos para visa (1,000,000 JPY estándar)."
-  }
+  "sin_dato": {}
 }

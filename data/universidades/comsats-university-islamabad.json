@@ -80,7 +80,17 @@
     "tipo_admision": "numerica",
     "nota": "12 años de escolaridad, mínimo 50% en programas no ingenieriles (60% en ingeniería), sin calificación D ni tercera división. La sección BS no lista examen de ingreso (NTS-GAT solo en MS y PhD). Pasaporte con 2 años de vigencia. Hay que obtener equivalencia de documentos en HEC e IBCC durante el primer semestre. Se aplica en línea en internationaladmissions.comsats.edu.pk. Plazos: 30 de junio (otoño) y 30 de noviembre (primavera; la página escribe 'June 31'). Tras la carta provisional se tramita visa de estudio."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Allama Muhammad Iqbal Scholarship (pregrado, países de Asia Central y amigos)",
+      "cobertura": "Matrícula completa, estipendio mensual, subsidio de alojamiento y pasaje según política del HEC (montos no hallados).",
+      "convocatoria": "Convocatoria del HEC, reportada con cierre el 10 de agosto de 2026 por un medio no oficial; la siguiente no se halló (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/AMIC/Pages/default.aspx",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "COMSATS University Islamabad campus",
   "fotos": [
     {
@@ -107,11 +117,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Revisar las recomendaciones de viaje y seguridad vigentes para Pakistán antes de decidir."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La página del HEC enumera países de Asia Central y otros amigos y no muestra ningún país latinoamericano, por lo que Guatemala probablemente no es elegible; no se pudo ver la lista completa.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "No encontré becas vigentes para internacionales de pregrado en la web oficial; solo material antiguo para nacionalidades específicas (p. ej. Sri Lanka y Afganistán).",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad.",
-    "costo_anual.vida": "La página de tarifas internacionales no lista hostal ni costo de vida; no encontré estimación oficial."
+    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR."
   }
 }

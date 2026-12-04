@@ -33,7 +33,14 @@
     },
     "moneda": "CZK",
     "anio_academico": "2027-28",
-    "nota": "CZK 64,000 por semestre (la página de admisión da solo el primer semestre; el contrato de estudio 2025/26 fija el monto por cada semestre). Anual = 2 x 64,000. No cubre alojamiento, comida ni seguro."
+    "nota": "CZK 64,000 por semestre (la página de admisión da solo el primer semestre; el contrato de estudio 2025/26 fija el monto por cada semestre). Anual = 2 x 64,000. No cubre alojamiento, comida ni seguro.",
+    "vida": {
+      "valor": 115810,
+      "fuente": "https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fórmula oficial: 15 × 3.130 CZK el primer mes + 2 × 3.130 por cada mes adicional. Para 12 meses: 46.950 + 11 × 6.260 = 115.810 CZK. El mínimo de subsistencia de 3.130 CZK rige desde el 1 de enero de 2023; no se confirmó si cambió en 2026. Menores de 18 años muestran la mitad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -80,7 +87,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Examen de matemáticas del FIT (12 de mayo de 2027, 90 min, mínimo 50/100) o SCIO (percentil 70 mínimo); si se toman ambos, cuenta el mayor. Solicitud del 1 de enero al 31 de marzo de 2027, tasa CZK 1,050, una sola ronda; decisión el 28 de mayo; matrícula pagada antes del 15 de septiembre. No verifiqué si aceptan el bachillerato guatemalteco (puede requerir reconocimiento). No se acepta Duolingo. Comprobante hasta el 13 de septiembre de 2027."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas del Gobierno Checo para países en desarrollo (MŠMT), incluye pregrado",
+      "cobertura": "Becas de gobierno con programas de grado en checo (áreas selectas) y en inglés. No se verificó el monto exacto.",
+      "convocatoria": "Convocatoria anual del MŠMT para el curso 2026/2027; fechas no verificadas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Czech Technical University in Prague campus",
   "fotos": [
     {
@@ -99,8 +116,6 @@
     }
   ],
   "sin_dato": {
-    "becas": "La página de admisión consultada no menciona becas para internacionales.",
-    "aceptacion.tasa_pct": "La página indica solo que el número de admitidos depende de la capacidad de la facultad; sin tasa publicada.",
-    "costo_anual.vida": "La página de admisión no da estimado de costo de vida; solo aclara que la matrícula no lo cubre."
+    "aceptacion.tasa_pct": "La página indica solo que el número de admitidos depende de la capacidad de la facultad; sin tasa publicada."
   }
 }

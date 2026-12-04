@@ -28,9 +28,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "EUR",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 4800,
+      "fuente": "https://mfa.gr/china/images/docs/schengen/english/December/Visa and Residence Pemit guide for students.doc",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 400 EUR/mes × 12, según la guía de visa de estudiante del Ministerio de Exteriores griego. El documento dio error 403 al abrirlo; la cifra salió del resumen del buscador y no se confirmó la edición vigente. Algunas guías no oficiales citan hasta 8.000 EUR/año.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -68,7 +76,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Una guía de terceros indica que el pregrado es solo para estudiantes griegos o de la UE mediante exámenes panhelénicos y que NTUA no ofrece pregrado en inglés para internacionales. No lo confirmé en fuente oficial: la página del ECE para aspirantes internacionales solo muestra encabezados. No hay vía en inglés para pregrado completo."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas de pregrado y posgrado del Ministerio de Exteriores de Grecia (50 becas)",
+      "cobertura": "Becas completas en universidades griegas, para extranjeros y personas de origen griego residentes en el exterior. No se verificó el detalle del monto.",
+      "convocatoria": "Convocatoria anual 2026-2027 publicada por el Ministerio; fechas no verificadas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.mfa.gr/en/granting-of-fifty-50-scholarships-for-undergraduate-and-postgraduate-studies-in-greek-universities-for-the-academic-year-2026-2027/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "National Technical University of Athens campus",
   "fotos": [
     {
@@ -109,8 +127,6 @@
   ],
   "sin_dato": {
     "costo_anual": "No encontré información oficial de matrícula para no UE en pregrado; solo vi cobro de EUR 500 por semestre para no UE en programas de posgrado.",
-    "becas": "No encontré becas de pregrado para internacionales.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación; el ingreso de pregrado se hace por exámenes panhelénicos.",
-    "costo_anual.vida": "No encontré estimación oficial de costo de vida."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación; el ingreso de pregrado se hace por exámenes panhelénicos."
   }
 }

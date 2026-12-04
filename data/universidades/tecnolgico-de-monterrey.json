@@ -38,9 +38,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "MXN",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 158425.44,
+      "fuente": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Manutención mensual que el gobierno de México fija a becarios extranjeros: 4 UMA = 13.202,12 MXN (convocatoria 2024) × 12 = 158.425,44 MXN. Es un estipendio, no un costo medido; la UMA sube cada año, así que la cifra actual es mayor. La visa de residente temporal estudiante no da un monto anual: pide ingresos o saldo expresados en días de salario mínimo (texto SRE de 2015) y la cifra varía por consulado.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -136,11 +144,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las mejores becas cierran pronto: Talento Académico con admisión antes del 20 ene 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con la visa de residente temporal estudiante, trabajar requiere autorización aparte del Instituto Nacional de Migración. La visa cuesta 54 USD en el consulado de Petén y la tarjeta de residente se tramita en los 30 días siguientes a la entrada.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No se leyó el simulador oficial de tec.mx. Prensa (resumen de búsqueda, El Imparcial, jul 2026) reporta 180 720 MXN por semestre en carreras estándar como ingenierías (agosto a diciembre 2026). No se anualizó.",
-    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-    "costo_anual.vida": "No se halló cifra oficial de costo de vida."
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
   }
 }

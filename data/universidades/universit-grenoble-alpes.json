@@ -38,6 +38,13 @@
       "min": 178,
       "max": 2902,
       "nota": "UGA indica 178 EUR de licence en 2025-26 para no-UE con exención, más 105 EUR de CVEC; 2026-27 aún no fijado. Una nueva norma (decreto 19 mayo 2026) limita las exenciones, con régimen nuevo desde 2027-28. El tope 2.902 EUR es la tarifa diferenciada nacional, vista solo en páginas de otras universidades."
+    },
+    "vida": {
+      "valor": 10530,
+      "fuente": "https://france-visas.gouv.fr/accueil",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar."
     }
   },
   "aceptacion": {
@@ -110,12 +117,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El catálogo consultado es de 2021 y la ficha muestra tarifas 2025-26."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 178–2902 EUR.",
     "becas": "UGA da exención automática solo a becarios del gobierno francés y programas de movilidad; el resto, por recursos y con tope del 20%.",
-    "aceptacion.tasa_pct": "Selección por expediente, sin tasa publicada.",
-    "costo_anual.vida": "No se halló."
+    "aceptacion.tasa_pct": "Selección por expediente, sin tasa publicada."
   }
 }

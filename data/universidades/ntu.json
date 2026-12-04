@@ -64,6 +64,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La página no da tarifa subsidiada para internacionales; SGD 36,350 al año sin subsidio."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con Student's Pass se necesita un permiso de trabajo para trabajar, igual que cualquier extranjero, salvo los casos de exención que defina el Ministerio de Trabajo (MOM).",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -85,7 +90,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "No se consultó.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
@@ -94,14 +98,17 @@
       "fuente": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "SGD",
     "anio_academico": "ingreso 2026 (sin subsidio, GST incluido; tarifa fija toda la carrera)",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 24000,
+      "fuente": "https://www.mastersportal.com/articles/3438/costs-of-living-singapore-international-students.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía no oficial: unos 2.000 SGD/mes × 12. No se halló monto de ICA ni de MOE. Las universidades dan rangos de 1.200 a 2.100 SGD/mes en residencia y 1.550 a 3.400 fuera del campus (NUS).",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

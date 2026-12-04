@@ -1,0 +1,11 @@
+{
+  "nombre": "Chile",
+  "moneda": "CLP",
+  "vida": {
+    "razon": "Busqué en serviciomigraciones.cl (residencia temporal de estudiantes) y chile.gob.cl (visa de estudiante). Exigen acreditar solvencia económica o medios de subsistencia, pero no publican un monto mensual."
+  },
+  "becas": [],
+  "becas_razon": "Busqué en agci.cl, chileatiende.gob.cl y beneficiosestudiantiles.cl. Las becas de la agencia chilena de cooperación (AGCID) son de magíster y diplomados. La Beca Juan Gómez Millas para extranjeros exige residencia en Chile y su última convocatoria (octubre a noviembre de 2025) ya cerró.",
+  "alertas": [],
+  "alias": []
+}

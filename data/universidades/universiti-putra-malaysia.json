@@ -42,7 +42,15 @@
     },
     "moneda": "MYR",
     "anio_academico": "2026-27",
-    "nota": "MYR 12,000 por semestre (8 semestres, total MYR 96,000) según la tabla de la tesorería de UPM subida en abril de 2026; hay además cuotas de registro y seguro. No se halló tabla específica 2027-28."
+    "nota": "MYR 12,000 por semestre (8 semestres, total MYR 96,000) según la tabla de la tesorería de UPM subida en abril de 2026; hay además cuotas de registro y seguro. No se halló tabla específica 2027-28.",
+    "vida": {
+      "valor": 24000,
+      "fuente": "https://www.study-abroad.org/blog/my-student-visa-guide/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía no oficial: unos 2.000 MYR/mes que se piden demostrar para el Student Pass × 12, sin matrícula. Ni Inmigración ni EMGS publicaron un monto en las páginas consultadas; otras guías dan 15.000-20.000 (matrícula y vida juntas) y 18.000-30.000 al año.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -119,6 +127,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Programa de 4 años; la matrícula internacional subió de MYR 8,225 a 12,000 por semestre entre tablas sucesivas, así que puede volver a cambiar para 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes internacionales pueden trabajar a tiempo parcial hasta 20 horas por semana solo en vacaciones de más de 7 días y en sectores autorizados; infringirlo puede cancelar el Student Pass.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

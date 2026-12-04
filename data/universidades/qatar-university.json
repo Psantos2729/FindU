@@ -33,7 +33,15 @@
     },
     "moneda": "QAR",
     "anio_academico": "2026-27",
-    "nota": "QU cobra 1,600 QAR por crédito de Ingeniería para admitidos desde otoño 2026 (la tabla no distingue nacionalidad). Anual = 1,600 por unos 30 créditos al año (supuesto, el plan de estudios no se revisó)."
+    "nota": "QU cobra 1,600 QAR por crédito de Ingeniería para admitidos desde otoño 2026 (la tabla no distingue nacionalidad). Anual = 1,600 por unos 30 créditos al año (supuesto, el plan de estudios no se revisó).",
+    "vida": {
+      "valor": 52152,
+      "fuente": "https://qogentglobal.com/study-in-qatar/finance/living-costs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto anual 2026-27 de Carnegie Mellon Qatar para un estudiante de primer año en residencia, citado por Qogent Global: 52.152 QAR (vivienda, comida, materiales, gastos personales y viaje; sin matrícula). Fuera del campus: cuarto compartido en Qatar University 1.100 a 1.300 QAR/mes por estudiante, individual 2.000 a 2.600. No se halló requisito oficial de fondos ni estimación del gobierno.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -126,7 +134,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "QU no publica tasa de aceptación en las páginas revisadas.",
-    "costo_anual.vida": "QU no publica un costo de vida anual para estudiantes internacionales en las páginas revisadas."
+    "aceptacion.tasa_pct": "QU no publica tasa de aceptación en las páginas revisadas."
   }
 }

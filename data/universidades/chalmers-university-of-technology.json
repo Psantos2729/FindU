@@ -38,9 +38,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "SEK",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 127872,
+      "fuente": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 10.656 SEK/mes (solicitudes de 2026) × 12. Baja a 7.920 SEK/mes si la institución da comida gratis, o más si da alojamiento gratis (descuentos de 2.960 y 4.736 SEK/mes)."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -116,12 +123,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Existe un año preparatorio de ingeniería; fechas 2027 sin confirmar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Chalmers no publica el monto de bachelor; se informa en julio a los admitidos (tuitionfees@chalmers.se).",
     "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
-    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "No se halló cifra anual oficial que incluya alojamiento."
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
   }
 }

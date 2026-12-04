@@ -22,11 +22,6 @@
       "fuente": null,
       "verificado_en": null
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "USD",
     "anio_academico": "2026-27",
     "nota": null
@@ -80,6 +75,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No considera el SAT ni el ACT para admitir, aunque los envíes."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa F-1 se puede trabajar solo en el campus, hasta 20 horas por semana durante clases (tiempo completo en vacaciones). El trabajo fuera del campus no se permite el primer año académico, salvo casos de dificultad económica grave autorizados por USCIS.",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "University of Washington campus",
@@ -103,6 +103,7 @@
   ],
   "sin_dato": {
     "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
-    "becas": "Pendiente de investigar"
+    "becas": "Pendiente de investigar",
+    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }
 }

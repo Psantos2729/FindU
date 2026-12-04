@@ -48,6 +48,15 @@
       "via_indesgua": false,
       "url": "https://applyforchina.com/universities/xidian-university/",
       "verificado_en": "2026-11-14"
+    },
+    {
+      "nombre": "Beca del Gobierno Chino (CSC / Chinese Government Scholarship) de pregrado",
+      "cobertura": "Matrícula, alojamiento, seguro y estipendio mensual según la convocatoria CSC (monto no verificado en esta búsqueda). Para pregrado se exige el examen CSCA y, en programas en chino, nivel HSK 3.",
+      "convocatoria": "Solicitud por el sistema en línea de CSC y recomendación de la embajada del país del solicitante; abre normalmente a inicios de año INDESGUA: Tipos A, B y C; ingreso otoño 2027. INDESGUA recomienda tipo B (directo a la universidad) para Guatemala; cierres típicos dic 2026 a feb 2027. Licenciatura: menos de 25 años y CSCA. Sin pasaje aéreo en general. (https://indesgua.org.gt/chinese-government-scholarship/)",
+      "via_indesgua": true,
+      "url": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/202501/t20250104_11527005.htm",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "alertas": [
@@ -58,6 +67,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Es fuerte en ciberseguridad, pero todos los datos vienen de una fuente no oficial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -79,7 +93,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "no obtenido",
     "aceptacion.tasa_pct": "no publicada"
   },
   "costo_anual": {
@@ -89,14 +102,17 @@
       "verificado_en": "2026-11-14",
       "aproximado": true
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "CNY",
     "anio_academico": "2027",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

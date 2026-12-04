@@ -136,6 +136,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El sitio de admisiones bloqueó la lectura de las páginas del programa, por lo que no se verificó el idioma de enseñanza."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes internacionales pueden trabajar a tiempo parcial hasta 20 horas por semana solo en vacaciones de más de 7 días y en sectores autorizados; infringirlo puede cancelar el Student Pass.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

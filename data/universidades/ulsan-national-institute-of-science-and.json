@@ -28,9 +28,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "KRW",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 12000000,
+      "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -82,7 +89,7 @@
       "nombre": "Global Korea Scholarship (GKS-U)",
       "cobertura": "Sin detalle visto",
       "convocatoria": "Vía de embajada, convocatoria 2026 revisada (2025-10-02)",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "http://admu-intl.unist.ac.kr/",
       "verificado_en": "2026-12-04"
     }
@@ -123,11 +130,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula anual real no confirmada: la cifra publicada no dice el período."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes D-2 necesitan permiso de inmigración antes de trabajar; el tope depende del nivel de TOPIK y llega hasta 30 horas por semana según Study in Korea (las universidades reportan tramos distintos).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Sin cifra anual confiable: UNIST publica 3.316.500 KRW para ingeniería, sin aclarar si es por semestre. Todos los estudiantes de primer ingreso reciben exención total de matrícula el primer semestre; luego exención total o media según GPA (2,7 o 2,0) con 12 créditos.",
-    "aceptacion.tasa_pct": "No se halló en fuente oficial.",
-    "costo_anual.vida": "Seguro médico 75.000 KRW al mes (UNIST lo reembolsa); costos de residencia no vistos."
+    "aceptacion.tasa_pct": "No se halló en fuente oficial."
   }
 }

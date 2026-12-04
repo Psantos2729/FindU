@@ -78,7 +78,7 @@
       "nombre": "Beca CSC y becas de la universidad",
       "cobertura": "CSC cubre matrícula, alojamiento y estipendio de vida",
       "convocatoria": "Detalles en https://cis.seu.edu.cn/hwenglish/13931/list.htm",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://cis.seu.edu.cn/hwenglish/QwA/list.htm",
       "verificado_en": "2026-12-04"
     }
@@ -119,6 +119,11 @@
     {
       "nivel": "riesgo",
       "texto": "Ningún programa de pregrado en inglés es de Computer Science o IA; CS solo en chino con HSK."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

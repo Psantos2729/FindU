@@ -37,7 +37,7 @@
       "nombre": "Beca del Gobierno de China (CSC)",
       "cobertura": "Monto no indicado",
       "convocatoria": "Listadas: 1-mar / 30-jun-2026 (fuente no oficial)",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://applyforchina.com/universities/university-of-electronic-science-and-technology-of-china/",
       "verificado_en": "2026-11-14"
     },
@@ -58,6 +58,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La matrícula y las becas vienen de un agregador no oficial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -79,7 +84,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "no obtenido",
     "aceptacion.tasa_pct": "no publicada"
   },
   "costo_anual": {
@@ -89,14 +93,17 @@
       "verificado_en": "2026-11-14",
       "aproximado": true
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "CNY",
     "anio_academico": "2026",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

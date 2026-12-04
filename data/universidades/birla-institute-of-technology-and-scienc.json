@@ -32,7 +32,15 @@
     },
     "moneda": "INR",
     "anio_academico": "2025-26",
-    "nota": "Tuition de estudiante extranjero no-SAARC (700.500 INR por semestre x 2). Es la tabla ISA 2025-26; la de 2026-27 no pude abrirla y BITS avisa que sube cada año. No incluye cuota de admisión única (147.300 INR), hostal (149.500/año), ni comida/seguro/visa."
+    "nota": "Tuition de estudiante extranjero no-SAARC (700.500 INR por semestre x 2). Es la tabla ISA 2025-26; la de 2026-27 no pude abrirla y BITS avisa que sube cada año. No incluye cuota de admisión única (147.300 INR), hostal (149.500/año), ni comida/seguro/visa.",
+    "vida": {
+      "valor": 452367,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR. Convertido de USD 4,800 con data/tipos_cambio.json.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -78,6 +86,15 @@
       "via_indesgua": false,
       "url": "https://admissions.bits-pilani.ac.in/ISA/downloads/ISA_Fee_Structure_(2025-26).pdf",
       "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Birla Institute of Technology and Science, Pilani campus",
@@ -120,10 +137,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Cuota de admisión única (147.300 INR) y depósito (32.000 INR) se pagan aparte de la tuition."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por BITS ni para la vía ISA (buscado en admissions.bits-pilani.ac.in y buscadores).",
-    "costo_anual.vida": "BITS no publica un costo de vida total; solo hostal e internet (74.750 INR/semestre) y adelantos de comida/electricidad (10.000 INR/semestre) en la tabla ISA 2025-26."
+    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por BITS ni para la vía ISA (buscado en admissions.bits-pilani.ac.in y buscadores)."
   }
 }

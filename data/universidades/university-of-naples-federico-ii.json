@@ -33,7 +33,14 @@
   },
   "moneda": "EUR",
   "anio_academico": "2026-27",
-  "nota": "Primer año sin ISEEU (caso del extranjero sin documento de renta): contribución máxima 2,384 EUR + tasa regional máxima 167.50 EUR + 16 EUR de timbre. Con ISEEU hasta 30,000 EUR hay exención de contribución. Cifra de la guía general del ateneo, no específica de Informatica."
+  "nota": "Primer año sin ISEEU (caso del extranjero sin documento de renta): contribución máxima 2,384 EUR + tasa regional máxima 167.50 EUR + 16 EUR de timbre. Con ISEEU hasta 30,000 EUR hay exención de contribución. Cifra de la guía general del ateneo, no específica de Informatica.",
+  "vida": {
+   "valor": 10179.85,
+   "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -87,7 +94,6 @@
  ],
  "sin_dato": {
   "becas": "No busqué becas regionales (DiSCo Campania) ni nacionales de forma verificada; queda pendiente.",
-  "aceptacion.tasa_pct": "No encontré tasa de aceptación; el acceso depende de test y plazas reservadas a extranjeros.",
-  "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas consultadas."
+  "aceptacion.tasa_pct": "No encontré tasa de aceptación; el acceso depende de test y plazas reservadas a extranjeros."
  }
 }

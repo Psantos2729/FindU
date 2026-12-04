@@ -1,0 +1,19 @@
+{
+  "nombre": "Alemania",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 11904,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://daad.de/en/studying-in-germany/requirements/overview/",
+    "nota": "DAAD indica 992 EUR/mes, 11.904 EUR/año en cuenta bloqueada (desde enero de 2025). 992 × 12 = 11.904. Cifra vista en resultado de búsqueda de DAAD; la página de Auswärtiges Amt no publica el monto.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en DAAD y fuentes generales; las becas DAAD encontradas son de posgrado y no apareció beca de gobierno de pregrado abierta a Guatemala.",
+  "alertas": [],
+  "alias": [
+    "Germany"
+  ]
+}

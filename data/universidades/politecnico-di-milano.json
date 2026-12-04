@@ -48,6 +48,13 @@
       "min": 1037.08,
       "max": 4100.08,
       "nota": "Contribución única según ISEEU (no distingue UE/no UE en licenciatura). Mín y máx son suma calculada de primera cuota 880,04 + tasa regional 130 a 190 + timbre 16 + seguros 11,04 + segunda cuota de 0 a 3.003. Tarifas 2027-28 aún no publicadas. Un estudiante con ingresos en el extranjero debe tramitar el ISEEU parificato; sin él se suele aplicar la tarifa máxima (no verificado en la página)."
+    },
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
     }
   },
   "aceptacion": {
@@ -161,7 +168,6 @@
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 1037.08–4100.08 EUR.",
-    "aceptacion.tasa_pct": "Polimi no publica tasa de aceptación; el ingreso es por ranking del test TOL y plazas por programa.",
-    "costo_anual.vida": "Polimi no publica estimado anual total. Solo alojamiento 400 a 700 EUR/mes y transporte unos 22 EUR/mes (https://www.polimi.it/en/information-for/international-prospective-students/life/living-in-italy/useful-information/cost-of-living)."
+    "aceptacion.tasa_pct": "Polimi no publica tasa de aceptación; el ingreso es por ranking del test TOL y plazas por programa."
   }
 }

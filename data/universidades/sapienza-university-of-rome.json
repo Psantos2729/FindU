@@ -42,7 +42,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Para quien declara ingresos en el exterior (sin ISEE italiano) la tarifa fija depende del pais: Guatemala esta en la banda A = EUR 300/año (banda B 700, C 1,500). La pagina de admisiones habla de EUR 300-1,500 segun pais de residencia; confirmar si cuenta residencia o nacionalidad. Tarifa 2027-28 aun no publicada."
+    "nota": "Para quien declara ingresos en el exterior (sin ISEE italiano) la tarifa fija depende del pais: Guatemala esta en la banda A = EUR 300/año (banda B 700, C 1,500). La pagina de admisiones habla de EUR 300-1,500 segun pais de residencia; confirmar si cuenta residencia o nacionalidad. Tarifa 2027-28 aun no publicada.",
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -140,7 +147,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba).",
-    "costo_anual.vida": "Sapienza no publica cifra anual unica de costo de vida."
+    "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba)."
   }
 }

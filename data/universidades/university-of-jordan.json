@@ -43,7 +43,15 @@
     },
     "moneda": "USD",
     "anio_academico": "sin confirmar",
-    "nota": "Fuentes de la U. de Jordania listan Computer Science con 132 horas-crédito y 190 USD (se interpreta por hora-crédito); 190 x ~33 horas/año = ~6.270 USD/año, coincide con bachelorsportal. Otra página de la propia universidad (https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx) muestra 260 USD, sin reconciliar. Además hay cuotas de admisión y registro (~280 USD c/u) y servicios informáticos. Las páginas oficiales bloquearon la lectura directa; cifras leídas de extractos de búsqueda."
+    "nota": "Fuentes de la U. de Jordania listan Computer Science con 132 horas-crédito y 190 USD (se interpreta por hora-crédito); 190 x ~33 horas/año = ~6.270 USD/año, coincide con bachelorsportal. Otra página de la propia universidad (https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx) muestra 260 USD, sin reconciliar. Además hay cuotas de admisión y registro (~280 USD c/u) y servicios informáticos. Las páginas oficiales bloquearon la lectura directa; cifras leídas de extractos de búsqueda.",
+    "vida": {
+      "valor": 8124,
+      "fuente": "https://youapply.com/guides/living-expenses-2",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía comercial de 2021 (visto solo en resumen de búsqueda; la página dio 403): 480 a 1.050 JOD/mes con renta. Se usó el límite bajo: 480 × 12 = 5.760 JOD; el alto daría 12.600. Amman es más caro que ciudades menores. Cifra antigua y de terceros; sin requisito oficial de fondos encontrado. Convertido de JOD 5,760 con data/tipos_cambio.json.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

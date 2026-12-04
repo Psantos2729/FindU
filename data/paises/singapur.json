@@ -1,0 +1,25 @@
+{
+  "nombre": "Singapur",
+  "moneda": "SGD",
+  "vida": {
+    "valor": 24000,
+    "moneda": "SGD",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://www.mastersportal.com/articles/3438/costs-of-living-singapore-international-students.html",
+    "nota": "Guía no oficial: unos 2.000 SGD/mes × 12. No se halló monto de ICA ni de MOE. Las universidades dan rangos de 1.200 a 2.100 SGD/mes en residencia y 1.550 a 3.400 fuera del campus (NUS).",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó beca de gobierno de pregrado en Singapur para extranjeros (MOE, universidades); no apareció ninguna abierta a guatemaltecos. La de ASEAN no se pudo verificar y es solo para nacionales de ASEAN.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con Student's Pass se necesita un permiso de trabajo para trabajar, igual que cualquier extranjero, salvo los casos de exención que defina el Ministerio de Trabajo (MOM).",
+      "fuente": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students"
+    }
+  ],
+  "alias": [
+    "Singapore"
+  ]
+}

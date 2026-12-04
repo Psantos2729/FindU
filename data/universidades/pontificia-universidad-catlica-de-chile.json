@@ -133,6 +133,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UC no publica tasa de aceptación; solo el puntaje del último matriculado (898,10 en 2026, 650 vacantes) por la vía PAES."
+    "aceptacion.tasa_pct": "UC no publica tasa de aceptación; solo el puntaje del último matriculado (898,10 en 2026, 650 vacantes) por la vía PAES.",
+    "costo_anual.vida": "Sin cifra del país: Busqué en serviciomigraciones.cl (residencia temporal de estudiantes) y chile.gob.cl (visa de estudiante). Exigen acreditar solvencia económica o medios de subsistencia, pero no publican un monto mensual."
   }
 }

@@ -23,14 +23,16 @@
       "verificado_en": "2026-11-20",
       "aproximado": true
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Cuota Overseas para ingreso 2027, leída vía buscador (la página bloqueó la descarga directa); coincide con feesandfunding.uas.ox.ac.uk/feerates.aspx. Rango oficial de todos los cursos: 39,620 a 66,580. No se encontró cuota de college aparte."
+    "nota": "Cuota Overseas para ingreso 2027, leída vía buscador (la página bloqueó la descarga directa); coincide con feesandfunding.uas.ox.ac.uk/feerates.aspx. Rango oficial de todos los cursos: 39,620 a 66,580. No se encontró cuota de college aparte.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -109,6 +111,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Oxford no acepta por ahora TOEFL tomado desde enero 2026; conviene IELTS Academic."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Oxford Radcliffe Camera",
@@ -131,7 +138,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "Oxford publica un rango de GBP 1.475 a 2.175 al mes, no una cifra única.",
     "aceptacion.tasa_pct": "No solicitado; referencia: el departamento reporta 531 solicitudes y 58 ofertas para ingreso 2026 (cs.ox.ac.uk/admissions/undergraduate/admissions_statistics)."
   }
 }

@@ -1,0 +1,19 @@
+{
+  "nombre": "Polonia",
+  "moneda": "PLN",
+  "vida": {
+    "razon": "El monto oficial de visa (12120 PLN al año, https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/) no incluye alquiler, así que subestima mucho el costo real; no se usa como referencia."
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en NAWA y en la web. Banach NAWA es solo de máster y Poland My First Choice es para países desarrollados y estudios de segundo ciclo; no se encontró una beca de gobierno de pregrado para guatemaltecos.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con el permiso de residencia por estudios se puede trabajar en Polonia sin permiso de trabajo.",
+      "fuente": "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/"
+    }
+  ],
+  "alias": [
+    "Poland"
+  ]
+}

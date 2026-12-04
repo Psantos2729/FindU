@@ -32,7 +32,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28",
-    "nota": "Tuition anual; primer año con exención de la mitad (267.900 JPY) si vives fuera de Japón y entras con visa de estudiante. Además matrícula de ingreso única 282.000 JPY. Pago total del 1.er año con exención: 549.900 JPY."
+    "nota": "Tuition anual; primer año con exención de la mitad (267.900 JPY) si vives fuera de Japón y entras con visa de estudiante. Además matrícula de ingreso única 282.000 JPY. Pago total del 1.er año con exención: 549.900 JPY.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -84,7 +91,7 @@
       "nombre": "MEXT (Gobierno de Japón)",
       "cobertura": "117.000 JPY/mes por 4 años, exención de ingreso y tuition, pasajes de ida y vuelta",
       "convocatoria": "Kyushu recomienda a unos pocos admitidos",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
       "verificado_en": "2026-12-04"
     },
@@ -141,10 +148,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Plazo muy corto (5 dias en diciembre) y el puntaje SAT Matemática de 710 es alto. Clases en inglés, pero la vida cotidiana y las prácticas externas suelen requerir japonés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé cifras de aceptación del programa internacional en las páginas consultadas.",
-    "costo_anual.vida": "No hallé una estimación de costo de vida de Kyushu en las páginas consultadas (kyushu-u.ac.jp, eng.kyushu-u.ac.jp)."
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación del programa internacional en las páginas consultadas."
   }
 }

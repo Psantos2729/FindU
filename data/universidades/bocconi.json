@@ -22,14 +22,16 @@
       "fuente": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "EUR",
     "anio_academico": "2027-28",
-    "nota": "Solo hay una referencia de alojamiento de ~EUR 8,000 por año en la página del programa WBB."
+    "nota": "Solo hay una referencia de alojamiento de ~EUR 8,000 por año en la página del programa WBB.",
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -100,7 +102,6 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
-    "rankings.especialidad": "No se pudo verificar la posición",
-    "costo_anual.vida": "No se encontró una estimación de la universidad"
+    "rankings.especialidad": "No se pudo verificar la posición"
   }
 }

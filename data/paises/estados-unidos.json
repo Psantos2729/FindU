@@ -1,0 +1,20 @@
+{
+  "nombre": "Estados Unidos",
+  "moneda": "USD",
+  "vida": {
+    "razon": "No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+  },
+  "becas": [],
+  "becas_razon": "Busqué en educationusa.state.gov y exchanges.state.gov becas del gobierno de EE. UU. para pregrado de guatemaltecos. Fulbright Foreign Student es de posgrado y Global UGRAD es un semestre sin título (no cubre el pregrado completo). EducationUSA indica que las becas son por universidad.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa F-1 se puede trabajar solo en el campus, hasta 20 horas por semana durante clases (tiempo completo en vacaciones). El trabajo fuera del campus no se permite el primer año académico, salvo casos de dificultad económica grave autorizados por USCIS.",
+      "fuente": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states"
+    }
+  ],
+  "alias": [
+    "United States",
+    "USA"
+  ]
+}

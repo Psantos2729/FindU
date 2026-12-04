@@ -42,7 +42,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28",
-    "nota": "Matrícula anual de pregrado; más 282 000 JPY de cuota de ingreso. Hay exenciones totales o parciales para alumnos iUP. Programa iUP: 6 meses de curso preparatorio (296 000 JPY, exención posible) más 4 años."
+    "nota": "Matrícula anual de pregrado; más 282 000 JPY de cuota de ingreso. Hay exenciones totales o parciales para alumnos iUP. Programa iUP: 6 meses de curso preparatorio (296 000 JPY, exención posible) más 4 años.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -81,6 +88,15 @@
       "via_indesgua": false,
       "url": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
       "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Beca MEXT de pregrado (Undergraduate Students, recomendación de embajada)",
+      "cobertura": "Cinco años (siete en medicina y veterinaria) con un año de japonés preparatorio; incluye matrícula, estipendio mensual y pasaje (montos no verificados en la página consultada).",
+      "convocatoria": "Postulación por la embajada o consulado de Japón, normalmente abril a mayo del año anterior; para 2027 el calendario de Guatemala no se halló; en otras embajadas el resultado final llega en febrero INDESGUA: Pregrado cierra 27 feb 2027 (puede cerrar antes si se agotan cupos). Universidad, no gobierno. (https://indesgua.org.gt/kyoto-university-of-advanced-sciences-kuas-scholarships/)",
+      "via_indesgua": true,
+      "url": "https://studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Kyoto University campus",
@@ -131,10 +147,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Exige examen estandarizado con matemáticas y dos ciencias; para Ingeniería, física y química."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se publica tasa; en el último ciclo pasaron 2 de 127 solicitantes de primera opción (cupo muy pequeño).",
-    "costo_anual.vida": "No se halló cifra anual oficial; la guía solo menciona alojamiento en International House los primeros 12 meses."
+    "aceptacion.tasa_pct": "No se publica tasa; en el último ciclo pasaron 2 de 127 solicitantes de primera opción (cupo muy pequeño)."
   }
 }

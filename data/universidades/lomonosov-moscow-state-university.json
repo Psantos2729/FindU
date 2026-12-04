@@ -64,7 +64,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Certificado de secundaria legalizado, traducción notarial al ruso, pasaporte y reconocimiento de estudios en el exterior (trámite gratuito). Solicitud en línea desde el 1 de junio de 2026 en webanketa.msu.ru; hay exámenes de ingreso. Si el bachillerato guatemalteco necesita apostilla o legalización adicional no se confirmó. Idioma de instrucción: ruso. El requisito de nivel de ruso no se encontró en la página."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca de la Cuota del Gobierno de la Federación de Rusia (Education in Russia, incluye pregrado)",
+      "cobertura": "Matrícula pagada por el Estado en universidades rusas. No cubre viaje, seguro médico voluntario ni gastos personales; el estipendio no se verificó.",
+      "convocatoria": "Se postula vía embajada de Rusia o Rossotrudnichestvo; plazo para países fuera de la CEI, según una fuente secundaria: 15 de enero de 2027 (no confirmado para Guatemala) INDESGUA: Solicitudes permanentes. Becas completas sin pasaje aéreo. No es beca de gobierno. (https://indesgua.org.gt/rusia-becas-de-licenciatura-y-maestria-innopolis-university/)",
+      "via_indesgua": true,
+      "url": "https://studyinrussia.ru/en/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Lomonosov Moscow State University campus",
   "fotos": [
     {
@@ -109,7 +119,6 @@
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 557580–586130 RUB.",
-    "becas": "La página de la facultad no menciona becas para estudiantes de pago; la cuota del gobierno ruso para extranjeros no se verificó en esta búsqueda.",
     "aceptacion.tasa_pct": "MSU CMC no publica tasa de aceptación para extranjeros; no apareció en su página."
   }
 }

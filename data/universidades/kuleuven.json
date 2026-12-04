@@ -45,6 +45,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula no EEE entre 1 181 y 9 494 EUR según tramo; confirmar cuál aplica."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bélgica subió el umbral financiero para estudiantes no europeos y lo indexa cada año; para 2026-2027 son 1.062 EUR al mes.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -67,7 +72,6 @@
   ],
   "sin_dato": {
     "costo_anual": "La tabla 2026-27 muestra cuatro tramos (1 181,40; 3 093,12; 5 613,12; 9 493,92 EUR por 60 créditos) sin decir cuál aplica a este bachelor para no EEE. Otros programas de KU Leuven muestran 9 493,90 para no EEE, pero no se verificó para este.",
-    "costo_anual.vida": "No se halló cifra oficial de costo de vida.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
     "rankings.especialidad": "la página xuanxiao /be dio error",
     "becas": "No se halló beca de pregrado específica en páginas oficiales leídas."
@@ -78,14 +82,17 @@
       "fuente": null,
       "verificado_en": null
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "EUR",
     "anio_academico": "2027",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 12744,
+      "fuente": "https://uclouvain.be/en/international/administrativeprocedures/blocked-account",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para 2026-2027 se exigen 1.062 EUR netos/mes (fijado por decreto real e indexado). 1.062 × 12 = 12.744. Cifra tomada de universidades y prensa porque la página de la Oficina de Extranjería mostraba la cifra vieja (835) o pedía verificación; por eso se marca aproximado.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

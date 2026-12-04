@@ -122,6 +122,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No existe un bachelor llamado Computer Science: se estudia dentro de Bachelor of Science con especialización. Cupo sin becas de entrada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar en cualquier área un promedio de 30 horas por semana.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

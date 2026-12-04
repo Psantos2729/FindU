@@ -1,0 +1,25 @@
+{
+  "nombre": "Finlandia",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 9600,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://migri.fi/en/income-requirement-for-students",
+    "nota": "800 EUR/mes × 12 = 9.600 EUR en cuenta al solicitar para estudios de un año o más. Baja a 400 EUR/mes con alojamiento gratis y 270 EUR/mes si también hay comida. La página de Migri dio error 403 al abrirla; la cifra se leyó en el resumen del buscador de esa misma página. La página oficial dio 403; cifra leída en el resumen del buscador.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en migri.fi y en la web becas del gobierno finlandés para pregrado de extranjeros no UE; no se encontró ninguna.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar en cualquier área un promedio de 30 horas por semana.",
+      "fuente": "https://migri.fi/en/income-requirement-for-students"
+    }
+  ],
+  "alias": [
+    "Finland"
+  ]
+}

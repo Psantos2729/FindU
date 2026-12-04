@@ -28,9 +28,17 @@
   "matricula": {
    "valor": null
   },
-  "moneda": null,
+  "moneda": "SAR",
   "anio_academico": null,
-  "nota": null
+  "nota": null,
+  "vida": {
+   "valor": 36000,
+   "fuente": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding/",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (estimacion-no-oficial): Guía comercial (actualizada 30 mayo 2026): 3.000 a 6.000 SAR/mes con renta en Riyadh y Jeddah (2.500 a 4.500 fuera de ellas). Se usó el límite bajo: 3.000 × 12 = 36.000 SAR; el límite alto daría 72.000. La visa de estudiante no publica monto de fondos y no apareció estimación de la agencia oficial studyinsaudi.sa (403 en dos intentos). Con beca, la vivienda universitaria suele estar incluida.",
+   "aproximado": true
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -76,6 +84,15 @@
    "via_indesgua": false,
    "url": "https://kau.edu.sa/en/page/international-student-scholarships",
    "verificado_en": "2026-12-04"
+  },
+  {
+   "nombre": "Beca de gobierno externa para extranjeros (Ministerio de Educación; universidades públicas, ej. King Saud)",
+   "cobertura": "Pregrado entre otros niveles, excepto carreras de salud y medicina. Vivienda, seguro médico, pago único al llegar, pasaje anual según reglamento. En King Saud (carreras incluyen Computer Science): asignación mensual de 1.000 SAR en carreras de ciencias, vivienda universitaria, requisitos SAT mínimo 1010, edad 17 a 25, título de bachillerato de los últimos 5 años.",
+   "convocatoria": "Se postula en el sitio de la universidad en su periodo de admisión y se entrega la solicitud al agregado cultural o embajada saudí del país del solicitante. Fechas no confirmadas. (no se confirmó que Guatemala sea elegible)",
+   "via_indesgua": false,
+   "url": "https://moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships",
+   "verificado_en": "2026-12-04",
+   "origen": "pais"
   }
  ],
  "fotos_busqueda": "King Abdulaziz University campus",
@@ -93,11 +110,15 @@
   {
    "nivel": "tomar-en-cuenta",
    "texto": "Las cifras de matrícula de sitios de terceros (70,000 SAR) y (8,000-10,000 SAR) no cuadran entre sí; no se usaron."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "La beca externa exige edad de 17 a 25 años en pregrado, no tener otra beca saudí, examen médico, antecedentes penales apostillados y, en países que lo exijan, aprobación del gobierno de origen. No se confirmó que Guatemala figure o no en una lista de países; el MOE no publica lista.",
+   "origen": "pais"
   }
  ],
  "sin_dato": {
   "costo_anual": "KAU tiene admisión de no saudíes con cuota, pero las páginas oficiales (available-programs-for-non-saudi-admission-with-fees y undergraduate-admission) no muestran la lista de programas ni montos; remiten a un PDF y a studyinsaudi.sa. Fuentes de terceros se contradicen (70,000 SAR/año en Studee vs 8,000-10,000 SAR en otra), por eso no se usa ninguna.",
-  "aceptacion.tasa_pct": "KAU no publica tasa de aceptación; se buscó en kau.edu.sa y búsquedas generales.",
-  "costo_anual.vida": "KAU no publica estimado de costo de vida; la web de becas solo dice que las becas internacionales cubren matrícula, alojamiento y gastos de vida, sin montos."
+  "aceptacion.tasa_pct": "KAU no publica tasa de aceptación; se buscó en kau.edu.sa y búsquedas generales."
  }
 }

@@ -33,7 +33,15 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Cálculo: precio por crédito 2026/27 de 17,34 EUR (página del grado) duplicado para extracomunitarios no residentes = 34,68 EUR por crédito (página de acceso internacional), por 60 créditos. La UPV estima unos 2.048 EUR por curso más unos 200 EUR de secretaría. Cifra derivada, sujeta a decreto de la Generalitat."
+    "nota": "Cálculo: precio por crédito 2026/27 de 17,34 EUR (página del grado) duplicado para extracomunitarios no residentes = 34,68 EUR por crédito (página de acceso internacional), por 60 créditos. La UPV estima unos 2.048 EUR por curso más unos 200 EUR de secretaría. Cifra derivada, sujeta a decreto de la Generalitat.",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -124,7 +132,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hay tasa de aceptación; la UPV publica nota de corte 9,67 (sobre 14) y 350 plazas más 50 PARS en 2026/27, que no equivalen a un porcentaje de aceptación.",
-    "costo_anual.vida": "La UPV no publica en las páginas revisadas un estimado de costo de vida anual; se buscó en upv.es (acceso internacional y página del grado)."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación; la UPV publica nota de corte 9,67 (sobre 14) y 350 plazas más 50 PARS en 2026/27, que no equivalen a un porcentaje de aceptación."
   }
 }

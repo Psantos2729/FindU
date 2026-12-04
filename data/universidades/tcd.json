@@ -54,6 +54,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Confirmar cómo evalúan el Bachillerato guatemalteco (quizá pidan SAT o AP)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso Stamp 2 se puede trabajar hasta 20 horas por semana en época de clases (40 en vacaciones de verano e invierno).",
+      "origen": "pais"
     }
   ],
   "fotos": [

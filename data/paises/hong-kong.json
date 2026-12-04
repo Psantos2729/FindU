@@ -1,0 +1,20 @@
+{
+  "nombre": "Hong Kong",
+  "moneda": "HKD",
+  "vida": {
+    "valor": 80000,
+    "moneda": "HKD",
+    "tipo": "estimacion-gobierno",
+    "fuente": "https://studyinhongkong.edu.hk/en/hong-kong-education/tuition-fee-and-living-expenses.php",
+    "nota": "StudyHK: gastos de vida generales aprox. 50.000 HKD/año + varios aprox. 15.000 + residencia estudiantil desde 15.000 (rango 15.000 a 45.000). Valor = 50.000 + 15.000 + 15.000 (residencia en el extremo bajo); con residencia de 45.000 sería 110.000. Un apartamento de una habitación costaría 96.000 a 180.000 al año.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en la web beca de gobierno de pregrado para extranjeros en Hong Kong (StudyHK y universidades UGC); solo aparecieron el trámite de visa y becas propias de cada universidad, ninguna convocatoria nacional abierta a Guatemala.",
+  "alertas": [],
+  "alias": [
+    "China (Hong Kong)",
+    "Hong Kong (China)"
+  ]
+}

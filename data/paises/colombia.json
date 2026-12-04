@@ -1,0 +1,11 @@
+{
+  "nombre": "Colombia",
+  "moneda": "COP",
+  "vida": {
+    "razon": "Busqué en cancilleria.gov.co (visa V estudiante, tipos de visa, Resolución 5477 de 2022). Las páginas dieron 403 al leerlas y los resultados se contradicen: ingresos de 3 SMLMV al mes en la ficha general y 10 SMLMV al mes (extractos de 6 meses) en la solicitud a título personal. Es prueba de ingresos, no un monto anual de manutención, y no pude verificar el valor del SMLMV de 2026 en fuente oficial."
+  },
+  "becas": [],
+  "becas_razon": "Busqué en cancilleria.gov.co e ICETEX. La Beca Colombia para Extranjeros cubre cursos de español, especialización y maestría, no pregrado.",
+  "alertas": [],
+  "alias": []
+}

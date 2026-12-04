@@ -33,7 +33,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Sin matrícula para primer título según resumen de búsqueda de una página de TU Dresden (no leída directamente). Cuota semestral obligatoria de unos 360 EUR (361 EUR desde el semestre de invierno 2026/27 según el consejo estudiantil), que no es matrícula e incluye transporte; la FAQ oficial solo confirma que no es una tasa de estudios y ronda 360 EUR."
+    "nota": "Sin matrícula para primer título según resumen de búsqueda de una página de TU Dresden (no leída directamente). Cuota semestral obligatoria de unos 360 EUR (361 EUR desde el semestre de invierno 2026/27 según el consejo estudiantil), que no es matrícula e incluye transporte; la FAQ oficial solo confirma que no es una tasa de estudios y ronda 360 EUR.",
+    "vida": {
+      "valor": 11904,
+      "fuente": "https://daad.de/en/studying-in-germany/requirements/overview/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): DAAD indica 992 EUR/mes, 11.904 EUR/año en cuenta bloqueada (desde enero de 2025). 992 × 12 = 11.904. Cifra vista en resultado de búsqueda de DAAD; la página de Auswärtiges Amt no publica el monto."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -117,7 +124,6 @@
   ],
   "sin_dato": {
     "becas": "No se halló beca de pregrado de TU Dresden o DAAD abierta a guatemaltecos en las páginas leídas.",
-    "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas.",
-    "costo_anual.vida": "TU Dresden remite a DAAD y no publica una cifra anual con alojamiento."
+    "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas."
   }
 }

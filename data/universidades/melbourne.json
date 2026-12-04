@@ -66,6 +66,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Carrera es Bachelor of Science con especialidad en computación, no un título de Computer Science puro."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "fotos": [

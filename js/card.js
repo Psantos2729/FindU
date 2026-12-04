@@ -26,7 +26,8 @@ function datoCosto(uni, cambio) {
   if (base === null) return dato('Costo anual', null, null, razonSinDato(uni, 'costo_anual'));
   const usd = aUSD(base, c.moneda, cambio);
   const partes = c.total !== null
-    ? `Matrícula ${fmtNumero(c.matricula)} + vida ${fmtNumero(c.vida)}`
+    ? `Matrícula ${fmtNumero(c.matricula)} + vida ${fmtNumero(c.vida)}${
+      uni.costo_anual.vida?.origen === 'pais' ? ' (referencia del país)' : ''}`
     : 'Solo matrícula; sin dato de costo de vida';
   const enUSD = usd !== null && c.moneda !== 'USD' ? ` (≈ USD ${fmtNumero(usd)})` : '';
   const aprox = esAproximado(uni.costo_anual.matricula);

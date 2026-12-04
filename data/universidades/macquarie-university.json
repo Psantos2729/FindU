@@ -43,7 +43,14 @@
     },
     "moneda": "AUD",
     "anio_academico": "2027",
-    "nota": "Cifra de agregadores que la atribuyen a la web de Macquarie; la página oficial no se pudo leer (403). Otras listas muestran 46.300 AUD para la especialización en IA."
+    "nota": "Cifra de agregadores que la atribuyen a la web de Macquarie; la página oficial no se pudo leer (403). Otras listas muestran 46.300 AUD para la especialización en IA.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -136,6 +143,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula de unos 48.900 AUD/año sin confirmar en fuente oficial; el costo de vida en Sydney y el visado estudiantil se suman."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

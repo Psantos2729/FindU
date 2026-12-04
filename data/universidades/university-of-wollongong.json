@@ -32,7 +32,14 @@
     },
     "moneda": "AUD",
     "anio_academico": "2026",
-    "nota": "La página oficial da 21,408 AUD por sesión y 128,448 AUD por el programa de 3 años; anual = 2 sesiones (cálculo propio: 128,448 / 3). La cifra de 2027 no se mostró."
+    "nota": "La página oficial da 21,408 AUD por sesión y 128,448 AUD por el programa de 3 años; anual = 2 sesiones (cálculo propio: 128,448 / 3). La cifra de 2027 no se mostró.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -113,10 +120,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula internacional superior a 42,000 AUD al año, sin contar seguro de salud (OSHC) ni cuota estudiantil (SSAF)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UOW no publica tasa de aceptación; la página muestra solo el perfil de ingreso (45 % de la cohorte son internacionales).",
-    "costo_anual.vida": "UOW no publicó una cifra de costo de vida en la página del curso."
+    "aceptacion.tasa_pct": "UOW no publica tasa de aceptación; la página muestra solo el perfil de ingreso (45 % de la cohorte son internacionales)."
   }
 }

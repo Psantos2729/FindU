@@ -43,7 +43,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Estudiantes de terceros países pagan EUR 726.72 por semestre (x2 al año), más cuota ÖH de unos EUR 26.20 por semestre. Cifra tomada de la página de la asociación estudiantil ÖH, no de una página de tarifas de la universidad; no vi la tarifa de 2027-28. Además hay un costo de solicitud/prueba de admisión aún no anunciado para 2027-28."
+    "nota": "Estudiantes de terceros países pagan EUR 726.72 por semestre (x2 al año), más cuota ÖH de unos EUR 26.20 por semestre. Cifra tomada de la página de la asociación estudiantil ÖH, no de una página de tarifas de la universidad; no vi la tarifa de 2027-28. Además hay un costo de solicitud/prueba de admisión aún no anunciado para 2027-28.",
+    "vida": {
+      "valor": 8670.96,
+      "fuente": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para estudiantes de hasta 24 años: 722,58 EUR por mes de estancia (2026) × 12 = 8.670,96. Desde los 24 años: 1.308,39 EUR/mes (15.700,68 al año). Aparte se debe probar alojamiento por encima de 386,43 EUR/mes y seguro médico. La prueba cubre máximo 12 meses."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

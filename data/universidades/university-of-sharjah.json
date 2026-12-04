@@ -33,7 +33,15 @@
     },
     "moneda": "AED",
     "anio_academico": "2025-26",
-    "nota": "Tarifa anual del College of Computing and Informatics (31.870 AED por semestre; 2.656 AED por crédito) para ingresados desde 2022/23. La tabla no dice año ni distingue entre nacionales y extranjeros, y no pude confirmar que Computer Science esté listado con ese nombre en el PDF."
+    "nota": "Tarifa anual del College of Computing and Informatics (31.870 AED por semestre; 2.656 AED por crédito) para ingresados desde 2022/23. La tabla no dice año ni distingue entre nacionales y extranjeros, y no pude confirmar que Computer Science esté listado con ese nombre en el PDF.",
+    "vida": {
+      "valor": 35200,
+      "fuente": "https://uaeu.ac.ae/en/admission/studentexchange/expenses.shtml",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Cifras de la Universidad de los EAU (no del gobierno): cuarto compartido 5.600 AED por semestre × 2 = 11.200, más comida de residencia 2.000 AED/mes × 12 = 24.000. Total 35.200 AED. Excluye transporte, seguro médico y gastos personales. Una guía de terceros da 3.500 a 6.500 AED/mes (42.000 a 78.000 al año). No se halló requisito oficial de fondos de visa.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -117,11 +125,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La equivalencia de certificado del Ministerio de EAU puede complicar a quienes vienen de Guatemala; confirmar antes de aplicar. Cifras de tuition y admisión son de políticas 2022-2025."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Trabajo durante estudios: la visa de estudiante por sí sola no autoriza trabajar; se necesita permiso de MoHRE y carta de la universidad. Guías de terceros indican hasta 20 horas por semana en periodo lectivo, pero se contradicen entre sí. Verificar con MoHRE.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "becas": "No hallé becas de pregrado para internacionales; existe una página de descuentos (sharjah.ac.ae/Admissions/Scholarship-and-Discounts) que no revisé a fondo.",
-    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por la universidad.",
-    "costo_anual.vida": "No hallé una estimación oficial de costo de vida de Sharjah en las páginas consultadas."
+    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por la universidad."
   }
 }

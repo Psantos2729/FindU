@@ -1,0 +1,19 @@
+{
+  "nombre": "España",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 7200,
+    "moneda": "EUR",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://total.law/es/visado-estudios-espana/",
+    "nota": "La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "No se encontró beca de gobierno español para pregrado de extranjeros en la búsqueda realizada.",
+  "alertas": [],
+  "alias": [
+    "Spain"
+  ]
+}

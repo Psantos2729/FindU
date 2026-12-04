@@ -38,9 +38,17 @@
   "matricula": {
    "valor": null
   },
-  "moneda": null,
+  "moneda": "JOD",
   "anio_academico": null,
-  "nota": null
+  "nota": null,
+  "vida": {
+   "valor": 5760,
+   "fuente": "https://youapply.com/guides/living-expenses-2",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (estimacion-no-oficial): Guía comercial de 2021 (visto solo en resumen de búsqueda; la página dio 403): 480 a 1.050 JOD/mes con renta. Se usó el límite bajo: 480 × 12 = 5.760 JOD; el alto daría 12.600. Amman es más caro que ciudades menores. Cifra antigua y de terceros; sin requisito oficial de fondos encontrado.",
+   "aproximado": true
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -95,7 +103,6 @@
  "sin_dato": {
   "costo_anual": "La página del departamento no da montos (solo dice que la única diferencia entre paralelo y regular es la tarifa) y no se halló lista oficial de pregrado. Un sitio de terceros indica USD 140 por hora crédito para CS (134 horas crédito), pero no es oficial y un anuncio de Yarmouk habla de igualar tarifas a las de estudiantes jordanos del programa paralelo; sin verificar.",
   "becas": "No se encontraron becas de pregrado para internacionales en las páginas oficiales revisadas.",
-  "aceptacion.tasa_pct": "No publican tasa de aceptación; las plazas se asignan por promedio y según capacidad del departamento.",
-  "costo_anual.vida": "Yarmouk no publica un estimado de costo de vida para pregrado; se buscó en yu.edu.jo y langcenter.yu.edu.jo."
+  "aceptacion.tasa_pct": "No publican tasa de aceptación; las plazas se asignan por promedio y según capacidad del departamento."
  }
 }

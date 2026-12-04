@@ -48,6 +48,13 @@
       "min": 12008000,
       "max": 14562000,
       "nota": "Tarifas oficiales 2026 por semestre: School of Computing KRW 6,218,000 (sem. 1) y 6,004,000 (sem. 2-8); Global Leaders College (primer año obligatorio de estudiantes internacionales) KRW 7,388,000 y 7,174,000. Mínimo = 2 x 6,004,000 (años 2 en adelante); máximo = 7,388,000 + 7,174,000 (primer año). Sumas aproximadas. No hay tarifas 2027 publicadas."
+    },
+    "vida": {
+      "valor": 12000000,
+      "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
     }
   },
   "aceptacion": {
@@ -94,6 +101,15 @@
       "via_indesgua": false,
       "url": "https://glc.yonsei.ac.kr/en/scholarship/",
       "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Global Korea Scholarship para pregrado (GKS-U)",
+      "cobertura": "Un año de coreano, matrícula de pregrado, pasaje de ida y vuelta, seguro médico y estipendio (13,56 millones KRW/año en el idioma y 14,4 millones en el pregrado, según prensa).",
+      "convocatoria": "Vía embajada: 15 al 30 de septiembre de 2026 (cerrada); resultado final 7 de enero de 2027; la próxima abre hacia septiembre de 2027. Vía universidad: septiembre a noviembre según cada una INDESGUA: Boletín 12-2026: beca completa más estipendio; solicitud 10 nov 2026 a 14 ene 2027 (otoño). Universidad, no gobierno. URL propia no vista; listado en el catálogo. (https://indesgua.org.gt/catalogo-de-becas-de-licenciatura-para-latinoamericanos/)",
+      "via_indesgua": true,
+      "url": "https://www.mofa.go.kr/mx-es/brd/m_5839/view.do?seq=761450",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "Yonsei University campus",
@@ -136,11 +152,15 @@
     {
       "nivel": "riesgo",
       "texto": "Ya cerró la convocatoria de primavera 2027; la de otoño 2027 se abriría hacia marzo 2027 (sin confirmar)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes D-2 necesitan permiso de inmigración antes de trabajar; el tope depende del nivel de TOPIK y llega hasta 30 horas por semana según Study in Korea (las universidades reportan tramos distintos).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 12008000–14562000 KRW.",
-    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; el cupo no se publica por carrera.",
-    "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida en las páginas consultadas."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; el cupo no se publica por carrera."
   }
 }

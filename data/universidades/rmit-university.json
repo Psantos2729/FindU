@@ -42,7 +42,14 @@
     },
     "moneda": "AUD",
     "anio_academico": "2027-28",
-    "nota": "AUD 45,120 por año (2027); total indicativo del programa AUD 192,000. Aparte: SSAF max AUD 386 y seguro OSHC."
+    "nota": "AUD 45,120 por año (2027); total indicativo del programa AUD 192,000. Aparte: SSAF max AUD 386 y seguro OSHC.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -134,11 +141,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matricula AUD 45,120 al año sin becas accesibles desde el exterior."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "becas": "La Medibank High Achiever (AUD 20,000) exige postular desde Australia siendo alumno de Year 12/IB alli (excluye solicitantes en el exterior). Otras becas de CS (Tech Ignite hasta AUD 60,000, Women in Computing) no confirman elegibilidad de internacionales offshore.",
-    "aceptacion.tasa_pct": "RMIT no publica tasa de aceptacion de internacionales.",
-    "costo_anual.vida": "No lei una cifra anual oficial de costo de vida de RMIT en la pagina del programa."
+    "aceptacion.tasa_pct": "RMIT no publica tasa de aceptacion de internacionales."
   }
 }

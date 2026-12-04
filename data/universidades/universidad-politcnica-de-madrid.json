@@ -42,7 +42,15 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "UPM aplica a extranjeros mayores de 18 años no residentes (no UE) el precio de cuarta matrícula: 128.57 EUR por crédito, 7,714.20 EUR por 60 ECTS en nivel de experimentalidad 2 (todos los grados UPM salvo excepciones que no incluyen Informática). Sin tasas de apertura de expediente (34.77 EUR) ni seguros. Un residente UE paga 1,165.80 EUR. Duración de 4 años no verificada en página de titulación."
+    "nota": "UPM aplica a extranjeros mayores de 18 años no residentes (no UE) el precio de cuarta matrícula: 128.57 EUR por crédito, 7,714.20 EUR por 60 ECTS en nivel de experimentalidad 2 (todos los grados UPM salvo excepciones que no incluyen Informática). Sin tasas de apertura de expediente (34.77 EUR) ni seguros. Un residente UE paga 1,165.80 EUR. Duración de 4 años no verificada en página de titulación.",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -122,7 +130,6 @@
   ],
   "sin_dato": {
     "becas": "No se halló beca de grado de UPM para extranjeros que vengan a Madrid; las becas Magalhães/SMILE son de movilidad saliente.",
-    "aceptacion.tasa_pct": "Solo se hallaron notas de corte, no tasa de aceptación.",
-    "costo_anual.vida": "UPM solo da un rango mensual (600-900 EUR, alojamiento y comida) en guías; no hay cifra anual oficial única."
+    "aceptacion.tasa_pct": "Solo se hallaron notas de corte, no tasa de aceptación."
   }
 }

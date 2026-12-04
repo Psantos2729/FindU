@@ -1,0 +1,34 @@
+{
+  "nombre": "Rusia",
+  "moneda": "RUB",
+  "vida": {
+    "valor": 360000,
+    "moneda": "RUB",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://hse.ru/recommends/costs",
+    "nota": "HSE (universidad estatal) estima gastos básicos de 25.000 a 35.000 RUB/mes; se usó el punto medio de 30.000 × 12. No es cifra de gobierno ni de visa, y varía por ciudad (otras fuentes dan 40.000-70.000 RUB/mes en Moscú). La página de Study in Russia solo dio el rango de renta de 500 a 35.000 RUB/mes.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [
+    {
+      "nombre": "Beca de la Cuota del Gobierno de la Federación de Rusia (Education in Russia, incluye pregrado)",
+      "cobertura": "Matrícula pagada por el Estado en universidades rusas. No cubre viaje, seguro médico voluntario ni gastos personales; el estipendio no se verificó.",
+      "convocatoria": "Se postula vía embajada de Rusia o Rossotrudnichestvo; plazo para países fuera de la CEI, según una fuente secundaria: 15 de enero de 2027 (no confirmado para Guatemala) INDESGUA: Solicitudes permanentes. Becas completas sin pasaje aéreo. No es beca de gobierno. (https://indesgua.org.gt/rusia-becas-de-licenciatura-y-maestria-innopolis-university/)",
+      "elegible_guatemala": true,
+      "via_indesgua": true,
+      "url": "https://studyinrussia.ru/en/",
+      "claves": [
+        "Cuota rusa",
+        "Rossotrudnichestvo",
+        "Education in Russia",
+        "Open Doors"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [],
+  "alias": [
+    "Russia"
+  ]
+}

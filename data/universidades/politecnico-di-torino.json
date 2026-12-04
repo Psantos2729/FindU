@@ -42,7 +42,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Anexo 2 del reglamento 2026/27: contribución anual todo incluido para estudiantes no UE con ingresos fuera de Italia, calculada por país; Guatemala 761 EUR. Rango posible 600 a 3 600 EUR. 2027-28 no publicado."
+    "nota": "Anexo 2 del reglamento 2026/27: contribución anual todo incluido para estudiantes no UE con ingresos fuera de Italia, calculada por país; Guatemala 761 EUR. Rango posible 600 a 3 600 EUR. 2027-28 no publicado.",
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -137,7 +144,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se publicó tasa de aceptación; el ingreso es por ranking del test TIL con cupo limitado.",
-    "costo_anual.vida": "Politecnico da solo rangos mensuales (resumen de búsqueda): alquiler 400 a 600 EUR, comida 200 a 300 EUR, servicios 70 a 100 EUR; sin cifra anual oficial."
+    "aceptacion.tasa_pct": "No se publicó tasa de aceptación; el ingreso es por ranking del test TIL con cupo limitado."
   }
 }

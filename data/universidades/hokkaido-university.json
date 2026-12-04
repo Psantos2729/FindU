@@ -32,7 +32,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28",
-    "nota": "Tuition anual del bachelor MJSP; además matrícula de ingreso de 282.000 JPY y cuota de solicitud 5.000 JPY. Se exonera matrícula de ingreso y tuition del primer año para ingreso en abril 2028 (no aplica a becarios MEXT). Del 2.º año, exención parcial o total según notas."
+    "nota": "Tuition anual del bachelor MJSP; además matrícula de ingreso de 282.000 JPY y cuota de solicitud 5.000 JPY. Se exonera matrícula de ingreso y tuition del primer año para ingreso en abril 2028 (no aplica a becarios MEXT). Del 2.º año, exención parcial o total según notas.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -68,7 +75,7 @@
       "nombre": "MEXT (recomendación universitaria, selección especial)",
       "cobertura": "Beca del gobierno japonés; unos 4 aceptados de la 1.ª convocatoria al curso intensivo de oct 2027",
       "convocatoria": "1.ª convocatoria",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://www.oia.hokudai.ac.jp/mjsp/application/fees-scholarships/",
       "verificado_en": "2026-12-04"
     },
@@ -121,10 +128,14 @@
     {
       "nivel": "riesgo",
       "texto": "MJSP se vuelve mayormente en japonés hacia el 4.º año y apunta a JLPT N1 al final del 3.er año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé cifras de aceptación del MJSP en las páginas consultadas.",
-    "costo_anual.vida": "No hallé una estimación de costo de vida de Hokkaido en las páginas global.hokudai.ac.jp y oia.hokudai.ac.jp/mjsp consultadas."
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación del MJSP en las páginas consultadas."
   }
 }

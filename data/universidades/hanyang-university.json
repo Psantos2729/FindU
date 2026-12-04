@@ -33,7 +33,14 @@
     },
     "moneda": "KRW",
     "anio_academico": "2023-24 (guía de admisión 2024)",
-    "nota": "Ingeniería: 6,013,000 KRW por semestre x 2. Cifra de la guía 2024 (Fall 2023), sujeta a cambio; no obtuve la guía 2026-27."
+    "nota": "Ingeniería: 6,013,000 KRW por semestre x 2. Cifra de la guía 2024 (Fall 2023), sujeta a cambio; no obtuve la guía 2026-27.",
+    "vida": {
+      "valor": 12000000,
+      "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -93,7 +100,7 @@
       "nombre": "GKS-G (Beca del Gobierno de Corea, vía universidad)",
       "cobertura": "Beca gubernamental; cobertura no detallada en la fuente consultada",
       "convocatoria": "2026: 11 feb a 3 mar 2026; fechas de 2027 no verificadas",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://oia.hanyang.ac.kr/sub4_01/1814504",
       "verificado_en": "2026-12-04"
     }
@@ -138,10 +145,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La matrícula, el plazo y los requisitos vienen de la guía 2024 (Fall 2023); se marcan aproximados. Una página de terceros sugiere que la matrícula subió a más de 5.2 millones KRW por semestre en humanidades en 2026, así que ingeniería probablemente también subió."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes D-2 necesitan permiso de inmigración antes de trabajar; el tope depende del nivel de TOPIK y llega hasta 30 horas por semana según Study in Korea (las universidades reportan tramos distintos).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación oficial para internacionales de pregrado.",
-    "costo_anual.vida": "La guía de admisión solo lista dormitorios (aprox. 1,100,000 a 2,600,000 KRW por semestre); no hay estimación anual de la universidad."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación oficial para internacionales de pregrado."
   }
 }

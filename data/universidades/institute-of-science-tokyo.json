@@ -32,7 +32,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28 (ingreso abril 2027)",
-    "nota": "Más cuota de ingreso de 282.000 JPY y cuota de solicitud de 17.000 JPY; sujeto a cambios. Becarios MEXT no pagan ingreso ni matrícula."
+    "nota": "Más cuota de ingreso de 282.000 JPY y cuota de solicitud de 17.000 JPY; sujeto a cambios. Becarios MEXT no pagan ingreso ni matrícula.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -84,7 +91,7 @@
       "nombre": "MEXT (Gobierno de Japón)",
       "cobertura": "Matrícula y cuota de ingreso exentas, estipendio de 120.000 JPY/mes hasta 4 años; 8 plazas",
       "convocatoria": "Ciclo de ingreso abril 2027 ya cerrado; mismo proceso de solicitud que GSEP",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep",
       "verificado_en": "2026-11-20"
     },
@@ -141,10 +148,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La selección de GSEP cambia desde el ingreso 2028 (proceso a realizarse en el año académico 2027); revisar las nuevas pautas antes de postular."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No publicada. Cupo declarado: 8 becarios MEXT y 10 estudiantes internacionales con fondos propios.",
-    "costo_anual.vida": "Sin estimado oficial anual para pregrado. Página de bienvenida GSEP (antigua) da 50.000 a 60.000 JPY/mes sin alojamiento: https://www.tse.ens.titech.ac.jp/~gsep/welcome-page/"
+    "aceptacion.tasa_pct": "No publicada. Cupo declarado: 8 becarios MEXT y 10 estudiantes internacionales con fondos propios."
   }
 }

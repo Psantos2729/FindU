@@ -43,7 +43,15 @@
     },
     "moneda": "INR",
     "anio_academico": "2026-27",
-    "nota": "Circular de tarifas 2026-27 para pregrado extranjero: matrícula de INR 300,000 por semestre (INR 100,000 para indios). Valor anual = 2 x 300,000. Cargos académicos del primer semestre para extranjeros: INR 334,150 (incluye depósitos y pagos únicos, https://acad.iitb.ac.in/details-fees-payable), hostal INR 19,950 aparte. La circular no nombra CSE; solo B.Tech."
+    "nota": "Circular de tarifas 2026-27 para pregrado extranjero: matrícula de INR 300,000 por semestre (INR 100,000 para indios). Valor anual = 2 x 300,000. Cargos académicos del primer semestre para extranjeros: INR 334,150 (incluye depósitos y pagos únicos, https://acad.iitb.ac.in/details-fees-payable), hostal INR 19,950 aparte. La circular no nombra CSE; solo B.Tech.",
+    "vida": {
+      "valor": 452367,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR. Convertido de USD 4,800 con data/tipos_cambio.json.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -74,7 +82,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "La página oficial de tarifas indica que extranjeros sin PIO/OCI entran en cupos supernumerarios admitidos vía JEE (Advanced), examen propio de los IIT. No se confirmó ruta DASA. Docencia en inglés; no se leyó un examen de inglés exigido."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Indian Institute of Technology Bombay campus",
   "fotos": [
     {
@@ -119,11 +137,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Cifra anual derivada de la tarifa por semestre; revisar circular vigente."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "No se encontró beca de pregrado de IIT Bombay para extranjeros sin PIO/OCI (la exención de matrícula en la circular es para SC/ST/PwD).",
-    "aceptacion.tasa_pct": "IIT Bombay no publica tasa de aceptación para extranjeros.",
-    "costo_anual.vida": "No se encontró cifra anual oficial; hostal del semestre INR 19,950 y mess adelantado INR 22,500 no son un presupuesto completo."
+    "aceptacion.tasa_pct": "IIT Bombay no publica tasa de aceptación para extranjeros."
   }
 }

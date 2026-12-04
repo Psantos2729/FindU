@@ -38,9 +38,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "GBP",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -134,11 +141,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Plazo UCAS de enero de 2027 sin fecha confirmada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "La página solo da un rango para todos los grados overseas excepto Medicina y Odontología: GBP 27,650-34,670 en 2027/28 (25,000-32,100 en 2026/27); la cifra de Computer Science depende de una herramienta de consulta no accesible.",
-    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "Solo hay alojamiento por separado y referencias de visa, no una cifra anual oficial con todo incluido."
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
   }
 }

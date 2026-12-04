@@ -22,14 +22,17 @@
       "fuente": "dato aportado por el usuario",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "EUR",
     "anio_academico": "2027-28",
-    "nota": "La página de becas no da costo de vida."
+    "nota": "La página de becas no da costo de vida.",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -112,7 +115,6 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
-    "rankings.especialidad": "No se pudo verificar la posición",
-    "costo_anual.vida": "Sin cifra oficial."
+    "rankings.especialidad": "No se pudo verificar la posición"
   }
 }

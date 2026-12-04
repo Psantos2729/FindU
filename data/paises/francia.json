@@ -1,0 +1,25 @@
+{
+  "nombre": "Francia",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 10530,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://france-visas.gouv.fr/accueil",
+    "nota": "France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "No se encontró beca de gobierno francés para pregrado abierta a Guatemala (la beca Eiffel es de máster y doctorado, no verificada aquí).",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "fuente": "https://france-visas.gouv.fr/accueil"
+    }
+  ],
+  "alias": [
+    "France"
+  ]
+}

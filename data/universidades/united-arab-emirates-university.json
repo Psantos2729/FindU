@@ -33,7 +33,15 @@
     },
     "moneda": "AED",
     "anio_academico": "2026-27",
-    "nota": "2,661 AED por crédito x 30 créditos al año (120 créditos totales = 319,320 AED). El valor anual es una división propia entre 4 años; la moneda no aparece en la tabla pero corresponde a AED."
+    "nota": "2,661 AED por crédito x 30 créditos al año (120 créditos totales = 319,320 AED). El valor anual es una división propia entre 4 años; la moneda no aparece en la tabla pero corresponde a AED.",
+    "vida": {
+      "valor": 35200,
+      "fuente": "https://uaeu.ac.ae/en/admission/studentexchange/expenses.shtml",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Cifras de la Universidad de los EAU (no del gobierno): cuarto compartido 5.600 AED por semestre × 2 = 11.200, más comida de residencia 2.000 AED/mes × 12 = 24.000. Total 35.200 AED. Excluye transporte, seguro médico y gastos personales. Una guía de terceros da 3.500 a 6.500 AED/mes (42.000 a 78.000 al año). No se halló requisito oficial de fondos de visa.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -130,10 +138,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La beca de descuento exige mantener GPA 3.6 a 3.8, y la universidad puede cambiar tarifas sin previo aviso."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Trabajo durante estudios: la visa de estudiante por sí sola no autoriza trabajar; se necesita permiso de MoHRE y carta de la universidad. Guías de terceros indican hasta 20 horas por semana en periodo lectivo, pero se contradicen entre sí. Verificar con MoHRE.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada.",
-    "costo_anual.vida": "No encontré costo de vida oficial; una página antigua de vivienda indica 5,000 por semestre pero no se pudo confirmar."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada."
   }
 }

@@ -32,7 +32,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2027-28",
-    "nota": "Desde el semestre de verano 2027 FAU cobra a estudiantes nuevos de fuera de la UE 2,000 EUR por semestre en Informatik B.Sc. (4,000 al año). El programa solo admite entrada en semestre de invierno. Aparte, cuota semestral de 82 EUR y tasa de solicitud de 100 EUR desde WS 2026/27. La tabla marca Informatik con asterisco que no se pudo leer."
+    "nota": "Desde el semestre de verano 2027 FAU cobra a estudiantes nuevos de fuera de la UE 2,000 EUR por semestre en Informatik B.Sc. (4,000 al año). El programa solo admite entrada en semestre de invierno. Aparte, cuota semestral de 82 EUR y tasa de solicitud de 100 EUR desde WS 2026/27. La tabla marca Informatik con asterisco que no se pudo leer.",
+    "vida": {
+      "valor": 11904,
+      "fuente": "https://daad.de/en/studying-in-germany/requirements/overview/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): DAAD indica 992 EUR/mes, 11.904 EUR/año en cuenta bloqueada (desde enero de 2025). 992 × 12 = 11.904. Cifra vista en resultado de búsqueda de DAAD; la página de Auswärtiges Amt no publica el monto."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -98,7 +105,6 @@
   ],
   "sin_dato": {
     "becas": "No se encontró una beca de pregrado específica para internacionales en las páginas accesibles; no se investigó DAAD en detalle.",
-    "aceptacion.tasa_pct": "FAU no publica tasa de aceptación del programa; no apareció en fuentes accesibles.",
-    "costo_anual.vida": "FAU no dio una cifra anual en las páginas accesibles; varias páginas del sitio tienen bloqueo anti-bots (Anubis)."
+    "aceptacion.tasa_pct": "FAU no publica tasa de aceptación del programa; no apareció en fuentes accesibles."
   }
 }

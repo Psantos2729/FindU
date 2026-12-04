@@ -38,9 +38,17 @@
   "matricula": {
    "valor": null
   },
-  "moneda": null,
+  "moneda": "USD",
   "anio_academico": null,
-  "nota": null
+  "nota": null,
+  "vida": {
+   "valor": 4800,
+   "fuente": "https://studyinindia.gov.in/faq",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+   "aproximado": true
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -86,6 +94,15 @@
    "via_indesgua": false,
    "url": "https://www.iitr.ac.in/internationalrelations/Fee.html",
    "verificado_en": "2026-11-28"
+  },
+  {
+   "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+   "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+   "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+   "via_indesgua": false,
+   "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+   "verificado_en": "2026-12-04",
+   "origen": "pais"
   }
  ],
  "fotos_busqueda": "Indian Institute of Technology Roorkee campus",
@@ -99,6 +116,11 @@
   {
    "nivel": "tomar-en-cuenta",
    "texto": "Matrícula para extranjeros es 200% de la de indios, pero el monto en rupias no se verificó en fuente oficial."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+   "origen": "pais"
   }
  ],
  "sin_dato": {

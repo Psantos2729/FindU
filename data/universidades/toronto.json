@@ -133,6 +133,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La beca Lester B. Pearson para entrar en septiembre de 2027 ya cerró (nominación el 9 de octubre de 2026)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ]
 }

@@ -33,7 +33,14 @@
     },
     "moneda": "CAD",
     "anio_academico": "2025-26",
-    "nota": "Cifra PROYECTADA en el calendario de matrícula del Office of Financial Affairs para Computer Science nivel 1 (internacional, anual). El calendario oficial 2026-27 es una hoja de cálculo que no se pudo abrir. Un agregador cita 59.606 CAD, sin confirmar."
+    "nota": "Cifra PROYECTADA en el calendario de matrícula del Office of Financial Affairs para Computer Science nivel 1 (internacional, anual). El calendario oficial 2026-27 es una hoja de cálculo que no se pudo abrir. Un agregador cita 59.606 CAD, sin confirmar.",
+    "vida": {
+      "valor": 23448,
+      "fuente": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fondos de manutención que IRCC exige a un solicitante soltero de permiso de estudio (fuera de Quebec), por año y sin contar matrícula ni transporte. 22.895 CAD aplica a solicitudes del 1 de enero de 2025 al 31 de agosto de 2026; desde el 1 de septiembre de 2026 sube a 23.448 CAD (monto vigente hoy, diciembre de 2026). Quebec tiene requisito propio fijado por su ministerio de inmigración. Se usa 23.448 CAD, el monto vigente desde el 1 de septiembre de 2026."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -147,10 +154,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las becas fuertes exigen promedios muy altos (97% para la de ingreso automático)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-    "costo_anual.vida": "El estimador de costos de future.mcmaster.ca no mostró cifras en el texto consultado."
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
   }
 }

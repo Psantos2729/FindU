@@ -28,9 +28,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "DKK",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 89112,
+      "fuente": "https://nyidanmark.dk/en-GB/Applying/Study/Higher%20education",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 7.426 DKK/mes (nivel 2026) × 12 meses, el máximo que se exige documentar. Según SIRI el requisito puede no aplicar si ya se pagó la matrícula."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -105,12 +112,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula no UE ronda 115,700 DKK/año en otras licenciaturas en inglés (2026); la de CS no está publicada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "En programas de educación superior aprobados por el Estado se puede trabajar 90 horas al mes de septiembre a mayo y tiempo completo en junio, julio y agosto. En programas no aprobados por el Estado, quien solicita desde el 2 de mayo de 2025 no tiene derecho a trabajar.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Computer Science no aparece en la tabla de tarifas leída; sin cifra oficial para este programa ni para 2027.",
     "becas": "AAU declara que no ofrece exenciones de matrícula ni becas para licenciaturas.",
-    "aceptacion.tasa_pct": "AAU no publica tasa de aceptación en las páginas leídas.",
-    "costo_anual.vida": "No se halló cifra anual oficial de AAU que incluya alojamiento."
+    "aceptacion.tasa_pct": "AAU no publica tasa de aceptación en las páginas leídas."
   }
 }

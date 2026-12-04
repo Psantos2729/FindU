@@ -1,0 +1,19 @@
+{
+  "nombre": "Jordania",
+  "moneda": "JOD",
+  "vida": {
+    "valor": 5760,
+    "moneda": "JOD",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://youapply.com/guides/living-expenses-2",
+    "nota": "Guía comercial de 2021 (visto solo en resumen de búsqueda; la página dio 403): 480 a 1.050 JOD/mes con renta. Se usó el límite bajo: 480 × 12 = 5.760 JOD; el alto daría 12.600. Amman es más caro que ciudades menores. Cifra antigua y de terceros; sin requisito oficial de fondos encontrado.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Busqué en el Ministerio de Educación Superior de Jordania (mohe.gov.jo) y en la web: sus convocatorias son para jordanos que estudian afuera. Solo hay referencias de terceros a programas de intercambio por convenios bilaterales, sin beca de pregrado abierta a guatemaltecos.",
+  "alertas": [],
+  "alias": [
+    "Jordan"
+  ]
+}

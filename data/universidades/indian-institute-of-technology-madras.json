@@ -43,7 +43,15 @@
     },
     "moneda": "INR",
     "anio_academico": "2025-26",
-    "nota": "Circular oficial de admisión 2025-26: matrícula de extranjeros INR 500,000 por semestre; el valor anual es 2 x 500,000 (aproximado). Además: cuotas únicas de INR 50,000 al ingresar, más cuotas semestrales y hostal aparte (total primer año pagable según la circular: INR 592,892 en el primer pago). El PDF oficial de cuotas 2026-27 (fees.iitm.ac.in) devolvió error 403 y no se pudo leer; un resumen de búsqueda sugiere cifras distintas (US$10,000 por semestre) pero no se verificó. Aplica el año 2025-26, no 2027-28."
+    "nota": "Circular oficial de admisión 2025-26: matrícula de extranjeros INR 500,000 por semestre; el valor anual es 2 x 500,000 (aproximado). Además: cuotas únicas de INR 50,000 al ingresar, más cuotas semestrales y hostal aparte (total primer año pagable según la circular: INR 592,892 en el primer pago). El PDF oficial de cuotas 2026-27 (fees.iitm.ac.in) devolvió error 403 y no se pudo leer; un resumen de búsqueda sugiere cifras distintas (US$10,000 por semestre) pero no se verificó. Aplica el año 2025-26, no 2027-28.",
+    "vida": {
+      "valor": 452367,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR. Convertido de USD 4,800 con data/tipos_cambio.json.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -74,7 +82,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "El ingreso a B.Tech es por JEE Advanced (examen conjunto de los IIT) seguido de asignación de asientos (JoSAA), según resumen de búsqueda. Los extranjeros pueden inscribirse directo a JEE Advanced sin JEE Main (fuente: jeeadv.ac.in, leída solo en resumen de búsqueda), máximo 2 intentos. Se pide pasaporte y visa, y seguro médico vigente. No se verificó la ruta DASA ni los plazos de 2027 (el folleto JEE Advanced 2027 sale entre dic 2026 y ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026). No se encontró requisito oficial de examen de inglés para pregrado."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Indian Institute of Technology Madras campus",
   "fotos": [
     {
@@ -119,11 +137,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No se confirmó la ruta DASA ni si Guatemala es elegible."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "No se encontró beca de pregrado abierta a extranjeros en páginas oficiales.",
-    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced.",
-    "costo_anual.vida": "No se encontró una cifra anual oficial única de costo de vida; hostal y comida se cobran por semestre en circulares aparte (ccw.iitm.ac.in)."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced."
   }
 }

@@ -135,10 +135,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las páginas oficiales int.technion.ac.il redirigían a error 404 al leerlas; datos tomados de resultados de búsqueda y de slimud.technion.ac.il."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante A/2 por lo general no permite trabajar. Hay excepciones, como permisos para maestría y doctorado en algunas universidades y el trámite desde dentro de Israel.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos; las becas listadas son para estudiantes de intercambio.",
-    "aceptacion.tasa_pct": "No publica tasa de aceptación; el Technion usa un puntaje Sekem (umbral estimado de CS: 91 en otoño 2026)."
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; el Technion usa un puntaje Sekem (umbral estimado de CS: 91 en otoño 2026).",
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en el portal del gobierno y en las universidades. Tel Aviv University estima unos 1.400 USD/mes en Tel Aviv (no oficial, en dólares, sin pasar a ILS) y Ben-Gurion da solo partidas sueltas en ILS. No se halló monto de visa ni estimación del Consejo de Educación Superior."
   }
 }

@@ -83,7 +83,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "ETH publica un rango de CHF 20.000 a 26.000 al año, no una cifra única.",
     "aceptacion.tasa_pct": "ETH no publica tasa de aceptación oficial para extranjeros; solo blogs no verificables."
   },
   "costo_anual": {
@@ -92,14 +91,17 @@
       "fuente": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
       "verificado_en": "2026-11-20"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "CHF",
     "anio_academico": "2026-27",
-    "nota": "Grupo 2 (tarifa triple) = CHF 2,190 por semestre x2 = 4,380/año, para quien no cumple criterios del grupo 1 (suizos, residentes, algunos UE/EFTA). Las tasas de semestre van aparte (grupo 1 paga 804 en total por semestre; el total del grupo 2 no figura). Tarifa vigente desde otoño 2025; no hay tarifa 2027-28 publicada."
+    "nota": "Grupo 2 (tarifa triple) = CHF 2,190 por semestre x2 = 4,380/año, para quien no cumple criterios del grupo 1 (suizos, residentes, algunos UE/EFTA). Las tasas de semestre van aparte (grupo 1 paga 804 en total por semestre; el total del grupo 2 no figura). Tarifa vigente desde otoño 2025; no hay tarifa 2027-28 publicada.",
+    "vida": {
+      "valor": 21000,
+      "fuente": "https://www.ibani.com/en/guides/proof-financial-means-student-visa-switzerland",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La ley federal no fija cifra; la fija cada cantón. Guías comerciales citan unos 21.000 CHF/año (Zúrich). No se encontró la cifra oficial cantonal.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

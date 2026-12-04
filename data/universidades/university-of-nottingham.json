@@ -42,7 +42,14 @@
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Tarifa internacional 2027/28 según la tabla oficial; la universidad se reserva el derecho de subirla cada año."
+    "nota": "Tarifa internacional 2027/28 según la tabla oficial; la universidad se reserva el derecho de subirla cada año.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -132,6 +139,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La beca de 5,000 GBP solo se aplica al primer año y no es combinable con otras becas competitivas de la universidad."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

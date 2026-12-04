@@ -1,0 +1,19 @@
+{
+  "nombre": "Suiza",
+  "moneda": "CHF",
+  "vida": {
+    "valor": 21000,
+    "moneda": "CHF",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://www.ibani.com/en/guides/proof-financial-means-student-visa-switzerland",
+    "nota": "La ley federal no fija cifra; la fija cada cantón. Guías comerciales citan unos 21.000 CHF/año (Zúrich). No se encontró la cifra oficial cantonal.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "No se encontró beca de gobierno suizo para pregrado de extranjeros en la búsqueda realizada.",
+  "alertas": [],
+  "alias": [
+    "Switzerland"
+  ]
+}

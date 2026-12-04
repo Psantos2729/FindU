@@ -68,6 +68,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El Tuition Grant reduce la matrícula casi a la mitad pero obliga a trabajar 3 años en Singapur."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con Student's Pass se necesita un permiso de trabajo para trabajar, igual que cualquier extranjero, salvo los casos de exención que defina el Ministerio de Trabajo (MOM).",
+      "origen": "pais"
     }
   ],
   "fotos": [

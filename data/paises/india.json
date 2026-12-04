@@ -1,0 +1,38 @@
+{
+  "nombre": "India",
+  "moneda": "INR",
+  "vida": {
+    "valor": 4800,
+    "moneda": "USD",
+    "tipo": "estimacion-gobierno",
+    "fuente": "https://studyinindia.gov.in/faq",
+    "aproximado": true,
+    "por_ciudad": null,
+    "nota": "El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR."
+  },
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas",
+      "elegible_guatemala": null,
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "claves": [
+        "ICCR",
+        "A2A",
+        "Indian Council for Cultural Relations"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "fuente": "https://iccr.gov.in/scholarship-faqs",
+      "aproximado": true
+    }
+  ],
+  "alias": []
+}

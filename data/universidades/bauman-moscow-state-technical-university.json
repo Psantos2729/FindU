@@ -28,9 +28,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "RUB",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 360000,
+      "fuente": "https://hse.ru/recommends/costs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): HSE (universidad estatal) estima gastos básicos de 25.000 a 35.000 RUB/mes; se usó el punto medio de 30.000 × 12. No es cifra de gobierno ni de visa, y varía por ciudad (otras fuentes dan 40.000-70.000 RUB/mes en Moscú). La página de Study in Russia solo dio el rango de renta de 500 a 35.000 RUB/mes.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -66,7 +74,7 @@
       "nombre": "Cupo del Gobierno ruso (Rossotrudnichestvo)",
       "cobertura": "No especificada en la fuente consultada; plazas limitadas y competitivas",
       "convocatoria": "Por medio de Rossotrudnichestvo en el país de origen; fechas no verificadas",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://studyinrussia.ru/en/university-show/99/admission-rules",
       "verificado_en": "2026-12-04"
     }
@@ -119,7 +127,6 @@
   ],
   "sin_dato": {
     "costo_anual": "Busqué en bmstu.ru y en páginas de precios del sitio (isot.bmstu.ru, kf.bmstu.ru): las tablas 2026/27 son para ciudadanos rusos y no hay precio publicado para extranjeros en pregrado. Solo apareció 235,000 RUB para el curso preparatorio (año no indicado).",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad ni en fuentes oficiales.",
-    "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas oficiales consultadas."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad ni en fuentes oficiales."
   }
 }

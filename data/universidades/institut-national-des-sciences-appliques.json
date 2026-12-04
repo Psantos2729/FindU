@@ -33,7 +33,14 @@
   },
   "moneda": "EUR",
   "anio_academico": "2025-26",
-  "nota": "Derechos diferenciados para extracomunitarios, primeros dos años (3.941 EUR el tercero), según la guía 2025-26. El monto de 2026-27 no es definitivo. INSA exonera parcialmente a ciertos admitidos: se pagaron 628 EUR en 2025-26."
+  "nota": "Derechos diferenciados para extracomunitarios, primeros dos años (3.941 EUR el tercero), según la guía 2025-26. El monto de 2026-27 no es definitivo. INSA exonera parcialmente a ciertos admitidos: se pagaron 628 EUR en 2025-26.",
+  "vida": {
+   "valor": 10530,
+   "fuente": "https://france-visas.gouv.fr/accueil",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (requisito-visa): France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar."
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -72,12 +79,16 @@
   {
    "nivel": "tomar-en-cuenta",
    "texto": "Un proyecto ministerial podría bajar la exoneración posible al 10%, y los derechos 2026-27 estaban sujetos a cambio."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+   "origen": "pais"
   }
  ],
  "sin_dato": {
   "becas": "Solo se vio exoneración parcial de derechos (comisión social, jurados específicos); becas externas no buscadas.",
   "aceptacion.tasa_pct": "No se halló.",
-  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
-  "costo_anual.vida": "No se halló."
+  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
  }
 }

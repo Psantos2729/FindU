@@ -119,6 +119,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La página de costos suma unos 28,842 CAD por término en residencia; el estimado de vida usa 8,707 CAD por término (vivienda, comida y libros)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

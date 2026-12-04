@@ -41,6 +41,11 @@
     {
       "nivel": "riesgo",
       "texto": "Matrícula de unos £43,500 al año sin beca verificada para internacionales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -62,7 +67,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "no obtenido",
     "aceptacion.tasa_pct": "No se encontró una cifra, ni oficial ni aproximada",
     "becas": "no consultado por límite de llamadas"
   },
@@ -72,14 +76,16 @@
       "fuente": "https://digital.ucas.com/coursedisplay/courses/36aa55a9-ba3a-f1c3-bae3-7f249a3d569a",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "GBP",
     "anio_academico": "2025/26 (los que entren después pagarán más)",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 18840,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

@@ -32,7 +32,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "EUR 4,500 al año para no UE en FEKT; EUR 1,000 para UE y ucranianos. Pago solo en euros antes del 15 de septiembre. La página no indica el año exacto de la tarifa (las reglas citadas son de 2026)."
+    "nota": "EUR 4,500 al año para no UE en FEKT; EUR 1,000 para UE y ucranianos. Pago solo en euros antes del 15 de septiembre. La página no indica el año exacto de la tarifa (las reglas citadas son de 2026).",
+    "vida": {
+      "valor": 4742,
+      "fuente": "https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fórmula oficial: 15 × 3.130 CZK el primer mes + 2 × 3.130 por cada mes adicional. Para 12 meses: 46.950 + 11 × 6.260 = 115.810 CZK. El mínimo de subsistencia de 3.130 CZK rige desde el 1 de enero de 2023; no se confirmó si cambió en 2026. Menores de 18 años muestran la mitad. Convertido de CZK 115,810 con data/tipos_cambio.json."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -70,7 +77,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Examen escrito propio (matemáticas, física e informática) del 22 al 25 de marzo de 2027 más evaluación de inglés. Tasa de solicitud EUR 28, plazo 31 de marzo. No verifiqué si el bachillerato guatemalteco requiere nostrificación. La exención de IELTS/TOEFL que menciona la página es solo para maestría."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas del Gobierno Checo para países en desarrollo (MŠMT), incluye pregrado",
+      "cobertura": "Becas de gobierno con programas de grado en checo (áreas selectas) y en inglés. No se verificó el monto exacto.",
+      "convocatoria": "Convocatoria anual del MŠMT para el curso 2026/2027; fechas no verificadas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Brno University of Technology campus",
   "fotos": [
     {
@@ -110,8 +127,6 @@
     }
   ],
   "sin_dato": {
-    "becas": "La página de solicitud solo enlaza a una sección general de becas; no encontré becas de pregrado para internacionales.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por BUT/FEKT; solo se informa examen de admisión.",
-    "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas de FEKT consultadas."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por BUT/FEKT; solo se informa examen de admisión."
   }
 }

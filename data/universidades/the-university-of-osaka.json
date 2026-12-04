@@ -43,7 +43,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2027-28",
-    "nota": "Calculado de las cifras oficiales: 267.900 JPY por semestre en pregrado (más 282.000 JPY de inscripción única). Corresponde a IUPS, que no tiene informática."
+    "nota": "Calculado de las cifras oficiales: 267.900 JPY por semestre en pregrado (más 282.000 JPY de inscripción única). Corresponde a IUPS, que no tiene informática.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -74,7 +81,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Sin bachelor de Computer Science en inglés. IUPS ofrece solo Química, Matemáticas, Física y Biología; primer año mayormente en inglés y luego japonés, con 6 meses previos de japonés. Costo de vida estimado por la universidad: 100.000 a 120.000 JPY al mes. Cuota de postulación 26.800 JPY."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca MEXT de pregrado (Undergraduate Students, recomendación de embajada)",
+      "cobertura": "Cinco años (siete en medicina y veterinaria) con un año de japonés preparatorio; incluye matrícula, estipendio mensual y pasaje (montos no verificados en la página consultada).",
+      "convocatoria": "Postulación por la embajada o consulado de Japón, normalmente abril a mayo del año anterior; para 2027 el calendario de Guatemala no se halló; en otras embajadas el resultado final llega en febrero INDESGUA: Pregrado cierra 27 feb 2027 (puede cerrar antes si se agotan cupos). Universidad, no gobierno. (https://indesgua.org.gt/kyoto-university-of-advanced-sciences-kuas-scholarships/)",
+      "via_indesgua": true,
+      "url": "https://studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "The University of Osaka campus",
   "fotos": [
     {
@@ -115,10 +132,14 @@
     {
       "nivel": "riesgo",
       "texto": "IUPS exige JLPT N3 y pasa a clases mayormente en japonés desde el segundo año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "No leí becas de pregrado para internacionales en las páginas consultadas.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; IUPS usa examen de admisión propio."
   }
 }

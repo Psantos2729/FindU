@@ -38,9 +38,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "JPY",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -78,7 +85,17 @@
     "tipo_admision": "holistica",
     "nota": "Solo ingreso en septiembre. Plazos septiembre 2027: periodo I 21-oct-2026 a 2-dic-2026; periodo II 4-dic-2026 a 27-ene-2027; periodo III 24-feb-2027 a 7-abr-2027. Elegibilidad del bachillerato guatemalteco no verificada (está en la guía de solicitud PEARL, PDF no legible). Keio indica que no hay puntaje mínimo de corte."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca MEXT de pregrado (Undergraduate Students, recomendación de embajada)",
+      "cobertura": "Cinco años (siete en medicina y veterinaria) con un año de japonés preparatorio; incluye matrícula, estipendio mensual y pasaje (montos no verificados en la página consultada).",
+      "convocatoria": "Postulación por la embajada o consulado de Japón, normalmente abril a mayo del año anterior; para 2027 el calendario de Guatemala no se halló; en otras embajadas el resultado final llega en febrero INDESGUA: Pregrado cierra 27 feb 2027 (puede cerrar antes si se agotan cupos). Universidad, no gobierno. (https://indesgua.org.gt/kyoto-university-of-advanced-sciences-kuas-scholarships/)",
+      "via_indesgua": true,
+      "url": "https://studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Keio University campus",
   "fotos": [
     {
@@ -123,11 +140,15 @@
     {
       "nivel": "riesgo",
       "texto": "No se encontró pregrado de Computer Science en inglés; el único programa en inglés hallado (PEARL) es de Economía."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Las páginas de Keio solo enlazan PDFs de tarifas (AY2027 Academic Fees) que no se pudieron leer con herramientas web; no hay cifra verificada.",
-    "becas": "Keio ofrece becas propias (página de Scholarships no leída en detalle); las becas MEXT no están disponibles para estudiantes PEARL.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
   }
 }

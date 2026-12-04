@@ -62,6 +62,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "De TOEFL solo se acepta la versión Australia; Home Edition no."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -83,7 +88,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "Solo hay rangos mensuales por rubro (visto en resumen de búsqueda); el requisito de visa de A$24,505 al año es mínimo migratorio, no un presupuesto oficial.",
     "aceptacion.tasa_pct": "Sydney no publica tasa de aceptación por programa ni por internacionales.",
     "costo_anual": "Dato de matrícula ya existente en el proyecto; no se verificó la tarifa de la doble titulación."
   },
@@ -94,14 +98,16 @@
       "verificado_en": "2026-11-14",
       "aproximado": true
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "AUD",
     "anio_academico": "2027",
-    "nota": "Las páginas consultadas no dan costo de vida."
+    "nota": "Las páginas consultadas no dan costo de vida.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

@@ -1,0 +1,19 @@
+{
+  "nombre": "Catar",
+  "moneda": "QAR",
+  "vida": {
+    "valor": 52152,
+    "moneda": "QAR",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://qogentglobal.com/study-in-qatar/finance/living-costs",
+    "nota": "Presupuesto anual 2026-27 de Carnegie Mellon Qatar para un estudiante de primer año en residencia, citado por Qogent Global: 52.152 QAR (vivienda, comida, materiales, gastos personales y viaje; sin matrícula). Fuera del campus: cuarto compartido en Qatar University 1.100 a 1.300 QAR/mes por estudiante, individual 2.000 a 2.600. No se halló requisito oficial de fondos ni estimación del gobierno.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "La Beca Amiri (UDST) cubre matrícula, mensualidad, vivienda, seguro y pasaje para internacionales, pero solo para UDST, no una lista amplia (https://www.udst.edu.qa/node/2472; ventana otoño 2027: 10 enero a 31 marzo 2027; 90% de promedio, SAT/IELTS). El plan de becas del Ministerio de Educación es para cataríes. Un programa para residentes en Qatar University (500 QAR mensuales) solo aparece en sitios de terceros y no se confirmó en página oficial. HBKU/Qatar Foundation: la página oficial solo cubre posgrado.",
+  "alertas": [],
+  "alias": [
+    "Qatar"
+  ]
+}

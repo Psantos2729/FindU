@@ -90,7 +90,17 @@
     "tipo_admision": "holistica",
     "nota": "Cumplir el mínimo no garantiza ingreso: hay cupo y revisión holística de documentos. Sin examen de inglés válido se rinde el examen de ODTÜ y, si no se aprueba, se cursa un año de preparatoria. Plazo 2026-27: 1 jun a 12 jul 2026; fechas 2027-28 no publicadas. No se exige puntaje para postular; TOEFL iBT 75 exime del año de preparatoria de inglés. IELTS rendido desde el 24 dic 2022 ya no se acepta según la página, y no apareció el mínimo IELTS."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas Türkiye Burslari (pregrado, pregrado asociado, máster y doctorado)",
+      "cobertura": "Beca del gobierno turco (YTB). El detalle de cobertura (matrícula, alojamiento, estipendio) no se verificó en esta búsqueda.",
+      "convocatoria": "Convocatoria anual de enero a febrero (la de 2026 fue del 10 de enero al 20 de febrero); no se confirmó la fecha de 2027",
+      "via_indesgua": false,
+      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Middle East Technical University campus",
   "fotos": [
     {
@@ -131,10 +141,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Mínimos de SAT/IB/A-level no verificados; el cupo internacional de Ingeniería Informática es solo 22."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "Solo vi descuento de 25% por familia con residencia en Turquía; ODTÜ puede dar descuento o exención al 10% de estudiantes internacionales, sin convocatoria concreta leída.",
-    "aceptacion.tasa_pct": "METU no publica tasa de aceptación; solo cupo de 22 plazas internacionales en Ingeniería Informática (2026-27)."
+    "aceptacion.tasa_pct": "METU no publica tasa de aceptación; solo cupo de 22 plazas internacionales en Ingeniería Informática (2026-27).",
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   }
 }

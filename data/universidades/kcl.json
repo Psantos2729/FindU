@@ -22,14 +22,16 @@
       "fuente": null,
       "verificado_en": null
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "GBP",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 18840,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -95,6 +97,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Matrícula con ambigüedad (42 900 y 35 800 GBP en el código de la página); depósito de 2 000 GBP."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "King's College London Strand campus",
@@ -119,7 +126,6 @@
   "sin_dato": {
     "costo_anual": "La página muestra dos cifras (GBP 42.900 y 35.800) sin año claro; por confirmar.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial para el programa.",
-    "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales leídas; solo un fondo de dificultades (International Hardship Fund) para estudiantes ya matriculados.",
-    "costo_anual.vida": "KCL no publicó una cifra anual única en las páginas leídas."
+    "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales leídas; solo un fondo de dificultades (International Hardship Fund) para estudiantes ya matriculados."
   }
 }

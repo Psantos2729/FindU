@@ -32,7 +32,15 @@
     },
     "moneda": "EUR",
     "anio_academico": "2027-28",
-    "nota": "Tarifa nueva para estudiantes no-EEE que se inscriben por primera vez desde 2027-28: cuota fija 317,70 EUR más créditos; total de 60 créditos = 12.557,70 EUR. En 2026-27 un no-EEE en programa en neerlandés pagaba 1.181,40 EUR por 60 créditos."
+    "nota": "Tarifa nueva para estudiantes no-EEE que se inscriben por primera vez desde 2027-28: cuota fija 317,70 EUR más créditos; total de 60 créditos = 12.557,70 EUR. En 2026-27 un no-EEE en programa en neerlandés pagaba 1.181,40 EUR por 60 créditos.",
+    "vida": {
+      "valor": 12744,
+      "fuente": "https://uclouvain.be/en/international/administrativeprocedures/blocked-account",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para 2026-2027 se exigen 1.062 EUR netos/mes (fijado por decreto real e indexado). 1.062 × 12 = 12.744. Cifra tomada de universidades y prensa porque la página de la Oficina de Extranjería mostraba la cifra vieja (835) o pedía verificación; por eso se marca aproximado.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -113,10 +121,14 @@
     {
       "nivel": "riesgo",
       "texto": "Desde 2027-28 los no-EEE nuevos pagan unos 12.558 EUR por 60 créditos, frente a 1.181 EUR en 2026-27."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bélgica subió el umbral financiero para estudiantes no europeos y lo indexa cada año; para 2026-2027 son 1.062 EUR al mes.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada en fuentes oficiales; acceso en Flandes es abierto para bachelor, salvo algunos programas.",
-    "costo_anual.vida": "No se encontró estimación oficial de costo de vida de UGent en las páginas consultadas (la página 'fees' hallada era del campus de Corea)."
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada en fuentes oficiales; acceso en Flandes es abierto para bachelor, salvo algunos programas."
   }
 }

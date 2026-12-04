@@ -43,7 +43,14 @@
     },
     "moneda": "JPY",
     "anio_academico": "2026-27 (año no definido en la página)",
-    "nota": "Matrícula anual de pregrado 535,800 JPY más cuota de admisión única 282,000 JPY y tasa de solicitud 17,000 JPY. La página no define el año académico; un folleto 2026 (resumen de búsqueda, no leído) menciona revisión de tarifas desde abril de 2027."
+    "nota": "Matrícula anual de pregrado 535,800 JPY más cuota de admisión única 282,000 JPY y tasa de solicitud 17,000 JPY. La página no define el año académico; un folleto 2026 (resumen de búsqueda, no leído) menciona revisión de tarifas desde abril de 2027.",
+    "vida": {
+      "valor": 1260000,
+      "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): Study in Japan (JASSO), encuesta 2023 a estudiantes extranjeros con fondos privados: promedio nacional 105.000 JPY/mes sin gastos de estudio × 12. La vivienda promedia 41.000 JPY/mes a nivel nacional y 57.000 en Tokio; el total por ciudad no se confirmó en fuente oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -88,7 +95,7 @@
       "nombre": "MEXT Scholarship (vía FGL)",
       "cobertura": "Estipendio mensual de JPY 119,000 durante 4 años, pasaje aéreo y exención de matrícula",
       "convocatoria": "Hasta 8 recomendaciones entre los 3 cursos; datos de ingreso octubre 2025",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
       "verificado_en": "2026-11-20"
     },
@@ -145,10 +152,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Fechas de octubre de 2027 no publicadas; solicitud típica en enero y EJU previo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con visa de estudiante se necesita permiso migratorio para trabajar y el tope es 28 horas por semana en periodo lectivo (8 horas diarias en vacaciones). Trabajar sin permiso puede causar deportación. Dato de guías universitarias, no del organismo migratorio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "Solo hay rangos mensuales (80,000-150,000 JPY); no hay cifra anual oficial con alojamiento."
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
   }
 }

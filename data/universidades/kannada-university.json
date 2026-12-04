@@ -28,9 +28,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "USD",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 4800,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -57,7 +65,17 @@
     "tipo_admision": "numerica",
     "nota": "El sitio oficial solo muestra el nombre de la institución; según agregadores (no oficiales) la admisión de pregrado es por mérito en el examen de calificación. Contacto sugerido: registrar@kannadauniversity.org. No es una opción para CS. La universidad se centra en lengua y cultura kannada; no encontré requisito de inglés ni admisión para internacionales."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Kannada University campus",
   "fotos": [
     {
@@ -91,13 +109,16 @@
     {
       "nivel": "riesgo",
       "texto": "Universidad de enfoque lingüístico y artístico (idioma kannada) en Hampi; sin evidencia de admisión a internacionales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "La universidad no ofrece carrera de Computer Science y no encontré tarifa para internacionales; solo agregadores (Careers360) mencionan unos 60,000 INR/año para BVA, sin fuente oficial.",
-    "becas": "No encontré becas para internacionales de pregrado; la universidad no tiene la carrera buscada.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada.",
-    "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
-    "costo_anual.vida": "No encontré costo de vida publicado por la universidad."
+    "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
   }
 }

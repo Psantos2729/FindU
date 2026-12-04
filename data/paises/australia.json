@@ -1,0 +1,23 @@
+{
+  "nombre": "Australia",
+  "moneda": "AUD",
+  "vida": {
+    "valor": 29710,
+    "moneda": "AUD",
+    "tipo": "requisito-visa",
+    "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "nota": "Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial.",
+    "aproximado": false,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Busqué en dfat.gov.au y studyaustralia.gov.au. Australia Awards Scholarships cubre pregrado, pero solo para países participantes; no hallé a Guatemala ni a ningún país latinoamericano en la lista y la página oficial de países no cargó completa.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    }
+  ],
+  "alias": []
+}

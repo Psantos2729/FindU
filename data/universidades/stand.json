@@ -50,6 +50,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Computer Science aquí rankea bajo en QS por materia (451-500), aunque la universidad está en el puesto 115."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos": [
@@ -71,7 +76,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual.vida": "Sin cifra oficial.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
@@ -80,14 +84,16 @@
       "fuente": "https://www.st-andrews.ac.uk/study/undergraduate/fees/world/",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "GBP",
     "anio_academico": "2026-27",
-    "nota": "La página de tarifas no da costo de vida."
+    "nota": "La página de tarifas no da costo de vida.",
+    "vida": {
+      "valor": 14436,
+      "fuente": "https://www.gov.uk/student-visa/money",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): UKVI exige 1.570 GBP/mes en Londres y 1.203 GBP/mes fuera de Londres, contando como máximo 9 meses (14.130 y 10.827 GBP). Se anualizó a 12 meses: 1.570 × 12 = 18.840 (Londres); 1.203 × 12 = 14.436 (fuera de Londres). Además hay que cubrir la matrícula del primer año. Valor general = fuera de Londres; Londres va en por_ciudad."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

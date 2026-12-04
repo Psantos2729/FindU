@@ -43,7 +43,15 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Precio aproximado del curso en primera matrícula para estudiantes extracomunitarios que publica la página del grado (240 ECTS en total)."
+    "nota": "Precio aproximado del curso en primera matrícula para estudiantes extracomunitarios que publica la página del grado (240 ECTS en total).",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {

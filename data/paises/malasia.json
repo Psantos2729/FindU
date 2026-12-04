@@ -1,0 +1,25 @@
+{
+  "nombre": "Malasia",
+  "moneda": "MYR",
+  "vida": {
+    "valor": 24000,
+    "moneda": "MYR",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://www.study-abroad.org/blog/my-student-visa-guide/",
+    "nota": "Guía no oficial: unos 2.000 MYR/mes que se piden demostrar para el Student Pass × 12, sin matrícula. Ni Inmigración ni EMGS publicaron un monto en las páginas consultadas; otras guías dan 15.000-20.000 (matrícula y vida juntas) y 18.000-30.000 al año.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "Se buscó beca de gobierno de pregrado de Malasia para extranjeros (Study Malaysia, Inmigración); no apareció ninguna convocatoria de pregrado abierta a guatemaltecos.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes internacionales pueden trabajar a tiempo parcial hasta 20 horas por semana solo en vacaciones de más de 7 días y en sectores autorizados; infringirlo puede cancelar el Student Pass.",
+      "fuente": "https://educationmalaysia.gov.my/jobs-and-careers/"
+    }
+  ],
+  "alias": [
+    "Malaysia"
+  ]
+}

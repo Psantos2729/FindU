@@ -48,6 +48,14 @@
       "min": 99080,
       "max": 120440,
       "nota": "Estimado oficial 'solo referencia': NT$49,540-60,220 por semestre (campus Yangming, otras facultades) y NT$49,540-57,890 (campus Chiaotung, todos los departamentos); multiplicado por 2 semestres. No lista Ciencias de la Computación por separado."
+    },
+    "vida": {
+      "valor": 100000,
+      "fuente": "https://oia.ntu.edu.tw/en/internationalstudents/allyouneedtoknow/fees/costofliving",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La Universidad Nacional de Taiwán (Taipei) estima 50.000 TWD de gastos de vida por semestre × 2 semestres. No hay cifra nacional oficial de Study in Taiwan. Fuera de Taipei es menor (universidades de Taichung y Kaohsiung reportan 7.000 a 15.000 TWD/mes). El estipendio de la beca MOE es 15.000 TWD/mes (180.000/año).",
+      "aproximado": true
     }
   },
   "aceptacion": {
@@ -79,7 +87,26 @@
     "tipo_admision": "numerica",
     "nota": "Postulación internacional por la Oficina de Asuntos Internacionales: ingreso otoño 2027 con sistema en línea del 20-dic-2026 al 15-mar-2027, resultados a mediados de mayo; tasa NT$2,000 por departamento, máximo 3 departamentos. Departamentos en chino piden TOCFL A2; diploma y notas deben autenticarse en una oficina de Taiwán. No se verificó si se aceptan bachilleratos guatemaltecos ni el programa de CS en inglés."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Taiwan Scholarship del Ministerio de Educación (MOE) de pregrado",
+      "cobertura": "Estipendio de 15.000 TWD/mes para pregrado, matrícula y cuotas hasta 40.000 TWD por semestre; hasta 4 años de pregrado. No cubre alojamiento, seguro ni internet.",
+      "convocatoria": "Solicitudes del 1 de febrero al 30 de abril de cada año, vía la misión de Taiwán en el país del solicitante (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.roc-taiwan.org/uploads/sites/16/2022/01/2025-updated-Taiwan-Scholarship-Guidelines.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "nombre": "Becas MOFA Taiwan Fellowship e ICDF de pregrado",
+      "cobertura": "Beca completa: estipendio mensual, colegiatura, alojamiento y boleto aéreo. MOFA incluye un año de mandarín y cuatro de pregrado. ICDF ofrece programas de pregrado en universidades socias (la lista de carreras es del 2021).",
+      "convocatoria": "Segeplan recibe los expedientes junto con la Embajada de Taiwán en Guatemala; ICDF 2026 se cerró el 15 de marzo de 2026, la de 2027 aún no se halló INDESGUA: Convocatoria abierta del 1 dic 2026 al 15 mar 2027 (catálogo 2027). Licenciatura solo para países con relaciones diplomáticas con Taiwán; Guatemala figura elegible. Principalmente ingeniería y ciencias, en inglés. Beca completa. (https://indesgua.org.gt/taiwan-programa-de-becas-icdf/)",
+      "via_indesgua": true,
+      "url": "https://agn.gt/abren-convocatoria-para-estudiar-en-la-republica-de-china-taiwan",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "National Yang Ming Chiao Tung University campus",
   "fotos": [
     {
@@ -120,11 +147,20 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La cifra de matrícula es un estimado oficial 'solo para referencia'; el anuncio vigente de la oficina de registro manda."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala mantiene relaciones diplomáticas con Taiwán, por eso las becas se tramitan en la Embajada de Taiwán en Guatemala.",
+      "origen": "pais"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes extranjeros pueden trabajar hasta 20 horas por semana en el semestre (sin límite en vacaciones) solo con permiso de trabajo del Ministerio de Trabajo; trabajar sin permiso se multa con 30.000 a 150.000 TWD. Dato de páginas universitarias, no del ministerio.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 99080–120440 TWD.",
-    "becas": "Se buscó becas de pregrado para internacionales en las páginas de NYCU consultadas; solo se vio mención a becas para intercambio.",
     "aceptacion.tasa_pct": "Se buscó tasa de aceptación en el sitio de NYCU y su departamento de CS; no publican tasa para pregrado internacional."
   }
 }

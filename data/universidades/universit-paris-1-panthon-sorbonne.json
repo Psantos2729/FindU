@@ -25,7 +25,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "Tarifa de licence para extracomunitarios con derechos diferenciados (2,902 EUR); la tarifa estándar es 178 EUR. Hay exenciones (p. ej. países menos adelantados, convenios, estudiantes ya inscritos en 2025-26) y más la contribución CVEC. Una página de Paris 1 menciona 2,895 EUR, por lo que se marca aproximado. No encontré una tarifa propia de MIASHS."
+    "nota": "Tarifa de licence para extracomunitarios con derechos diferenciados (2,902 EUR); la tarifa estándar es 178 EUR. Hay exenciones (p. ej. países menos adelantados, convenios, estudiantes ya inscritos en 2025-26) y más la contribución CVEC. Una página de Paris 1 menciona 2,895 EUR, por lo que se marca aproximado. No encontré una tarifa propia de MIASHS.",
+    "vida": {
+      "valor": 10530,
+      "fuente": "https://france-visas.gouv.fr/accueil",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -76,11 +83,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Paris 1 aplica parcialmente los derechos diferenciados en 2026-27 y las reglas de exención cambiaron por decreto de mayo de 2026; confirmar tarifa personal."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "becas": "Parcoursup indica que la formación da derecho a becas, pero no encontré becas específicas para internacionales de pregrado en Paris 1.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa.",
-    "costo_anual.vida": "No encontré estimación de costo de vida publicada por Paris 1 en las páginas consultadas."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa."
   }
 }

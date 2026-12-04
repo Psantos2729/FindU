@@ -32,14 +32,16 @@
       "fuente": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science",
       "verificado_en": "2026-11-14"
     },
-    "vida": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
-    },
     "moneda": "AUD",
     "anio_academico": "2026 (primer año, indicativo)",
-    "nota": "Costo total de la carrera: unos AUD 192,500 de matrícula."
+    "nota": "Costo total de la carrera: unos AUD 192,500 de matrícula.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -93,6 +95,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Muy selectivo: el puntaje mínimo de ingreso en 2026 fue 97.0 (ATAR o equivalente)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "fotos_busqueda": "UNSW Kensington campus",
@@ -116,7 +123,6 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "no publicada",
-    "becas": "no consultado",
-    "costo_anual.vida": "no obtenido"
+    "becas": "no consultado"
   }
 }

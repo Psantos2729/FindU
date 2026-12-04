@@ -146,6 +146,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No existe un 'Bachelor of Science in Computer Science' en Curtin; el programa usado es el Bachelor of Computing con major en Computer Science. Costo de vida de 24.700 AUD sale de 475 AUD por semana recomendada por Curtin x 52."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

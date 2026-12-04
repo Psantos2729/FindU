@@ -1,0 +1,17 @@
+{
+  "nombre": "Israel",
+  "moneda": "ILS",
+  "vida": {
+    "razon": "Se buscó una cifra oficial en el portal del gobierno y en las universidades. Tel Aviv University estima unos 1.400 USD/mes en Tel Aviv (no oficial, en dólares, sin pasar a ILS) y Ben-Gurion da solo partidas sueltas en ILS. No se halló monto de visa ni estimación del Consejo de Educación Superior."
+  },
+  "becas": [],
+  "becas_razon": "Se buscó en el portal del gobierno y en la web becas del gobierno israelí para pregrado de extranjeros; no se encontró ninguna.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante A/2 por lo general no permite trabajar. Hay excepciones, como permisos para maestría y doctorado en algunas universidades y el trámite desde dentro de Israel.",
+      "fuente": "https://www.tel-aviv.gov.il/en/WorkAndStudy/Pages/StudentVisa.aspx"
+    }
+  ],
+  "alias": []
+}

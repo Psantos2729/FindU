@@ -43,7 +43,15 @@
     },
     "moneda": "CNY",
     "anio_academico": "2026-27",
-    "nota": "Cifra de Studyportals para Software Engineering en inglés (no es Computer Science puro); no se encontró tarifa en la web oficial de SCU."
+    "nota": "Cifra de Studyportals para Software Engineering en inglés (no es Computer Science puro); no se encontró tarifa en la web oficial de SCU.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -86,7 +94,7 @@
       "nombre": "Chinese Government Scholarship (CSC)",
       "cobertura": "Beca completa: matrícula, alojamiento en campus, seguro médico y estipendio mensual (según descripción del programa China Link de SCU)",
       "convocatoria": "Ciclo anual; confirmar si aplica a pregrado en la convocatoria 2027",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://global.scu.edu.cn/oso/article/details/caf722e1-9e76-4376-b9a9-8f3eaa47e5c6?lang=en",
       "verificado_en": "2026-11-28"
     }
@@ -135,6 +143,11 @@
     {
       "nivel": "riesgo",
       "texto": "Matrícula y detalles de beca de pregrado no confirmados en fuente oficial; la guía de CSC encontrada parece orientada a posgrado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

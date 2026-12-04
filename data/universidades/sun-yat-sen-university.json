@@ -42,7 +42,15 @@
     },
     "moneda": "CNY",
     "anio_academico": "2025-26",
-    "nota": "Tarifa para ciencias naturales, ingeniería y agricultura según la guía de ingreso 2025 para licenciatura; no se encontró guía 2027. Seguro adicional 800 CNY/año."
+    "nota": "Tarifa para ciencias naturales, ingeniería y agricultura según la guía de ingreso 2025 para licenciatura; no se encontró guía 2027. Seguro adicional 800 CNY/año.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -85,7 +93,7 @@
       "nombre": "Chinese Government Scholarship (Bilateral Program)",
       "cobertura": "Total o parcial",
       "convocatoria": "Normalmente enero a principios de abril, vía embajada o consulado chino",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://iso.sysu.edu.cn/en/application/scholarship/1417807.htm",
       "verificado_en": "2026-11-28"
     }
@@ -130,6 +138,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Las cifras corresponden a la guía de ingreso 2025; confirmar la guía de ingreso 2027 cuando se publique."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

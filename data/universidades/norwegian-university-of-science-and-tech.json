@@ -38,9 +38,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "NOK",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 170368,
+      "fuente": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 170.368 NOK por año académico (15.488 NOK/mes × 11), según UDI. La página no indica el año académico; una guía de UDI lo ubica en 2026-27."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -116,6 +123,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Con bachillerato guatemalteco probablemente se pida 1 año universitario previo (GSU); verificar con NTNU."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar hasta 20 horas por semana (incluido trabajo remoto) y tiempo completo en vacaciones. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

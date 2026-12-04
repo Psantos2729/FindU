@@ -131,6 +131,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La matrícula de Computing Science sube 26 % para quienes empiezan en otoño de 2027 (ya reflejado en el costo)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ]
 }

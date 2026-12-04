@@ -28,9 +28,16 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "EUR",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 10530,
+      "fuente": "https://france-visas.gouv.fr/accueil",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): France-Visas indica que desde el 1-ago-2026 se exigen al menos 877,50 EUR/mes (antes 615). 877,50 × 12 = 10.530. Visto en resumen de búsqueda; la página dio 403 al abrirla; confirmar."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -110,12 +117,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Equivalencia del bachillerato guatemalteco no confirmada en la página."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto mínimo mensual para la visa de estudiante subió de 615 a 877,50 EUR para solicitudes desde el 1 de agosto de 2026.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Los 178 EUR son la tarifa nacional. A estudiantes no UE se les cobra la tarifa diferenciada (unos 2.895 EUR según prensa) salvo exoneración que Sorbonne concede a pedido; no se leyó en página oficial.",
     "becas": "No se halló beca de licence abierta a guatemaltecos en las páginas leídas; la exoneración de derechos diferenciados reduce el costo.",
-    "aceptacion.tasa_pct": "La facultad no publica criterios ni tasa de aceptación.",
-    "costo_anual.vida": "No se halló cifra anual oficial única que incluya alojamiento."
+    "aceptacion.tasa_pct": "La facultad no publica criterios ni tasa de aceptación."
   }
 }

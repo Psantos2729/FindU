@@ -1,0 +1,41 @@
+{
+  "nombre": "Egipto",
+  "moneda": "EGP",
+  "vida": {
+    "valor": 96000,
+    "moneda": "EGP",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://www.study-abroad.org/blog/eg-scholarships-guide/",
+    "nota": "Guía comercial: El Cairo 8.000 a 15.000 EGP/mes. Se usó el límite bajo: 8.000 × 12 = 96.000 EGP; el alto daría 180.000. No hallé estimación oficial ni requisito de fondos de visa. Referencia en USD de la American University in Cairo 2026-27: alojamiento 2.780, comida 4.300, apartamento fuera del campus 4.000 (https://www.aucegypt.edu/students/consumer-information/cost-attendance); es universidad privada cara, no representativa de una pública.",
+    "aproximado": true,
+    "por_ciudad": {
+      "El Cairo": 96000
+    }
+  },
+  "becas": [
+    {
+      "nombre": "Becas del gobierno egipcio para extranjeros (Wafedeen / Oficina de Asuntos Culturales y Educativos)",
+      "cobertura": "Según guías de terceros: matrícula en universidad pública egipcia, estipendio modesto (1.500 a 3.000 EGP/mes) y a veces residencia. Los datos se contradicen entre fuentes; no se confirmaron en página oficial.",
+      "convocatoria": "Postulación vía el portal de estudiantes extranjeros (wafeden.gov.eg) y nominación del gobierno de origen o de la embajada egipcia; ciclo anual, fechas no confirmadas.",
+      "elegible_guatemala": null,
+      "via_indesgua": false,
+      "url": "http://www.wafeden.gov.eg",
+      "claves": [
+        "Wafedeen",
+        "Egyptian Government Scholarship",
+        "Ministerio de Educación Superior egipcio"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La información sobre las becas egipcias viene de guías de terceros; confirmar con la Embajada de Egipto en Guatemala o el sitio wafeden.gov.eg. Al-Azhar da becas, pero orientadas a estudiantes musulmanes y por nominación oficial.",
+      "fuente": "https://www.study-abroad.org/blog/eg-scholarships-guide/"
+    }
+  ],
+  "alias": [
+    "Egypt"
+  ]
+}

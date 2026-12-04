@@ -1,0 +1,33 @@
+{
+  "nombre": "Pakistán",
+  "moneda": "PKR",
+  "vida": {
+    "razon": "Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR."
+  },
+  "becas": [
+    {
+      "nombre": "Allama Muhammad Iqbal Scholarship (pregrado, países de Asia Central y amigos)",
+      "cobertura": "Matrícula completa, estipendio mensual, subsidio de alojamiento y pasaje según política del HEC (montos no hallados).",
+      "convocatoria": "Convocatoria del HEC, reportada con cierre el 10 de agosto de 2026 por un medio no oficial; la siguiente no se halló",
+      "elegible_guatemala": null,
+      "via_indesgua": false,
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/AMIC/Pages/default.aspx",
+      "claves": [
+        "Allama Iqbal",
+        "HEC",
+        "Allama Muhammad Iqbal Scholarship"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La página del HEC enumera países de Asia Central y otros amigos y no muestra ningún país latinoamericano, por lo que Guatemala probablemente no es elegible; no se pudo ver la lista completa.",
+      "fuente": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/AMIC/Pages/default.aspx"
+    }
+  ],
+  "alias": [
+    "Pakistan"
+  ]
+}

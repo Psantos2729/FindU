@@ -42,7 +42,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "RWTH indica que no cobra matrícula adicional a estudiantes no UE; solo cuota de semestre (monto no oficial visto, unos 375 EUR). La página no tiene fecha clara; la política de NRW sobre tasas a no UE podría cambiar."
+    "nota": "RWTH indica que no cobra matrícula adicional a estudiantes no UE; solo cuota de semestre (monto no oficial visto, unos 375 EUR). La página no tiene fecha clara; la política de NRW sobre tasas a no UE podría cambiar.",
+    "vida": {
+      "valor": 11904,
+      "fuente": "https://daad.de/en/studying-in-germany/requirements/overview/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): DAAD indica 992 EUR/mes, 11.904 EUR/año en cuenta bloqueada (desde enero de 2025). 992 × 12 = 11.904. Cifra vista en resultado de búsqueda de DAAD; la página de Auswärtiges Amt no publica el monto."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

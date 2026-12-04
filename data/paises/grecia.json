@@ -1,0 +1,33 @@
+{
+  "nombre": "Grecia",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 4800,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://mfa.gr/china/images/docs/schengen/english/December/Visa and Residence Pemit guide for students.doc",
+    "nota": "400 EUR/mes × 12, según la guía de visa de estudiante del Ministerio de Exteriores griego. El documento dio error 403 al abrirlo; la cifra salió del resumen del buscador y no se confirmó la edición vigente. Algunas guías no oficiales citan hasta 8.000 EUR/año.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [
+    {
+      "nombre": "Becas de pregrado y posgrado del Ministerio de Exteriores de Grecia (50 becas)",
+      "cobertura": "Becas completas en universidades griegas, para extranjeros y personas de origen griego residentes en el exterior. No se verificó el detalle del monto.",
+      "convocatoria": "Convocatoria anual 2026-2027 publicada por el Ministerio; fechas no verificadas",
+      "elegible_guatemala": null,
+      "via_indesgua": false,
+      "url": "https://www.mfa.gr/en/granting-of-fifty-50-scholarships-for-undergraduate-and-postgraduate-studies-in-greek-universities-for-the-academic-year-2026-2027/",
+      "claves": [
+        "Hellenic MFA",
+        "Scholarships Greek Universities",
+        "Ministry of Foreign Affairs Greece"
+      ]
+    }
+  ],
+  "becas_razon": null,
+  "alertas": [],
+  "alias": [
+    "Greece"
+  ]
+}

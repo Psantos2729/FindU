@@ -42,7 +42,14 @@
     },
     "moneda": "AUD",
     "anio_academico": "2027-28",
-    "nota": "Cifra indicativa de 2027 para 16 unidades al año; UQ revisa las tarifas cada año y pueden subir. Año calendario 2027."
+    "nota": "Cifra indicativa de 2027 para 16 unidades al año; UQ revisa las tarifas cada año y pueden subir. Año calendario 2027.",
+    "vida": {
+      "valor": 29710,
+      "fuente": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Costo de vida de 12 meses que Home Affairs exige al estudiante principal de la visa 500 (vigente desde el 10 de mayo de 2024). No incluye pasajes ni seguro médico. Acompañante: 10.394 AUD; cada hijo: 4.449 AUD. El monto puede haberse indexado después; conviene confirmarlo en la página oficial."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -144,10 +151,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No se confirmó la equivalencia del bachillerato guatemalteco con el Year 12 ni con el puntaje ATAR 84."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La visa de estudiante 500 permite trabajar hasta 48 horas por quincena mientras el curso está en sesión; sin límite fuera de período lectivo.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hay tasa de aceptación publicada; el ingreso depende del puntaje de entrada (ATAR 84 o IB 32 el menor admitido en S1 2026, sin etiquetar para internacionales).",
-    "costo_anual.vida": "UQ solo publica componentes (renta desde A$339 por semana en residencia, seguro OSHC cerca de A$1,200-1,400 al año); no da una cifra anual única. El visa exige demostrar A$29,710 al año según un resumen de búsqueda."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación publicada; el ingreso depende del puntaje de entrada (ATAR 84 o IB 32 el menor admitido en S1 2026, sin etiquetar para internacionales)."
   }
 }

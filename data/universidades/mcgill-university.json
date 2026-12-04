@@ -42,7 +42,14 @@
     },
     "moneda": "CAD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula internacional del Bachelor of Science para admitidos en otoño 2026 (tarifa garantizada por la duración del programa). Total estimado con cargos y seguros: CAD 68,322.91. Para ingreso 2027 aún no hay tabla."
+    "nota": "Matrícula internacional del Bachelor of Science para admitidos en otoño 2026 (tarifa garantizada por la duración del programa). Total estimado con cargos y seguros: CAD 68,322.91. Para ingreso 2027 aún no hay tabla.",
+    "vida": {
+      "valor": 23448,
+      "fuente": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Fondos de manutención que IRCC exige a un solicitante soltero de permiso de estudio (fuera de Quebec), por año y sin contar matrícula ni transporte. 22.895 CAD aplica a solicitudes del 1 de enero de 2025 al 31 de agosto de 2026; desde el 1 de septiembre de 2026 sube a 23.448 CAD (monto vigente hoy, diciembre de 2026). Quebec tiene requisito propio fijado por su ministerio de inmigración. Se usa 23.448 CAD, el monto vigente desde el 1 de septiembre de 2026."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -147,9 +154,12 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "No se leyó si el bachillerato de Guatemala alcanza para ingreso directo ni la duración (3 o 4 años) del programa."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
+      "origen": "pais"
     }
   ],
-  "sin_dato": {
-    "costo_anual.vida": "No se encontró cifra anual oficial de la universidad."
-  }
+  "sin_dato": {}
 }

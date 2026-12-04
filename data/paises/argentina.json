@@ -1,0 +1,11 @@
+{
+  "nombre": "Argentina",
+  "moneda": "ARS",
+  "vida": {
+    "razon": "Busqué en argentina.gob.ar (residencia temporaria de estudiante). Piden acreditar medios económicos suficientes y seguro médico, pero la Cancillería y Migraciones no fijan un monto."
+  },
+  "becas": [],
+  "becas_razon": "Busqué en argentina.gob.ar y cancilleria.gob.ar. El Programa BEC para centroamericanos (incluye Guatemala) es solo de maestría en universidades públicas; no hallé una beca nacional de grado para extranjeros.",
+  "alertas": [],
+  "alias": []
+}

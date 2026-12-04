@@ -57,6 +57,11 @@
     {
       "nivel": "riesgo",
       "texto": "Matrícula de 37,000 GBP al año sin beca disponible para Guatemala; puede subir hasta 7% anual."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
+      "origen": "pais"
     }
   ],
   "fotos": [

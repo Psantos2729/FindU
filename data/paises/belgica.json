@@ -1,0 +1,25 @@
+{
+  "nombre": "Bélgica",
+  "moneda": "EUR",
+  "vida": {
+    "valor": 12744,
+    "moneda": "EUR",
+    "tipo": "requisito-visa",
+    "fuente": "https://uclouvain.be/en/international/administrativeprocedures/blocked-account",
+    "nota": "Para 2026-2027 se exigen 1.062 EUR netos/mes (fijado por decreto real e indexado). 1.062 × 12 = 12.744. Cifra tomada de universidades y prensa porque la página de la Oficina de Extranjería mostraba la cifra vieja (835) o pedía verificación; por eso se marca aproximado.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "No se encontró beca de gobierno belga para pregrado de extranjeros en la búsqueda realizada.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bélgica subió el umbral financiero para estudiantes no europeos y lo indexa cada año; para 2026-2027 son 1.062 EUR al mes.",
+      "fuente": "https://www.brusselstimes.com/belgium/2004540/belgium-raises-financial-threshold-for-non-eu-students/"
+    }
+  ],
+  "alias": [
+    "Belgium"
+  ]
+}

@@ -34,7 +34,15 @@
     },
     "moneda": "SGD",
     "anio_academico": "2026-27",
-    "nota": "Tarifa no subsidiada para 'all other international students' (incluye 9% GST). La tabla de la página es ambigua en cuál columna corresponde a cada monto; la misma cifra aparece como tarifa AY2025 en otra búsqueda. Aparte: cuotas misceláneas 232 SGD por término."
+    "nota": "Tarifa no subsidiada para 'all other international students' (incluye 9% GST). La tabla de la página es ambigua en cuál columna corresponde a cada monto; la misma cifra aparece como tarifa AY2025 en otra búsqueda. Aparte: cuotas misceláneas 232 SGD por término.",
+    "vida": {
+      "valor": 24000,
+      "fuente": "https://www.mastersportal.com/articles/3438/costs-of-living-singapore-international-students.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía no oficial: unos 2.000 SGD/mes × 12. No se halló monto de ICA ni de MOE. Las universidades dan rangos de 1.200 a 2.100 SGD/mes en residencia y 1.550 a 3.400 fuera del campus (NUS).",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -126,10 +134,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El nombre exacto del grado (Computer Science and Design) se tomó de la oferta general de SUTD; no se abrió la página específica del programa."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con Student's Pass se necesita un permiso de trabajo para trabajar, igual que cualquier extranjero, salvo los casos de exención que defina el Ministerio de Trabajo (MOM).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales.",
-    "costo_anual.vida": "La página de tarifas remite a una página 'Financial estimates' que no se pudo abrir; no se encontró estimado de la universidad. Se buscó en sutd.edu.sg."
+    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales."
   }
 }

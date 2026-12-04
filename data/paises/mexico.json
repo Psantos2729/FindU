@@ -1,0 +1,25 @@
+{
+  "nombre": "México",
+  "moneda": "MXN",
+  "vida": {
+    "valor": 158425.44,
+    "moneda": "MXN",
+    "tipo": "estimacion-gobierno",
+    "fuente": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf",
+    "nota": "Manutención mensual que el gobierno de México fija a becarios extranjeros: 4 UMA = 13.202,12 MXN (convocatoria 2024) × 12 = 158.425,44 MXN. Es un estipendio, no un costo medido; la UMA sube cada año, así que la cifra actual es mayor. La visa de residente temporal estudiante no da un monto anual: pide ingresos o saldo expresados en días de salario mínimo (texto SRE de 2015) y la cifra varía por consulado.",
+    "aproximado": true,
+    "por_ciudad": null
+  },
+  "becas": [],
+  "becas_razon": "La Beca de Excelencia del Gobierno de México para Extranjeros (AMEXCID/SRE) a nivel licenciatura es solo movilidad estudiantil de hasta 24 meses, no el título completo; el resto es maestría y doctorado. Por eso no se incluye como beca de pregrado.",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con la visa de residente temporal estudiante, trabajar requiere autorización aparte del Instituto Nacional de Migración. La visa cuesta 54 USD en el consulado de Petén y la tarjeta de residente se tramita en los 30 días siguientes a la entrada.",
+      "fuente": "https://consulmex.sre.gob.mx/peten/visa-de-residente-temporal-estudiante"
+    }
+  ],
+  "alias": [
+    "Mexico"
+  ]
+}

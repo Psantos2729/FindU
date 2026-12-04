@@ -43,7 +43,15 @@
     },
     "moneda": "MYR",
     "anio_academico": "2027-28",
-    "nota": "Calendario de tarifas 2027 (fechado 12/10/2026), ingreso septiembre 2027: matrícula de los primeros 12 meses = 21,132 + 8,256 (semestre corto) + 21,132 RM, suma calculada por nosotros. Total de matrícula del programa completo (9 semestres, con prácticas) = RM 127,776. No incluye el impuesto de servicio del 6 % a extranjeros ni cuotas (inscripción RM 2,800, seguro RM 644, cargo internacional RM 3,000, cuota anual RM 2,500, EMGS RM 2,920, depósito RM 3,000). Total de todas las cuotas del programa sin impuesto: RM 147,640."
+    "nota": "Calendario de tarifas 2027 (fechado 12/10/2026), ingreso septiembre 2027: matrícula de los primeros 12 meses = 21,132 + 8,256 (semestre corto) + 21,132 RM, suma calculada por nosotros. Total de matrícula del programa completo (9 semestres, con prácticas) = RM 127,776. No incluye el impuesto de servicio del 6 % a extranjeros ni cuotas (inscripción RM 2,800, seguro RM 644, cargo internacional RM 3,000, cuota anual RM 2,500, EMGS RM 2,920, depósito RM 3,000). Total de todas las cuotas del programa sin impuesto: RM 147,640.",
+    "vida": {
+      "valor": 24000,
+      "fuente": "https://www.study-abroad.org/blog/my-student-visa-guide/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Guía no oficial: unos 2.000 MYR/mes que se piden demostrar para el Student Pass × 12, sin matrícula. Ni Inmigración ni EMGS publicaron un monto en las páginas consultadas; otras guías dan 15.000-20.000 (matrícula y vida juntas) y 18.000-30.000 al año.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -133,6 +141,11 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El programa total son 9 semestres con prácticas (alrededor de 3.5 años de cobro), aunque se anuncia como 3 años; los pagos se hacen en ringgit."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes internacionales pueden trabajar a tiempo parcial hasta 20 horas por semana solo en vacaciones de más de 7 días y en sectores autorizados; infringirlo puede cancelar el Student Pass.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {

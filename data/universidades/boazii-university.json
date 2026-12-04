@@ -89,7 +89,17 @@
     "tipo_admision": "numerica",
     "nota": "Internacionales entran con exámenes internacionales (SAT, IB, A Level, etc.). Ingeniería exige SAT mínimo 700 en Math y 1350 total (Math + EBRW); código SAT 0796; puntajes válidos 2 años. Cupos por programa; plazos y cupo de Computer Engineering 2027 no verificados. IELTS 6.5 general con 6.5 en Writing (o examen TWE). TOEFL nuevo: 4.5 general (escala 1-6) vigente desde 12-jun-2026; la equivalencia en la escala 0-120 no aparece en la página. Quien no cumpla toma el examen de ingreso de la universidad y puede ir a un año preparatorio de inglés."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Becas Türkiye Burslari (pregrado, pregrado asociado, máster y doctorado)",
+      "cobertura": "Beca del gobierno turco (YTB). El detalle de cobertura (matrícula, alojamiento, estipendio) no se verificó en esta búsqueda.",
+      "convocatoria": "Convocatoria anual de enero a febrero (la de 2026 fue del 10 de enero al 20 de febrero); no se confirmó la fecha de 2027",
+      "via_indesgua": false,
+      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Boğaziçi University campus",
   "fotos": [
     {
@@ -130,10 +140,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Sin becas para internacionales; el año preparatorio de inglés puede alargar la carrera si no se acredita el nivel."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "becas": "Boğaziçi indica que no ofrece becas ni ayuda financiera a estudiantes internacionales.",
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada por Boğaziçi; el ingreso de internacionales va por cupos por programa."
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada por Boğaziçi; el ingreso de internacionales va por cupos por programa.",
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   }
 }

@@ -65,6 +65,12 @@ existe todavía, la carta carga la remota; `scripts/descargar_fotos.py` la guard
 Alertas: `riesgo` es algo que puede impedir o encarecer mucho la opción (un año extra,
 idioma, cupos mínimos); `tomar-en-cuenta` es una condición particular que conviene saber.
 
+Datos por país: `data/paises/<pais>.json` guarda, un archivo por país (con `nombre` y `alias` para los nombres que usan
+las fichas), el costo de vida anual de referencia (de preferencia el monto que exige la visa)
+y las becas de gobierno de pregrado. `python tools/aplicar_paises.py` los copia a cada
+universidad con `"origen": "pais"` en `costo_anual.vida`, `becas[]` y `alertas[]`; la vida
+propia de la universidad siempre gana. Se puede volver a correr sin duplicar.
+
 Claves usadas en `sin_dato`: `costo_anual`, `costo_anual.vida`, `aceptacion.tasa_pct`,
 `rankings.mundial`, `rankings.especialidad`, `becas`.
 

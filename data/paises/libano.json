@@ -1,0 +1,27 @@
+{
+  "nombre": "Líbano",
+  "moneda": "USD",
+  "vida": {
+    "valor": 18267,
+    "moneda": "USD",
+    "tipo": "estimacion-no-oficial",
+    "fuente": "https://www.aub.edu.lb/faid/Pages/Cost-of-Attendance.aspx",
+    "nota": "Estimación de la American University of Beirut 2026-27 (9 meses, USD): comida 2.700, vivienda fuera del campus 5.400, transporte 4.000, varios 1.600 = 13.700 (límites bajos; excluye libros 1.200 y cuotas 881 a 975). Pasado a 12 meses: 13.700 × 12 / 9 ≈ 18.267 USD (extrapolación propia). Comida llega a 5.900 y vivienda a 6.000. Líbano usa dólares en la práctica; no se halló requisito oficial de fondos.",
+    "aproximado": true,
+    "por_ciudad": {
+      "Beirut": 18267
+    }
+  },
+  "becas": [],
+  "becas_razon": "No encontré beca de gobierno libanés para pregrado de extranjeros. Las becas halladas son de universidades privadas (AUB, LAU, USEK), para libaneses, refugiados (DAFI, ACNUR) o programas de universidad concreta, no de lista amplia.",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El Departamento de Estado de EE.UU. mantiene a Líbano en Nivel 4 (No viajar): terrorismo, secuestro, disturbios, minas y conflicto armado. Consultar la página para el estado más reciente.",
+      "fuente": "https://travel.state.gov/en/international-travel/travel-advisories/lebanon.html"
+    }
+  ],
+  "alias": [
+    "Lebanon"
+  ]
+}

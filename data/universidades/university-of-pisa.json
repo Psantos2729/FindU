@@ -47,6 +47,13 @@
       "min": 430,
       "max": 3040,
       "nota": "Matrícula anual para no residentes en Italia según grupo de renta del país: 290 / 580 / 1,160 / 2,900 EUR (máximo 2,900) más 140 EUR de tasa regional (y 16 EUR de timbre en primera matrícula). No se verificó en qué grupo cae Guatemala; el rango cubre todos los grupos (min = 290+140, max = 2,900+140)."
+    },
+    "vida": {
+      "valor": 10179.85,
+      "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): Para los años académicos 2026/27 y 2027/28 se debe demostrar disponibilidad anual mínima de 10.179,85 EUR (aprox. 783,06/mes); ya es monto anual. El monto anterior era 6.947,33 EUR."
     }
   },
   "aceptacion": {

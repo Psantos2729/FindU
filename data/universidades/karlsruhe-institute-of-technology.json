@@ -43,7 +43,14 @@
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": "KIT cobra EUR 1,500 por semestre a estudiantes no UE; valor anual = 2 x 1,500. Además hay cargos de semestre (alrededor de EUR 184 según un resumen de búsqueda)."
+    "nota": "KIT cobra EUR 1,500 por semestre a estudiantes no UE; valor anual = 2 x 1,500. Además hay cargos de semestre (alrededor de EUR 184 según un resumen de búsqueda).",
+    "vida": {
+      "valor": 11904,
+      "fuente": "https://daad.de/en/studying-in-germany/requirements/overview/",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): DAAD indica 992 EUR/mes, 11.904 EUR/año en cuenta bloqueada (desde enero de 2025). 992 × 12 = 11.904. Cifra vista en resultado de búsqueda de DAAD; la página de Auswärtiges Amt no publica el monto."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -131,7 +138,6 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "KIT no publica tasa; la página indica cupo limitado con 443 plazas de primer semestre.",
-    "costo_anual.vida": "No se encontró cifra anual oficial."
+    "aceptacion.tasa_pct": "KIT no publica tasa; la página indica cupo limitado con 443 plazas de primer semestre."
   }
 }

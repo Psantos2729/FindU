@@ -43,7 +43,15 @@
     },
     "moneda": "CNY",
     "anio_academico": "2026-27",
-    "nota": "Tarifa de ciencias en la página de gastos fechada 2024-04-09 (humanidades 26,000). La convocatoria 2026 dice que la matrícula se anunciará tras aprobación; no hay cifra 2027-28."
+    "nota": "Tarifa de ciencias en la página de gastos fechada 2024-04-09 (humanidades 26,000). La convocatoria 2026 dice que la matrícula se anunciará tras aprobación; no hay cifra 2027-28.",
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -95,7 +103,7 @@
       "nombre": "Chinese Government Scholarship (CSC, Tipo A)",
       "cobertura": "Matrícula, alojamiento, seguro médico y estipendio mensual",
       "convocatoria": "Se solicita por la embajada o consulado chino y exige examen CSCA; fechas varían por país",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://isd.pku.edu.cn/en/detail.php?id=818",
       "verificado_en": "2026-11-20"
     },
@@ -152,10 +160,14 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La convocatoria 2027 aún no está publicada; los datos son del ciclo 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "PKU no publica tasa de aceptación de internacionales; los blogs dan cifras contradictorias (4.5% a 40%).",
-    "costo_anual.vida": "No se encontró estimación oficial de costo de vida para pregrado; los becarios CSC reciben estipendio mensual."
+    "aceptacion.tasa_pct": "PKU no publica tasa de aceptación de internacionales; los blogs dan cifras contradictorias (4.5% a 40%)."
   }
 }

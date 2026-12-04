@@ -33,7 +33,14 @@
     },
     "moneda": "SEK",
     "anio_academico": "2026-27",
-    "nota": "La página publica SEK 491,000 para no UE/EEE/Suiza (180 créditos) sin aclarar si es total; dividido en 3 años da ~163,667 al año (cálculo mío). LiU cobra por créditos, no por semestres."
+    "nota": "La página publica SEK 491,000 para no UE/EEE/Suiza (180 créditos) sin aclarar si es total; dividido en 3 años da ~163,667 al año (cálculo mío). LiU cobra por créditos, no por semestres.",
+    "vida": {
+      "valor": 127872,
+      "fuente": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 10.656 SEK/mes (solicitudes de 2026) × 12. Baja a 7.920 SEK/mes si la institución da comida gratis, o más si da alojamiento gratis (descuentos de 2.960 y 4.736 SEK/mes)."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -112,11 +119,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Otra página de LiU (bachelor en Programming) lista SEK 489,200 para no UE; los totales rondan SEK 490,000 por 3 años."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "becas": "No consulté becas de pregrado; la lista de LiU International Scholarship de 2026 existe pero no verifiqué que aplique a este programa.",
-    "aceptacion.tasa_pct": "La página no publica tasa de aceptación; selección por notas (67%) y prueba sueca SweSAT (33%).",
-    "costo_anual.vida": "No encontré estimación de costo de vida de LiU en las páginas consultadas."
+    "aceptacion.tasa_pct": "La página no publica tasa de aceptación; selección por notas (67%) y prueba sueca SweSAT (33%)."
   }
 }

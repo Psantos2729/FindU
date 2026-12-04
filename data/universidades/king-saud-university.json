@@ -38,9 +38,17 @@
   "matricula": {
    "valor": null
   },
-  "moneda": null,
+  "moneda": "SAR",
   "anio_academico": null,
-  "nota": null
+  "nota": null,
+  "vida": {
+   "valor": 36000,
+   "fuente": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding/",
+   "verificado_en": "2026-12-04",
+   "origen": "pais",
+   "nota": "Referencia del país (estimacion-no-oficial): Guía comercial (actualizada 30 mayo 2026): 3.000 a 6.000 SAR/mes con renta en Riyadh y Jeddah (2.500 a 4.500 fuera de ellas). Se usó el límite bajo: 3.000 × 12 = 36.000 SAR; el límite alto daría 72.000. La visa de estudiante no publica monto de fondos y no apareció estimación de la agencia oficial studyinsaudi.sa (403 en dos intentos). Con beca, la vivienda universitaria suele estar incluida.",
+   "aproximado": true
+  }
  },
  "aceptacion": {
   "tasa_pct": {
@@ -86,6 +94,15 @@
    "via_indesgua": false,
    "url": "https://dar.ksu.edu.sa/en/overseas",
    "verificado_en": "2026-11-28"
+  },
+  {
+   "nombre": "Beca de gobierno externa para extranjeros (Ministerio de Educación; universidades públicas, ej. King Saud)",
+   "cobertura": "Pregrado entre otros niveles, excepto carreras de salud y medicina. Vivienda, seguro médico, pago único al llegar, pasaje anual según reglamento. En King Saud (carreras incluyen Computer Science): asignación mensual de 1.000 SAR en carreras de ciencias, vivienda universitaria, requisitos SAT mínimo 1010, edad 17 a 25, título de bachillerato de los últimos 5 años.",
+   "convocatoria": "Se postula en el sitio de la universidad en su periodo de admisión y se entrega la solicitud al agregado cultural o embajada saudí del país del solicitante. Fechas no confirmadas. (no se confirmó que Guatemala sea elegible)",
+   "via_indesgua": false,
+   "url": "https://moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships",
+   "verificado_en": "2026-12-04",
+   "origen": "pais"
   }
  ],
  "fotos_busqueda": "King Saud University campus",
@@ -103,6 +120,11 @@
   {
    "nivel": "tomar-en-cuenta",
    "texto": "Desde 2026/2027 KSU pasó del Año Común al ingreso directo a la carrera (según su página de admisión)."
+  },
+  {
+   "nivel": "tomar-en-cuenta",
+   "texto": "La beca externa exige edad de 17 a 25 años en pregrado, no tener otra beca saudí, examen médico, antecedentes penales apostillados y, en países que lo exijan, aprobación del gobierno de origen. No se confirmó que Guatemala figure o no en una lista de países; el MOE no publica lista.",
+   "origen": "pais"
   }
  ],
  "sin_dato": {

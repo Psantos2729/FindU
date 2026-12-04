@@ -38,9 +38,17 @@
     "matricula": {
       "valor": null
     },
-    "moneda": null,
+    "moneda": "USD",
     "anio_academico": null,
-    "nota": null
+    "nota": null,
+    "vida": {
+      "valor": 4800,
+      "fuente": "https://studyinindia.gov.in/faq",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -71,7 +79,17 @@
     "tipo_admision": "prueba-propia",
     "nota": "Ingreso solo por JEE Advanced (examen conjunto de los IIT). Los extranjeros están exentos de JEE Main y se inscriben directo a JEE Advanced (máximo 2 intentos según resumen de búsqueda). La página no da plazos ni mención de DASA; JEE Advanced 2027: brochure esperado dic 2026 a ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026. No hay requisito de inglés para pregrado en las páginas oficiales (IELTS 6.5 y TOEFL 80 son solo para el MS AARDO)."
   },
-  "becas": [],
+  "becas": [
+    {
+      "nombre": "Beca general ICCR (Indian Council for Cultural Relations) de pregrado",
+      "cobertura": "Pregrado en universidades estatales y centrales de la India (no medicina), requiere 12.º grado aprobado; montos de estipendio no verificados (una guía antigua dice 5.500 INR/mes). El seguro médico corre por cuenta del becario.",
+      "convocatoria": "Solicitud en el portal A2A de ICCR, enviada por la Embajada de la India en el país del solicitante; fechas no halladas (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://a2ascholarships.iccr.gov.in/home/faqs",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ],
   "fotos_busqueda": "Indian Institute of Technology Kharagpur campus",
   "fotos": [
     {
@@ -116,12 +134,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Los asientos de extranjeros son supernumerarios con tope de 10% por carrera."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Solo se encontró una tabla oficial de 2022-23 (INR 600.000 al año para extranjeros fuera de SAARC); está desactualizada.",
-    "becas": "No se halló beca de pregrado para extranjeros en la página oficial (la beca AARDO es para maestría).",
-    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; los asientos de extranjeros son supernumerarios con tope de 10% de cada carrera.",
-    "costo_anual.vida": "No hay una cifra anual oficial única; la página lista cobros de hostal y comida por semestre sin total."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; los asientos de extranjeros son supernumerarios con tope de 10% de cada carrera."
   }
 }

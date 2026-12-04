@@ -24,7 +24,14 @@
     },
     "moneda": "HKD",
     "anio_academico": "2027-28",
-    "nota": "HK$240,000 al año para no locales en 2027/28 (sujeto a revisión anual). Otra página de HKBU (BBA) cita HK$190,000 para 2026-27."
+    "nota": "HK$240,000 al año para no locales en 2027/28 (sujeto a revisión anual). Otra página de HKBU (BBA) cita HK$190,000 para 2026-27.",
+    "vida": {
+      "valor": 80000,
+      "fuente": "https://studyinhongkong.edu.hk/en/hong-kong-education/tuition-fee-and-living-expenses.php",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): StudyHK: gastos de vida generales aprox. 50.000 HKD/año + varios aprox. 15.000 + residencia estudiantil desde 15.000 (rango 15.000 a 45.000). Valor = 50.000 + 15.000 + 15.000 (residencia en el extremo bajo); con residencia de 45.000 sería 110.000. Un apartamento de una habitación costaría 96.000 a 180.000 al año."
+    }
   },
   "aceptacion": {
     "tasa_pct": {

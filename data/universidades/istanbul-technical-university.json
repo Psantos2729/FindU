@@ -125,11 +125,16 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La ronda de agosto de 2026 ya pasó; la de 2027 no está publicada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "Para ingreso 2026-27 los años 1-2 se cursan en el campus ITU-TRNC; la tabla oficial de 2026-27 no muestra cifras. La de 2025-26 es 1,023,750 TRY/año (511,875 por semestre; opción con beca 50%: 511,874). La tabla de cuota internacional en Estambul (94,500, moneda sin confirmar) viene de un resumen de búsqueda.",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "No se halló cifra anual oficial con alojamiento."
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   }
 }

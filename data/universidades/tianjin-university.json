@@ -37,6 +37,14 @@
       "min": 20000,
       "max": 130000,
       "nota": "Aviso oficial: programas generales 20,000 CNY al año; Architecture y Software Engineering 26,000; institutos en Shenzhen, Fuzhou, Hainan y conjunto internacional 100,000 a 130,000. No se pudo confirmar en qué categoría cae Computer Science (el catálogo de programas no se leyó); según agregadores podría ser el instituto de Shenzhen, en inglés."
+    },
+    "vida": {
+      "valor": 69600,
+      "fuente": "https://www.xjtlu.edu.cn/en/study/lifeinsuzhou/cost-of-living",
+      "verificado_en": "2026-12-04",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): Presupuesto mensual de ejemplo de la universidad XJTLU en Suzhou: 5.800 CNY/mes × 12 (incluye 2.200 de renta y 2.000 de comida). No se halló cifra oficial de CSC ni de visa. Una guía no oficial da 2.500 a 6.000 CNY/mes sin matrícula, así que el valor está en la parte alta del rango.",
+      "aproximado": true
     }
   },
   "aceptacion": {
@@ -89,7 +97,7 @@
       "nombre": "Chinese Government Scholarship",
       "cobertura": "No verificada en esta búsqueda",
       "convocatoria": "Aplicar antes del 1 de abril para becas",
-      "via_indesgua": false,
+      "via_indesgua": true,
       "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
       "verificado_en": "2026-12-04"
     },
@@ -146,11 +154,15 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El examen CSCA es obligatorio y las becas tienen cupo limitado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
+      "origen": "pais"
     }
   ],
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 20000–130000 CNY.",
-    "aceptacion.tasa_pct": "TJU no publica tasa de aceptación para internacionales.",
-    "costo_anual.vida": "TJU solo publica alojamiento (15 a 60 CNY por cama por día) y seguro de 800 CNY al año; no un costo de vida total."
+    "aceptacion.tasa_pct": "TJU no publica tasa de aceptación para internacionales."
   }
 }
