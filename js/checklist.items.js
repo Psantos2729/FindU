@@ -6,7 +6,7 @@ import { carrerasDeInteres } from './datos.js';
 import { fmtNumero, fmtFecha, hoyISO } from './ui.js';
 
 // Idiomas que, si aparecen en la carrera, piden certificar algo distinto al inglés.
-const IDIOMAS_LOCALES = ['alemán', 'chino', 'francés', 'sueco', 'japonés', 'coreano', 'ruso',
+export const IDIOMAS_LOCALES = ['alemán', 'chino', 'francés', 'sueco', 'japonés', 'coreano', 'ruso',
   'portugués', 'italiano', 'danés', 'noruego', 'neerlandés', 'griego', 'catalán', 'finés', 'turco'];
 
 function pasoIngles(uni, perfil) {

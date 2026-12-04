@@ -13,7 +13,7 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 
 ## Mapa rápido
 
-- `js/main.js` registra vistas; `router.js` cambia entre `#perfil`, `#mazo`, `#resultados`, `#comparar`, `#checklist`, `#calendario`, `#presupuesto`, `#becas`.
+- `js/main.js` registra vistas; `router.js` cambia entre `#perfil`, `#mazo`, `#resultados`, `#comparar`, `#checklist`, `#calendario`, `#presupuesto`, `#becas`, `#brechas`.
 - `store.js` es lo único que toca localStorage. `loader.js` lee `data/`.
 - `deck.js` (mazo) usa `card.js`, `card.detail.js`, `gallery.js` y `swipe.js`.
 - `admission.js` es una función pura; sus pesos viven en `config/admission.config.js`.
@@ -23,6 +23,7 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 - `calendar.js` (vista), `calendar.items.js` (agrupa plazos, función pura) y `calendar.ics.js` (archivo para el calendario) hacen el calendario de plazos.
 - `budget.js` (vista) y `budget.items.js` (costo en USD frente a `presupuesto_usd`, función pura) hacen el presupuesto.
 - `becas.js` (vista) y `becas.items.js` (agrupa becas por programa, función pura) hacen la vista de becas.
+- `brechas.js` (vista) y `brechas.items.js` (compara el perfil con inglés, SAT, promedio, idioma y presupuesto; funciones puras) hacen la vista de brechas.
 - `tools/aplicar_plazos.py` aplica plazos investigados; los del país viven en `data/paises/<pais>.json`.
 - `tools/aplicar_paises.py` copia `data/paises/<pais>.json` (vida de referencia y becas de gobierno) a cada universidad.
 - Diseño: tokens en `css/tokens.css` (dirección "Expediente sellado").

@@ -56,6 +56,13 @@ las que son el mismo programa de gobierno aunque cada ficha lo llame distinto (C
 GKS, ICCR…). Cada tarjeta dice qué cubre, cómo se postula, si pasa por INDESGUA y en qué
 universidades sirve; las tuyas van resaltadas.
 
+## Brechas
+
+La pestaña "Brechas" compara tu perfil con lo que piden las universidades que te gustaron:
+inglés, SAT, promedio, idioma local y presupuesto. Arriba resume por dónde empezar, de lo
+que más universidades te abre a lo que menos (por ejemplo, "Sube tu TOEFL a 100: cumplirías
+en 3 más"). Solo compara donde hay dato publicado.
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la

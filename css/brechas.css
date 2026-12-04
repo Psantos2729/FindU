@@ -1,0 +1,28 @@
+/* Vista Brechas: prioridades y una sección por requisito. */
+.brechas__cuerpo { display: grid; gap: var(--e-4); margin-top: var(--e-4); }
+
+.brechas__prioridades {
+  padding: var(--e-4) var(--e-5); border-radius: var(--radio-carta);
+  background: var(--tinta); color: var(--papel);
+}
+.brechas__prioridades h2 { margin: 0 0 var(--e-2); font-size: var(--t-l); }
+.brechas__prioridades ol { margin: 0; padding-left: var(--e-5); display: grid; gap: var(--e-2); }
+.brechas__prioridades p { margin: 0; }
+
+.brecha {
+  display: grid; gap: var(--e-2); padding: var(--e-4);
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta);
+  border-left: 6px solid var(--linea);
+}
+.brecha--ok { border-left-color: var(--quetzal); }
+.brecha--falta { border-left-color: var(--carmesi); }
+.brecha p { margin: 0; }
+.brecha__titulo { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2) var(--e-3); margin: 0; font-size: var(--t-l); }
+.brecha__estado {
+  padding: 2px var(--e-2); border-radius: 4px;
+  font-family: var(--fuente-texto); font-size: var(--t-xs); font-weight: 700;
+  background: var(--sobre-oscuro); color: var(--tinta-suave);
+}
+.brecha--ok .brecha__estado { background: var(--quetzal-fondo); color: var(--quetzal); }
+.brecha--falta .brecha__estado { background: var(--carmesi-fondo); color: var(--carmesi); }
+.brecha__lista { margin: 0; padding-left: var(--e-5); display: grid; gap: var(--e-1); font-size: var(--t-s); }
