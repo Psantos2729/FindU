@@ -65,10 +65,19 @@
   },
   "requisitos": {
     "sat": {},
-    "ingles": {},
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 79 o más (también versión Home Edition) o IELTS Academic 6,5 o más; se exime a quien tenga inglés como lengua materna o secundaria en inglés. El programa evalúa además por documentos y entrevista.",
+      "fuente": "https://www.jpss.jp/en/univ/6/3752/",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "MJSP: registro en línea (1.ª convocatoria 27 oct-4 nov 2026; 2.ª 2-9 feb 2027), cartas de recomendación, ensayo personal y entrevista en línea. Empieza con un curso intensivo de japonés (oct 2027) y el bachelor en abril 2028. No pude verificar SAT/EJU, inglés ni si aceptan bachillerato guatemalteco (PDF de guías no accesible). Los requisitos de inglés están en el PDF de Application Guidelines, que no pude abrir."
+    "nota": "MJSP: registro en línea (1.ª convocatoria 27 oct-4 nov 2026; 2.ª 2-9 feb 2027), cartas de recomendación, ensayo personal y entrevista en línea. Empieza con un curso intensivo de japonés (oct 2027) y el bachelor en abril 2028. No pude verificar SAT/EJU, inglés ni si aceptan bachillerato guatemalteco (PDF de guías no accesible). Los requisitos de inglés están en el PDF de Application Guidelines, que no pude abrir. Cifra de un listado de terceros (JPSS); las guías oficiales del MJSP no se pudieron abrir. Confirmar en la guía de solicitud vigente de https://www.oia.hokudai.ac.jp/mjsp/"
   },
   "becas": [
     {

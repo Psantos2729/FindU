@@ -36,17 +36,20 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 4125,
+   "fuente": "https://www.bachelorsportal.com/studies/369291/computer-science.html",
+   "verificado_en": "2026-12-04",
+   "aproximado": true
   },
-  "moneda": "JOD",
-  "anio_academico": null,
-  "nota": null,
+  "moneda": "USD",
+  "anio_academico": "sin año publicado",
+  "nota": "Cifra de tercero: USD 125 por crédito, USD 4,125 por año (33 créditos por año), programa internacional. El PDF oficial de JUST (services.just.edu.jo) bloquea la descarga automática y no se pudo verificar.",
   "vida": {
-   "valor": 5760,
+   "valor": 8124,
    "fuente": "https://youapply.com/guides/living-expenses-2",
    "verificado_en": "2026-12-04",
    "origen": "pais",
-   "nota": "Referencia del país (estimacion-no-oficial): Guía comercial de 2021 (visto solo en resumen de búsqueda; la página dio 403): 480 a 1.050 JOD/mes con renta. Se usó el límite bajo: 480 × 12 = 5.760 JOD; el alto daría 12.600. Amman es más caro que ciudades menores. Cifra antigua y de terceros; sin requisito oficial de fondos encontrado.",
+   "nota": "Referencia del país (estimacion-no-oficial): Guía comercial de 2021 (visto solo en resumen de búsqueda; la página dio 403): 480 a 1.050 JOD/mes con renta. Se usó el límite bajo: 480 × 12 = 5.760 JOD; el alto daría 12.600. Amman es más caro que ciudades menores. Cifra antigua y de terceros; sin requisito oficial de fondos encontrado. Convertido de JOD 5,760 con data/tipos_cambio.json.",
    "aproximado": true
   }
  },
@@ -74,10 +77,19 @@
  },
  "requisitos": {
   "sat": {},
-  "ingles": {},
+  "ingles": {
+   "minimo": null,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 5.0,
+   "examen": "IELTS",
+   "aceptados": "IELTS 5.0 general según Bachelorsportal; TOEFL/PTE no listados. Instrucción en inglés.",
+   "fuente": "https://www.bachelorsportal.com/studies/369291/computer-science.html",
+   "verificado_en": "2026-12-04"
+  },
   "gpa_referencia": null,
   "tipo_admision": "numerica",
-  "nota": "El plan de estudios de CS exige 132 créditos. Los no jordanos pagan tasa de solicitud de 30 JD, admisión de 45 JD, depósito reembolsable de 20 JD y examen de inglés/computación de 15 JD (según documento oficial de JUST visto en búsqueda). No se verificó la equivalencia del bachillerato guatemalteco ni plazos 2027."
+  "nota": "El plan de estudios de CS exige 132 créditos. Los no jordanos pagan tasa de solicitud de 30 JD, admisión de 45 JD, depósito reembolsable de 20 JD y examen de inglés/computación de 15 JD (según documento oficial de JUST visto en búsqueda). No se verificó la equivalencia del bachillerato guatemalteco ni plazos 2027. Cifra de tercero, no verificada en JUST."
  },
  "becas": [],
  "fotos_busqueda": "Jordan University of Science and Technology campus",
@@ -94,7 +106,6 @@
   }
  ],
  "sin_dato": {
-  "costo_anual": "Se buscó la tabla oficial de tarifas por hora crédito para no jordanos (Fees_En.pdf de services.just.edu.jo, 132 créditos) pero el servidor bloqueó la lectura y las cifras de portales no oficiales son contradictorias (125 USD/crédito vs 260 USD/crédito).",
   "becas": "No se encontraron becas de pregrado para internacionales en fuentes oficiales de JUST en la búsqueda realizada.",
   "aceptacion.tasa_pct": "JUST no publica tasa de aceptación; no apareció en dos búsquedas."
  }

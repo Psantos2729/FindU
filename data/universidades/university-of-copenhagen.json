@@ -74,7 +74,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Todos los bachelor de UCPH son en danés. Requisitos: examen de acceso con promedio mínimo 6.0 (escala danesa) o examen más prueba KU de cuota 2; Dansk A, Engelsk B y Matematik A. Con título internacional se aplica antes del 15 de marzo a las 12:00. No encontré vía para bachillerato guatemalteco sin danés. Se exige Engelsk B y además Dansk A y Matematik A. No encontré equivalencias en TOEFL/IELTS."
+    "nota": "Todos los bachelor de UCPH son en danés. Requisitos: examen de acceso con promedio mínimo 6.0 (escala danesa) o examen más prueba KU de cuota 2; Dansk A, Engelsk B y Matematik A. Con título internacional se aplica antes del 15 de marzo a las 12:00. No encontré vía para bachillerato guatemalteco sin danés. Se exige Engelsk B y además Dansk A y Matematik A. No encontré equivalencias en TOEFL/IELTS. Idioma: danes (algunos cursos en ingles). La pagina no da prueba de danes para extranjeros; no hay minimo de TOEFL/IELTS publicado para este grado."
   },
   "becas": [],
   "fotos_busqueda": "University of Copenhagen campus",
@@ -119,13 +119,17 @@
       "texto": "Los estudiantes no UE/EEE pagan matrícula completa en UCPH según páginas de maestría; no encontré el monto para pregrado."
     },
     {
+      "nivel": "riesgo",
+      "texto": "El BSc en Datalogi se ensena en danes y exige Dansk A; no hay version en ingles."
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "En programas de educación superior aprobados por el Estado se puede trabajar 90 horas al mes de septiembre a mayo y tiempo completo en junio, julio y agosto. En programas no aprobados por el Estado, quien solicita desde el 2 de mayo de 2025 no tiene derecho a trabajar.",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página del programa no menciona matrícula y está en danés; no encontré el monto de tarifa para no UE en pregrado.",
+    "costo_anual": "Se revisaron https://www.ku.dk/studier/bachelor/datalogi y https://www.ku.dk/studies/admission/application-and-tuition-fees: dicen que ciudadanos de fuera de UE/EEE pagan matricula pero solo dan montos de maestria; no hay cifra de pregrado en danes.",
     "becas": "No encontré becas de pregrado para internacionales; al ser un programa en danés, no aplican las becas habituales para programas en inglés.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada para el programa."
   }

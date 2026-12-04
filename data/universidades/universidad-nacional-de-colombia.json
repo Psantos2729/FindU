@@ -66,7 +66,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Admisión por prueba propia; quien está fuera de Colombia la presenta en línea desde un consulado colombiano tras un simulacro, y no necesita ser bachiller ni haber presentado Saber 11 para rendirla. Inscripción desde el exterior: USD 87.5 (COP 130,000 en la convocatoria 2024-2). Si se admite: visa vigente (el tipo varía según la fuente) y título de bachiller y examen de Estado homologados ante el Ministerio de Educación. Calendario más reciente: inscripción de julio a agosto y prueba el 20 de septiembre (convocatoria 2027-1). Para 2027-1 la universidad eliminó el examen en algunas sedes. Idioma de instrucción español."
+    "nota": "Admisión por prueba propia; quien está fuera de Colombia la presenta en línea desde un consulado colombiano tras un simulacro, y no necesita ser bachiller ni haber presentado Saber 11 para rendirla. Inscripción desde el exterior: USD 87.5 (COP 130,000 en la convocatoria 2024-2). Si se admite: visa vigente (el tipo varía según la fuente) y título de bachiller y examen de Estado homologados ante el Ministerio de Educación. Calendario más reciente: inscripción de julio a agosto y prueba el 20 de septiembre (convocatoria 2027-1). Para 2027-1 la universidad eliminó el examen en algunas sedes. Idioma de instrucción español. Programa en español. Los admitidos extranjeros deben presentar visa de estudiante o residente, convalidar el título de bachillerato ante el Ministerio de Educación y convalidar el examen de Estado ante el ICFES (salvo que esté en la lista oficial)."
   },
   "becas": [],
   "fotos_busqueda": "Universidad Nacional de Colombia campus",
@@ -108,7 +108,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No encontré valor de matrícula para extranjeros; la matrícula se liquida por Acuerdo 100 de 1993 y no hallé la fórmula aplicable a estudiantes extranjeros.",
+    "costo_anual": "Se buscó en los listados de documentos de admitidos de las sedes Bogotá y Medellín y en admisiones.unal.edu.co: la matrícula se liquida por análisis socioeconómico (Acuerdo 100 de 1993) y no aparece una tarifa distinta para extranjeros ni una tabla de valores.",
     "becas": "No encontré becas de pregrado específicas para extranjeros.",
     "aceptacion.tasa_pct": "No encontré cupos ni puntajes de admisión de este programa para 2026-2 ni 2027-1.",
     "costo_anual.vida": "Sin cifra del país: Busqué en cancilleria.gov.co (visa V estudiante, tipos de visa, Resolución 5477 de 2022). Las páginas dieron 403 al leerlas y los resultados se contradicen: ingresos de 3 SMLMV al mes en la ficha general y 10 SMLMV al mes (extractos de 6 meses) en la solicitud a título personal. Es prueba de ingresos, no un monto anual de manutención, y no pude verificar el valor del SMLMV de 2026 en fuente oficial."

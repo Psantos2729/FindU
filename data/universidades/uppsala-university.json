@@ -85,7 +85,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Requisitos generales de ingreso más Matemática 4 / Matemática D (Matemáticas avanzadas nivel 2); el programa se imparte en sueco y exige sueco. Plazo para otoño 2027: 15 de abril de 2027 vía universityadmissions.se. No se verificó si el bachillerato guatemalteco cubre el ingreso general sueco ni el nivel de sueco exigido."
+    "nota": "Requisitos generales de ingreso más Matemática 4 / Matemática D (Matemáticas avanzadas nivel 2); el programa se imparte en sueco y exige sueco. Plazo para otoño 2027: 15 de abril de 2027 vía universityadmissions.se. No se verificó si el bachillerato guatemalteco cubre el ingreso general sueco ni el nivel de sueco exigido. El programa se enseña en sueco: la página dice que requiere conocimiento de sueco. Matrícula no UE/EEE: 450.000 SEK en total (3 años, unos 150.000 SEK/año)."
   },
   "becas": [
     {
@@ -137,6 +137,10 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El Global Scholarship cubre solo máster; para pregrado hay muy pocas becas de matrícula y para países seleccionados."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El Bachelor's Programme in Computer Science de Uppsala se imparte en sueco y exige sueco; no sirve para quien solo domine inglés. Fuente: https://www.uu.se/en/study/programme/bachelors-programme-computer-science"
     },
     {
       "nivel": "tomar-en-cuenta",

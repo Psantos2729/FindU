@@ -36,11 +36,14 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 1061.4,
+      "fuente": "https://www.uab.cat/doc/preus2025_2026",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
     },
     "moneda": "EUR",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2025-26",
+    "nota": "EUR 17,69 por credito en primera matricula (Enginyeria Informatica, codigo 958) x 60 creditos al ano = 1,061.40. La tabla oficial no distingue por nacionalidad; no se confirmo si extracomunitarios pagan recargo. Es la tabla 2025-26; la de 2026-27 no se pudo abrir.",
     "vida": {
       "valor": 7200,
       "fuente": "https://total.law/es/visado-estudios-espana/",
@@ -84,7 +87,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Acceso por nota (nota de admisión 9,182 en la página). Requisitos para estudiantes extranjeros (homologación del bachillerato, credencial UNEDasiss) no verificados en la página consultada."
+    "nota": "Acceso por nota (nota de admisión 9,182 en la página). Requisitos para estudiantes extranjeros (homologación del bachillerato, credencial UNEDasiss) no verificados en la página consultada. Idioma: catalan y espanol (algunas optativas en ingles)."
   },
   "becas": [],
   "fotos_busqueda": "Universitat Autònoma de Barcelona campus",
@@ -130,7 +133,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página del grado solo muestra 17,69 EUR por crédito sin indicar a qué grupo aplica (probablemente tarifa comunitaria); no se encontró el precio para no comunitarios sin residencia en dos intentos.",
     "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas."
   }

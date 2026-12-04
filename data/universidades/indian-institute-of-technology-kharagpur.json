@@ -6,13 +6,13 @@
   "sitio_web": "http://www.iitkgp.ac.in/",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "B.Tech (Bachelor of Technology), 4 años; rama Computer Science and Engineering por confirmar (el ingreso es por JEE Advanced)",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "http://www.iitkgp.ac.in/"
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://international.iitkgp.ac.in/admission"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,17 +36,20 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 600000,
+      "fuente": "https://international.iitkgp.ac.in/admission",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
     },
-    "moneda": "USD",
-    "anio_academico": null,
-    "nota": null,
+    "moneda": "INR",
+    "anio_academico": "2022-23",
+    "nota": "Tabla oficial para B.Tech de extranjeros no SAARC; la página no fecha una versión más reciente y dice 'sujeto a revisión'. Puede estar desactualizada. Cifra oficial de 2022-23; la vigente probablemente es mayor.",
     "vida": {
-      "valor": 4800,
+      "valor": 452367,
       "fuente": "https://studyinindia.gov.in/faq",
       "verificado_en": "2026-12-04",
       "origen": "pais",
-      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+      "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR. Convertido de USD 4,800 con data/tipos_cambio.json.",
       "aproximado": true
     }
   },
@@ -142,7 +145,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Solo se encontró una tabla oficial de 2022-23 (INR 600.000 al año para extranjeros fuera de SAARC); está desactualizada.",
     "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; los asientos de extranjeros son supernumerarios con tope de 10% de cada carrera."
   }
 }

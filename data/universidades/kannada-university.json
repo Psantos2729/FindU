@@ -111,13 +111,17 @@
       "texto": "Universidad de enfoque lingüístico y artístico (idioma kannada) en Hampi; sin evidencia de admisión a internacionales."
     },
     {
+      "nivel": "riesgo",
+      "texto": "Kannada University (Hampi) no ofrece Computer Science ni IA; no sirve para el perfil de CS (https://www.kannadauniversity.org/)."
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "Los becarios ICCR no pueden trabajar en India mientras dura la beca; los estudiantes con visa de estudiante generalmente no tienen permiso de empleo (esto último según una guía no oficial).",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "La universidad no ofrece carrera de Computer Science y no encontré tarifa para internacionales; solo agregadores (Careers360) mencionan unos 60,000 INR/año para BVA, sin fuente oficial.",
+    "costo_anual": "El sitio oficial https://www.kannadauniversity.org/ no cargó con contenido de tarifas y la universidad no ofrece Computer Science (solo BA y Bachelor of Visual Arts); no hay tarifa para internacionales.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
   }

@@ -6,13 +6,13 @@
   "sitio_web": "https://www.chalmers.se",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "Kandidatprogram en informática/datateknik (nombre exacto no verificado)",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.chalmers.se"
+      "idioma": "sueco",
+      "duracion_anios": 3,
+      "url": "https://www.chalmers.se/en/education/programmes-and-courses/bachelors-studies/"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -76,7 +76,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": "Bachelor en sueco con prueba de sueco (Svenska 3 o Tisus). Chalmers ofrece año preparatorio de ingeniería (presencial o a distancia). Plazos 2027, requisitos para títulos extranjeros y SweSAT no figuran en la página leída (guidance@chalmers.se). Admisión condicionada al pago íntegro de la primera tasa; no hay pago en cuotas. Los bachelor se enseñan en sueco; se exige Svenska 3 (Svenska nivå 3) o el test Tisus. El requisito de inglés no figura en la página leída."
+    "nota": "Bachelor en sueco con prueba de sueco (Svenska 3 o Tisus). Chalmers ofrece año preparatorio de ingeniería (presencial o a distancia). Plazos 2027, requisitos para títulos extranjeros y SweSAT no figuran en la página leída (guidance@chalmers.se). Admisión condicionada al pago íntegro de la primera tasa; no hay pago en cuotas. Los bachelor se enseñan en sueco; se exige Svenska 3 (Svenska nivå 3) o el test Tisus. El requisito de inglés no figura en la página leída. Todos los bachelor de Chalmers son en sueco y exigen conocimiento formal equivalente a Svenska 3; solo el quinto semestre es en inglés. Los bachelor no están pensados para internacionales sin sueco; la oferta en inglés es de maestría."
   },
   "becas": [],
   "fotos_busqueda": "Chalmers University of Technology campus",
@@ -125,13 +125,17 @@
       "texto": "Existe un año preparatorio de ingeniería; fechas 2027 sin confirmar."
     },
     {
+      "nivel": "riesgo",
+      "texto": "Todos los bachelor de Chalmers se enseñan en sueco y piden sueco nivel Svenska 3; sin sueco no hay vía de pregrado en inglés. Fuente: https://www.chalmers.se/en/education/programmes-and-courses/bachelors-studies/"
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "Chalmers no publica el monto de bachelor; se informa en julio a los admitidos (tuitionfees@chalmers.se).",
+    "costo_anual": "Se buscó en chalmers.se (tuition fees, bachelor's studies) y en la búsqueda general: la página oficial vigente no publica monto de bachelor; una página antigua de Chalmers decía SEK 80.000 por semestre, sin año vigente confirmado, y un portal de terceros da un rango estimado que no se acepta.",
     "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
   }

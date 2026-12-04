@@ -77,10 +77,19 @@
   },
   "requisitos": {
     "sat": {},
-    "ingles": {},
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS 6,5 (sin TOEFL hallado)",
+      "fuente": "https://topuniversities.com/universities/university-jordan/undergrad/bsc-computer-science",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Ingreso por promedio del certificado de secundaria; los certificados extranjeros deben ser equiparados por el Ministerio de Educación de Jordania (no se confirmó si acepta el bachillerato guatemalteco). Política nacional para extranjeros: promedio mínimo 50%. Presentan exámenes de suficiencia de árabe, inglés y computación. No se encontró plazo 2027."
+    "nota": "Ingreso por promedio del certificado de secundaria; los certificados extranjeros deben ser equiparados por el Ministerio de Educación de Jordania (no se confirmó si acepta el bachillerato guatemalteco). Política nacional para extranjeros: promedio mínimo 50%. Presentan exámenes de suficiencia de árabe, inglés y computación. No se encontró plazo 2027. Cifra de listado de terceros; no apareció en el sitio oficial ipmd.ju.edu.jo."
   },
   "becas": [],
   "fotos_busqueda": "University of Jordan campus",

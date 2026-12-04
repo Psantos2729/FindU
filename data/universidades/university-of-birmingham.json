@@ -36,11 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 33300,
+      "fuente": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "GBP",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2027-28",
+    "nota": "Cuota internacional anual publicada en la página del programa.",
     "vida": {
       "valor": 14436,
       "fuente": "https://www.gov.uk/student-visa/money",
@@ -145,7 +147,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página del programa solo muestra la cuota para Reino Unido/Irlanda (GBP 10,050 en 2027/28); la cuota internacional no apareció en la página del curso ni en la de tasas internacionales (se remite a la carta de oferta).",
     "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
 }

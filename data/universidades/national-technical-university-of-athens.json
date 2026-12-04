@@ -74,7 +74,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Una guía de terceros indica que el pregrado es solo para estudiantes griegos o de la UE mediante exámenes panhelénicos y que NTUA no ofrece pregrado en inglés para internacionales. No lo confirmé en fuente oficial: la página del ECE para aspirantes internacionales solo muestra encabezados. No hay vía en inglés para pregrado completo."
+    "nota": "Una guía de terceros indica que el pregrado es solo para estudiantes griegos o de la UE mediante exámenes panhelénicos y que NTUA no ofrece pregrado en inglés para internacionales. No lo confirmé en fuente oficial: la página del ECE para aspirantes internacionales solo muestra encabezados. No hay vía en inglés para pregrado completo. El diploma de 5 anos se ensena en griego; no hay prueba de ingles publicada. Un nivel de griego B2 aparece solo en guias de terceros, sin confirmar."
   },
   "becas": [
     {
@@ -123,10 +123,14 @@
     {
       "nivel": "riesgo",
       "texto": "Probable que no admita internacionales no UE a pregrado ni ofrezca programa en inglés (fuente de terceros, sin confirmar oficialmente). Los programas en inglés son de posgrado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El diploma integrado se ensena en griego; la opcion en ingles esta solo en maestrias."
     }
   ],
   "sin_dato": {
-    "costo_anual": "No encontré información oficial de matrícula para no UE en pregrado; solo vi cobro de EUR 500 por semestre para no UE en programas de posgrado.",
+    "costo_anual": "Se buscaron paginas oficiales de NTUA y ece.ntua.gr: no hay montos para no UE en pregrado. Solo aparece EUR 500 por semestre para no UE en el master MasterTEAM (posgrado). Un sitio de terceros dice que los grados en griego de universidades publicas son gratuitos, sin fuente oficial.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación; el ingreso de pregrado se hace por exámenes panhelénicos."
   }
 }

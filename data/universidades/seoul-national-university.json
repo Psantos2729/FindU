@@ -6,13 +6,13 @@
   "sitio_web": "https://www.snu.ac.kr",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "College of Engineering, Computer Science and Engineering (se postula al College y se elige la carrera después de entrar)",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.snu.ac.kr"
+      "idioma": "coreano e inglés; se debe consultar a cada departamento qué cursos hay en inglés",
+      "duracion_anios": 4,
+      "url": "https://en-cdn.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,13 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": "https://www.snu.ac.kr",
-      "verificado_en": "2026-11-16"
+      "valor": 5996000,
+      "fuente": "https://en-cdn.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "KRW",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2026",
+    "nota": "La guía de admisión internacional pregrado Spring 2027 publica 2.998.000 KRW para todo el College of Engineering, como tarifa del primer semestre (tabla de 'Tuition Table (2026 Academic Year)', sujeta a cambio). Anual = x2 = 5.996.000 KRW, asumiendo dos semestres iguales. No es una tabla 2027.",
     "vida": {
       "valor": 12000000,
       "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
@@ -159,7 +159,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No se halló tabla de matrícula oficial 2026 o 2027 para Ingeniería.",
     "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado."
   }
 }

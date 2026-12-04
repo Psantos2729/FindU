@@ -67,7 +67,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Hay dos vías para extranjeros: concurso general (según resultados de exámenes de ingreso o documentos de estudios) y cupo del Gobierno ruso vía Rossotrudnichestvo (plazas limitadas). Exámenes principales: matemáticas, física y ruso. Documentos con traducción notarial y apostilla/legalización consular. No verifiqué si el bachillerato guatemalteco se acepta directo ni plazos 2026-27. Los programas de pregrado se imparten en ruso (la página de la facultad preparatoria dice que todos los programas son en ruso, con algunas excepciones no identificadas). No encontré requisito de inglés."
+    "nota": "Hay dos vías para extranjeros: concurso general (según resultados de exámenes de ingreso o documentos de estudios) y cupo del Gobierno ruso vía Rossotrudnichestvo (plazas limitadas). Exámenes principales: matemáticas, física y ruso. Documentos con traducción notarial y apostilla/legalización consular. No verifiqué si el bachillerato guatemalteco se acepta directo ni plazos 2026-27. Los programas de pregrado se imparten en ruso (la página de la facultad preparatoria dice que todos los programas son en ruso, con algunas excepciones no identificadas). No encontré requisito de inglés. La enseñanza de pregrado es en ruso; quien no lo domina debe pasar por la facultad preparatoria (340.000 RUB/año, 2026). El nivel de ruso exigido no se pudo verificar."
   },
   "becas": [
     {
@@ -126,7 +126,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Busqué en bmstu.ru y en páginas de precios del sitio (isot.bmstu.ru, kf.bmstu.ru): las tablas 2026/27 son para ciudadanos rusos y no hay precio publicado para extranjeros en pregrado. Solo apareció 235,000 RUB para el curso preparatorio (año no indicado).",
+    "costo_anual": "Se buscó en kf.bmstu.ru y isot.bmstu.ru (tablas de pago 2026/27, p. ej. 529.000 RUB para 09.03.01 en una tabla) y en do.bmstu.ru/foreign-students; las tablas están rotuladas para ciudadanos de la Federación Rusa y no se pudo confirmar tarifa para extranjeros. Solo la preparatoria cuesta 340.000 RUB/año según do.bmstu.ru/foreign-students.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad ni en fuentes oficiales."
   }
 }

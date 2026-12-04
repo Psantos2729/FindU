@@ -83,10 +83,19 @@
       "fuente": "https://www.uc3m.es/grado/informatica",
       "verificado_en": "2026-11-28"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 72,
+      "escala": "TOEFL iBT 0-120",
+      "minimo_escala_anterior": 72,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "Nivel B2 de inglés: Cambridge First Certificate o superior, IELTS Academic 5.5 (no General Training), TOEFL iBT 72, Trinity ISE II, EOI 6.º curso, o bachillerato completo en sistema anglosajón.",
+      "fuente": "https://www.uc3m.es/grado/idiomas-grados/nivel-requerido",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Bachillerato no europeo requiere homologación del Ministerio de Educación español (o haberla solicitado); si es UE o de convenio, credencial UNED. Hay admisión anticipada para internacionales del 5-oct-2026 al 2-abr-2027 (plazas se llenan por orden). Vía alternativa: International Foundation Program (B2 de inglés o español). La nota de corte orientativa de Informática en Leganés es 11,275 sobre 14. No se confirmó que el Foundation Program ofrezca Informática en inglés. Estudiantes extranjeros de países no hispanohablantes tienen plaza garantizada en grupos en inglés los dos primeros años (según página de UC3M)."
+    "nota": "Bachillerato no europeo requiere homologación del Ministerio de Educación español (o haberla solicitado); si es UE o de convenio, credencial UNED. Hay admisión anticipada para internacionales del 5-oct-2026 al 2-abr-2027 (plazas se llenan por orden). Vía alternativa: International Foundation Program (B2 de inglés o español). La nota de corte orientativa de Informática en Leganés es 11,275 sobre 14. No se confirmó que el Foundation Program ofrezca Informática en inglés. Estudiantes extranjeros de países no hispanohablantes tienen plaza garantizada en grupos en inglés los dos primeros años (según página de UC3M). B2 se acredita durante el primer año en los grupos en inglés y es requisito para graduarse; no es filtro de admisión estricto."
   },
   "becas": [],
   "fotos_busqueda": "Universidad Carlos III de Madrid campus",

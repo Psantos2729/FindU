@@ -19,12 +19,17 @@
   "costo_anual": {
     "matricula": {
       "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tables-tuition-for-fall-and-spring/",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Rango calculado: las tablas de UT son por semestre (12+ horas) para no residentes. Texas CSB es conjunto entre Computer Science (Natural Sciences) y Canfield Business Honors (McCombs), y la tabla no lista el programa. Mínimo: tarifa plana tradicional de Natural Sciences USD 22,485 x 2. Máximo: Longhorn Fixed Tuition de Business USD 29,097 x 2. Intermedios: tradicional Business 25,553 x 2 = 51,106; Longhorn Fixed Natural Sciences 25,676 x 2 = 51,352.",
+    "matricula_rango": {
+      "min": 44970,
+      "max": 58194,
+      "nota": "Rango calculado: las tablas de UT son por semestre (12+ horas) para no residentes. Texas CSB es conjunto entre Computer Science (Natural Sciences) y Canfield Business Honors (McCombs), y la tabla no lista el programa. Mínimo: tarifa plana tradicional de Natural Sciences USD 22,485 x 2. Máximo: Longhorn Fixed Tuition de Business USD 29,097 x 2. Intermedios: tradicional Business 25,553 x 2 = 51,106; Longhorn Fixed Natural Sciences 25,676 x 2 = 51,352."
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -111,7 +116,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
+    "costo_anual": "No hay cifra única; rango oficial 44970–58194 USD.",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

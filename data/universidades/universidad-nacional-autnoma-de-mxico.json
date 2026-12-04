@@ -132,7 +132,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No se halló una cuota oficial vigente de inscripción para extranjeros; el reglamento de pagos hallado trae montos históricos y no se pudo confirmar que siga vigente.",
+    "costo_anual": "El Reglamento General de Pagos de la UNAM (https://www.abogadogeneral.unam.mx/sites/default/files/archivos/53-ReglamentoGeneralPagos_rem38_021220.pdf) fija para extranjeros 'inscripción anual de licenciatura $5,000.00', pero son montos históricos de reforma de 1978/1985 sin moneda ni año vigente claro; no hay cuota actual publicada para la Facultad de Ciencias.",
     "becas": "No se investigaron becas específicas para extranjeros de pregrado.",
     "aceptacion.tasa_pct": "Solo hay cifras de prensa (aprox. 21,000 lugares para unos 159,000 que presentaron el examen en 2026) y no un conteo oficial por carrera hallado."
   }

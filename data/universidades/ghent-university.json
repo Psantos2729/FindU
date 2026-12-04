@@ -69,7 +69,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "abierta",
-    "nota": "No verificado en fuente oficial en esta pasada: requisitos de admisión, plazo, reconocimiento del bachillerato guatemalteco y nivel de neerlandés. Solo se verificó la matrícula. El programa es en neerlandés: se exige prueba de neerlandés, no inglés. Requisito exacto de idioma no verificado."
+    "nota": "No verificado en fuente oficial en esta pasada: requisitos de admisión, plazo, reconocimiento del bachillerato guatemalteco y nivel de neerlandés. Solo se verificó la matrícula. El programa es en neerlandés: se exige prueba de neerlandés, no inglés. Requisito exacto de idioma no verificado. Segun el buscador oficial de UGent, el Bachelor of Science in Computer Science es en neerlandes y se exige prueba de neerlandes nivel B2 al inscribirse (confirmar en https://www.ugent.be/prospect/en/administration/application/requirement/languagerequirements). Para ingles solo existen cursos sueltos; no hay version en ingles."
   },
   "becas": [
     {
@@ -121,6 +121,10 @@
     {
       "nivel": "riesgo",
       "texto": "Desde 2027-28 los no-EEE nuevos pagan unos 12.558 EUR por 60 créditos, frente a 1.181 EUR en 2026-27."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El programa se ensena en neerlandes (nivel B2 exigido); no hay version en ingles de la licenciatura."
     },
     {
       "nivel": "tomar-en-cuenta",

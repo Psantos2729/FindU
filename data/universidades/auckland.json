@@ -76,18 +76,23 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Solo dan un rango indicativo para 2027 de NZ$54,479.25 a 68,523 por año, más la cuota de servicios.",
+    "costo_anual": "No hay cifra única; rango oficial 54479.25–68523 NZD.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
     "matricula": {
       "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-commerce-science.html",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "NZD",
     "anio_academico": "2027",
-    "nota": "Sin cifra en las páginas consultadas.",
+    "nota": "La página oficial del programa solo da un rango indicativo anual para 2027 (incluye 15 % GST; excluye la cuota de servicios estudiantiles de NZ$9,65 por punto). Referencia: la tabla oficial de Ciencias 2027 fija NZ$6.197,70 por curso de 15 puntos de COMPSCI; 120 puntos = NZ$49.581,60 (solo cursos de Ciencias; el doble grado suma cursos de Comercio).",
+    "matricula_rango": {
+      "min": 54479.25,
+      "max": 68523,
+      "nota": "La página oficial del programa solo da un rango indicativo anual para 2027 (incluye 15 % GST; excluye la cuota de servicios estudiantiles de NZ$9,65 por punto). Referencia: la tabla oficial de Ciencias 2027 fija NZ$6.197,70 por curso de 15 puntos de COMPSCI; 120 puntos = NZ$49.581,60 (solo cursos de Ciencias; el doble grado suma cursos de Comercio)."
+    },
     "vida": {
       "valor": 20000,
       "fuente": "https://immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/",

@@ -6,13 +6,13 @@
   "sitio_web": "https://www.kaust.edu.sa",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "KAUST Visiting Student Research Program (VSRP): pasantía de investigación, no es pregrado",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.kaust.edu.sa"
+      "idioma": "Inglés",
+      "duracion_anios": 0.5,
+      "url": "https://admissions.kaust.edu.sa/study/internships"
     },
     {
       "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -117,7 +117,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "KAUST no ofrece pregrado; sus maestrías y doctorados cubren la matrícula completa con la beca KAUST Fellowship (https://www.kaust.edu.sa/en/study/applying-to-kaust).",
+    "costo_anual": "KAUST no ofrece pregrado; la cifra de 0 USD hallada es de la pasantía de investigación VSRP, no de una carrera.",
     "aceptacion.tasa_pct": "No se publica tasa de aceptación y no hay admisión a pregrado.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
   }

@@ -90,7 +90,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "abierta",
-    "nota": "Programa solo en italiano (no hay bachelor de CS en inglés; las carreras en inglés de Pisa son maestrías). Estudiantes no UE con visa deben acreditar italiano nivel B2 (TEST ITA L2 mínimo 55/72 más entrevista oral, o certificado CLIQ B2). Preinscripción en Universitaly (plazo 2026-27: 30-sep-2026; visas emitidas hasta 30-nov-2026; cupos limitados para no UE). Prueba de evaluación no selectiva al inicio. Plazos 2027-28 no verificados."
+    "nota": "Programa solo en italiano (no hay bachelor de CS en inglés; las carreras en inglés de Pisa son maestrías). Estudiantes no UE con visa deben acreditar italiano nivel B2 (TEST ITA L2 mínimo 55/72 más entrevista oral, o certificado CLIQ B2). Preinscripción en Universitaly (plazo 2026-27: 30-sep-2026; visas emitidas hasta 30-nov-2026; cupos limitados para no UE). Prueba de evaluación no selectiva al inicio. Plazos 2027-28 no verificados. Requisito de italiano B2: https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/assessment-of-italian-language-skills-no-eu-citizenship/. El plan tiene un curso de ingles de 3 CFU, no es requisito de ingreso."
   },
   "becas": [],
   "fotos_busqueda": "University of Pisa campus",
@@ -133,6 +133,10 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Cupos limitados para estudiantes no UE que requieren visa y plazos tempranos de preinscripción en Universitaly."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El grado es en italiano y exige italiano B2 para la visa de estudio."
     }
   ],
   "sin_dato": {

@@ -36,11 +36,18 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": null,
+      "fuente": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "GBP",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2027-28",
+    "nota": "Rango oficial para todos los grados de pregrado overseas salvo Medicina y Odontología; la herramienta oficial por curso no se pudo abrir. Terceros ubican CS en la banda alta (GBP 32.100 para 2026-27).",
+    "matricula_rango": {
+      "min": 27650,
+      "max": 34670,
+      "nota": "Rango oficial para todos los grados de pregrado overseas salvo Medicina y Odontología; la herramienta oficial por curso no se pudo abrir. Terceros ubican CS en la banda alta (GBP 32.100 para 2026-27)."
+    },
     "vida": {
       "valor": 14436,
       "fuente": "https://www.gov.uk/student-visa/money",
@@ -149,7 +156,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página solo da un rango para todos los grados overseas excepto Medicina y Odontología: GBP 27,650-34,670 en 2027/28 (25,000-32,100 en 2026/27); la cifra de Computer Science depende de una herramienta de consulta no accesible.",
+    "costo_anual": "No hay cifra única; rango oficial 27650–34670 GBP.",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
   }
 }

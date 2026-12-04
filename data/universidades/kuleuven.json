@@ -71,20 +71,20 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La tabla 2026-27 muestra cuatro tramos (1 181,40; 3 093,12; 5 613,12; 9 493,92 EUR por 60 créditos) sin decir cuál aplica a este bachelor para no EEE. Otros programas de KU Leuven muestran 9 493,90 para no EEE, pero no se verificó para este.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
     "rankings.especialidad": "la página xuanxiao /be dio error",
     "becas": "No se halló beca de pregrado específica en páginas oficiales leídas."
   },
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 9493.92,
+      "fuente": "https://www.kuleuven.be/english/education/student/fees/tuition-fee-breakdown",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
     },
     "moneda": "EUR",
-    "anio_academico": "2027",
-    "nota": null,
+    "anio_academico": "2026-27",
+    "nota": "Tramo más alto de la tabla oficial (por 60 créditos: 2,376.72 fijos + 118.62 por crédito). La página no dice qué tramo corresponde a cada nacionalidad o carrera; otras páginas de KU Leuven usan este monto para estudiantes no EEE. Los tramos menores (1,181.40 EEE; 3,093.12; 5,613.12) aplican a otros casos. Confirmar en la calculadora oficial.",
     "vida": {
       "valor": 12744,
       "fuente": "https://uclouvain.be/en/international/administrativeprocedures/blocked-account",

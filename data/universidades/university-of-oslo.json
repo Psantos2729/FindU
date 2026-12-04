@@ -71,10 +71,19 @@
       "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
       "verificado_en": "2026-12-04"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 60,
+      "escala": "TOEFL iBT 0-120",
+      "minimo_escala_anterior": 60,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic/Online 5.0; TOEFL iBT 60 (3.5 en la nueva escala desde 21-ene-2026); PTE Academic 51; Cambridge FCE/CAE/CPE; exenciones por estudios en países anglófonos o IB. TOEFL vale 2 años, IELTS 3.",
+      "fuente": "https://www.uio.no/english/studies/admission/nora/english-proficiency-bachelor.html",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Bachillerato más matemáticas equivalentes a R1 (AS-level) y una ciencia (física, química o biología). Exento de noruego solo en este programa; los demás bachelors de UiO, incluida informática, exigen noruego. Algunos países piden 1 o 2 años de educación superior (lista GSU de hkdir.no); no se verificó Guatemala. Portal abre el 15 de octubre, plazo 1 de diciembre, resultados en abril, inicio en agosto. Para visa hay que demostrar unos 170,368 NOK por año. Sin puntajes publicados en esa página."
+    "nota": "Bachillerato más matemáticas equivalentes a R1 (AS-level) y una ciencia (física, química o biología). Exento de noruego solo en este programa; los demás bachelors de UiO, incluida informática, exigen noruego. Algunos países piden 1 o 2 años de educación superior (lista GSU de hkdir.no); no se verificó Guatemala. Portal abre el 15 de octubre, plazo 1 de diciembre, resultados en abril, inicio en agosto. Para visa hay que demostrar unos 170,368 NOK por año. Sin puntajes publicados en esa página. Es el requisito general de bachelor de UiO (equivale a nota 4 del curso de inglés noruego). El programa está exento del requisito de noruego."
   },
   "becas": [],
   "fotos_busqueda": "University of Oslo campus",

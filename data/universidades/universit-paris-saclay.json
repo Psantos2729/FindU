@@ -36,11 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 2902,
+      "fuente": "https://www.universite-paris-saclay.fr/admission/droits-dinscription-de-luniversite-paris-saclay",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "EUR",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2026-27",
+    "nota": "Tarifa diferenciada para extracomunitarios en licence (individual mobility). La página dice que puede haber exoneración total o parcial (decreto del 19-may-2026), automática o individual; la tarifa nacional de licence es 178 EUR. La página tiene un encabezado '2027-2028' pero el texto fija 2026-2027. CVEC aparte.",
     "vida": {
       "valor": 10530,
       "fuente": "https://france-visas.gouv.fr/accueil",
@@ -76,7 +78,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": "Postulación por plataforma e-candidat; la ventana de L2 fue 15 may a 7 jul 2026 y la de 2027 no se confirmó. Se pide certificado de francés. Procedimiento exacto para extranjeros en licence no leído. El programa es en francés; no se pide inglés. Nivel de francés B2 como mínimo general (de la facultad Jean Monnet, no de Ciencias)."
+    "nota": "Postulación por plataforma e-candidat; la ventana de L2 fue 15 may a 7 jul 2026 y la de 2027 no se confirmó. Se pide certificado de francés. Procedimiento exacto para extranjeros en licence no leído. El programa es en francés; no se pide inglés. Nivel de francés B2 como mínimo general (de la facultad Jean Monnet, no de Ciencias). Idioma de enseñanza: francés. No piden inglés; el nivel de francés no figura en la página (guía regional de Île-de-France: B2 en principio, C1 en la práctica; DELF B2/DALF eximen del TCF-DAP)."
   },
   "becas": [],
   "fotos_busqueda": "Université Paris-Saclay campus",
@@ -131,7 +133,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Tarifas 2026-27 aún no publicadas. En 2025-26 la licence cuesta 178 EUR por año; los no UE con tarifa diferenciada reciben exención parcial que los iguala a la tarifa nacional (resolución CA-2026-013). Campus France cita 2 902 EUR como tarifa diferenciada nacional para licence 2026/27 (resumen de búsqueda). CVEC 105 EUR.",
     "becas": "No se halló beca de pregrado para internacionales en páginas oficiales leídas.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
   }

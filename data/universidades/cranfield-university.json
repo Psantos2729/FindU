@@ -100,13 +100,17 @@
       "texto": "King's College London y Cranfield anunciaron un acuerdo para fusionarse el 1 de agosto de 2027 (kcl.ac.uk). Podría cambiar la oferta a futuro."
     },
     {
+      "nivel": "riesgo",
+      "texto": "Cranfield no ofrece pregrado: sus cursos son de posgrado y piden un título universitario previo (https://www.cranfield.ac.uk/study/application-guide/entry-requirements). No sirve para entrar directo desde bachillerato."
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "Permiso de trabajo con la visa de estudiante: depende del curso y de si es época de clases; los límites exactos aparecen en las condiciones de la visa. No se permite trabajo por cuenta propia.",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "No ofrece pregrado, por lo tanto no hay matrícula de bachelor.",
+    "costo_anual": "Cranfield es una universidad solo de posgrado (taught y research); sus páginas de tasas 2025-2028 listan únicamente posgrado. No hay matrícula de bachelor. Fuente: https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2027",
     "becas": "Sin programa de pregrado, no hay becas de bachelor.",
     "aceptacion.tasa_pct": "No aplica: sin programa de pregrado.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"

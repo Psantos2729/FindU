@@ -36,11 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 107166,
+      "fuente": "https://reg-acad.ncku.edu.tw/var/file/41/1041/img/3026/115for_fee.pdf",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "TWD",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2026-27",
+    "nota": "Tarifa por semestre para extranjeros, College of Electrical Engineering & Computer Science: matrícula 30.583 + cuotas varias 23.000 = 53.583 TWD. Anual (2 semestres): 107.166 TWD (matrícula 61.166 + cuotas 46.000).",
     "vida": {
       "valor": 100000,
       "fuente": "https://oia.ntu.edu.tw/en/internationalstudents/allyouneedtoknow/fees/costofliving",
@@ -77,7 +79,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Solicitud en línea del 11 de diciembre de 2026 al 3 de marzo de 2027 (ingreso otoño 2027), cuota de solicitud NT$2,000, dos cartas de recomendación y hasta tres departamentos por solicitud. Idioma: TOCFL A2 si el programa es en chino; CEFR B1 si es en inglés. No se confirmó si CSIE de pregrado se imparte en inglés. Validez del bachillerato guatemalteco no aclarada; contactar overseas@ncku.edu.tw."
+    "nota": "Solicitud en línea del 11 de diciembre de 2026 al 3 de marzo de 2027 (ingreso otoño 2027), cuota de solicitud NT$2,000, dos cartas de recomendación y hasta tres departamentos por solicitud. Idioma: TOCFL A2 si el programa es en chino; CEFR B1 si es en inglés. No se confirmó si CSIE de pregrado se imparte en inglés. Validez del bachillerato guatemalteco no aclarada; contactar overseas@ncku.edu.tw. Dept. of Computer Science & Information Engineering (pregrado, ingreso otoño 2027): ofrece cursos en chino e inglés; exige además chino TOCFL A2 o superior (páginas 32 y 74 de la guía). Cupo de pregrado: 8."
   },
   "becas": [
     {
@@ -160,7 +162,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La tabla oficial de matrícula internacional está en un PDF del Registrar (reg-acad.ncku.edu.tw, 114for_fee.pdf) que no se pudo leer como texto; no hay cifra verificada.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
 }

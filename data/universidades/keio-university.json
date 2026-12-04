@@ -6,13 +6,13 @@
   "sitio_web": "https://www.keio.ac.jp",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "GIGA Program (Global Information and Governance Academic Program), Shonan Fujisawa Campus; ofrecido por las facultades Policy Management y Environment and Information Studies. La Faculty of Science and Technology (informática) se enseña en japonés.",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.keio.ac.jp"
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -36,11 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 1841350,
+      "fuente": "https://www.keio.ac.jp/files/205040b020633e222afad11fab1e0b3800a16113863f41a4a6b1886882d5ff5b",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "JPY",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2027",
+    "nota": "Total del primer año AY2027 en la Faculty of Policy Management (incluye 200.000 JPY de admission fee que se paga solo una vez). Desde el segundo año ronda 1.641.250 JPY. Se aplica el cuadro de facultad al que pertenece GIGA; no se halló una tabla propia de GIGA para 2027. Para referencia, la Faculty of Science and Technology cuesta 2.163.350 JPY el primer año.",
     "vida": {
       "valor": 1260000,
       "fuente": "https://studyinjapan.go.jp/en/life/cost-of-living/",
@@ -148,7 +150,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Las páginas de Keio solo enlazan PDFs de tarifas (AY2027 Academic Fees) que no se pudieron leer con herramientas web; no hay cifra verificada.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
   }
 }

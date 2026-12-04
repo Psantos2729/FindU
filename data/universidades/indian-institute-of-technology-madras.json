@@ -6,13 +6,13 @@
   "sitio_web": "https://www.iitm.ac.in/",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "B.Tech in Computer Science and Engineering",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.iitm.ac.in/"
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.cse.iitm.ac.in/"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -80,7 +80,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "El ingreso a B.Tech es por JEE Advanced (examen conjunto de los IIT) seguido de asignación de asientos (JoSAA), según resumen de búsqueda. Los extranjeros pueden inscribirse directo a JEE Advanced sin JEE Main (fuente: jeeadv.ac.in, leída solo en resumen de búsqueda), máximo 2 intentos. Se pide pasaporte y visa, y seguro médico vigente. No se verificó la ruta DASA ni los plazos de 2027 (el folleto JEE Advanced 2027 sale entre dic 2026 y ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026). No se encontró requisito oficial de examen de inglés para pregrado."
+    "nota": "El ingreso a B.Tech es por JEE Advanced (examen conjunto de los IIT) seguido de asignación de asientos (JoSAA), según resumen de búsqueda. Los extranjeros pueden inscribirse directo a JEE Advanced sin JEE Main (fuente: jeeadv.ac.in, leída solo en resumen de búsqueda), máximo 2 intentos. Se pide pasaporte y visa, y seguro médico vigente. No se verificó la ruta DASA ni los plazos de 2027 (el folleto JEE Advanced 2027 sale entre dic 2026 y ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026). No se encontró requisito oficial de examen de inglés para pregrado. No se encontró en páginas oficiales un requisito de inglés para B.Tech de extranjeros; los TOEFL 80 / IELTS 6.5 hallados (ge.iitm.ac.in) son de posgrado. La ruta de ingreso para extranjeros no se pudo confirmar (fuentes de terceros indican JEE Advanced + JoSAA)."
   },
   "becas": [
     {

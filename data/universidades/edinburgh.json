@@ -88,7 +88,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La tabla de tarifas es dinámica y no se pudo leer; un agregador mostraba 32.200 GBP para 2023, no válido.",
+    "costo_anual": "Se buscó en study.ed.ac.uk/undergraduate/fees, en las tablas de registryservices.ed.ac.uk/tuition-fees y en la ficha del programa (ed.ac.uk/ug/GN42); las tablas se cargan por JavaScript o están bloqueadas por Cloudflare. Solo hay cifras de terceros sin año claro (32.200 GBP; 36.800 GBP para 2025-26 según un buscador) que no se aceptan.",
     "aceptacion.tasa_pct": "No publicada para este programa."
   },
   "costo_anual": {

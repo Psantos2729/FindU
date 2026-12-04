@@ -101,7 +101,7 @@
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin cifra anual confiable: UTP publicó un total de 95.600 MYR para toda la carrera de programas de computación (incluye hostal estimado), sin año, y la página oficial actual de tarifas no muestra cifras. Los programas de ingeniería de 2026-27 muestran 165.000 MYR, así que el de computación puede ser mayor. Desde julio 2025 hay 6% de SST.",
+  "costo_anual": "Se buscó en utp.edu.my (página de tuition fees internacionales y ficha del programa): la tabla no se carga y solo aparece un total de 95.600 MYR para programas de computación (incluye hostal estimado, toda la carrera) y 6 % SST desde julio 2025; portales de terceros dan totales que no concuerdan (USD 18.400; RM 71.300).",
   "becas": "No hallé becas de pregrado de UTP para internacionales en las páginas consultadas.",
   "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por UTP."
  }

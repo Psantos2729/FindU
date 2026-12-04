@@ -36,17 +36,19 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 0,
+      "fuente": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/VU2027-Manual-do-Ingresso.pdf",
+      "verificado_en": "2026-12-04"
     },
-    "moneda": "USD",
-    "anio_academico": null,
-    "nota": null,
+    "moneda": "BRL",
+    "anio_academico": "2027",
+    "nota": "El Manual del Vestibular 2027 describe a la Unicamp como institucion publica y gratuita; solo hay tasa de inscripcion al examen (monto no hallado).",
     "vida": {
-      "valor": 3600,
+      "valor": 20389,
       "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
       "verificado_en": "2026-12-04",
       "origen": "pais",
-      "nota": "Referencia del país (estimacion-gobierno): El PEC-G (edital SESU n.º 22 de 2026) exige un responsable financiero que garantice al menos 300 USD por mes para alojamiento y manutención: 300 × 12 = 3.600 USD (en USD, no en BRL). Es el mínimo del programa para estudiantes PEC-G, no un requisito de la visa VITEM IV, cuyo monto no aparece en fuente oficial accesible (páginas del Itamaraty bloqueadas por CAPTCHA)."
+      "nota": "Referencia del país (estimacion-gobierno): El PEC-G (edital SESU n.º 22 de 2026) exige un responsable financiero que garantice al menos 300 USD por mes para alojamiento y manutención: 300 × 12 = 3.600 USD (en USD, no en BRL). Es el mínimo del programa para estudiantes PEC-G, no un requisito de la visa VITEM IV, cuyo monto no aparece en fuente oficial accesible (páginas del Itamaraty bloqueadas por CAPTCHA). Convertido de USD 3,600 con data/tipos_cambio.json."
     }
   },
   "aceptacion": {
@@ -76,7 +78,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Ingreso por Vestibular Unicamp (inscripción 2027: 3 a 31 ago 2026, ya cerrada; la de 2028 aún no está publicada). Quien terminó el bachillerato en el exterior debe presentar equivalencia emitida por la secretaría de educación brasileña. Extranjeros con CRNM deben dar CPF y regularizar su situación migratoria con la Policía Federal en 90 días."
+    "nota": "Ingreso por Vestibular Unicamp (inscripción 2027: 3 a 31 ago 2026, ya cerrada; la de 2028 aún no está publicada). Quien terminó el bachillerato en el exterior debe presentar equivalencia emitida por la secretaría de educación brasileña. Extranjeros con CRNM deben dar CPF y regularizar su situación migratoria con la Policía Federal en 90 días. Idioma: portugues. Estudiantes de paises sin portugues oficial suelen estudiar portugues antes y, por el convenio PEC-G, presentan Celpe-Bras."
   },
   "becas": [
     {
@@ -115,10 +117,13 @@
     {
       "nivel": "riesgo",
       "texto": "Requiere equivalencia del bachillerato extranjero y regularización migratoria (CRNM, CPF)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El examen de ingreso y las clases son en portugues."
     }
   ],
   "sin_dato": {
-    "costo_anual": "No encontré cifra de matrícula en las páginas leídas de UNICAMP; no vi declaración explícita de gratuidad.",
     "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno)."
   }
 }

@@ -69,7 +69,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": "Solicitud en línea del 1 de noviembre de 2025 al 30 de junio de 2026 (ciclo 2026; el de 2027 aún no publicado, esperar apertura similar). Requiere CSCA (China Scholastic Competency Assessment), diploma y notas notariados, carta de recomendación, plan de estudios, examen médico y antecedentes penales; menos de 25 años. Tasa de solicitud RMB 500 o 800. Sin examen de equivalencia específico para Guatemala descrito. CS se imparte en chino: se exige HSK 4 o equivalente (sin HSK 4 se recomienda curso preuniversitario). Los programas en inglés piden IELTS 6.0 o TOEFL 80, pero CS no es uno de ellos."
+    "nota": "Solicitud en línea del 1 de noviembre de 2025 al 30 de junio de 2026 (ciclo 2026; el de 2027 aún no publicado, esperar apertura similar). Requiere CSCA (China Scholastic Competency Assessment), diploma y notas notariados, carta de recomendación, plan de estudios, examen médico y antecedentes penales; menos de 25 años. Tasa de solicitud RMB 500 o 800. Sin examen de equivalencia específico para Guatemala descrito. CS se imparte en chino: se exige HSK 4 o equivalente (sin HSK 4 se recomienda curso preuniversitario). Los programas en inglés piden IELTS 6.0 o TOEFL 80, pero CS no es uno de ellos. Según búsqueda, Computer Science and Technology figura entre los programas en chino; el requisito sería HSK 4. Los programas en inglés de XJTU piden IELTS 6.0, TOEFL 80 o Duolingo 110, pero CS no estaría entre ellos. No se pudo leer el PDF oficial para confirmarlo."
   },
   "becas": [
     {
@@ -133,6 +133,10 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "Se exige CSCA además del diploma."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "CS parece impartirse en chino (HSK 4). Sin confirmar en el PDF oficial: https://sie.xjtu.edu.cn/en/bke.pdf"
     },
     {
       "nivel": "tomar-en-cuenta",

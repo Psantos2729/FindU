@@ -18,13 +18,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 72800,
+      "fuente": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Columbia College; $36,400 por semestre. Cargo adicional para internacionales de USD 170 por semestre (International Services Charge, ciclo 2025-26). Mismo monto para todos los estudiantes, sin tarifa distinta por nacionalidad."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -106,7 +106,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

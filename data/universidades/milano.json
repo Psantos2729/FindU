@@ -20,12 +20,17 @@
   "costo_anual": {
     "matricula": {
       "valor": null,
-      "fuente": null,
-      "verificado_en": "2026-11-14"
+      "fuente": "https://www.unimi.it/sites/default/files/regolamenti/Regolamento%20tasse%20e%20contributi%202026_2027_EN.pdf",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "EUR",
     "anio_academico": "2026-27",
-    "nota": null,
+    "nota": "Guatemala esta en el Grupo B de paises. Segunda cuota: EUR 910 (area de matricula A) o EUR 1,164 (area B), mas la primera cuota de EUR 146 (que incluye parte de impuesto regional y timbre). Rango = 146+910 y 146+1,164. No esta claro en que area cae el grado en IA, que es conjunto de Statale, Bicocca y Pavia; la cuota final puede variar segun la sede de matricula. Admision para extra-UE residentes fuera de Italia: SAT. El grado es presencial y en ingles (B2).",
+    "matricula_rango": {
+      "min": 1056,
+      "max": 1310,
+      "nota": "Guatemala esta en el Grupo B de paises. Segunda cuota: EUR 910 (area de matricula A) o EUR 1,164 (area B), mas la primera cuota de EUR 146 (que incluye parte de impuesto regional y timbre). Rango = 146+910 y 146+1,164. No esta claro en que area cae el grado en IA, que es conjunto de Statale, Bicocca y Pavia; la cuota final puede variar segun la sede de matricula. Admision para extra-UE residentes fuera de Italia: SAT. El grado es presencial y en ingles (B2)."
+    },
     "vida": {
       "valor": 10179.85,
       "fuente": "https://consvalona.esteri.it/wp-content/uploads/2026/06/info_visto_studio_immatricolazione_2026-2027.pdf",
@@ -106,7 +111,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Para no-UE, Pavía cobra una cuota plana de EUR 400 a 4,500 según la ciudadanía (dato de portales externos); falta confirmar la de Guatemala",
+    "costo_anual": "No hay cifra única; rango oficial 1056–1310 EUR.",
     "aceptacion.tasa_pct": "No se publica una tasa; en 2025/26 hubo 50 cupos para no-UE residentes en el extranjero",
     "becas": "No se verificó ninguna beca para este programa"
   },

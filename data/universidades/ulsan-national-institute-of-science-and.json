@@ -26,11 +26,14 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 6633100,
+      "fuente": "https://admg-intl.unist.ac.kr/wp-content/uploads/2025/08/6.-Fall-2025-Notice-of-Enrollment_1.pdf",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
     },
     "moneda": "KRW",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2025-26",
+    "nota": "UNIST publica 3.316.550 KRW por semestre para Ingeniería en el aviso de matrícula del otoño 2025; anual = 2 semestres = 6.633.100 KRW. No se confirmó si CSE usa la tarifa de Ingeniería ni la cifra 2026-27 (el aviso de primavera 2026 dice que se fijaría en febrero).",
     "vida": {
       "valor": 12000000,
       "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
@@ -138,7 +141,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Sin cifra anual confiable: UNIST publica 3.316.500 KRW para ingeniería, sin aclarar si es por semestre. Todos los estudiantes de primer ingreso reciben exención total de matrícula el primer semestre; luego exención total o media según GPA (2,7 o 2,0) con 12 créditos.",
     "aceptacion.tasa_pct": "No se halló en fuente oficial."
   }
 }

@@ -6,13 +6,13 @@
   "sitio_web": "https://www.ucas.ac.cn",
   "carreras": [
     {
-      "nombre": "Computer Science (programa exacto por confirmar)",
+      "nombre": "Computer Science and Technology (pregrado; no se halló oferta de pregrado para internacionales)",
       "areas": [
         "computer-science"
       ],
-      "idioma": null,
-      "duracion_anios": null,
-      "url": "https://www.ucas.ac.cn"
+      "idioma": "no confirmado",
+      "duracion_anios": 4,
+      "url": "https://english.ucas.ac.cn/index.php/admission/undergraduate/introduction"
     },
     {
       "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -119,12 +119,16 @@
     },
     {
       "nivel": "tomar-en-cuenta",
+      "texto": "UCAS es sobre todo una universidad de posgrado: de 1.937 estudiantes internacionales, 1.205 son de doctorado, y no se halló un pregrado en inglés para extranjeros. Fuente: https://english.ucas.ac.cn/index.php/admission/international-students"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
       "texto": "Guatemala no tiene relaciones diplomáticas con la República Popular China (reconoce a Taiwán). Aun así INDESGUA publica la beca CSC para guatemaltecos y recomienda el tipo B (postular directo a la universidad).",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "No se halló tarifa de pregrado.",
+    "costo_anual": "Las páginas oficiales de pregrado y de estudiantes internacionales de UCAS no publican tarifas.",
     "aceptacion.tasa_pct": "No se halló."
   }
 }

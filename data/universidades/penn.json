@@ -18,13 +18,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 65670,
+      "fuente": "https://penntoday.upenn.edu/news/penn-trustees-approve-2026-2027-undergraduate-charges-and-financial-aid-budget",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Matrícula de pregrado aprobada por los trustees; las cuotas suman USD 8,308 aparte. La fuente no detalla por escuela, y M&T cursa Wharton y Engineering con la tarifa de pregrado (no confirmada por escuela)."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -95,7 +95,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

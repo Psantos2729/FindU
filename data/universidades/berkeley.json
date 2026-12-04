@@ -28,13 +28,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 57202,
+      "fuente": "https://ucop.edu/operating-budget/_files/fees/202627/2026-27-total-charges-by-campus.pdf",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Total de cargos UC para no residentes, cohorte que ingresa en 2026-27, pregrado, sin seguro de salud (matrícula + Nonresident Supplemental Tuition + cuota de servicios estudiantiles). Con seguro de salud: 62.268 USD. Las cifras son 'aprobadas o propuestas' y pueden cambiar. No incluye vivienda ni comida."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -128,7 +128,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

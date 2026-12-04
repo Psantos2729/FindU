@@ -36,11 +36,14 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 361440,
+      "fuente": "https://www.elimparcial.com/dinero/2026/07/17/cuanto-cuesta-estudiar-el-semestre-de-agosto-a-diciembre-de-2026-en-el-tec-de-monterrey-y-como-se-desglosan-los-pagos-de-180720-pesos-para-las-carreras-estandar-o-de-198720-pesos-en-medicina-segun-el-portal-oficial-de-la-institucion/",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
     },
     "moneda": "MXN",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2026-27",
+    "nota": "Prensa (El Imparcial, 17 jul 2026) cita 180,720 MXN por semestre agosto-diciembre 2026 para carreras estándar en campus Ciudad de México, que atribuye al portal del Tec. Anual = 2 semestres (el verano no se incluye). Los pagos en cuotas citados no suman exactamente esa cifra y puede incluir el seguro médico obligatorio. El simulador oficial no se pudo leer.",
     "vida": {
       "valor": 158425.44,
       "fuente": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf",
@@ -152,7 +155,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No se leyó el simulador oficial de tec.mx. Prensa (resumen de búsqueda, El Imparcial, jul 2026) reporta 180 720 MXN por semestre en carreras estándar como ingenierías (agosto a diciembre 2026). No se anualizó.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
   }
 }

@@ -84,7 +84,16 @@
       "fuente": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
       "verificado_en": "2026-11-28"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 80 o IELTS 6.0, u otro certificado de nivel equivalente; sin certificado si el último título fue en un programa en inglés o si es hablante nativo.",
+      "fuente": "https://global.scu.edu.cn/oso/article/index/1094",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
     "nota": "Los programas de ciencias/ingeniería en inglés piden el examen CSCA (Matemáticas y Física). Solicitudes de pregrado 2026 estuvieron abiertas del 1-ene al 30-may; para 2027 se espera ciclo similar (sin confirmar). No se verificó requisito de secundaria ni edad. No se encontró puntaje mínimo en la fuente oficial leída."

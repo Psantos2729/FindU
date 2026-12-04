@@ -84,7 +84,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "B.Tech se admite una vez al año (julio) via JEE Advanced y JoSAA (https://www.iitk.ac.in/doaa/admission-procedure). Extranjeros y OCI-PIO(F) se registran directo en JEE Advanced sin JEE Main; en 2026 el registro fue 6/04-2/05 (resumen de busqueda); fechas 2027 pendientes (jeeadv.ac.in dice que se actualizara). DASA no incluye IITs (brochure DASA 2026 lista NITs, IIEST, IIITs y otros). Nombre exacto del programa tomado de portales, no de pagina oficial leida. No encontre requisito oficial de TOEFL/IELTS; ingreso por JEE Advanced."
+    "nota": "Sin requisito publicado de TOEFL/IELTS para B.Tech."
   },
   "becas": [
     {
@@ -128,7 +128,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "IIT Kanpur no publica en paginas accesibles la tabla de matricula para extranjeros de B.Tech; la pagina de DoSA remite a un portal interno. Cifras de portales (INR 8-9 lakh por 4 años) no son oficiales y no se usan.",
+    "costo_anual": "iitk.ac.in/oir/how-to-apply solo cubre posgrado (tabla PhD, M.Tech, MBA). No se halló tabla oficial de B.Tech para extranjeros ni en DASA/JoSAA. Un agregador menciona USD 1,000 para extranjeros, de 2023 y sin confirmar.",
     "aceptacion.tasa_pct": "No hay tasa de aceptacion oficial de extranjeros."
   }
 }

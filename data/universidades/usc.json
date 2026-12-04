@@ -18,13 +18,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 75384,
+      "fuente": "https://financialaid.usc.edu/undergraduate-financial-aid/cost-of-attendance/",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Matricula de pregrado de 12-18 unidades, dos semestres (USD 37,692 por semestre). Aparte van cuotas por USD 1,952 y una cuota de USD 450 al nuevo estudiante. Misma tarifa para internacionales."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -107,7 +107,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

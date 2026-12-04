@@ -130,7 +130,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La UB fija el precio por el decreto 96/2026 de la Generalitat; no se pudo leer el precio por crédito del grado de informática ni si hay recargo para no comunitarios (las páginas de precios solo dieron la referencia del decreto).",
+    "costo_anual": "Buscado en ub.edu/acad/matricula/preus.html (el grado cuesta 17,69 EUR/crédito para residentes; los 90 EUR/crédito son solo del programa Study Abroad) y en el Decreto 96/2026. El decreto deja que el Consejo Social fije el precio para extranjeros no residentes no UE, y el acuerdo publicado es de másteres; no se halló el de grados.",
     "becas": "No se encontró en fuentes oficiales una beca de pregrado específica para estudiantes extracomunitarios en la UB; se revisaron las páginas de matrícula.",
     "aceptacion.tasa_pct": "La UB no publica tasa de aceptación; solo nota de corte (10,246 en junio de 2025, 70 plazas) según el folleto de grados 2026-27."
   }

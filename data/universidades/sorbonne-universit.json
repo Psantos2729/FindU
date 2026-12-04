@@ -26,11 +26,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 178,
+      "fuente": "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/droits-dinscription",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "EUR",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2026-27",
+    "nota": "Tarifa nacional de Licence 2026-27. El Consejo de Administración votó el 7 de julio de 2026 que los extracomunitarios paguen los mismos derechos que los demás (no se aplica la tarifa diferenciada, unos 2.895 EUR según prensa). Excluye CVEC.",
     "vida": {
       "valor": 10530,
       "fuente": "https://france-visas.gouv.fr/accueil",
@@ -66,7 +68,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": "Candidatura a L1 entre el 1 de octubre de 2026 y el 15 de enero de 2027, respuestas hacia el 30 de abril de 2027. Titulares de diploma extranjero presentan una Demande d'Admission Préalable (DAP) vía Études en France / Campus France o dossier blanc en la embajada; no necesitan el baccalauréat francés, aunque la página no explica cómo se evalúa el bachillerato guatemalteco (confirmar con la facultad). Se exige B2 de francés. Licence enseñada en francés: se exige nivel B2 con certificado (TEF, TCF o DELF). No se pide examen de inglés en la página."
+    "nota": "Candidatura a L1 entre el 1 de octubre de 2026 y el 15 de enero de 2027, respuestas hacia el 30 de abril de 2027. Titulares de diploma extranjero presentan una Demande d'Admission Préalable (DAP) vía Études en France / Campus France o dossier blanc en la embajada; no necesitan el baccalauréat francés, aunque la página no explica cómo se evalúa el bachillerato guatemalteco (confirmar con la facultad). Se exige B2 de francés. Licence enseñada en francés: se exige nivel B2 con certificado (TEF, TCF o DELF). No se pide examen de inglés en la página. Licence enseñada en francés; el nivel exigido (DELF/TCF) no se pudo verificar en las páginas consultadas. Exoneración: https://www.sorbonne-universite.fr/actualites/le-conseil-dadministration-de-sorbonne-universite-vote-lunanimite-le-7-juillet-2026-sa"
   },
   "becas": [],
   "fotos_busqueda": "Sorbonne Université campus",
@@ -125,7 +127,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Los 178 EUR son la tarifa nacional. A estudiantes no UE se les cobra la tarifa diferenciada (unos 2.895 EUR según prensa) salvo exoneración que Sorbonne concede a pedido; no se leyó en página oficial.",
     "becas": "No se halló beca de licence abierta a guatemaltecos en las páginas leídas; la exoneración de derechos diferenciados reduce el costo.",
     "aceptacion.tasa_pct": "La facultad no publica criterios ni tasa de aceptación."
   }

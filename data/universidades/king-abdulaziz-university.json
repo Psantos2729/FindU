@@ -74,7 +74,7 @@
   "ingles": {},
   "gpa_referencia": null,
   "tipo_admision": "numerica",
-  "nota": "Hay tres vías: beca para internacionales, admisión con cuota para no saudíes y año preparatorio. La solicitud va por el portal de admisión (studyinsaudi.sa / uap.sa). No se pudo verificar si aceptan bachillerato guatemalteco, ni el plazo, ni el examen propio; consultar dar@kau.edu.sa. Edad de 17 a 25 para la beca según sitios de terceros (sin verificar)."
+  "nota": "Hay tres vías: beca para internacionales, admisión con cuota para no saudíes y año preparatorio. La solicitud va por el portal de admisión (studyinsaudi.sa / uap.sa). No se pudo verificar si aceptan bachillerato guatemalteco, ni el plazo, ni el examen propio; consultar dar@kau.edu.sa. Edad de 17 a 25 para la beca según sitios de terceros (sin verificar). Sin dato de minimo para pregrado."
  },
  "becas": [
   {
@@ -118,7 +118,7 @@
   }
  ],
  "sin_dato": {
-  "costo_anual": "KAU tiene admisión de no saudíes con cuota, pero las páginas oficiales (available-programs-for-non-saudi-admission-with-fees y undergraduate-admission) no muestran la lista de programas ni montos; remiten a un PDF y a studyinsaudi.sa. Fuentes de terceros se contradicen (70,000 SAR/año en Studee vs 8,000-10,000 SAR en otra), por eso no se usa ninguna.",
+  "costo_anual": "Se revisaron la pagina de admision de pregrado y 'Available Programs for Non-Saudi Admission (with Fees)' en kau.edu.sa: existe via de pago para no saudies pero las paginas no listan Computer Science ni montos en SAR; la guia de admision esta en un PDF/portal studyinsaudi.sa que no se pudo abrir. Un sitio de terceros (Studee) cita SAR 70,000 al ano, sin verificar.",
   "aceptacion.tasa_pct": "KAU no publica tasa de aceptación; se buscó en kau.edu.sa y búsquedas generales."
  }
 }

@@ -36,11 +36,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 212850,
+      "fuente": "https://www.ntnu.edu/studies/tuition-fees",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "NOK",
-    "anio_academico": null,
-    "nota": null,
+    "anio_academico": "2027-28",
+    "nota": "Categoría 2 (ciencias naturales y tecnología), por año académico de 60 ECTS, para estudiantes de fuera de UE/EEE. La página es general y no menciona el BIT; no se pudo confirmar que aplique al bachelor noruego. No hay cifra publicada para 2026-27.",
     "vida": {
       "valor": 170368,
       "fuente": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/",
@@ -76,7 +78,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Programa de 3 años en noruego; hay que demostrar noruego al postular (no se puede llegar a aprenderlo). Postulación vía Samordna Opptak hasta el 15 de abril. Deben acreditar fondos para vivir en Noruega. Para Guatemala, otras universidades noruegas piden bachillerato más 1 año universitario o más (UiB: 4 años); la lista GSU oficial de NTNU no la verifiqué."
+    "nota": "Programa de 3 años en noruego; hay que demostrar noruego al postular (no se puede llegar a aprenderlo). Postulación vía Samordna Opptak hasta el 15 de abril. Deben acreditar fondos para vivir en Noruega. Para Guatemala, otras universidades noruegas piden bachillerato más 1 año universitario o más (UiB: 4 años); la lista GSU oficial de NTNU no la verifiqué. Idioma de instrucción: noruego. Postulación vía Samordna Opptak, plazo 15 de abril. El nivel exacto de noruego no se pudo verificar (no apareció en las páginas consultadas)."
   },
   "becas": [],
   "fotos_busqueda": "Norwegian University of Science and Technology campus",
@@ -131,7 +133,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "NTNU cobra matrícula a no UE/EEE, pero solo hallé cifras de maestrías en inglés (2027-28: NOK 212.850 por año en tecnología); no publica cifra de pregrado.",
     "becas": "NTNU indica que no ofrece becas ni apoyo financiero para estudiantes de pregrado.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; el ingreso es por notas vía Samordna Opptak."
   }

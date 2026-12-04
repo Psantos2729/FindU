@@ -58,7 +58,16 @@
   },
   "requisitos": {
     "sat": {},
-    "ingles": {},
+    "ingles": {
+      "minimo": 87,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "Certificado de inglés nivel B2: IELTS Academic 6,0, TOEFL iBT 87 y otros listados (Cambridge, LanguageCert, etc.); no aceptan carta de medio de instrucción para bachelor",
+      "fuente": "https://www.students.pw.edu.pl/Resources/Application-Glossary/English-Proficiency",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
     "nota": "Inicio en octubre. Requisitos, plazos y reconocimiento del bachillerato guatemalteco no verificados. Requisito de inglés no verificado."

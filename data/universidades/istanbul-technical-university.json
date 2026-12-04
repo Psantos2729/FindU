@@ -69,7 +69,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": null,
-    "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS."
+    "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS. No hay minimo de ingreso: la prueba define si se cursa o se exime la preparatoria de ingles. TOEFL iBT 72-90 (antes del 21 ene 2026) o 91-120 son las dos bandas de nivel; ITU Proficiency 60-74 o 75-100. TOEFL iBT debe rendirse en centros de universidades estatales."
   },
   "becas": [
     {
@@ -133,7 +133,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Para ingreso 2026-27 los años 1-2 se cursan en el campus ITU-TRNC; la tabla oficial de 2026-27 no muestra cifras. La de 2025-26 es 1,023,750 TRY/año (511,875 por semestre; opción con beca 50%: 511,874). La tabla de cuota internacional en Estambul (94,500, moneda sin confirmar) viene de un resumen de búsqueda.",
+    "costo_anual": "Solo se halló 16000 USD y es del campus ITU-TRNC (Chipre del Norte, años 1-2), no del campus de Estambul. Fuente: https://kktc.itu.edu.tr/index.php/en/prospective-students/fees-and-scholarships",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   }

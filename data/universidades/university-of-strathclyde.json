@@ -72,10 +72,19 @@
       "fuente": "https://www.strath.ac.uk/courses/undergraduate/computersciencebsc/",
       "verificado_en": "2026-12-04"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 73,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.0 con mínimo 5.5 por componente (Facultad de Ciencias); TOEFL iBT 73 (mín. Listening 17, Reading 18, Speaking 20, Writing 18) para exámenes hasta el 20 de enero de 2026; PTE Academic UKVI 60, Cambridge, ISE y otros.",
+      "fuente": "https://www.strath.ac.uk/studywithus/englishlanguagerequirements/recognisedenglishlanguagequalifications/",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "numerica",
-    "nota": "Year 1: A-levels BBB (Matemáticas e Informática recomendadas) o IB 30 puntos (Matemáticas HL5). Year 2: ABB o IB 32. Hay página de requisitos por país para aplicantes internacionales; no verifiqué si el bachillerato guatemalteco es aceptado. Cifra de IELTS sin verificar en fuente oficial."
+    "nota": "Year 1: A-levels BBB (Matemáticas e Informática recomendadas) o IB 30 puntos (Matemáticas HL5). Year 2: ABB o IB 32. Hay página de requisitos por país para aplicantes internacionales; no verifiqué si el bachillerato guatemalteco es aceptado. Cifra de IELTS sin verificar en fuente oficial. Escala nueva de TOEFL (desde 21 de enero de 2026): 4.5 en total según la misma página. Se asume que Computer Science pertenece a la Facultad de Ciencias (pedido 6.0); la página del curso no repite el requisito. Los resultados deben tener menos de 2 años. Requisito general: https://www.strath.ac.uk/studywithus/englishlanguagerequirements/"
   },
   "becas": [
     {

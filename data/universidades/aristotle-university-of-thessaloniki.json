@@ -67,7 +67,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "La admisión la gestiona el Ministerio de Educación griego; no se verificaron reglas para no-UE. Plazos y bachillerato guatemalteco no verificados. No se halló bachelor de CS en inglés."
+    "nota": "La admisión la gestiona el Ministerio de Educación griego; no se verificaron reglas para no-UE. Plazos y bachillerato guatemalteco no verificados. No se halló bachelor de CS en inglés. Idioma de instrucción: griego."
   },
   "becas": [
     {
@@ -112,7 +112,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No se halló tarifa oficial para internacionales en Informatics; la página de pregrado no menciona matrícula.",
+    "costo_anual": "Buscado en auth.gr/en/ugrad-en/, gateway.auth.gr y la web del departamento. Ninguna página oficial trae tarifa para internacionales no UE en Informatics. Una fuente de terceros (TopUniversities) dice que el pregrado en universidades públicas griegas es gratuito por mandato constitucional, sin confirmación oficial de AUTh.",
     "aceptacion.tasa_pct": "No se halló."
   }
 }

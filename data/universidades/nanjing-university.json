@@ -73,10 +73,19 @@
       "fuente": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/BachelorsPrograms/index.html",
       "verificado_en": "2026-12-04"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 70,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 70 o IELTS Academic 5,5 (estándar para ingresantes extranjeros de pregrado, según agregador y anuncio de 2021 de NJU)",
+      "fuente": "https://govt.chinadaily.com.cn/s/202103/19/WS60545f3e498e7a02c6f69f69/2021-bachelors-programs-at-nanjing-university-for-international-students.html",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Mayor de 18, bachillerato completo con notas, dos cartas de recomendación, carta personal, HSK 5 (180+), prueba china CSCA obligatoria desde 2026-27 (resultados enviados antes del 15 de mayo 2026 en esa convocatoria), examen escrito y entrevista. Solicitud de marzo a mayo; admisión de junio a agosto. Pueden presentarse SAT, ACT, IB, A-Level (vigencia 2 años). No se mencionó el bachillerato guatemalteco. El programa es en chino; el inglés no basta."
+    "nota": "Mayor de 18, bachillerato completo con notas, dos cartas de recomendación, carta personal, HSK 5 (180+), prueba china CSCA obligatoria desde 2026-27 (resultados enviados antes del 15 de mayo 2026 en esa convocatoria), examen escrito y entrevista. Solicitud de marzo a mayo; admisión de junio a agosto. Pueden presentarse SAT, ACT, IB, A-Level (vigencia 2 años). No se mencionó el bachillerato guatemalteco. El programa es en chino; el inglés no basta. Cifra del anuncio de 2021 y de agregadores; no se confirmó en hwxy.nju.edu.cn para el programa de CS."
   },
   "becas": [
     {

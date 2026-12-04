@@ -19,12 +19,17 @@
   "costo_anual": {
     "matricula": {
       "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "fuente": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-with-management-bsc/fees",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "GBP",
-    "anio_academico": "2026-27",
-    "nota": null,
+    "anio_academico": "sin año publicado",
+    "nota": "La página de tarifas del programa muestra 42,900 GBP como cuota internacional y la ficha del curso (inicio septiembre 2027) muestra 35,800 GBP; ninguna indica el año académico. Depósito de 2,000 GBP.",
+    "matricula_rango": {
+      "min": 35800,
+      "max": 42900,
+      "nota": "La página de tarifas del programa muestra 42,900 GBP como cuota internacional y la ficha del curso (inicio septiembre 2027) muestra 35,800 GBP; ninguna indica el año académico. Depósito de 2,000 GBP."
+    },
     "vida": {
       "valor": 18840,
       "fuente": "https://www.gov.uk/student-visa/money",
@@ -124,7 +129,7 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página muestra dos cifras (GBP 42.900 y 35.800) sin año claro; por confirmar.",
+    "costo_anual": "No hay cifra única; rango oficial 35800–42900 GBP.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial para el programa.",
     "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales leídas; solo un fondo de dificultades (International Hardship Fund) para estudiantes ya matriculados."
   }

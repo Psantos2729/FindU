@@ -79,7 +79,7 @@
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Sin bachelor de Computer Science en inglés. IUPS ofrece solo Química, Matemáticas, Física y Biología; primer año mayormente en inglés y luego japonés, con 6 meses previos de japonés. Costo de vida estimado por la universidad: 100.000 a 120.000 JPY al mes. Cuota de postulación 26.800 JPY."
+    "nota": "Sin bachelor de Computer Science en inglés. IUPS ofrece solo Química, Matemáticas, Física y Biología; primer año mayormente en inglés y luego japonés, con 6 meses previos de japonés. Costo de vida estimado por la universidad: 100.000 a 120.000 JPY al mes. Cuota de postulación 26.800 JPY. IUPS: exámenes de ingreso en inglés; el primer año es mayormente en inglés pero desde el segundo año las materias de la carrera pasan a japonés; se exige japonés básico (JLPT N3, N2 para Biological Sciences). La página no publica mínimo de TOEFL/IELTS."
   },
   "becas": [
     {
@@ -132,6 +132,10 @@
     {
       "nivel": "riesgo",
       "texto": "IUPS exige JLPT N3 y pasa a clases mayormente en japonés desde el segundo año."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "IUPS solo ofrece Chemistry, Mathematics, Physics y Biological Sciences (sin Computer Science), exige JLPT N3 y pasa a enseñanza mayormente en japonés desde el segundo año. Fuente: https://www.sci.osaka-u.ac.jp/en/iups/"
     },
     {
       "nivel": "tomar-en-cuenta",

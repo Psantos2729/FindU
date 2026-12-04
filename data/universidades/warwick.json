@@ -76,18 +76,17 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "La página da 3 bandas para 2027-28 (GBP 21,950 / 29,260 / 37,310) sin decir cuál aplica a este curso.",
     "aceptacion.tasa_pct": "No publicada."
   },
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 37310,
+      "fuente": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science-business",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Sin cifra en las páginas consultadas.",
+    "nota": "La página del curso da tres bandas para internacionales (21.950 / 29.260 / 37.310 GBP). No indica la banda del curso; se asigna la Banda 2 (37.310) porque cubre cursos de laboratorio y los dictados por Warwick Business School, y este curso combina ambos. Confirmar con la universidad.",
     "vida": {
       "valor": 14436,
       "fuente": "https://www.gov.uk/student-visa/money",

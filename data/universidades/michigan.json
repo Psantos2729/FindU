@@ -18,13 +18,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 67488,
+      "fuente": "https://provost.umich.edu/wp-content/uploads/FY-2027-Tuition-Fee-Table-FINAL.pdf",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Cálculo: Engineering, no residente, lower division: 33.744 USD por semestre (matrícula más cuotas obligatorias, tarifa propuesta otoño 2026) x 2 semestres = 67.488 USD. En upper division sube a 37.859 USD por semestre. Hay además 500 USD por semestre de International Fee para visa F/J. En LSA (lower division) la tarifa es 33.548 USD por semestre. Tarifas marcadas 'proposed' en el documento del Provost."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -107,7 +107,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

@@ -18,13 +18,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 42266,
+      "fuente": "https://billpay.umd.edu/UndergraduateTuition",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Tuition no residente: USD 21,133 por semestre x 2. Cuotas obligatorias aparte: USD 910 por semestre (1,820 al año). Juniors y seniors en Computer Science pagan un diferencial de USD 1,687.50 por semestre. Seguro de salud obligatorio (USD 2,939) si no se presenta otro."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -107,7 +107,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }

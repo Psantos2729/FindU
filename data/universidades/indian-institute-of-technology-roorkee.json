@@ -36,17 +36,24 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": null,
+   "fuente": "https://iitr.ac.in/Academics/static/Institute_Fee/2025-26/UG_Ist.pdf",
+   "verificado_en": "2026-12-04"
   },
-  "moneda": "USD",
-  "anio_academico": null,
-  "nota": null,
+  "moneda": "INR",
+  "anio_academico": "2025-26",
+  "nota": "Matrícula semestral INR 100,000 para estudiantes indios. Extranjeros: los 20 mejor clasificados de los países listados pagan igual que los indios (INR 200,000 al año); el resto paga 200% (INR 400,000 al año). Cálculo: 2 semestres. Es la tabla de 2025-26; no se halló el PDF de 2026-27. No incluye cuotas de semestre (~INR 11,300 + 9,800), hostal ni depósitos.",
+  "matricula_rango": {
+   "min": 200000,
+   "max": 400000,
+   "nota": "Matrícula semestral INR 100,000 para estudiantes indios. Extranjeros: los 20 mejor clasificados de los países listados pagan igual que los indios (INR 200,000 al año); el resto paga 200% (INR 400,000 al año). Cálculo: 2 semestres. Es la tabla de 2025-26; no se halló el PDF de 2026-27. No incluye cuotas de semestre (~INR 11,300 + 9,800), hostal ni depósitos."
+  },
   "vida": {
-   "valor": 4800,
+   "valor": 452367,
    "fuente": "https://studyinindia.gov.in/faq",
    "verificado_en": "2026-12-04",
    "origen": "pais",
-   "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR.",
+   "nota": "Referencia del país (estimacion-gobierno): El portal oficial Study in India estima unos 400 USD al mes sin matrícula; 400 × 12 = 4.800 USD. Es una estimación general, sin desglose en INR. Convertido de USD 4,800 con data/tipos_cambio.json.",
    "aproximado": true
   }
  },
@@ -124,7 +131,7 @@
   }
  ],
  "sin_dato": {
-  "costo_anual": "IIT Roorkee solo publica que extranjeros pagan 200% de la cuota de estudiantes indios (top 20 de países listados pagan igual que indios); la cifra en rupias no aparece en la página oficial consultada y los agregadores no coinciden.",
+  "costo_anual": "No hay cifra única; rango oficial 200000–400000 INR.",
   "aceptacion.tasa_pct": "No publica tasa de aceptación; el ingreso es por ranking de examen (JEE Advanced)."
  }
 }

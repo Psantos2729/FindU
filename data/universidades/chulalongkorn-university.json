@@ -59,10 +59,19 @@
   },
   "requisitos": {
     "sat": {},
-    "ingles": {},
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 79, IELTS 6.0, CU-TEP 80, SAT lectura y escritura 500, Duolingo 110",
+      "fuente": "https://www.chula.ac.th/program/applied-chemistry",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "No verificado: no se pudo abrir las páginas de admisión ni de los programas internacionales de pregrado. No verificado."
+    "nota": "No verificado: no se pudo abrir las páginas de admisión ni de los programas internacionales de pregrado. No verificado. Requisito de los programas internacionales de pregrado de la Facultad de Ciencias (p. ej. Química Aplicada); no se identificó un programa internacional de Ciencias de la Computación, así que es una referencia de la facultad. Otros programas Chula piden TOEFL 79-80 / IELTS 6.0-6.5."
   },
   "becas": [],
   "fotos_busqueda": "Chulalongkorn University campus",

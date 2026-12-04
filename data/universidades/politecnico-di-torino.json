@@ -82,10 +82,19 @@
       "fuente": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/students-with-a-foreign-qualification",
       "verificado_en": "2026-11-20"
     },
-    "ingles": {},
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "Nivel B2 del MCER para programas en ingles: IELTS Academic o General 5.5, TOEFL iBT 72, PTE Academic 59, Cambridge escala 160; el TOEFL se envia con el codigo C285. Hay exenciones para quienes estudiaron en colegios o universidades en ingles de ciertos paises.",
+      "fuente": "https://www.polito.it/sites/default/files/2026-01/Tabella_23_09_2019_agg_gen26_eng_0.pdf",
+      "verificado_en": "2026-12-04"
+    },
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Diploma con al menos 12 años de escolaridad. Hay que aprobar el test TIL de Politecnico o presentar puntaje SAT. Plazos 2026/27 para no UE en el extranjero: certificado de idioma hasta 22 mayo 2026; preinscripción Universitaly 30 jun 2026 (indicativo); matrícula 30 sep 2026. Los de 2027 no se hallaron. Cupo limitado y ranking. Exige inglés B2; la tabla de puntajes TOEFL/IELTS solo apareció en un resumen de búsqueda antiguo."
+    "nota": "Diploma con al menos 12 años de escolaridad. Hay que aprobar el test TIL de Politecnico o presentar puntaje SAT. Plazos 2026/27 para no UE en el extranjero: certificado de idioma hasta 22 mayo 2026; preinscripción Universitaly 30 jun 2026 (indicativo); matrícula 30 sep 2026. Los de 2027 no se hallaron. Cupo limitado y ranking. Exige inglés B2; la tabla de puntajes TOEFL/IELTS solo apareció en un resumen de búsqueda antiguo. Fuente de nivel: https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification. El TOEFL con la escala nueva (desde enero 2026) puede tener otra equivalencia; confirmar en la tabla."
   },
   "becas": [
     {

@@ -28,13 +28,13 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null,
-      "fuente": null,
-      "verificado_en": null
+      "valor": 69702,
+      "fuente": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+      "verificado_en": "2026-12-04"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": null
+    "nota": "Matrícula universitaria de pregrado, igual para todos los estudiantes (no hay tarifa distinta para internacionales ni para School of Computer Science); 969 USD por unidad. No incluye cuotas, vivienda ni comida."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -117,7 +117,6 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "Pendiente de investigar: aún no se buscó la matrícula para internacionales",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
   }
