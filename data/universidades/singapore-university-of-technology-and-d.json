@@ -142,6 +142,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales."
+    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales.",
+    "plazos": "No se halló fecha oficial de cierre para internacionales ingreso 2027; Trailblazers se solicita junto con la admisión."
   }
 }

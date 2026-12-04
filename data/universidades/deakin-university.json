@@ -147,6 +147,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Deakin no publica tasa de aceptación por programa."
+    "aceptacion.tasa_pct": "Deakin no publica tasa de aceptación por programa.",
+    "plazos": "Deakin indica que el cierre varía por ingreso y país; la página de fechas respondió 403 y no hay fecha oficial publicada en lo accesible. La beca VC International requiere formulario adicional, sin fecha oficial verificada."
   }
 }

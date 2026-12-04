@@ -52,6 +52,7 @@ Todo dato numérico es `{ "valor", "fuente", "verificado_en" }`.
 | `fotos_busqueda` | texto | consulta para `scripts/descargar_fotos.py` |
 | `fotos[]` | lista | `archivo`, `alt`, `autor`, `licencia`, `url_origen`, `url_remota` |
 | `fotos_enlace` | texto | opcional; enlace para ver más fotos (por defecto, búsqueda en Commons) |
+| `plazos[]` | lista | opcional; `tipo` (`solicitud`, `apertura`, `beca`, `documentos`), `nombre`, `fecha` (`AAAA-MM-DD`), `ingreso`, `referencia`, `fuente`, `verificado_en` |
 | `alertas[]` | lista | `nivel` (`riesgo` o `tomar-en-cuenta`) y `texto` |
 | `sin_dato` | objeto | razón de cada dato vacío, por ruta |
 
@@ -65,6 +66,12 @@ existe todavía, la carta carga la remota; `scripts/descargar_fotos.py` la guard
 Alertas: `riesgo` es algo que puede impedir o encarecer mucho la opción (un año extra,
 idioma, cupos mínimos); `tomar-en-cuenta` es una condición particular que conviene saber.
 
+Plazos: `fecha` siempre es una fecha publicada. Si es del ciclo anterior porque la del
+ciclo actual aún no sale, o si la fuente da día y mes sin año, lleva `"referencia": true` y la app la muestra aparte, nunca como
+fecha confirmada. Sin plazo publicado (admisión continua, por ejemplo), la razón va en
+`sin_dato.plazos`. Los plazos de un sistema nacional (UCAS, Studyinfo) y de las becas de
+gobierno viven en `data/paises/<pais>.json` y se copian con `"origen": "pais"`.
+
 Datos por país: `data/paises/<pais>.json` guarda, un archivo por país (con `nombre` y `alias` para los nombres que usan
 las fichas), el costo de vida anual de referencia (de preferencia el monto que exige la visa)
 y las becas de gobierno de pregrado. `python tools/aplicar_paises.py` los copia a cada
@@ -72,7 +79,7 @@ universidad con `"origen": "pais"` en `costo_anual.vida`, `becas[]` y `alertas[]
 propia de la universidad siempre gana. Se puede volver a correr sin duplicar.
 
 Claves usadas en `sin_dato`: `costo_anual`, `costo_anual.vida`, `aceptacion.tasa_pct`,
-`rankings.mundial`, `rankings.especialidad`, `becas`.
+`rankings.mundial`, `rankings.especialidad`, `becas`, `plazos`.
 
 ## Validación
 

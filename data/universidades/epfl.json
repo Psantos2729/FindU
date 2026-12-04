@@ -124,5 +124,16 @@
     "tipo_admision": "prueba-propia",
     "nota": "Con diplomas de fuera de UE/AELC/RU: Cours de mathématiques spéciales (CMS, año preparatorio) si se cumplen las condiciones y hay plazas, o examen de admisión; el formulario abre en noviembre. Idioma: Francés B2 (se recomienda mucho C1). Con título de secundaria fuera de UE, EFTA y Reino Unido: se acepta al Cours de mathématiques spéciales (año fundacional) si hay cupo y el título es de rama científica con matemáticas y física al nivel más alto, o se puede rendir el examen de admisión (sin límite de cupo, CHF 150, sesión 18-22 enero 2027). Cuota de solicitud a más tardar el 30 de abril. Quien no estudió francés en secundaria debe certificar su nivel al aplicar."
   },
-  "fotos_busqueda": "EPFL campus"
+  "fotos_busqueda": "EPFL campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (formulario, pago y documentos paso 1)",
+      "fecha": "2027-04-30",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/how-to-apply",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

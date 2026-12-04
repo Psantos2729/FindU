@@ -112,5 +112,16 @@
   "sin_dato": {
     "becas": "Se buscó becas de pregrado para internacionales en LMU; no se halló programa propio verificado.",
     "aceptacion.tasa_pct": "Se buscó tasa de aceptación; LMU no la publica y Informatik tiene NC local (el corte varía cada año)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre semestre de invierno internacionales (15 de julio, plazo de exclusión; año no indicado)",
+      "fecha": "2026-07-15",
+      "ingreso": "octubre 2027 (WS 2027/28)",
+      "referencia": true,
+      "fuente": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/fristen-und-termine/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

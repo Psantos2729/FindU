@@ -113,5 +113,34 @@
   "sin_dato": {
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-09-01",
+      "ingreso": "otoño 2027",
+      "referencia": true,
+      "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Early Action (documentos hasta 7 nov; ya cerrado)",
+      "fecha": "2026-11-01",
+      "ingreso": "otoño 2027",
+      "referencia": true,
+      "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda regular (documentos hasta 11 ene)",
+      "fecha": "2027-01-05",
+      "ingreso": "otoño 2027",
+      "referencia": true,
+      "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

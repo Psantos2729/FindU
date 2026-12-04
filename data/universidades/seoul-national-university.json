@@ -159,6 +159,19 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado."
-  }
+    "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado.",
+    "plazos": "Primavera 2027 cerró en julio 2026 (fuente no oficial: 6-9 jul); otoño 2027 no publicado. Becas GKS/Global Talent sin fecha hallada."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Beca GKS-U (via embajada)",
+      "fecha": "2026-09-30",
+      "ingreso": "2027",
+      "aproximado": true,
+      "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

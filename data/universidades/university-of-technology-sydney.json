@@ -164,5 +164,16 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "UTS no publica tasa de aceptación; solo notas de corte (selección 75 para este programa en la tabla)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional fuera de Australia, sesión Autumn (la página no imprime el año; se deduce 2026 para ingreso 2027)",
+      "fecha": "2026-11-30",
+      "ingreso": "febrero/marzo 2027 (Autumn 2027)",
+      "referencia": true,
+      "fuente": "https://www.uts.edu.au/for-students/admissions-entry/application-dates",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

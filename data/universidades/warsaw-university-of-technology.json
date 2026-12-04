@@ -120,5 +120,25 @@
     "becas": "No se buscaron becas en esta pasada.",
     "aceptacion.tasa_pct": "No hallada en fuente oficial en esta pasada.",
     "costo_anual.vida": "Sin cifra del país: El monto oficial de visa (12120 PLN al año, https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/) no incluye alquiler, así que subestima mucho el costo real; no se usa como referencia."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre para crear solicitud (todas las facultades salvo Arquitectura)",
+      "fecha": "2026-07-21",
+      "ingreso": "octubre 2026",
+      "referencia": true,
+      "fuente": "https://eng.pw.edu.pl/News/Admission-for-October-2026-is-open",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Subida de documentos de admisión (candidatos calificados)",
+      "fecha": "2026-08-19",
+      "ingreso": "octubre 2026",
+      "referencia": true,
+      "fuente": "https://eng.pw.edu.pl/News/Admission-for-October-2026-is-open",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -136,5 +136,31 @@
     "tipo_admision": "holistica",
     "nota": "Los diplomas nacionales que no están en la lista se evalúan caso por caso. Vías de ingreso: JUPAS, Non-JUPAS, International Admissions Scheme y otras; el ingreso es por 6999 y se elige BEng(CompSc) al final del año 1. Hay becas de entrada de la escuela de HKD 50,000 a 300,000 según resultados de buscador, no leídas en página oficial. IELTS 6.5 global con mínimo 6.0 en Writing y Speaking, en el mismo intento. TOEFL tomado desde el 21 enero 2026: 5.0 global y 5.0 en Writing y Speaking; antes de esa fecha: 95 con mínimo 25 en esas secciones. No aceptan IELTS Online ni TOEFL Home Edition. Vigencia 2 años."
   },
-  "fotos_busqueda": "University of Hong Kong campus"
+  "fotos_busqueda": "University of Hong Kong campus",
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud Non-JUPAS",
+      "fecha": "2026-09-23",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.hku.hk/apply/international-qualifications",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la primera ronda de evaluación (ya pasó)",
+      "fecha": "2026-11-25",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.hku.hk/apply/international-qualifications",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre final de solicitudes (evaluación continua)",
+      "fecha": "2027-08-25",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.hku.hk/apply/international-qualifications",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

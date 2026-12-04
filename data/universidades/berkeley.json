@@ -130,5 +130,23 @@
   "sin_dato": {
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura del periodo de solicitud",
+      "fecha": "2026-10-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ya cerró; sin early)",
+      "fecha": "2026-11-30",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -142,5 +142,35 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló en fuente oficial."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (fall 2027)",
+      "fecha": "2026-12-02",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/unist-international-undergraduate-scholarships-fall-2027",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (fall 2027)",
+      "fecha": "2027-01-22",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/unist-international-undergraduate-scholarships-fall-2027",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca GKS-U (via embajada)",
+      "fecha": "2026-09-30",
+      "ingreso": "2027",
+      "aproximado": true,
+      "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

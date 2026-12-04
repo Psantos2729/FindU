@@ -165,5 +165,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Waseda no publica tasa de aceptación; solo informa 30 plazas en esta escuela del programa en inglés."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (10:00 JST)",
+      "fecha": "2027-01-07",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.waseda.jp/fsci/en/admissions_us/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (17:00 JST)",
+      "fecha": "2027-01-28",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.waseda.jp/fsci/en/admissions_us/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

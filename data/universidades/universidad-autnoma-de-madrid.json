@@ -135,5 +135,23 @@
   "sin_dato": {
     "becas": "No se encontró convocatoria específica de pregrado para internacionales en dos intentos.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de corte 10,531 (curso 2026-27)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura Early Admission (internacionales)",
+      "fecha": "2026-12-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.uam.es/uam/admision-grado/early-admission",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Early Admission (internacionales)",
+      "fecha": "2027-02-03",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.uam.es/uam/admision-grado/early-admission",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -120,5 +120,25 @@
  "sin_dato": {
   "costo_anual": "Se revisaron la pagina de admision de pregrado y 'Available Programs for Non-Saudi Admission (with Fees)' en kau.edu.sa: existe via de pago para no saudies pero las paginas no listan Computer Science ni montos en SAR; la guia de admision esta en un PDF/portal studyinsaudi.sa que no se pudo abrir. Un sitio de terceros (Studee) cita SAR 70,000 al ano, sin verificar.",
   "aceptacion.tasa_pct": "KAU no publica tasa de aceptación; se buscó en kau.edu.sa y búsquedas generales."
- }
+ },
+ "plazos": [
+  {
+   "tipo": "apertura",
+   "nombre": "Apertura solicitud no saudíes (ciclo 2026)",
+   "fecha": "2026-09-16",
+   "ingreso": "2026-27",
+   "referencia": true,
+   "fuente": "https://kau.edu.sa/en/announcement/the-date-for-opening-admission-applications-for-non-saudi-students-residing-both-inside-and-outside-the-kingdom-for-undergraduate-and-postgraduate-programs",
+   "verificado_en": "2026-12-04"
+  },
+  {
+   "tipo": "solicitud",
+   "nombre": "Cierre solicitud no saudíes (ciclo 2026)",
+   "fecha": "2026-10-06",
+   "ingreso": "2026-27",
+   "referencia": true,
+   "fuente": "https://kau.edu.sa/en/announcement/the-date-for-opening-admission-applications-for-non-saudi-students-residing-both-inside-and-outside-the-kingdom-for-undergraduate-and-postgraduate-programs",
+   "verificado_en": "2026-12-04"
+  }
+ ]
 }

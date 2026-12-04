@@ -12,6 +12,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DATA = RAIZ / "data"
 AREAS = {"computer-science", "inteligencia-artificial", "software-engineering",
          "computer-engineering", "data-science", "game-design", "ciberseguridad", "cs-business"}
+TIPOS_PLAZO = {"solicitud", "apertura", "beca", "documentos"}
 NIVELES_ALERTA = {"riesgo", "tomar-en-cuenta"}
 TIPOS_ADMISION = {None, "numerica", "holistica", "prueba-propia", "abierta"}
 FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -99,6 +100,13 @@ def revisar_universidad(uni, monedas):
         # Sin archivo local solo vale si hay copia remota: descargar_fotos.py la baja después.
         if foto.get("archivo") and not (RAIZ / foto["archivo"]).is_file() and not foto.get("url_remota"):
             errores.append(f"fotos[{i}]: no existe {foto['archivo']} ni tiene url_remota")
+    for i, plazo in enumerate(uni.get("plazos", [])):
+        if plazo.get("tipo") not in TIPOS_PLAZO or not plazo.get("nombre"):
+            errores.append(f"plazos[{i}]: tipo debe ser {', '.join(sorted(TIPOS_PLAZO))}, con nombre")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", plazo.get("fecha") or ""):
+            errores.append(f"plazos[{i}]: fecha debe ser AAAA-MM-DD")
+        if not plazo.get("fuente") or not plazo.get("verificado_en"):
+            errores.append(f"plazos[{i}]: falta fuente o verificado_en")
     for i, alerta in enumerate(uni.get("alertas", [])):
         if alerta.get("nivel") not in NIVELES_ALERTA or not alerta.get("texto"):
             errores.append(f"alertas[{i}]: nivel debe ser riesgo o tomar-en-cuenta, con texto")

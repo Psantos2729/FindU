@@ -122,5 +122,16 @@
     "tipo_admision": "numerica",
     "nota": "Oferta típica IB 39 con 7,6,6 en HL, incluido 7 en HL Mathematics AA. Deciden con UCAS (notas previstas, ensayo personal y referencia); normalmente sin entrevista. Idioma: Banda A de Warwick Banda A (la página del curso no da puntaje)."
   },
-  "fotos_busqueda": "University of Warwick campus"
+  "fotos_busqueda": "University of Warwick campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

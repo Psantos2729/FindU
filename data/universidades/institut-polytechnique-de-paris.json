@@ -150,5 +150,43 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada en la página del programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura ronda 1",
+      "fecha": "2026-09-17",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 1 (ya cerrado)",
+      "fecha": "2026-10-20",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 2",
+      "fecha": "2027-01-08",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 3",
+      "fecha": "2027-02-08",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

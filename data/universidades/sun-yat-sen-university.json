@@ -147,5 +147,34 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación para internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura primera ronda (ciclo 2026)",
+      "fecha": "2026-01-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre primera ronda (ciclo 2026)",
+      "fecha": "2026-02-28",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre segunda ronda (ciclo 2026)",
+      "fecha": "2026-04-30",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

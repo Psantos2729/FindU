@@ -131,5 +131,31 @@
     "tipo_admision": "prueba-propia",
     "nota": "4 etapas: solicitud en línea, examen propio de IE (con matemáticas, alternativa al SAT), entrevista y decisión del comité. Varias rondas; las primeras tienen más cupo. Los estudiantes no-UE deben revisar los plazos de visa. Idioma: IE Admissions Test (en inglés)."
   },
-  "fotos_busqueda": "IE University Segovia campus"
+  "fotos_busqueda": "IE University Segovia campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 1 (ya pasó)",
+      "fecha": "2026-11-06",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 2",
+      "fecha": "2027-01-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 3",
+      "fecha": "2027-03-05",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

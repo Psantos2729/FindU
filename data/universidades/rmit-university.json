@@ -151,5 +151,15 @@
   "sin_dato": {
     "becas": "La Medibank High Achiever (AUD 20,000) exige postular desde Australia siendo alumno de Year 12/IB alli (excluye solicitantes en el exterior). Otras becas de CS (Tech Ignite hasta AUD 60,000, Women in Computing) no confirman elegibilidad de internacionales offshore.",
     "aceptacion.tasa_pct": "RMIT no publica tasa de aceptacion de internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional de Bachelor (Semestre 1, 2027)",
+      "fecha": "2027-03-03",
+      "ingreso": "marzo 2027 (Semestre 1)",
+      "fuente": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

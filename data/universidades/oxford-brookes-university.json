@@ -144,5 +144,43 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación en la página del programa ni en las páginas de admisión consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "International Student Scholarship, depósito si oferta hasta 31 mar 2026",
+      "fecha": "2026-05-13",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://www.brookes.ac.uk/Study/Funding/International-Student-Scholarship-September-entry",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "International Student Scholarship, depósito si oferta 1 abr-4 jun 2026",
+      "fecha": "2026-07-07",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://www.brookes.ac.uk/Study/Funding/International-Student-Scholarship-September-entry",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "International Student Scholarship, depósito si oferta 5 jun-31 jul 2026",
+      "fecha": "2026-08-07",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://www.brookes.ac.uk/Study/Funding/International-Student-Scholarship-September-entry",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

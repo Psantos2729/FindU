@@ -158,5 +158,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Buscado en el catálogo 2026-27 y en facts and figures de AUB: no publica tasa de aceptación por programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la ronda Early Merit (otoño 2027-28; ya vencida)",
+      "fecha": "2026-10-31",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.aub.edu.lb/admissions/Pages/Deadlines.aspx",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud regular (otoño 2027-28)",
+      "fecha": "2026-11-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.aub.edu.lb/admissions/Pages/Deadlines.aspx",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud regular (otoño 2027-28)",
+      "fecha": "2026-12-20",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.aub.edu.lb/admissions/Pages/Deadlines.aspx",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

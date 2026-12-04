@@ -158,6 +158,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación oficial para la selección especial de extranjeros."
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación oficial para la selección especial de extranjeros.",
+    "plazos": "Solo se halló la fecha del College of Design (carrera nueva en inglés, ya cerrada el 5 nov 2026), no la del programa de computación."
   }
 }

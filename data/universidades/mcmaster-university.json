@@ -163,5 +163,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud OUAC (Engineering Level I; confirmar el de Computer Science)",
+      "fecha": "2027-01-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ouinfo.ca/programs/med",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de la solicitud suplementaria de Ingeniería",
+      "fecha": "2027-01-28",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ouinfo.ca/programs/med",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Becas de entrada internacionales (Award of Excellence, Dean's Global Distinction Award) vía AwardSpring",
+      "fecha": "2027-02-19",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/undergraduate-entrance-scholarships/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

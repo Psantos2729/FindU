@@ -118,5 +118,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Pearson: nominación por el colegio",
+      "fecha": "2026-10-09",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://future.utoronto.ca/pearson-scholarship/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Pearson: cierre de la solicitud OUAC",
+      "fecha": "2026-10-16",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://future.utoronto.ca/pearson-scholarship/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Lester B. Pearson: solicitud y documentos",
+      "fecha": "2026-11-06",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://future.utoronto.ca/pearson-scholarship/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

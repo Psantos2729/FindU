@@ -146,5 +146,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ciclo 2026)",
+      "fecha": "2025-11-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://sie.xjtu.edu.cn/en/info/1119/2943.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ciclo 2026)",
+      "fecha": "2026-06-30",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://sie.xjtu.edu.cn/en/info/1119/2943.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

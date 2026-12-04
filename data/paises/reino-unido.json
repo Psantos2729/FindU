@@ -24,5 +24,31 @@
   ],
   "alias": [
     "United Kingdom"
+  ],
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS para Oxford y Cambridge",
+      "fecha": "2026-10-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+      "verificado_en": "2026-12-04",
+      "aplica_a": [
+        "oxford",
+        "cambridge"
+      ]
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "excepto": [
+        "oxford",
+        "cambridge"
+      ]
+    }
   ]
 }

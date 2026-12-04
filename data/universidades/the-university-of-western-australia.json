@@ -152,5 +152,15 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "UWA no publica tasa de aceptación; no apareció en dos búsquedas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional, 'otros países' (Semestre 1, 2027)",
+      "fecha": "2027-01-11",
+      "ingreso": "febrero 2027 (Semestre 1)",
+      "fuente": "https://www.uwa.edu.au/study/How-to-apply/Undergraduate-international",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -157,5 +157,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publicada. Cupo declarado: 8 becarios MEXT y 10 estudiantes internacionales con fondos propios."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud GSEP (ciclo abril 2027, ya cerrado; ciclo 2028 aún no publicado)",
+      "fecha": "2026-08-12",
+      "ingreso": "abril 2027",
+      "fuente": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/entrance-examination/gsep",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud GSEP (ciclo abril 2027, ya cerrado; ciclo 2028 aún no publicado)",
+      "fecha": "2026-08-21",
+      "ingreso": "abril 2027",
+      "fuente": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/entrance-examination/gsep",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -172,5 +172,53 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud en línea, 1.ª ronda (ya cerrada)",
+      "fecha": "2026-08-21",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de documentos, 1.ª ronda (ya cerrada)",
+      "fecha": "2026-09-04",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud en línea, 2.ª ronda (ya cerrada)",
+      "fecha": "2026-11-13",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de documentos, 2.ª ronda (ya cerrada)",
+      "fecha": "2026-11-27",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/5.%20Undergraduate%20Admission%20Guide_2027%20Spring.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca GKS-U (via embajada)",
+      "fecha": "2026-09-30",
+      "ingreso": "2027",
+      "aproximado": true,
+      "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

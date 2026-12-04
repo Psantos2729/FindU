@@ -127,6 +127,18 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 178–2902 EUR.",
     "becas": "UGA da exención automática solo a becarios del gobierno francés y programas de movilidad; el resto, por recursos y con tope del 20%.",
-    "aceptacion.tasa_pct": "Selección por expediente, sin tasa publicada."
-  }
+    "aceptacion.tasa_pct": "Selección por expediente, sin tasa publicada.",
+    "plazos": "No se encontró una fecha de cierre publicada."
+  },
+  "plazos": [
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo DAP (demande d'admission préalable), fuente no oficial",
+      "fecha": "2026-12-15",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://college-council.com/en/universities/grenoble-alpes",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

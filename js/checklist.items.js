@@ -3,7 +3,7 @@
 // `id` es estable para que lo que marques siga marcado aunque cambie el texto.
 import { minimoIngles, mismoExamen } from './normalize.js';
 import { carrerasDeInteres } from './datos.js';
-import { fmtNumero } from './ui.js';
+import { fmtNumero, fmtFecha, hoyISO } from './ui.js';
 
 // Idiomas que, si aparecen en la carrera, piden certificar algo distinto al inglés.
 const IDIOMAS_LOCALES = ['alemán', 'chino', 'francés', 'sueco', 'japonés', 'coreano', 'ruso',
@@ -60,6 +60,17 @@ function pasoFondos(uni) {
     enlace: vida.fuente };
 }
 
+/** Próximo cierre de solicitud confirmado, o el del ciclo anterior como referencia. */
+function cierreSolicitud(uni) {
+  const hoy = hoyISO();
+  const cierres = (uni.plazos ?? []).filter((p) => p.tipo === 'solicitud')
+    .sort((a, b) => a.fecha.localeCompare(b.fecha));
+  const prox = cierres.find((p) => !p.referencia && p.fecha >= hoy);
+  if (prox) return `Próximo cierre: ${fmtFecha(prox.fecha)} — ${prox.nombre}.`;
+  const ref = cierres.find((p) => p.referencia);
+  return ref ? `Fecha por confirmar: ${fmtFecha(ref.fecha)} (del ciclo anterior o sin año en la fuente).` : null;
+}
+
 /** Pasos de una universidad, en el orden en que suelen hacerse. */
 export function pasosDe(uni, perfil) {
   const carrera = carrerasDeInteres(uni, perfil)[0];
@@ -77,7 +88,7 @@ export function pasosDe(uni, perfil) {
       detalle: 'Pregunta si lo piden traducido, apostillado o convertido a su escala.' },
     { id: 'pasaporte', titulo: 'Pasaporte vigente' },
     { id: 'solicitud', titulo: `Enviar la solicitud${carrera ? ` a ${carrera.nombre}` : ''}`,
-      detalle: uni.requisitos?.nota ?? null, enlace: carrera?.url ?? uni.sitio_web ?? null },
+      detalle: [cierreSolicitud(uni), uni.requisitos?.nota].filter(Boolean).join(' ') || null, enlace: carrera?.url ?? uni.sitio_web ?? null },
     ...becas,
     pasoFondos(uni),
     { id: 'visa', titulo: 'Visa de estudiante (después de ser admitido)' },

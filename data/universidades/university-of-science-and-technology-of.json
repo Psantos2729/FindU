@@ -154,6 +154,27 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn."
-  }
+    "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn.",
+    "plazos": "No se encontró una fecha de cierre publicada."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura USTC Fellowship pregrado (ciclo 2026)",
+      "fecha": "2025-11-14",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "USTC Fellowship pregrado (cierre, ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

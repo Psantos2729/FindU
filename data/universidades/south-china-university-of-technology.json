@@ -155,6 +155,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé cifras de aceptación en las páginas de SCUT."
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación en las páginas de SCUT.",
+    "plazos": "SCUT indica 'cada año el 30 de junio' sin año específico y remite al aviso anual aún no hallado; no se fija fecha 2027."
   }
 }

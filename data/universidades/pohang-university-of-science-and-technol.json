@@ -119,6 +119,19 @@
   }
  ],
  "sin_dato": {
-  "aceptacion.tasa_pct": "Programa internacional de pregrado nuevo; no hay datos oficiales de aceptación."
- }
+  "aceptacion.tasa_pct": "Programa internacional de pregrado nuevo; no hay datos oficiales de aceptación.",
+  "plazos": "POSTECH no publica aún fechas de 2027 (guía se actualizará tras el anuncio final); matrícula exenta sin solicitud aparte."
+ },
+ "plazos": [
+  {
+   "tipo": "beca",
+   "nombre": "Beca GKS-U (via embajada)",
+   "fecha": "2026-09-30",
+   "ingreso": "2027",
+   "aproximado": true,
+   "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+   "verificado_en": "2026-12-04",
+   "origen": "pais"
+  }
+ ]
 }

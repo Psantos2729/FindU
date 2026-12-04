@@ -138,5 +138,25 @@
     "costo_anual": "Se buscó en chalmers.se (tuition fees, bachelor's studies) y en la búsqueda general: la página oficial vigente no publica monto de bachelor; una página antigua de Chalmers decía SEK 80.000 por semestre, sin año vigente confirmado, y un portal de terceros da un rango estimado que no se acepta.",
     "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud ronda 1 (universityadmissions.se)",
+      "fecha": "2027-01-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.uu.se/en/study/bachelors-studies/application",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos y tasa de solicitud",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.lusem.lu.se/study/application-and-admission/key-dates-and-deadlines-application",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

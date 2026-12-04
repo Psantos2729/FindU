@@ -104,5 +104,31 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "IST no publica tasa de aceptación para internacionales; la DGES lista 183 vagas por el concurso nacional.",
     "costo_anual.vida": "Sin cifra del país: Se buscó en gov.pt y portales consulares el monto de subsistencia para visto de estudio (D4). Solo se confirmó que se calcula con base en el salario mínimo (920 EUR en 2026, DL 139/2025), sin hallar el porcentaje exigido a estudiantes."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura 1.ª convocatoria estudiantes internacionales",
+      "fecha": "2027-01-04",
+      "ingreso": "2027/28",
+      "fuente": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre 1.ª convocatoria",
+      "fecha": "2027-02-05",
+      "ingreso": "2027/28",
+      "fuente": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre 2.ª convocatoria (la página dice 'May 21nd')",
+      "fecha": "2027-05-21",
+      "ingreso": "2027/28",
+      "fuente": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

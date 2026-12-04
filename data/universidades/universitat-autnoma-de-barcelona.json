@@ -134,6 +134,7 @@
   ],
   "sin_dato": {
     "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos.",
-    "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas."
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas.",
+    "plazos": "No se halló calendario de preinscripción para estudiantes de sistemas educativos extranjeros (2027-2028) en fuente oficial."
   }
 }

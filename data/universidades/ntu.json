@@ -137,5 +137,23 @@
     "tipo_admision": "holistica",
     "nota": "Para otras calificaciones nacionales piden 3 AP con nota 4-5 (AP Calculus BC para ingeniería y ciencias) o 3 A-levels. El SAT 1250+ sirve solo como prueba de inglés. Idioma: TOEFL iBT 90 (Verbal 25); IELTS 6 (6 en Writing y Speaking); solo si el colegio no fue en inglés."
   },
-  "fotos_busqueda": "Nanyang Technological University The Hive"
+  "fotos_busqueda": "Nanyang Technological University The Hive",
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud AY2027 (calificaciones internacionales)",
+      "fecha": "2026-10-15",
+      "ingreso": "agosto 2027",
+      "fuente": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud AY2027 (calificaciones internacionales; varía según calificación)",
+      "fecha": "2027-03-19",
+      "ingreso": "agosto 2027",
+      "fuente": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

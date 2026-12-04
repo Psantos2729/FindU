@@ -167,5 +167,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Waterloo no publica tasa de aceptación de CS; solo promedios de admisión de bajos a medios 90 para Ontario."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (programas no Engineering; mismas fechas para internacionales)",
+      "fecha": "2027-02-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Fecha límite de documentos",
+      "fecha": "2027-02-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Becas Global y National (Facultad de Matemáticas)",
+      "fecha": "2027-03-05",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

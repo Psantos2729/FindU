@@ -168,5 +168,53 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; solo el cupo general de pregrado internacional (346 en la guía 2024, por confirmar)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre 1.ª ronda (ya cerrada)",
+      "fecha": "2026-11-19",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.ntu.edu.tw/apply/international-applications/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura 2.ª ronda",
+      "fecha": "2026-12-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.ntu.edu.tw/apply/international-applications/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre 2.ª ronda",
+      "fecha": "2027-01-28",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://admissions.ntu.edu.tw/apply/international-applications/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca TaiwanICDF (ciclo 2026)",
+      "fecha": "2026-03-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

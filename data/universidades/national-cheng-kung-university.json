@@ -163,5 +163,45 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (fall 2027)",
+      "fecha": "2026-12-11",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://oia.ncku.edu.tw/p/404-1032-229816.php?Lang=en",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (fall 2027)",
+      "fecha": "2027-03-03",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://oia.ncku.edu.tw/p/404-1032-229816.php?Lang=en",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca TaiwanICDF (ciclo 2026)",
+      "fecha": "2026-03-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

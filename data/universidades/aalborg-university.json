@@ -127,5 +127,18 @@
     "costo_anual": "Se leyó la página oficial de tarifas de bachelor y la de requisitos de admisión no UE/EEE; ninguna lista Computer Science.",
     "becas": "AAU declara que no ofrece exenciones de matrícula ni becas para licenciaturas.",
     "aceptacion.tasa_pct": "AAU no publica tasa de aceptación en las páginas leídas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre cuota 2 (no UE), 12:00 CET",
+      "fecha": "2027-03-15",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

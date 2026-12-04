@@ -139,5 +139,16 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud pregrado (septiembre 2027)",
+      "fecha": "2027-06-10",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://www.globaladmissions.com/program/bachelors-in-computer-science-taught-in-chinese/pBWHU2X40",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

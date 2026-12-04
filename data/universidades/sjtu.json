@@ -136,5 +136,31 @@
     "tipo_admision": null,
     "nota": "Primer año y medio en el Global College y luego CS u otra ingeniería; se necesita HSK 4 para graduarse. Idioma: TOEFL iBT 4.5 (escala nueva) o 90 (escala anterior); IELTS 6.0; Duolingo 120."
   },
-  "fotos_busqueda": "Shanghai Jiao Tong University campus"
+  "fotos_busqueda": "Shanghai Jiao Tong University campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Early Action (ya vencido)",
+      "fecha": "2026-11-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ronda regular)",
+      "fecha": "2027-03-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Puntajes CSCA tras selección inicial",
+      "fecha": "2027-06-30",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/278",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

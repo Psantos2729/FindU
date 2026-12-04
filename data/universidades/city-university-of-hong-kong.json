@@ -163,5 +163,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "CityU no publica tasa de aceptacion ni conteos para internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud no local",
+      "fecha": "2026-09-24",
+      "ingreso": "otoño 2027",
+      "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda temprana (ya cerrado)",
+      "fecha": "2026-11-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda regular (después, por cupo disponible)",
+      "fecha": "2027-01-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

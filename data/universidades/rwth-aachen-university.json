@@ -129,6 +129,7 @@
   ],
   "sin_dato": {
     "becas": "Se buscó becas de pregrado en rwth-aachen.de; solo aparece el Deutschlandstipendium, sin condiciones verificadas para internacionales.",
-    "aceptacion.tasa_pct": "Se buscó tasa de aceptación; RWTH no la publica (Informatik es de admisión abierta, sin NC)."
+    "aceptacion.tasa_pct": "Se buscó tasa de aceptación; RWTH no la publica (Informatik es de admisión abierta, sin NC).",
+    "plazos": "Fecha WS 2027/28 no publicada; fuentes no oficiales/antiguas indican 15 de julio (no confirmado para internacionales de Informatik)."
   }
 }

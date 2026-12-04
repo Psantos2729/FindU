@@ -117,5 +117,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "La página indica solo que el número de admitidos depende de la capacidad de la facultad; sin tasa publicada."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud y pago de tasa (ronda única)",
+      "fecha": "2027-03-31",
+      "ingreso": "2027/28",
+      "fuente": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Prueba de inglés y documentos requeridos",
+      "fecha": "2027-09-13",
+      "ingreso": "2027/28",
+      "fuente": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

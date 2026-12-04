@@ -142,5 +142,31 @@
       "url_remota": "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_King%27s_College_Chapel.jpg?width=1280"
     }
   ],
-  "sin_dato": {}
+  "sin_dato": {},
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (ya vencido)",
+      "fecha": "2026-10-15",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "My Cambridge Application (ya vencido)",
+      "fecha": "2026-10-22",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Transcripciones (internacionales; ya vencido)",
+      "fecha": "2026-10-22",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

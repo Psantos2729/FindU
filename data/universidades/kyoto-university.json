@@ -156,5 +156,39 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se publica tasa; en el último ciclo pasaron 2 de 127 solicitantes de primera opción (cupo muy pequeño)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-11-02",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ya cerrada, 17:00 JST)",
+      "fecha": "2026-12-03",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Documentos originales por correo registrado",
+      "fecha": "2027-03-16",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Confirmación de intención de matricularse",
+      "fecha": "2027-05-07",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

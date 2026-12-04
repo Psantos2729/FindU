@@ -155,6 +155,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial."
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
+    "plazos": "No hay calendario 2027 confirmado. Las fechas de la convocatoria Líderes del Mañana 2026 halladas en fuente no oficial son inconsistentes; ver lideresdelmanana.tec.mx."
   }
 }

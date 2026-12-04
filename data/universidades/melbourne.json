@@ -147,5 +147,16 @@
     "tipo_admision": "numerica",
     "nota": "Rango de selección más bajo en 2026: 91.00 (solo orientativo). Ingresos en febrero y julio. Depósito mínimo de AUD 17,000 al aceptar la oferta (se acredita a la matrícula). Ruta y equivalencia del bachillerato guatemalteco no verificadas. Fila English Level 1, que cubre Bachelor of Science (confirmada en resumen de búsqueda; página leída muestra IELTS 6.5 y TOEFL 81). Una sola sesión, dentro de 24 meses."
   },
-  "fotos_busqueda": "University of Melbourne campus"
+  "fotos_busqueda": "University of Melbourne campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional de pregrado (Semestre 1, 2027); fuente no oficial, confirmar en la página de fechas de Unimelb",
+      "fecha": "2026-10-31",
+      "ingreso": "febrero/marzo 2027 (Semestre 1)",
+      "aproximado": true,
+      "fuente": "https://collegedunia.com/australia/article/c-609-university-of-melbourne-application-deadline-for-2027-intake-indian-students-guide",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

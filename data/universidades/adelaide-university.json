@@ -159,6 +159,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Adelaide University (fusion 2026) no publica tasa de aceptacion ni conteos admitidos/postulantes."
+    "aceptacion.tasa_pct": "Adelaide University (fusion 2026) no publica tasa de aceptacion ni conteos admitidos/postulantes.",
+    "plazos": "No se pudo leer la página oficial de fechas clave (bloqueada). La universidad indica que la fecha de cierre depende de cada título y remite a su página Key Dates; la beca 50% requiere formulario aparte con fecha publicada en su página, no verificada."
   }
 }

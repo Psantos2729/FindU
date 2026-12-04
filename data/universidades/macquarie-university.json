@@ -151,6 +151,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Macquarie no publica tasa de aceptación por programa; no apareció en la búsqueda en mq.edu.au."
+    "aceptacion.tasa_pct": "Macquarie no publica tasa de aceptación por programa; no apareció en la búsqueda en mq.edu.au.",
+    "plazos": "No se encontró en fuente accesible un cierre de pregrado internacional para Sesión 1 2027 ni plazo de la beca (páginas de Macquarie bloqueadas, 403)."
   }
 }

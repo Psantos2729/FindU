@@ -145,5 +145,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "TUM no publica solicitudes ni admitidos de este programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (semestre de invierno)",
+      "fecha": "2027-05-15",
+      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "referencia": true,
+      "fuente": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (semestre de invierno; la página no indica el año, ventana anual 15.05-15.07)",
+      "fecha": "2027-07-15",
+      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "referencia": true,
+      "fuente": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

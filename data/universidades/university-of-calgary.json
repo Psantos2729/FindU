@@ -138,5 +138,35 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "UCalgary no publica tasa de aceptación para Computer Science en las páginas revisadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud internacional (estudiantes que necesitan permiso de estudios; la página no indica el año)",
+      "fecha": "2026-08-15",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Prestige Award (plazo general de becas de entrada; la International Entrance Scholarship no publica fecha propia, confirmar)",
+      "fecha": "2026-12-01",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de pregrado para otoño (la página no indica el año)",
+      "fecha": "2027-03-01",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

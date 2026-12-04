@@ -106,5 +106,16 @@
   "sin_dato": {
     "becas": "No se encontró una beca de pregrado específica para internacionales en las páginas accesibles; no se investigó DAAD en detalle.",
     "aceptacion.tasa_pct": "FAU no publica tasa de aceptación del programa; no apareció en fuentes accesibles."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre internacional semestre de invierno (ventana 15 abr-15 jul; Informatik exige alemán DSH-2)",
+      "fecha": "2026-07-15",
+      "ingreso": "octubre 2027 (WS 2027/28)",
+      "referencia": true,
+      "fuente": "https://www.fau.eu/degree-program/informatik-b-sc/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

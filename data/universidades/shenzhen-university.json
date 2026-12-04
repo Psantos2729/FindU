@@ -165,5 +165,34 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación en el folleto de admisión 2026 ni en el listado de programas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura primera ronda (ciclo 2026)",
+      "fecha": "2026-01-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre primera ronda (ciclo 2026)",
+      "fecha": "2026-03-20",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre segunda ronda (ciclo 2026)",
+      "fecha": "2026-05-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -139,5 +139,16 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "KIT no publica tasa; la página indica cupo limitado con 443 plazas de primer semestre."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre semestre de invierno (15 de julio, portal abre 15 mayo; año no indicado)",
+      "fecha": "2026-07-15",
+      "ingreso": "octubre 2027 (WS 2027/28)",
+      "referencia": true,
+      "fuente": "https://www.intl.kit.edu/istudies/3167.php",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

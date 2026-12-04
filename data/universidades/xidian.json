@@ -141,5 +141,16 @@
     "tipo_admision": null,
     "nota": null
   },
-  "fotos_busqueda": "Xidian University campus"
+  "fotos_busqueda": "Xidian University campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud pregrado (septiembre 2027)",
+      "fecha": "2027-04-30",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://applyforchina.com/id/universities/xidian-university/?query-9-page=6",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

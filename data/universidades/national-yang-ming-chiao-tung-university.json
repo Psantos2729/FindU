@@ -162,5 +162,49 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 99080–120440 TWD.",
     "aceptacion.tasa_pct": "Se buscó tasa de aceptación en el sitio de NYCU y su departamento de CS; no publican tasa para pregrado internacional."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura (ciclo otoño; año no indicado en la página)",
+      "fecha": "2026-12-20",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://dcat.nycu.edu.tw/en/undergraduate/undergraduate-admission/international-applicants/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre (ciclo otoño; año no indicado en la página)",
+      "fecha": "2027-03-05",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://dcat.nycu.edu.tw/en/undergraduate/undergraduate-admission/international-applicants/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca TaiwanICDF (ciclo 2026)",
+      "fecha": "2026-03-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

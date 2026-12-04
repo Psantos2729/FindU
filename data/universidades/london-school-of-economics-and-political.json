@@ -142,5 +142,16 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "LSE no publica tasa de aceptación específica de este programa; no se halló cifra oficial."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

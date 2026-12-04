@@ -125,5 +125,17 @@
   "sin_dato": {
     "becas": "No se leyó en páginas oficiales una beca de pregrado para internacionales de TU Berlin; DAAD no se verificó.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial; el ingreso es por NC y sorteo, sin porcentaje publicado."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre WS 2026/27 programas con NC (requiere VPD de uni-assist; fuente no oficial)",
+      "fecha": "2026-07-15",
+      "ingreso": "octubre 2027 (WS 2027/28)",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://college-council.com/de/universities/technische-universitat-berlin",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

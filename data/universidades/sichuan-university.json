@@ -161,5 +161,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "SCU no publica tasa de aceptación para internacionales; no apareció en global.scu.edu.cn."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ciclo 2026)",
+      "fecha": "2026-01-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de pregrado (ciclo 2026)",
+      "fecha": "2026-05-30",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

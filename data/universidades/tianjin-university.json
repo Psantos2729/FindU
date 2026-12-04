@@ -164,5 +164,31 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 20000–130000 CNY.",
     "aceptacion.tasa_pct": "TJU no publica tasa de aceptación para internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-09-30",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Becas Tianjin University (Qiushi e International Student; enviar antes de)",
+      "fecha": "2027-04-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud",
+      "fecha": "2027-05-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

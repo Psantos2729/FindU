@@ -140,5 +140,15 @@
     "tipo_admision": "numerica",
     "nota": "Evalúan la equivalencia con el ATAR según el país; la guía no menciona Guatemala. Para EE. UU. el SAT es una opción. Idioma: TOEFL iBT 96 (L/R/S 17, W 19); IELTS 7.0 (6.0 por sección). Estándar universitario IELTS 6.5; el nombre del programa es el del proyecto, la página del curso no se pudo leer. Requisito estándar de la universidad; el sitio dice que algunos cursos exigen más y no se leyó una exigencia específica del programa. Pruebas con máximo 2 años."
   },
-  "fotos_busqueda": "University of Sydney Quadrangle"
+  "fotos_busqueda": "University of Sydney Quadrangle",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional de pregrado (Semestre 1, 2027)",
+      "fecha": "2026-12-01",
+      "ingreso": "febrero 2027 (Semestre 1, inicio 22 feb)",
+      "fuente": "http://www.sydney.edu.au/study/applying/application-dates.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

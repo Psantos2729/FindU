@@ -162,5 +162,33 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 12008000–14562000 KRW.",
     "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; el cupo no se publica por carrera."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud en línea, ingreso primavera 2027 (ya cerrada)",
+      "fecha": "2026-09-17",
+      "ingreso": "marzo 2027",
+      "fuente": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de documentos por correo, primavera 2027 (ya cerrada)",
+      "fecha": "2026-09-30",
+      "ingreso": "marzo 2027",
+      "fuente": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca GKS-U (via embajada)",
+      "fecha": "2026-09-30",
+      "ingreso": "2027",
+      "aproximado": true,
+      "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

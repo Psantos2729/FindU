@@ -21,5 +21,31 @@
   ],
   "alias": [
     "Finland"
+  ],
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Abre la solicitud conjunta (Studyinfo)",
+      "fecha": "2027-01-07",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud conjunta, 15:00 hora de Finlandia",
+      "fecha": "2027-01-21",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos adjuntos (algunas universidades, p. ej. Oulu)",
+      "fecha": "2027-01-28",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.oulu.fi/en/bachelors-admissions-deadlines",
+      "verificado_en": "2026-12-04"
+    }
   ]
 }

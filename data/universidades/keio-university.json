@@ -151,5 +151,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud GIGA (Winter AO)",
+      "fecha": "2026-12-08",
+      "ingreso": "septiembre 2027 / abril 2028",
+      "fuente": "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud GIGA (Winter AO)",
+      "fecha": "2027-01-22",
+      "ingreso": "septiembre 2027 / abril 2028",
+      "fuente": "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

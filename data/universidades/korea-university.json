@@ -163,6 +163,19 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "La universidad no publica tasa de aceptación; no hay cupo por carrera."
-  }
+    "aceptacion.tasa_pct": "La universidad no publica tasa de aceptación; no hay cupo por carrera.",
+    "plazos": "Primavera 2027 ya cerró (1 ago-31 ago 2026 en línea). Otoño 2027: 'marzo 2027 (TBA)' en https://oia.korea.ac.kr/oia2026/Admission-Guide.do; sin día. Becas sin fecha."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Beca GKS-U (via embajada)",
+      "fecha": "2026-09-30",
+      "ingreso": "2027",
+      "aproximado": true,
+      "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

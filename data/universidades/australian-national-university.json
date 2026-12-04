@@ -161,5 +161,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "ANU no publica tasa de aceptación por programa; solo dice que la admisión es competitiva."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional (Semestre 1, 2027)",
+      "fecha": "2026-12-15",
+      "ingreso": "febrero 2027 (Semestre 1)",
+      "fuente": "https://study.anu.edu.au/apply/international-applications",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional (Semestre 2, 2027)",
+      "fecha": "2027-05-15",
+      "ingreso": "julio 2027 (Semestre 2)",
+      "fuente": "https://study.anu.edu.au/apply/international-applications",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

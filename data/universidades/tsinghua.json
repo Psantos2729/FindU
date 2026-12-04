@@ -139,5 +139,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Tsinghua no publica tasa de aceptación; solo informa que cerca del 45% de los estudiantes internacionales admitidos en 2026 recibió beca de primer año."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ronda 1)",
+      "fecha": "2026-09-30",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 1 (ya vencido)",
+      "fecha": "2026-11-20",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 2",
+      "fecha": "2027-02-28",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

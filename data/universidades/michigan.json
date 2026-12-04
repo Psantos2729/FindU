@@ -109,5 +109,16 @@
   "sin_dato": {
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda regular",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "aproximado": true,
+      "fuente": "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

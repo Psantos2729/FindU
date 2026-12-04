@@ -161,5 +161,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud, Gateway College (intake de otoño)",
+      "fecha": "2026-12-15",
+      "ingreso": "octubre 2027",
+      "fuente": "https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, Gateway College (intake de otoño)",
+      "fecha": "2027-01-14",
+      "ingreso": "octubre 2027",
+      "fuente": "https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

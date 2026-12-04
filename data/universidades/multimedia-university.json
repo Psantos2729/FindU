@@ -141,5 +141,15 @@
   "sin_dato": {
     "becas": "La guía internacional y la página de tarifas leídas no listan becas de pregrado para extranjeros; no se hizo una búsqueda adicional dedicada.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación en la guía internacional ni en su sitio oficial."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional (ingreso marzo/abril 2027)",
+      "fecha": "2027-02-23",
+      "ingreso": "marzo/abril 2027",
+      "fuente": "https://www.mmu.edu.my/apply-now/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -165,5 +165,47 @@
   ],
   "sin_dato": {
     "costo_anual": "No solicitada en este lote."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "International Scholars Program (solicitud y beca; extendido desde 15 nov)",
+      "fecha": "2026-12-02",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (Winter Session)",
+      "fecha": "2027-01-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Documentos requeridos para admisión",
+      "fecha": "2027-01-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Comprobante de inglés (ELAS)",
+      "fecha": "2027-02-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Documentos de aplicantes de secundaria fuera de Canadá",
+      "fecha": "2027-03-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

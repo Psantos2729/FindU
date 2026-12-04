@@ -133,6 +133,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada en fuentes oficiales; acceso en Flandes es abierto para bachelor, salvo algunos programas."
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada en fuentes oficiales; acceso en Flandes es abierto para bachelor, salvo algunos programas.",
+    "plazos": "No se encontró fecha de cierre de bachelor para estudiantes con diploma extranjero 2027-28 en fuentes accesibles (la página de admisión devolvió 404). La beca VLIR-UOS sirve sobre todo a países socios y a nivel de máster; no se halló plazo de pregrado."
   }
 }

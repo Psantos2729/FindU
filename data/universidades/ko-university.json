@@ -162,5 +162,23 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "Koç no publica tasa de aceptación; no apareció en la ficha del programa ni en la búsqueda en ku.edu.tr.",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-12-15",
+      "ingreso": "octubre 2027",
+      "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud",
+      "fecha": "2027-06-30",
+      "ingreso": "octubre 2027",
+      "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

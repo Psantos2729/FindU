@@ -139,5 +139,24 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No solicitado; referencia: el departamento reporta 531 solicitudes y 58 ofertas para ingreso 2026 (cs.ox.ac.uk/admissions/undergraduate/admissions_statistics)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (ya vencido)",
+      "fecha": "2026-10-15",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.ox.ac.uk/admissions/undergraduate/applying",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Reach Oxford Scholarship (requiere oferta; 12:00 hora UK)",
+      "fecha": "2027-01-26",
+      "ingreso": "octubre 2027",
+      "aproximado": true,
+      "fuente": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

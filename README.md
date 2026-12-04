@@ -35,6 +35,13 @@ examen de inglés o idioma local, SAT, documentos, solicitud, becas y visa. Marc
 ya hiciste; la barra muestra cuánto te falta. Los plazos y documentos cambian cada año:
 confírmalos siempre en el enlace oficial.
 
+## Calendario
+
+La pestaña "Calendario" junta, mes por mes, los cierres de solicitud y de becas de las
+universidades que te gustaron, y marca en rojo lo que vence en dos semanas. "Agregar a mi
+calendario" descarga un archivo `.ics` con recordatorio una semana antes de cada fecha.
+Las fechas del año pasado o sin año en la fuente se muestran aparte, como "por confirmar".
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la

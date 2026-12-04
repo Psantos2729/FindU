@@ -143,5 +143,23 @@
   "sin_dato": {
     "becas": "No se encontró en las páginas de UC3M consultadas ninguna beca específica de pregrado para internacionales.",
     "aceptacion.tasa_pct": "UC3M publica notas de corte, no tasa de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura solicitud Early Admission (internacionales)",
+      "fecha": "2026-10-05",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://uc3m.es/bachelor-degree/admission/application/international-students/early-admission/deadline",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud Early Admission (internacionales)",
+      "fecha": "2027-04-02",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://uc3m.es/bachelor-degree/admission/application/international-students/early-admission/deadline",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

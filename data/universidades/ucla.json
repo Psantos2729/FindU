@@ -100,5 +100,15 @@
   "sin_dato": {
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud UC (única ronda, sin Early Action; ya cerrado)",
+      "fecha": "2026-11-30",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admission.ucla.edu/sites/default/files/documents/UCLA-International-Admission-Guide-2026.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

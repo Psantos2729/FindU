@@ -162,6 +162,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa."
+    "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa.",
+    "plazos": "Sin plazo oficial 2027 para UIPDB. Un sitio de terceros (wentchina.com) da 2026-12-01 a 2027-02-26 para pregrado en chino, que no aplica con certeza a UIPDB. Folleto oficial UIPDB 2027 no hallado en iso.fudan.edu.cn."
   }
 }

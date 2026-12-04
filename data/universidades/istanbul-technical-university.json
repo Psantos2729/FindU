@@ -135,6 +135,19 @@
   "sin_dato": {
     "costo_anual": "Solo se halló 16000 USD y es del campus ITU-TRNC (Chipre del Norte, años 1-2), no del campus de Estambul. Fuente: https://kktc.itu.edu.tr/index.php/en/prospective-students/fees-and-scholarships",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
-  }
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco.",
+    "plazos": "Fechas de ITU Estambul (18 mayo-17 julio 2026) no aplican al campus ITU North Cyprus; no se halló calendario del campus. Türkiye Burslari 2027 no anunciado (2026 abrió 10 enero)."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -156,6 +156,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UESTC no publica tasa de aceptación para internacionales; se buscó en en.uestc.edu.cn y búsquedas generales."
+    "aceptacion.tasa_pct": "UESTC no publica tasa de aceptación para internacionales; se buscó en en.uestc.edu.cn y búsquedas generales.",
+    "plazos": "No se encontró fecha oficial 2027 para pregrado internacional de UESTC; solo datos de terceros de ciclos anteriores. Consultar en.uestc.edu.cn."
   }
 }

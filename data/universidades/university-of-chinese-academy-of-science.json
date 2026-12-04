@@ -129,6 +129,7 @@
   ],
   "sin_dato": {
     "costo_anual": "Las páginas oficiales de pregrado y de estudiantes internacionales de UCAS no publican tarifas.",
-    "aceptacion.tasa_pct": "No se halló."
+    "aceptacion.tasa_pct": "No se halló.",
+    "plazos": "UCAS no muestra solicitud de pregrado para internacionales; sus plazos publicados (CSC, CAS-ANSO, 2027-02-28) son de posgrado."
   }
 }

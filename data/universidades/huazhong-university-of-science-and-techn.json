@@ -148,5 +148,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "HUST no publica tasa de aceptación para estudiantes internacionales; no aparece en la guía oficial ni en la búsqueda."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (primera ronda; fuente no oficial)",
+      "fecha": "2027-04-15",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/hust-international-admission-2027/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (segunda ronda; fuente no oficial)",
+      "fecha": "2027-06-30",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/hust-international-admission-2027/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

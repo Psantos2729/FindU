@@ -122,5 +122,16 @@
     "tipo_admision": "numerica",
     "nota": "Grado conjunto (joint honours) de 4 años. La página oficial del curso no se pudo abrir; se usó la página oficial de requisitos del programa."
   },
-  "fotos_busqueda": "St Salvator's Quadrangle St Andrews"
+  "fotos_busqueda": "St Salvator's Quadrangle St Andrews",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

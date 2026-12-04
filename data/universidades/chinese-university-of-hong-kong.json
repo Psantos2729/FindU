@@ -152,5 +152,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "CUHK no publica tasa de aceptación para internacionales en lo hallado."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Advance Offer Round (ya cerrado)",
+      "fecha": "2026-11-12",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/application-guides/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Regular Round",
+      "fecha": "2027-01-07",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/application-guides/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

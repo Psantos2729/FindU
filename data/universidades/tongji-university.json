@@ -180,5 +180,23 @@
   "sin_dato": {
     "costo_anual": "La guia 2026 remite al catalogo de carreras en chino para la matricula y ese archivo no se pudo abrir. La pagina de tarifas (anterior) da RMB 24,600 al ano para ciencias en chino, sin confirmar el ano.",
     "aceptacion.tasa_pct": "Tongji no publica tasa de aceptacion de internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud de pregrado",
+      "fecha": "2026-12-10",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de pregrado (autofinanciados y beca Shanghai)",
+      "fecha": "2027-03-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

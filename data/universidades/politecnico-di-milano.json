@@ -169,5 +169,24 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 1037.08–4100.08 EUR.",
     "aceptacion.tasa_pct": "Polimi no publica tasa de aceptación; el ingreso es por ranking del test TOL y plazas por programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Fecha límite para registrar el resultado del TOL o SAT (convocatoria 2026/27)",
+      "fecha": "2026-06-04",
+      "ingreso": "2026/27 (septiembre 2026)",
+      "referencia": true,
+      "fuente": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Engineering_BSc_call_for_admission_2026-27__English_.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Última inscripción al TOL estándar 2027 (prueba del 29 de mayo de 2027); el plazo final de admisión 2027/28 aún no está publicado",
+      "fecha": "2027-05-18",
+      "ingreso": "2027/28",
+      "fuente": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

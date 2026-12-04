@@ -104,5 +104,23 @@
   "sin_dato": {
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-08-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admit.washington.edu/apply/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de primer año (ampliado desde 15 nov; ya cerrado)",
+      "fecha": "2026-12-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admit.washington.edu/apply/dates-deadlines/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

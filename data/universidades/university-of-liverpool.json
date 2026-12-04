@@ -126,5 +126,16 @@
   "sin_dato": {
     "becas": "La página del curso solo lista becas para estudiantes del Reino Unido; no se buscó el buscador de becas internacionales.",
     "aceptacion.tasa_pct": "No hallada en fuente oficial en esta pasada."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

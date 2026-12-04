@@ -132,5 +132,34 @@
   "sin_dato": {
     "becas": "La universidad no ofrece becas para este programa; solo exención de matrícula de maestría (100% con GPA 3.8/5, 50% con 3.4-3.7) para quien se gradúe a tiempo.",
     "aceptacion.tasa_pct": "La página indica que hay estadísticas de admisión pero no da cifras; no las encontré."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Abre la solicitud conjunta (Studyinfo)",
+      "fecha": "2027-01-07",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud conjunta, 15:00 hora de Finlandia",
+      "fecha": "2027-01-21",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos adjuntos (algunas universidades, p. ej. Oulu)",
+      "fecha": "2027-01-28",
+      "ingreso": "agosto-septiembre 2027",
+      "fuente": "https://www.oulu.fi/en/bachelors-admissions-deadlines",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

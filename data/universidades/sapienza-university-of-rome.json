@@ -147,6 +147,18 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba)."
-  }
+    "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba).",
+    "plazos": "No se encontró una fecha de cierre publicada."
+  },
+  "plazos": [
+    {
+      "tipo": "documentos",
+      "nombre": "Preinscripción en Universitaly (no UE en el extranjero)",
+      "fecha": "2026-06-30",
+      "ingreso": "2026/27",
+      "referencia": true,
+      "fuente": "https://www.uniroma1.it/en/pagina/international-student-office",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -128,5 +128,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por BUT/FEKT; solo se informa examen de admisión."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de bachelor en inglés (ronda 1)",
+      "fecha": "2027-01-31",
+      "ingreso": "2027/28",
+      "fuente": "https://www.fekt.vut.cz/en/applicants/studies_in_english/timeline",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Certificado de bachillerato",
+      "fecha": "2027-02-15",
+      "ingreso": "2027/28",
+      "fuente": "https://www.fekt.vut.cz/en/applicants/studies_in_english/timeline",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

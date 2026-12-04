@@ -153,5 +153,47 @@
       "origen": "pais"
     }
   ],
-  "sin_dato": {}
+  "sin_dato": {},
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, 1.ª ronda (ya cerrada)",
+      "fecha": "2026-11-19",
+      "ingreso": "octubre 2027 (ciclo 2027)",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud, 2.ª ronda",
+      "fecha": "2027-01-05",
+      "ingreso": "octubre 2027 (ciclo 2027)",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, 2.ª ronda",
+      "fecha": "2027-01-21",
+      "ingreso": "octubre 2027 (ciclo 2027)",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Global 30 Undergraduate Scholarship (se pide con la solicitud), 2.ª ronda",
+      "fecha": "2027-01-21",
+      "ingreso": "octubre 2027 (ciclo 2027)",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Documentos originales, 2.ª ronda",
+      "fecha": "2027-04-16",
+      "ingreso": "octubre 2027 (ciclo 2027)",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

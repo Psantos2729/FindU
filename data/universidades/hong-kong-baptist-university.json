@@ -152,5 +152,34 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por HKBU para este programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda temprana (ya cerrado; fuente agregadora no oficial)",
+      "fecha": "2026-11-16",
+      "ingreso": "otoño 2027",
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/hkbu-admission-scholarship-scheme-for-overseas-applicants-2027-28",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda principal (fuente no oficial)",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/hkbu-admission-scholarship-scheme-for-overseas-applicants-2027-28",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda extendida (fuente no oficial)",
+      "fecha": "2027-05-31",
+      "ingreso": "otoño 2027",
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/hkbu-admission-scholarship-scheme-for-overseas-applicants-2027-28",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -177,5 +177,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "BIT no publica tasa de aceptacion de internacionales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Beijing Government Scholarship (solo campus Beijing)",
+      "fecha": "2027-05-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "BIT International Student Scholarship",
+      "fecha": "2027-05-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de pregrado",
+      "fecha": "2027-06-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

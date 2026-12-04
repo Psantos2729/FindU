@@ -129,5 +129,25 @@
   "sin_dato": {
     "becas": "No se halló beca de licence abierta a guatemaltecos en las páginas leídas; la exoneración de derechos diferenciados reduce el costo.",
     "aceptacion.tasa_pct": "La facultad no publica criterios ni tasa de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura Études en France para Licence 1 (ciclo 2025-26)",
+      "fecha": "2025-10-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://sciences.sorbonne-universite.fr/international-1/venir-la-faculte/etudiantes-et-etudiants-internationaux/venir-titre-individuel-0",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Études en France para Licence 1 (ciclo 2025-26)",
+      "fecha": "2026-01-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://sciences.sorbonne-universite.fr/international-1/venir-la-faculte/etudiantes-et-etudiants-internationaux/venir-titre-individuel-0",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

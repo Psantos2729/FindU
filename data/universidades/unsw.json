@@ -124,5 +124,23 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "no publicada",
     "becas": "no consultado"
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional desde el exterior (Term 1, 2027)",
+      "fecha": "2026-11-15",
+      "ingreso": "febrero 2027 (Term 1, inicio 15 feb)",
+      "fuente": "https://unsw.edu.au/study/international-students/admissions-info",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional desde dentro de Australia (Term 1, 2027)",
+      "fecha": "2027-01-14",
+      "ingreso": "febrero 2027 (Term 1)",
+      "fuente": "https://unsw.edu.au/study/international-students/admissions-info",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

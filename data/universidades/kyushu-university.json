@@ -157,5 +157,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hallé cifras de aceptación del programa internacional en las páginas consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea",
+      "fecha": "2026-12-07",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre del formulario en línea",
+      "fecha": "2026-12-11",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de recepción de documentos (17:00 JST)",
+      "fecha": "2026-12-17",
+      "ingreso": "octubre 2027",
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

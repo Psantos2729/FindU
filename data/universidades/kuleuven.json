@@ -121,5 +121,16 @@
     "tipo_admision": null,
     "nota": "Estudiantes con título fuera de Flandes postulan por la oficina de admisiones. Requisitos específicos de diploma e idioma del bachelor no se pudieron leer en la guía de programas. No se confirmó el idioma del bachelor. La facultad pide a solicitantes de máster IELTS 7.0 (6.5 mínimo) o TOEFL 94 (5 desde 21 ene 2026); si el bachelor es en neerlandés se exige B2 o C1 de neerlandés según el programa. No aplicado al bachelor sin confirmar."
   },
-  "fotos_busqueda": "KU Leuven campus"
+  "fotos_busqueda": "KU Leuven campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre bachelor para ciudadanos no EEE (1 marzo, según la facultad FEB; no confirmado para Computer Science)",
+      "fecha": "2027-03-01",
+      "ingreso": "septiembre 2027 (curso 2027-28)",
+      "aproximado": true,
+      "fuente": "https://feb.kuleuven.be/eng/prospective-students/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

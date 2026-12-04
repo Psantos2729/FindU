@@ -134,5 +134,23 @@
     "tipo_admision": "prueba-propia",
     "nota": "Solicitudes del 1-dic al 31-mar (23:59 CET); el nivel de alemán debe acreditarse antes del cierre; el país de origen define si se exige examen de admisión (lista no verificada para Guatemala). Idioma: Alemán (certificado). Con certificado no suizo, ciertos solicitantes deben aprobar el examen de admisión de ETH (según ETH, se decide por el diploma; no se confirmó el caso de Guatemala). Solicitud 1 dic a 31 mar, ingreso solo en semestre de otoño. Registro al examen en eApply 15 sep a 15 oct y examen 18-28 enero 2027 (fechas publicadas por ETH; confirmar cuál ciclo corresponde a ingreso 2027). Certificado de alemán C1 con antigüedad máxima de 2 años (C2 Goethe/ÖSD hasta 5 años), entregado antes del 31 de marzo; plazo fijo y no negociable. ETH no ofrece cursos de alemán."
   },
-  "fotos_busqueda": "ETH Zurich campus"
+  "fotos_busqueda": "ETH Zurich campus",
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (certificado extranjero)",
+      "fecha": "2026-12-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ethz.ch/en/studies/registration-application/bachelor/other-certificates/application.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (certificado extranjero)",
+      "fecha": "2027-03-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ethz.ch/en/studies/registration-application/bachelor/other-certificates/application.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

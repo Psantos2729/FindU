@@ -158,5 +158,16 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 27650–34670 GBP.",
     "aceptacion.tasa_pct": "No se halló dato oficial de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

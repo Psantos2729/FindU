@@ -122,5 +122,55 @@
       "nivel": "tomar-en-cuenta",
       "texto": "No se entra con SAT sino con la prueba CEnT-S, que hay que rendir antes de aplicar."
     }
+  ],
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, 1.er periodo (programas de acceso libre; ya cerrado)",
+      "fecha": "2026-11-15",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Padua International Excellence Scholarship: 1.ª convocatoria (acceso libre; la beca se evalúa con la solicitud, resultados desde 2026-12-21)",
+      "fecha": "2026-11-15",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud, 2.º periodo (acceso libre)",
+      "fecha": "2026-12-01",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, 2.º periodo (acceso libre)",
+      "fecha": "2027-03-01",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Padua International Excellence Scholarship: 2.ª convocatoria (acceso libre; solo excepcionalmente, resultados desde 2027-04-07)",
+      "fecha": "2027-03-01",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud, 1.er periodo (programas de acceso limitado)",
+      "fecha": "2027-03-07",
+      "ingreso": "2027/28",
+      "fuente": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+      "verificado_en": "2026-12-04"
+    }
   ]
 }

@@ -134,5 +134,23 @@
   "sin_dato": {
     "becas": "No encontré becas de pregrado de la Universidad de Viena para estudiantes no UE; no se buscó a fondo el catálogo de becas austriaco.",
     "aceptacion.tasa_pct": "La admisión se hace por examen de ingreso con 415 plazas compartidas con Wirtschaftsinformatik; no publica tasa de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura del periodo de solicitud del procedimiento de admisión de Informática",
+      "fecha": "2027-03-01",
+      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "fuente": "https://aufnahmeverfahren.univie.ac.at/informatik",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre del periodo de solicitud del procedimiento de admisión de Informática (examen escrito: 19 jul 2027)",
+      "fecha": "2027-05-04",
+      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "fuente": "https://aufnahmeverfahren.univie.ac.at/informatik",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

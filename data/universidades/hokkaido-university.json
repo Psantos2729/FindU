@@ -146,5 +146,39 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hallé cifras de aceptación del MJSP en las páginas consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre del registro en línea, 1.ª ronda (ya cerrada)",
+      "fecha": "2026-11-04",
+      "ingreso": "abril 2028 (curso intensivo de japonés desde octubre 2027)",
+      "fuente": "https://www.oia.hokudai.ac.jp/mjsp/for-prospective-students/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura del registro en línea, 2.ª ronda",
+      "fecha": "2027-02-02",
+      "ingreso": "abril 2028 (curso intensivo de japonés desde octubre 2027)",
+      "fuente": "https://www.oia.hokudai.ac.jp/mjsp/for-prospective-students/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre del registro en línea, 2.ª ronda",
+      "fecha": "2027-02-09",
+      "ingreso": "abril 2028 (curso intensivo de japonés desde octubre 2027)",
+      "fuente": "https://www.oia.hokudai.ac.jp/mjsp/for-prospective-students/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Carta de recomendación, 2.ª ronda",
+      "fecha": "2027-02-24",
+      "ingreso": "abril 2028 (curso intensivo de japonés desde octubre 2027)",
+      "fuente": "https://www.oia.hokudai.ac.jp/mjsp/for-prospective-students/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

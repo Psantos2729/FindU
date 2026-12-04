@@ -154,5 +154,31 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló tasa de aceptación ni conteos oficiales."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda temprana (ya cerrado)",
+      "fecha": "2026-11-17",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaflets/infosheet_non_jupas_2027.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda principal",
+      "fecha": "2027-02-11",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaflets/infosheet_non_jupas_2027.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda extendida",
+      "fecha": "2027-05-14",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.polyu.edu.hk/saso/docdrive/Public/AdmissionLeaflets/infosheet_non_jupas_2027.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

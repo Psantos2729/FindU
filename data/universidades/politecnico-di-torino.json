@@ -154,5 +154,34 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se publicó tasa de aceptación; el ingreso es por ranking del test TIL con cupo limitado."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripción al TIL, 1.ª ronda (no UE con visa residentes en el extranjero)",
+      "fecha": "2026-02-12",
+      "ingreso": "2026/27",
+      "referencia": true,
+      "fuente": "https://www.polito.it/sites/default/files/2025-12/Call%20for%20applications%20for%20admissions%20Engineering%20_%20LP%202026-27.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripción al TIL, 4.ª y última ronda (no UE con visa)",
+      "fecha": "2026-05-15",
+      "ingreso": "2026/27",
+      "referencia": true,
+      "fuente": "https://www.polito.it/sites/default/files/2025-12/Call%20for%20applications%20for%20admissions%20Engineering%20_%20LP%202026-27.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Certificado de idioma (no UE con visa)",
+      "fecha": "2026-05-22",
+      "ingreso": "2026/27",
+      "referencia": true,
+      "fuente": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/students-with-a-foreign-qualification",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -57,5 +57,33 @@
   ],
   "alias": [
     "Taiwan"
+  ],
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Beca TaiwanICDF (ciclo 2026)",
+      "fecha": "2026-03-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
+      "verificado_en": "2026-12-04",
+      "claves": [
+        "ICDF"
+      ]
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "claves": [
+        "Taiwan Scholarship"
+      ]
+    }
   ]
 }

@@ -146,6 +146,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UdeM no publica tasa de aceptación para el bachillerato en informática; se buscó en la página del programa y en admission.umontreal.ca."
+    "aceptacion.tasa_pct": "UdeM no publica tasa de aceptación para el bachillerato en informática; se buscó en la página del programa y en admission.umontreal.ca.",
+    "plazos": "No se halló fecha oficial de otoño 2027 para el Baccalauréat en informatique; la página del programa muestra 'Admission automne 2027 en cours' sin plazo accesible, y otra mención general da 1 feb 2026 para candidatos de fuera de Quebec (ciclo anterior). La beca de exención no publica fecha propia."
   }
 }

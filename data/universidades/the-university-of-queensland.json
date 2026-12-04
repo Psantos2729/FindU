@@ -160,5 +160,23 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hay tasa de aceptación publicada; el ingreso depende del puntaje de entrada (ATAR 84 o IB 32 el menor admitido en S1 2026, sin etiquetar para internacionales)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional directa (Semestre 1, 2027)",
+      "fecha": "2026-11-30",
+      "ingreso": "febrero 2027 (Semestre 1)",
+      "fuente": "https://study.uq.edu.au/apply/undergraduate/international/how-apply",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional directa (Semestre 2, 2027)",
+      "fecha": "2027-05-31",
+      "ingreso": "julio 2027 (Semestre 2)",
+      "fuente": "https://study.uq.edu.au/apply/undergraduate/international/how-apply",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

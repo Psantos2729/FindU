@@ -119,5 +119,39 @@
     "costo_anual": "No hay cifra única; rango oficial 44970–58194 USD.",
     "becas": "Pendiente de investigar",
     "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud internacional",
+      "fecha": "2026-08-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.utexas.edu/apply/international-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Early Action (ya cerrado)",
+      "fecha": "2026-10-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.utexas.edu/apply/international-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda regular (ampliado de 1 dic a 7 dic)",
+      "fecha": "2026-12-07",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.utexas.edu/apply/international-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Materiales complementarios ronda regular (ampliado)",
+      "fecha": "2026-12-14",
+      "ingreso": "otoño 2027",
+      "fuente": "https://admissions.utexas.edu/apply/international-students/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

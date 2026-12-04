@@ -132,5 +132,18 @@
     "costo_anual": "Se revisaron https://www.ku.dk/studier/bachelor/datalogi y https://www.ku.dk/studies/admission/application-and-tuition-fees: dicen que ciudadanos de fuera de UE/EEE pagan matricula pero solo dan montos de maestria; no hay cifra de pregrado en danes.",
     "becas": "No encontré becas de pregrado para internacionales; al ser un programa en danés, no aplican las becas habituales para programas en inglés.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada para el programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre cuota 2 (no UE), 12:00 CET",
+      "fecha": "2027-03-15",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

@@ -126,6 +126,7 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hallé cifras de aceptación para estudiantes extranjeros.",
-    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR."
+    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR.",
+    "plazos": "Página oficial de estudiantes extranjeros muestra 'Applications Closed' (Fall 2026) sin fechas; ciclo 2027 no publicado."
   }
 }

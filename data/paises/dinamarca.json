@@ -21,5 +21,17 @@
   ],
   "alias": [
     "Denmark"
+  ],
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre cuota 2 (no UE), 12:00 CET",
+      "fecha": "2027-03-15",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries",
+      "verificado_en": "2026-12-04"
+    }
   ]
 }

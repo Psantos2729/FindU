@@ -92,6 +92,7 @@
   ],
   "sin_dato": {
     "becas": "Parcoursup indica que la formación da derecho a becas, pero no encontré becas específicas para internacionales de pregrado en Paris 1.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa.",
+    "plazos": "No hay calendario 2027-28 publicado; solo Parcoursup 2026 (19 ene-12 mar 2026, bachillerato francés) y DAP/Études en France sin fechas propias de Paris 1."
   }
 }

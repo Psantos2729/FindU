@@ -137,5 +137,16 @@
     "tipo_admision": "numerica",
     "nota": "Admisión por UCAS según notas; aceptan 'una amplia gama de calificaciones internacionales' sin detalle para Guatemala. Matrícula internacional fija durante toda la carrera. Idioma: TOEFL iBT 92 (mín. 20 por sección); IELTS 6.5 (5.5 por sección). Ingreso por UCAS con notas exigidas y declaración personal. En la página de CS (G400): IB con Matemáticas HL (Analysis and approaches) 6; no hay entrada directa a segundo año; no se exige haber programado. No se verificó el requisito para GN42 ni el reconocimiento del bachillerato guatemalteco. IELTS 6.5 con al menos 5.5 en cada componente (leído en la página de BSc Computer Science G400; se asume igual para GN42). No se leyeron mínimos TOEFL. IELTS One Skill Retake no se acepta."
   },
-  "fotos_busqueda": "University of Edinburgh Old College"
+  "fotos_busqueda": "University of Edinburgh Old College",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

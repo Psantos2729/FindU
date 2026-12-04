@@ -127,5 +127,17 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad.",
     "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre internacional Fall 2026",
+      "fecha": "2026-05-31",
+      "ingreso": "Fall 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.pakadmissions.com/comsats-university-islamabad-comsats-admission-for-foreign-students-2026",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

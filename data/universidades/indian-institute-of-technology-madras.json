@@ -145,6 +145,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced."
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced.",
+    "plazos": "Ingreso por JEE Advanced (foráneos se registran directo, sin JEE Main). JEE Advanced 2027 será el 23 de mayo de 2027 (jeeadv.ac.in); fechas de registro aún no publicadas (se esperan hacia abril 2027). La página de la universidad no lista fechas de pregrado."
   }
 }

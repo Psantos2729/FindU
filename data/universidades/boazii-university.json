@@ -150,5 +150,25 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada por Boğaziçi; el ingreso de internacionales va por cupos por programa.",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
+      "fecha": "2026-04-06",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ciclo 2026-2027)",
+      "fecha": "2026-06-05",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

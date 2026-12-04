@@ -151,5 +151,25 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "METU no publica tasa de aceptación; solo cupo de 22 plazas internacionales en Ingeniería Informática (2026-27).",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
+      "fecha": "2026-06-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://iso.metu.edu.tr/en/node/46",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (ciclo 2026-2027)",
+      "fecha": "2026-07-12",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://iso.metu.edu.tr/en/node/46",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

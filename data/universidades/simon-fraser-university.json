@@ -129,5 +129,24 @@
   "sin_dato": {
     "becas": "No encontré becas de pregrado para internacionales en las páginas consultadas; conviene revisar sfu.ca/admission/undergraduate/fees-scholarships.html.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por SFU en las páginas oficiales consultadas."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (egresados de secundaria, otoño 2027)",
+      "fecha": "2026-10-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.sfu.ca/students/admission/apply.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (egresados de secundaria; la página no separa internacionales)",
+      "fecha": "2027-01-31",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://www.sfu.ca/students/admission/apply.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

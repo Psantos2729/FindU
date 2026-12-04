@@ -146,5 +146,25 @@
   ],
   "sin_dato": {
     "becas": "KTH declara: no ofrece becas para estudios de bachelor."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud ronda 1 (universityadmissions.se)",
+      "fecha": "2027-01-15",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.uu.se/en/study/bachelors-studies/application",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos y tasa de solicitud",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.lusem.lu.se/study/application-and-admission/key-dates-and-deadlines-application",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

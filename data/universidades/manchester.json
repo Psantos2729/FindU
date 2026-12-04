@@ -132,5 +132,16 @@
     "tipo_admision": "numerica",
     "nota": "Las calificaciones internacionales se evalúan contra los criterios estándar del curso; hay información por país en otra página. Existe una versión de 4 años con año en la industria (código 06247). Idioma: IELTS 6.5 (mín. 6 por sección). Solicitud por UCAS. Oferta típica A-level AAA o IB 36 (6,6,6 HL). La página de requisitos no menciona Guatemala; año de fundación INTO/NCUK aceptado con AAA. Plazos de UCAS no leídos en la página del curso. Requisito del Alliance Manchester Business School (donde se imparte la carrera). Pruebas valen 2 años. TOEFL 4.5 global con 4.5 en una subhabilidad y ninguna bajo 4."
   },
-  "fotos_busqueda": "University of Manchester Main Building"
+  "fotos_busqueda": "University of Manchester Main Building",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

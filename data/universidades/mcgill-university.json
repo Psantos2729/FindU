@@ -161,5 +161,25 @@
       "origen": "pais"
     }
   ],
-  "sin_dato": {}
+  "sin_dato": {},
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de pregrado para otoño 2027 (fuente no oficial; confirmar en McGill)",
+      "fecha": "2027-01-15",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://collegedunia.com/canada/university/39-mcgill-university-montreal/admission",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Major entrance scholarships (plazo de solicitud y documentos, según página oficial para solicitantes de EE. UU.; confirmar para internacionales)",
+      "fecha": "2027-01-21",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://mcgill.ca/applying/requirements/usa",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

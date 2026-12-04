@@ -1,0 +1,48 @@
+/* Vista Calendario: plazos agrupados por mes. */
+.plazos__cuerpo { display: grid; gap: var(--e-5); margin-top: var(--e-4); justify-items: start; }
+.plazos__cuerpo > * { width: 100%; }
+.plazos__cuerpo > .boton { width: auto; }
+
+.plazo-proximo {
+  padding: var(--e-4) var(--e-5); border-radius: var(--radio-carta);
+  background: var(--quetzal-fondo); border-left: 6px solid var(--quetzal);
+}
+.plazo-proximo--urgente { background: var(--carmesi-fondo); border-left-color: var(--carmesi); }
+.plazo-proximo p { margin: 0; }
+.plazo-proximo__cuenta { font-size: var(--t-s); font-weight: 700; color: var(--tinta-suave); }
+.plazo-proximo__que { font-family: var(--fuente-titulo); font-size: var(--t-xl); font-weight: 700; line-height: 1.2; }
+
+.plazos__mes h2 { margin: 0 0 var(--e-2); font-size: var(--t-l); }
+.plazos__lista {
+  list-style: none; margin: 0; padding: 0; display: grid;
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta); overflow: hidden;
+}
+.plazo {
+  display: grid; grid-template-columns: 3.25rem 1fr; gap: var(--e-4); align-items: start;
+  padding: var(--e-3) var(--e-4); border-bottom: 1px solid var(--linea);
+}
+.plazo:last-child { border-bottom: 0; }
+.plazo p { margin: 0; }
+.plazo .nota { margin-top: var(--e-1); }
+
+.plazo__dia {
+  display: grid; justify-items: center; padding: var(--e-1) 0;
+  border-radius: var(--radio-control); background: var(--sobre);
+  font-family: var(--fuente-titulo); font-size: var(--t-xl); font-weight: 700; line-height: 1;
+}
+.plazo__mes { margin-top: 2px; font-family: var(--fuente-texto); font-size: var(--t-xs); font-weight: 400; color: var(--tinta-suave); }
+.plazo--urgente .plazo__dia { background: var(--carmesi); color: var(--papel); }
+.plazo--urgente .plazo__mes { color: var(--papel); }
+
+.plazo__uni { font-weight: 700; }
+.plazo__uni > span { display: inline-block; white-space: nowrap; }
+.plazo__tipo {
+  margin-left: var(--e-2); padding: 1px var(--e-2); border-radius: 4px;
+  font-size: var(--t-xs); font-weight: 700; background: var(--sobre-oscuro);
+}
+.plazo__tipo--beca { background: var(--ambar-fondo); color: var(--ambar); }
+.plazo__tipo--solicitud { background: var(--quetzal-fondo); color: var(--quetzal); }
+
+.plazos__extra > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
+.plazos__extra > .nota { margin: 0 0 var(--e-3); }
+.plazos__sin { margin: 0; padding-left: var(--e-5); display: grid; gap: var(--e-2); font-size: var(--t-s); }

@@ -154,5 +154,16 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "ZJU no publica tasa de aceptación para este programa."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud ZJUI (ciclo 2025)",
+      "fecha": "2025-05-31",
+      "ingreso": "septiembre 2025",
+      "referencia": true,
+      "fuente": "https://zjui.intl.zju.edu.cn/en/node/257",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -154,6 +154,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Curtin no publica tasa de aceptación; solo pide ATAR 80 o equivalente (buscado en la página del curso)."
+    "aceptacion.tasa_pct": "Curtin no publica tasa de aceptación; solo pide ATAR 80 o equivalente (buscado en la página del curso).",
+    "plazos": "La única fecha encontrada era calculada, no publicada."
   }
 }

@@ -140,6 +140,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Buscado en el sitio de admisión internacional de BNU: no publica tasa de aceptación."
+    "aceptacion.tasa_pct": "Buscado en el sitio de admisión internacional de BNU: no publica tasa de aceptación.",
+    "plazos": "No se encontró el plazo oficial 2027 para pregrado con título; el folleto 2027 para internacionales existe (aviso del 2026-11-18) pero las fechas no se pudieron leer. Consultar international.bnu.edu.cn."
   }
 }

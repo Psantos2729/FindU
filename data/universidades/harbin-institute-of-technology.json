@@ -129,5 +129,31 @@
  ],
  "sin_dato": {
   "aceptacion.tasa_pct": "No se encontró tasa de aceptación ni conteo de admitidos/postulantes en fuentes oficiales."
- }
+ },
+ "plazos": [
+  {
+   "tipo": "apertura",
+   "nombre": "Apertura de la solicitud",
+   "fecha": "2026-11-01",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://studyathit.hit.edu.cn/18358/list.htm",
+   "verificado_en": "2026-12-04"
+  },
+  {
+   "tipo": "beca",
+   "nombre": "HIT International Students Scholarship",
+   "fecha": "2027-04-20",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://studyathit.hit.edu.cn/18358/list.htm",
+   "verificado_en": "2026-12-04"
+  },
+  {
+   "tipo": "solicitud",
+   "nombre": "Cierre de la solicitud (autofinanciados)",
+   "fecha": "2027-05-31",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://studyathit.hit.edu.cn/18358/list.htm",
+   "verificado_en": "2026-12-04"
+  }
+ ]
 }

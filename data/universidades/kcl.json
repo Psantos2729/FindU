@@ -132,5 +132,16 @@
     "costo_anual": "No hay cifra única; rango oficial 35800–42900 GBP.",
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial para el programa.",
     "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales leídas; solo un fondo de dificultades (International Hardship Fund) para estudiantes ya matriculados."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

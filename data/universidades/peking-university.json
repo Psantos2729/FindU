@@ -169,5 +169,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "PKU no publica tasa de aceptación de internacionales; los blogs dan cifras contradictorias (4.5% a 40%)."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea (ciclo 2026)",
+      "fecha": "2026-01-01",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://isd.pku.edu.cn/en/detail.php?id=818",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud en línea (ciclo 2026)",
+      "fecha": "2026-02-28",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://isd.pku.edu.cn/en/detail.php?id=818",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -137,5 +137,43 @@
       "texto": "El permiso de estudio permite trabajar fuera del campus hasta 24 horas por semana durante el período de clases.",
       "origen": "pais"
     }
+  ],
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud",
+      "fecha": "2026-10-01",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "International Admission Scholarship (solicitud en Awards Portal)",
+      "fecha": "2027-01-10",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "International Leader Scholarship (solicitud en Awards Portal)",
+      "fecha": "2027-01-10",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (otoño 2027)",
+      "fecha": "2027-03-01",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
+      "verificado_en": "2026-12-04"
+    }
   ]
 }

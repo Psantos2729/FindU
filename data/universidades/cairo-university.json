@@ -135,6 +135,7 @@
   ],
   "sin_dato": {
     "costo_anual": "Se buscó en cu.edu.eg, fcai.cu.edu.eg y fci.cu.edu.eg tabla de tasas para extranjeros de la Facultad de Computadoras e IA; no hay tabla oficial publicada. Solo aparecieron cifras de otras universidades egipcias.",
-    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas.",
+    "plazos": "No se encontró fecha de solicitud para extranjeros en la Facultad de Computers and AI; las fuentes oficiales no la publican en los resultados."
   }
 }

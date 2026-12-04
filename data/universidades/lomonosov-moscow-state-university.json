@@ -120,5 +120,25 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 557580–586130 RUB.",
     "aceptacion.tasa_pct": "MSU CMC no publica tasa de aceptación para extranjeros; no apareció en su página."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Inicio de entrega de documentos de extranjeros (ciclo 2026)",
+      "fecha": "2026-06-20",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://spa.msu.ru/en/admission/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de documentos facultad CMC, bachelor (ciclo 2026)",
+      "fecha": "2026-07-15",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://cs.msu.ru/node/1026",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

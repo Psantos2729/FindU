@@ -145,5 +145,15 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación; IUPS usa examen de admisión propio."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud IUPS (ciclo abril 2027, ya cerrado; el de abril 2028 aún no está publicado)",
+      "fecha": "2026-01-09",
+      "ingreso": "abril 2027",
+      "fuente": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

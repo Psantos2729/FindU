@@ -7,6 +7,9 @@ Uso:  python tools/aplicar_paises.py [AAAA-MM-DD]
   Queda marcada con "origen": "pais".
 - Becas y alertas del país se agregan con "origen": "pais"; una beca no se repite si la
   universidad ya tiene una con alguna de sus `claves` en el nombre.
+- Plazos del país (sistema nacional de solicitud, becas de gobierno) se agregan con
+  "origen": "pais". Un cierre de solicitud del país no se pone si la universidad tiene el suyo;
+  el de una beca, solo si la universidad tiene esa beca (por sus `claves`).
 Se puede correr varias veces: primero quita lo que puso antes y luego lo vuelve a poner.
 """
 import json
@@ -101,11 +104,35 @@ def aplicar_alertas(uni, pais):
     uni["alertas"] = propias + nuevas
 
 
+def aplicar_plazos(uni, pais, hoy):
+    propios = [p for p in uni.get("plazos", []) if p.get("origen") != "pais"]
+    tiene_cierre = any(p["tipo"] == "solicitud" for p in propios)
+    becas = " ".join(b["nombre"] for b in uni["becas"]).casefold()
+    nuevos = []
+    for p in pais.get("plazos") or []:
+        if p.get("aplica_a") and uni["id"] not in p["aplica_a"]:
+            continue
+        if p.get("excepto") and uni["id"] in p["excepto"]:
+            continue
+        if p["tipo"] == "solicitud" and tiene_cierre:
+            continue
+        if p["tipo"] == "beca" and not any(c.casefold() in becas for c in p.get("claves") or []):
+            continue
+        nuevo = {k: v for k, v in p.items() if k not in ("aplica_a", "excepto", "claves")}
+        nuevos.append({**nuevo, "verificado_en": p.get("verificado_en") or hoy, "origen": "pais"})
+    uni["plazos"] = propios + nuevos
+    if not uni["plazos"]:
+        uni.pop("plazos")
+    elif any(p["tipo"] == "solicitud" for p in uni["plazos"]):
+        uni["sin_dato"].pop("plazos", None)
+    return len(nuevos)
+
+
 def main():
     hoy = sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat()
     paises = cargar_paises()
     tasas = dict(json.loads((DATA / "tipos_cambio.json").read_text(encoding="utf-8"))["por_usd"], USD=1)
-    cuenta = {"propia": 0, "pais": 0, "sin": 0, "becas": 0}
+    cuenta = {"propia": 0, "pais": 0, "sin": 0, "becas": 0, "plazos": 0}
     sin_pais = set()
     for ruta in sorted(UNIS.glob("*.json")):
         uni, sangria = leer(ruta.stem)
@@ -117,9 +144,11 @@ def main():
         cuenta[aplicar_vida(uni, pais, tasas, hoy)] += 1
         cuenta["becas"] += aplicar_becas(uni, pais, hoy)
         aplicar_alertas(uni, pais)
+        cuenta["plazos"] += aplicar_plazos(uni, pais, hoy)
         guardar(ruta.stem, uni, sangria)
     print(f"Vida: {cuenta['pais']} con cifra del país, {cuenta['propia']} ya tenían la propia, "
-          f"{cuenta['sin']} siguen sin dato. Becas de país agregadas: {cuenta['becas']}.")
+          f"{cuenta['sin']} siguen sin dato. Becas de país agregadas: {cuenta['becas']}. "
+          f"Plazos de país: {cuenta['plazos']}.")
     if sin_pais:
         print("AVISO  países sin entrada en data/paises.json:", ", ".join(sorted(sin_pais)))
 

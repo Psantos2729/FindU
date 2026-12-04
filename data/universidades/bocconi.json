@@ -103,5 +103,39 @@
     "aceptacion.tasa_pct": "No publicada.",
     "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
     "rankings.especialidad": "No se pudo verificar la posición"
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (Early Session, ya cerrada)",
+      "fecha": "2026-09-29",
+      "ingreso": "2027/28",
+      "fuente": "https://www.unibocconi.it/en/programs/bachelor-science/application-and-admission/timeline-and-selection",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (Winter Session)",
+      "fecha": "2026-11-25",
+      "ingreso": "2027/28",
+      "fuente": "https://www.unibocconi.it/en/programs/bachelor-science/application-and-admission/timeline-and-selection",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Último día para rendir el test online de Bocconi (Winter Session, sujeto a cupo)",
+      "fecha": "2027-01-21",
+      "ingreso": "2027/28",
+      "fuente": "https://www.unibocconi.it/en/programs/bachelor-science/application-and-admission/timeline-and-selection",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud (Winter Session)",
+      "fecha": "2027-01-26",
+      "ingreso": "2027/28",
+      "fuente": "https://www.unibocconi.it/en/programs/bachelor-science/application-and-admission/timeline-and-selection",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

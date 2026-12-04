@@ -115,6 +115,7 @@
   "sin_dato": {
     "becas": "No se buscaron becas en esta pasada.",
     "aceptacion.tasa_pct": "No se halló.",
-    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial en baht (Cancillería de Tailandia, visa ED) y solo aparecieron guías no oficiales en USD (382 a 765 USD/mes) y una prueba de fondos de 20.000 THB por persona que no es costo anual. No se pudo verificar el documento oficial de la Cancillería (PDF ilegible)."
+    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial en baht (Cancillería de Tailandia, visa ED) y solo aparecieron guías no oficiales en USD (382 a 765 USD/mes) y una prueba de fondos de 20.000 THB por persona que no es costo anual. No se pudo verificar el documento oficial de la Cancillería (PDF ilegible).",
+    "plazos": "Solo se hallaron fechas del programa BISTech (Facultad de Ciencias), no del programa de computación."
   }
 }

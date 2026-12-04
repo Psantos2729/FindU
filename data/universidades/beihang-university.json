@@ -175,5 +175,25 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Beihang no publica tasa de aceptación; se buscó en is.buaa.edu.cn y en búsquedas generales sin encontrar cifra oficial ni de ranking."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea",
+      "fecha": "2026-11-01",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud y materiales",
+      "fecha": "2027-05-30",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

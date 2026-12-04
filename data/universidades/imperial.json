@@ -127,5 +127,16 @@
     "tipo_admision": "prueba-propia",
     "nota": "TMUA obligatorio; alternativa estilo EE. UU.: SAT 1480 o ACT 33 más APs 5,5,5 con Calculus BC y un diploma de secundaria aceptable. Idioma: Requisito estándar de la universidad. Plazo UCAS 13 enero 2027 a las 18:00 UK (aún abierto); examen de admisión TMUA y entrevista. Mínimo A*A*A o IB 41 puntos. Imperial no tiene año fundacional propio, pero acepta el International Foundation Programme de Warwick en Ciencia e Ingeniería. IELTS 6.5 global con mínimo 6.0 por componente. TOEFL: 92 con mínimo 20 por sección en escala anterior; 4.5 con mínimo 4.5 por sección en la nueva escala. Computing exige nivel estándar. Vigencia 2 años."
   },
-  "fotos_busqueda": "Imperial College London campus"
+  "fotos_busqueda": "Imperial College London campus",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre UCAS (equal consideration)",
+      "fecha": "2027-01-13",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
 }

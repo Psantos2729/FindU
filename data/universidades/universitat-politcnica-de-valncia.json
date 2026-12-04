@@ -133,5 +133,17 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hay tasa de aceptación; la UPV publica nota de corte 9,67 (sobre 14) y 350 plazas más 50 PARS en 2026/27, que no equivalen a un porcentaje de aceptación."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre preinscripción de grado, sistemas educativos extranjeros (ciclo 2026-2027)",
+      "fecha": "2026-07-07",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.upv.es/noticias-upv/noticia-15895-preinscribete-es.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }
