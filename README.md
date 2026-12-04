@@ -42,6 +42,13 @@ universidades que te gustaron, y marca en rojo lo que vence en dos semanas. "Agr
 calendario" descarga un archivo `.ics` con recordatorio una semana antes de cada fecha.
 Las fechas del año pasado o sin año en la fuente se muestran aparte, como "por confirmar".
 
+## Presupuesto
+
+La pestaña "Presupuesto" pasa a dólares el costo anual (matrícula más vida) de cada
+universidad que te gustó y lo compara con tu presupuesto anual, que puedes cambiar ahí mismo.
+Muestra cuáles alcanzan, cuánto falta al año en las demás, el total de la carrera y cuántas
+becas tiene cada una. No incluye pasaje, seguro ni visa.
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la

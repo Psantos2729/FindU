@@ -1,0 +1,40 @@
+/* Vista Presupuesto: costo anual de cada universidad frente a tu presupuesto. */
+#presupuesto-usd {
+  width: 12rem; min-height: 44px; padding: var(--e-2) var(--e-3);
+  border: 2px solid var(--linea); border-radius: var(--radio-control);
+  background: var(--papel); color: var(--tinta); font: inherit; font-size: var(--t-m);
+}
+#presupuesto-usd:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+
+.gasto__cuerpo { display: grid; gap: var(--e-4); }
+.gasto-resumen { margin: 0; font-size: var(--t-l); }
+
+.gasto-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); margin: 0 0 var(--e-4); font-size: var(--t-xs); color: var(--tinta-suave); }
+.gasto-leyenda span { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-left: var(--e-2); }
+.gasto-leyenda__matricula { background: var(--tinta); }
+.gasto-leyenda__vida { background: var(--tinta-suave); opacity: 0.55; }
+.gasto-leyenda__tope { width: 3px !important; height: 14px !important; background: var(--carmesi); }
+
+.gastos {
+  list-style: none; margin: 0; padding: 0; display: grid;
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta); overflow: hidden;
+}
+.gasto { display: grid; gap: var(--e-2); padding: var(--e-4); border-bottom: 1px solid var(--linea); }
+.gasto:last-child { border-bottom: 0; }
+.gasto p { margin: 0; }
+
+.gasto__cabeza { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: var(--e-2) var(--e-4); }
+.gasto__nombre { flex: 1 1 14rem; font-weight: 700; }
+.gasto__nombre .nota { display: block; font-weight: 400; }
+.gasto__estado {
+  padding: 2px var(--e-2); border-radius: 4px; white-space: nowrap;
+  font-size: var(--t-s); font-weight: 700; background: var(--sobre-oscuro); color: var(--tinta-suave);
+}
+.gasto--alcanza .gasto__estado { background: var(--quetzal-fondo); color: var(--quetzal); }
+.gasto--falta .gasto__estado { background: var(--carmesi-fondo); color: var(--carmesi); }
+.gasto--incompleto .gasto__estado { background: var(--ambar-fondo); color: var(--ambar); }
+
+.gasto__barra { position: relative; display: flex; height: 12px; border-radius: 6px; background: var(--sobre); }
+.gasto__matricula { background: var(--tinta); border-radius: 6px 0 0 6px; }
+.gasto__vida { background: var(--tinta-suave); opacity: 0.55; }
+.gasto__tope { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1px; background: var(--carmesi); border-radius: 2px; }

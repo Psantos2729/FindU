@@ -20,12 +20,11 @@
     "matricula": {
       "valor": 66580,
       "fuente": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science",
-      "verificado_en": "2026-11-20",
-      "aproximado": true
+      "verificado_en": "2026-12-04"
     },
     "moneda": "GBP",
     "anio_academico": "2027-28",
-    "nota": "Cuota Overseas para ingreso 2027, leída vía buscador (la página bloqueó la descarga directa); coincide con feesandfunding.uas.ox.ac.uk/feerates.aspx. Rango oficial de todos los cursos: 39,620 a 66,580. No se encontró cuota de college aparte.",
+    "nota": "Cuota Overseas para ingreso 2027, leída en la página oficial del curso. No se encontró cuota de college aparte.",
     "vida": {
       "valor": 14436,
       "fuente": "https://www.gov.uk/student-visa/money",

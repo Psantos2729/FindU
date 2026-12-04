@@ -1,4 +1,5 @@
-// Enrutador por hash: #perfil, #mazo, #resultados, #comparar, #checklist, #calendario.
+// Enrutador por hash: #perfil, #mazo, #resultados, #comparar, #checklist, #calendario,
+// #presupuesto.
 
 const vistas = new Map();
 let limpiarAnterior = null;
