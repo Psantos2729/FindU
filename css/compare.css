@@ -1,0 +1,47 @@
+/* Vista Comparar: tabla con una columna por universidad. */
+.comparar__cuerpo { display: grid; gap: var(--e-5); margin-top: var(--e-4); }
+
+/* En móvil la tabla se desplaza a los lados; la primera columna queda fija. */
+.comparar__marco { overflow-x: auto; border-radius: var(--radio-carta); background: var(--papel); box-shadow: var(--sombra-carta); }
+.comparar__marco:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+.comparar { width: 100%; min-width: 36rem; border-collapse: collapse; table-layout: fixed; }
+.comparar th, .comparar td { padding: var(--e-3) var(--e-4); vertical-align: top; text-align: left; border-bottom: 1px solid var(--linea); }
+.comparar tbody tr:last-child > * { border-bottom: 0; }
+.comparar tbody th {
+  position: sticky; left: 0; z-index: 1;
+  width: 9rem; background: var(--sobre);
+  font-size: var(--t-s); color: var(--tinta-suave);
+}
+.comparar thead th, .comparar thead td { background: var(--tinta); color: var(--papel); }
+.comparar thead td { position: sticky; left: 0; z-index: 1; width: 9rem; }
+@media (max-width: 600px) { .comparar thead td, .comparar tbody th { width: 6.5rem; } }
+
+.comparar__nombre { display: block; font-family: var(--fuente-titulo); font-size: var(--t-l); line-height: 1.2; }
+.comparar thead .comparar__pie { color: var(--sobre-oscuro); }
+.comparar__quitar {
+  margin-top: var(--e-2); min-height: 36px; padding: 0 var(--e-3);
+  border: 1px solid currentColor; border-radius: var(--radio-control);
+  background: transparent; color: inherit; font: inherit; font-size: var(--t-s); cursor: pointer;
+}
+.comparar__quitar:hover { background: rgba(255, 255, 255, 0.12); }
+
+.comparar__valor { display: block; font-weight: 700; }
+.comparar__vacio { display: block; color: var(--tinta-suave); }
+.comparar__pie { display: block; margin-top: var(--e-1); font-size: var(--t-xs); color: var(--tinta-suave); }
+
+/* La mejor cifra de la fila: fondo verde y una etiqueta, no solo color. */
+.comparar__mejor { background: var(--quetzal-fondo); }
+.comparar__marca {
+  display: inline-block; margin-top: var(--e-1); padding: 0 var(--e-2);
+  border-radius: 999px; background: var(--quetzal); color: var(--papel);
+  font-size: var(--t-xs); font-weight: 700;
+}
+
+.comparar__agregar { max-width: 30rem; }
+.comparar__agregar select {
+  flex: 1; min-width: 0; min-height: 44px; padding: var(--e-2) var(--e-3);
+  border: 2px solid var(--linea); border-radius: var(--radio-control);
+  background: var(--papel); color: var(--tinta); font: inherit;
+}
+
+.resultado__comparar[aria-pressed="true"] { background: var(--quetzal-fondo); color: var(--quetzal); border-color: var(--quetzal); }

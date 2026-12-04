@@ -57,7 +57,9 @@ img { display: block; max-width: 100%; }
   font-size: var(--t-l);
   text-decoration: none;
 }
-.cabecera__nav { display: flex; gap: var(--e-1); }
+.cabecera { flex-wrap: wrap; } /* en pantallas angostas la navegación baja a su propia línea */
+.cabecera__nav { display: flex; flex-wrap: wrap; gap: var(--e-1); }
+@media (max-width: 480px) { .cabecera__nav a { padding: var(--e-2); } }
 .cabecera__nav a {
   white-space: nowrap;
   padding: var(--e-2) var(--e-3);

@@ -1,7 +1,7 @@
 // Vista de la lista final: agrupa por decisión, ordena por admisión, filtra y exporta.
 import { el, aviso, fmtNumero } from './ui.js';
 import { cargarDatos } from './loader.js';
-import { leerPerfil, leerDecisiones } from './store.js';
+import { leerPerfil, leerDecisiones, leerComparar, alternarComparar, MAX_COMPARAR } from './store.js';
 import { estimarAdmision } from './admission.js';
 import { costoAnual, aUSD } from './datos.js';
 import { SELLOS } from './card.js';
@@ -43,7 +43,24 @@ function fila(item, cambio) {
     el('p', { class: 'resultado__admision' },
       el('strong', { text: est.etiqueta }), ` ${est.rango[0]}–${est.rango[1]} %`),
     el('p', { text: base === null ? 'Costo: sin dato' : `${costo.moneda} ${fmtNumero(base)}${enUSD} al año` }),
-    el('p', { text: mundial?.posicion ? `#${mundial.posicion} ${mundial.sistema} ${mundial.anio}` : 'Ranking: sin dato' }));
+    el('p', { text: mundial?.posicion ? `#${mundial.posicion} ${mundial.sistema} ${mundial.anio}` : 'Ranking: sin dato' }),
+    botonComparar(uni.id));
+}
+
+/** Botón que mete o saca la universidad del comparador. */
+function botonComparar(id) {
+  const boton = el('button', { type: 'button', class: 'boton boton--secundario resultado__comparar' });
+  const pintar = () => {
+    const dentro = leerComparar().includes(id);
+    boton.setAttribute('aria-pressed', String(dentro));
+    boton.textContent = dentro ? '✓ En el comparador' : 'Comparar';
+  };
+  boton.addEventListener('click', () => {
+    if (!alternarComparar(id)) aviso(`Puedes comparar hasta ${MAX_COMPARAR}. Quita una en "Comparar".`, 4000);
+    pintar();
+  });
+  pintar();
+  return boton;
 }
 
 /** `opciones` son textos o pares [valor, texto]. */
@@ -99,6 +116,8 @@ export async function montarResultados(contenedor) {
       el('label', { class: 'filtro filtro--casilla' },
         el('input', { type: 'checkbox', onChange: (e) => cambiar('beca')(e.target.checked) }),
         el('span', { text: 'Solo con beca' }))),
+    el('p', { class: 'nota' }, 'Marca 2 o 3 con "Comparar" y ábrelas en ',
+      el('a', { href: '#comparar', text: 'Comparar' }), '.'),
     grupos,
     el('div', { class: 'fila-botones resultados__exportar' },
       el('button', { type: 'button', class: 'boton', disabled: !lista.length,

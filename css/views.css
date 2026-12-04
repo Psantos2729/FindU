@@ -74,7 +74,7 @@
     grid-template-columns: minmax(0, 30rem) auto; justify-content: start; align-items: center; gap: var(--e-3);
   }
   .mazo__pista { text-align: left; }
-  .resultado { grid-template-columns: 2fr 1fr 1.6fr 1.2fr; align-items: center; }
+  .resultado { grid-template-columns: 2fr 1fr 1.6fr 1.2fr auto; align-items: center; }
 }
 
 /* Selector de mazo */

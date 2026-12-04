@@ -22,6 +22,12 @@ Para apagarla, cierra la ventana negra. Necesita Python instalado; nada más.
 Arriba del mazo eliges qué grupo de universidades ver. Las cartas pueden traer avisos de
 "Riesgo" o "Tomar en cuenta", y las cifras con "≈" vienen de fuentes no oficiales.
 
+## Comparar
+
+En "Lista final" toca "Comparar" en 2 o 3 universidades y abre la pestaña "Comparar". Las
+verás lado a lado: admisión, costo en dólares, rankings, inglés, SAT, becas y riesgos. La
+cifra más favorable de cada fila lleva la etiqueta "Mejor".
+
 ## Tus datos
 
 El perfil y los votos se guardan en el navegador. En "Lista final" puedes exportar la
