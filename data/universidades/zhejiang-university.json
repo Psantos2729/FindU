@@ -1,108 +1,137 @@
 {
- "id": "zhejiang-university",
- "nombre": "Zhejiang University",
- "ciudad": "Hangzhou",
- "pais": "China",
- "sitio_web": "https://www.zju.edu.cn",
- "carreras": [
-  {
-   "nombre": "Electronic and Computer Engineering (título ZJU), ZJU-UIUC Institute, Haining",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://zjui.intl.zju.edu.cn/en/node/257"
+  "id": "zhejiang-university",
+  "nombre": "Zhejiang University",
+  "ciudad": "Hangzhou",
+  "pais": "China",
+  "sitio_web": "https://www.zju.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Electronic and Computer Engineering (título ZJU), ZJU-UIUC Institute, Haining",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://zjui.intl.zju.edu.cn/en/node/257"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.zju.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.zju.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 80000,
+      "fuente": "https://zjui.intl.zju.edu.cn/en/node/257",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "CNY",
+    "anio_academico": "2026-27",
+    "nota": "Guía de programas de título único 2025 (plazo hasta 31 mayo 2025); no se leyó guía 2026-27. El doble título con UIUC cuesta CNY 160,000 por año (https://zjui.intl.zju.edu.cn/en/node/1071). ZJU no ofrece Computer Science en inglés en las páginas leídas."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.zju.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.zju.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 47,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 31,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Se piden ensayo, notas de secundaria, SAT/ACT/IB/A-level u otras pruebas reconocidas, entrevista en video y ser menor de 25 años. Desde 2026/27 todos los extranjeros deben presentar el CSCA (según https://zje.zju.edu.cn/zje/2023/1130/c81822a2832464/page.htm, programa ZJE). Tarifa de solicitud 800 CNY. La guía no fija puntaje mínimo."
+  },
+  "becas": [
+    {
+      "nombre": "ZJUI International Scholarship",
+      "cobertura": "Exoneración parcial de CNY 32,000 por año, renovable hasta 4 años",
+      "convocatoria": "Consideración automática al ser admitido (guía 2025)",
+      "via_indesgua": false,
+      "url": "https://zjui.intl.zju.edu.cn/en/node/257",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Zhejiang University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/zhejiang-university/01.jpg",
+      "alt": "Campus de Zhejiang University",
+      "autor": "MNXANL",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:201907_Gate_of_ZJU_Xixi_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/zhejiang-university/02.jpg",
+      "alt": "Campus de Zhejiang University",
+      "autor": "Maeshima hiroki",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Zhejiang_University_Zhoushan_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/zhejiang-university/03.jpg",
+      "alt": "Campus de Zhejiang University",
+      "autor": "Benteds",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Platforms_of_Zijingang_Campus,_Zhejiang_University_Station,_202511.jpg"
+    },
+    {
+      "archivo": "assets/campus/zhejiang-university/04.jpg",
+      "alt": "Campus de Zhejiang University",
+      "autor": "Benteds",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Concourse_of_Zijingang_Campus,_Zhejiang_University_Station,_202511.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Hangzhou%20Zhijiang%20Daxue%2020120518-25.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "CSCA obligatorio desde 2026/27; materias exigidas para este programa sin confirmar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa no es Computer Science puro (Electronic and Computer Engineering); datos de la guía 2025."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El plazo de la guía 2025 fue el 31 de mayo; el de ingreso 2027 no está publicado."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "ZJU no publica tasa de aceptación para este programa.",
+    "costo_anual.vida": "Solo se publica alojamiento (CNY 8,000 a 10,000 por año), no el costo de vida total."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 80000,
-   "fuente": "https://zjui.intl.zju.edu.cn/en/node/257",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "CNY",
-  "anio_academico": "2026-27",
-  "nota": "Guía de programas de título único 2025 (plazo hasta 31 mayo 2025); no se leyó guía 2026-27. El doble título con UIUC cuesta CNY 160,000 por año (https://zjui.intl.zju.edu.cn/en/node/1071). ZJU no ofrece Computer Science en inglés en las páginas leídas."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 47,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 31,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Se piden ensayo, notas de secundaria, SAT/ACT/IB/A-level u otras pruebas reconocidas, entrevista en video y ser menor de 25 años. Desde 2026/27 todos los extranjeros deben presentar el CSCA (según https://zje.zju.edu.cn/zje/2023/1130/c81822a2832464/page.htm, programa ZJE). Tarifa de solicitud 800 CNY. La guía no fija puntaje mínimo."
- },
- "becas": [
-  {
-   "nombre": "ZJUI International Scholarship",
-   "cobertura": "Exoneración parcial de CNY 32,000 por año, renovable hasta 4 años",
-   "convocatoria": "Consideración automática al ser admitido (guía 2025)",
-   "via_indesgua": false,
-   "url": "https://zjui.intl.zju.edu.cn/en/node/257",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Zhejiang University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Hangzhou%20Zhijiang%20Daxue%2020120518-25.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "CSCA obligatorio desde 2026/27; materias exigidas para este programa sin confirmar."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Programa no es Computer Science puro (Electronic and Computer Engineering); datos de la guía 2025."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El plazo de la guía 2025 fue el 31 de mayo; el de ingreso 2027 no está publicado."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "ZJU no publica tasa de aceptación para este programa.",
-  "costo_anual.vida": "Solo se publica alojamiento (CNY 8,000 a 10,000 por año), no el costo de vida total."
- }
 }

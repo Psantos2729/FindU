@@ -1,120 +1,149 @@
 {
- "id": "american-university-of-beirut",
- "nombre": "American University of Beirut",
- "ciudad": "Beirut",
- "pais": "Lebanon",
- "sitio_web": "https://aub.edu.lb",
- "carreras": [
-  {
-   "nombre": "Bachelor of Science in Computer Science (Faculty of Arts and Sciences)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 4,
-   "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/admissions.aspx"
+  "id": "american-university-of-beirut",
+  "nombre": "American University of Beirut",
+  "ciudad": "Beirut",
+  "pais": "Lebanon",
+  "sitio_web": "https://aub.edu.lb",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science in Computer Science (Faculty of Arts and Sciences)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/admissions.aspx"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://aub.edu.lb"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://aub.edu.lb"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 26430,
+      "fuente": "https://www.aub.edu.lb/comptroller/Documents/Students/Tuition%20Fees.pdf",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa oficial 2026-27 para Freshmen de la Facultad de Artes y Ciencias: USD 881 por crédito (Ciencias, años posteriores: USD 907). Se cobran como máximo los primeros 15 créditos por semestre, así que el tope anual es 881 x 30 = 26,430; es un cálculo propio, no cifra publicada. No hay tarifa distinta para internacionales."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://aub.edu.lb"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://aub.edu.lb"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 223,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/admissions.aspx",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "AUB-EN, TOEFL, IELTS Academic y la sección de inglés del SAT (530)",
+      "fuente": "https://www.aub.edu.lb/fas/Documents/Freshman%20Checklist/Guide%20to%20the%20Freshman%20Year%202022-23.pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "SAT obligatorio (código College Board 0902, último examen en diciembre del año previo); con SAT superior a 950 y grados 10-11 completados hay aceptación automática, y para admisión temprana/merit se pide 1100. Sin SAT se acepta si el promedio de grados 10-11 es de 13/20 o más, pero debe rendirlo en el primer año. Solo se acepta certificado de 12 años de escolaridad reconocido por AUB y el Ministerio de Educación libanés; el bachillerato guatemalteco no aparece mencionado, hay que confirmar con admissions@aub.edu.lb. Plazo regular otoño 2027: 20 de diciembre de 2026; temprana: 31 de octubre de 2026. Cifras de la guía del primer año 2022-23 (TOEFL iBT 79, IELTS 6.5 sin componente bajo 6); no encontré la tabla vigente para 2027. Quedar bajo el mínimo no impide la admisión: se coloca en cursos de inglés."
+  },
+  "becas": [
+    {
+      "nombre": "Ayuda financiera de AUB (becas por mérito y subvenciones por necesidad)",
+      "cobertura": "Varía; no encontré una beca específica para estudiantes guatemaltecos",
+      "convocatoria": "Oficina de Ayuda Financiera de AUB",
+      "via_indesgua": false,
+      "url": "https://www.aub.edu.lb/faid",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "American University of Beirut campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/american-university-of-beirut/01.jpg",
+      "alt": "Campus de American University of Beirut",
+      "autor": "http://en.wikipedia.org/wiki/User:Not_home",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:American-University-Beirut-NW.jpg"
+    },
+    {
+      "archivo": "assets/campus/american-university-of-beirut/02.jpg",
+      "alt": "Campus de American University of Beirut",
+      "autor": "Matson Collection",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Beirut._The_American_University_campus._(St._George%27s_Bay_and_snow_covered_Jebel_Sennen_(Lebanon)_in_the_background)_LOC_matpc.22014.jpg"
+    },
+    {
+      "archivo": "assets/campus/american-university-of-beirut/03.jpg",
+      "alt": "Campus de American University of Beirut",
+      "autor": "http://en.wikipedia.org/wiki/User:Not_home",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:WV_banner_Beirut_Ras_Beirut_American_University_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/american-university-of-beirut/04.jpg",
+      "alt": "Campus de American University of Beirut",
+      "autor": "Matson Collection",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:American_University,_Beirut,_(A.U.B.)._Campus_showing_the_stately_cypresses_LOC_matpc.15425.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AUB%201.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El certificado debe ser reconocido por el Ministerio de Educación libanés; quienes vienen de un programa de high school diploma extranjero necesitan permiso del Comité de Equivalencias y solo se consideran para primer año (freshman)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Costo no matrícula 2026-27 estimado por AUB: unos USD 14,400 a 19,700 al año (cuotas, comida, vivienda, libros, transporte); además conviene valorar la situación de seguridad en Líbano antes de decidir.",
+      "aproximado": true
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Buscado en el catálogo 2026-27 y en facts and figures de AUB: no publica tasa de aceptación por programa."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 26430,
-   "fuente": "https://www.aub.edu.lb/comptroller/Documents/Students/Tuition%20Fees.pdf",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "USD",
-  "anio_academico": "2026-27",
-  "nota": "Tarifa oficial 2026-27 para Freshmen de la Facultad de Artes y Ciencias: USD 881 por crédito (Ciencias, años posteriores: USD 907). Se cobran como máximo los primeros 15 créditos por semestre, así que el tope anual es 881 x 30 = 26,430; es un cálculo propio, no cifra publicada. No hay tarifa distinta para internacionales."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 223,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": true,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/admissions.aspx",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": 79,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "AUB-EN, TOEFL, IELTS Academic y la sección de inglés del SAT (530)",
-   "fuente": "https://www.aub.edu.lb/fas/Documents/Freshman%20Checklist/Guide%20to%20the%20Freshman%20Year%202022-23.pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "SAT obligatorio (código College Board 0902, último examen en diciembre del año previo); con SAT superior a 950 y grados 10-11 completados hay aceptación automática, y para admisión temprana/merit se pide 1100. Sin SAT se acepta si el promedio de grados 10-11 es de 13/20 o más, pero debe rendirlo en el primer año. Solo se acepta certificado de 12 años de escolaridad reconocido por AUB y el Ministerio de Educación libanés; el bachillerato guatemalteco no aparece mencionado, hay que confirmar con admissions@aub.edu.lb. Plazo regular otoño 2027: 20 de diciembre de 2026; temprana: 31 de octubre de 2026. Cifras de la guía del primer año 2022-23 (TOEFL iBT 79, IELTS 6.5 sin componente bajo 6); no encontré la tabla vigente para 2027. Quedar bajo el mínimo no impide la admisión: se coloca en cursos de inglés."
- },
- "becas": [
-  {
-   "nombre": "Ayuda financiera de AUB (becas por mérito y subvenciones por necesidad)",
-   "cobertura": "Varía; no encontré una beca específica para estudiantes guatemaltecos",
-   "convocatoria": "Oficina de Ayuda Financiera de AUB",
-   "via_indesgua": false,
-   "url": "https://www.aub.edu.lb/faid",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "American University of Beirut campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AUB%201.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El certificado debe ser reconocido por el Ministerio de Educación libanés; quienes vienen de un programa de high school diploma extranjero necesitan permiso del Comité de Equivalencias y solo se consideran para primer año (freshman)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Costo no matrícula 2026-27 estimado por AUB: unos USD 14,400 a 19,700 al año (cuotas, comida, vivienda, libros, transporte); además conviene valorar la situación de seguridad en Líbano antes de decidir.",
-   "aproximado": true
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Buscado en el catálogo 2026-27 y en facts and figures de AUB: no publica tasa de aceptación por programa."
- }
 }

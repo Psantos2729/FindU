@@ -1,79 +1,127 @@
 {
- "id": "university-of-sharjah",
- "nombre": "University of Sharjah",
- "ciudad": "Sharjah",
- "pais": "United Arab Emirates",
- "sitio_web": "https://www.sharjah.ac.ae",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sharjah.ac.ae"
+  "id": "university-of-sharjah",
+  "nombre": "University of Sharjah",
+  "ciudad": "Sharjah",
+  "pais": "United Arab Emirates",
+  "sitio_web": "https://www.sharjah.ac.ae",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science in Computer Science (College of Computing and Informatics)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.sharjah.ac.ae/Admissions/Undergraduate"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.sharjah.ac.ae"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 63740,
+      "fuente": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/tuition-fees/ug--after-w-ch.pdf",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "AED",
+    "anio_academico": "2025-26",
+    "nota": "Tarifa anual del College of Computing and Informatics (31.870 AED por semestre; 2.656 AED por crédito) para ingresados desde 2022/23. La tabla no dice año ni distingue entre nacionales y extranjeros, y no pude confirmar que Computer Science esté listado con ese nombre en el PDF."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sharjah.ac.ae"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 283,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 61,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 5.5, TOEFL iBT 61, TOEFL ITP 500, PTE 44 (mínimos de ingeniería y negocios; no vi los de computación); EmSAT también aceptado",
+      "fuente": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "12 años de escolaridad y certificado de secundaria reconocido, de no más de 3 años. Certificados de fuera de EAU necesitan equivalencia del Ministerio de Educación de EAU; el SAT Matemática solo es obligatorio para quien tiene diploma de EE.UU. y necesita equivalencia, no para admisión. Ingeniería pide 75% (track avanzado) con 80% en Matemática y Física; no vi el mínimo para computación. Algunas carreras como ingeniería e IT pueden tener restricción con equivalencia limitada. No verifiqué el bachillerato guatemalteco. Política 2023/2024; verificar la vigente."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Sharjah campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-sharjah/01.jpg",
+      "alt": "Campus de University of Sharjah",
+      "autor": "Catboy69",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Sharjah_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-sharjah/02.jpg",
+      "alt": "Campus de University of Sharjah",
+      "autor": "Noura Boush",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Sharjah_-_Medical_Campus_Fountain.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-sharjah/03.jpg",
+      "alt": "Campus de University of Sharjah",
+      "autor": "Noura Boush",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Sharjah_-_Medical_%26_Health_Sciences_Campus_View.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-sharjah/04.jpg",
+      "alt": "Campus de University of Sharjah",
+      "autor": "Noura Boush",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Sharjah_-_College_of_Medicine_Campus_Walk.jpg"
+    }
+  ],
+  "fotos_enlace": "https://www.sharjah.ac.ae",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La equivalencia de certificado del Ministerio de EAU puede complicar a quienes vienen de Guatemala; confirmar antes de aplicar. Cifras de tuition y admisión son de políticas 2022-2025."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No hallé becas de pregrado para internacionales; existe una página de descuentos (sharjah.ac.ae/Admissions/Scholarship-and-Discounts) que no revisé a fondo.",
+    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por la universidad.",
+    "costo_anual.vida": "No hallé una estimación oficial de costo de vida de Sharjah en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 283,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Sharjah campus",
- "fotos": [],
- "fotos_enlace": "https://www.sharjah.ac.ae",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

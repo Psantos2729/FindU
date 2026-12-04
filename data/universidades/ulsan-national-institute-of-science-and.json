@@ -1,79 +1,133 @@
 {
- "id": "ulsan-national-institute-of-science-and",
- "nombre": "Ulsan National Institute of Science and Technology",
- "ciudad": "Ulsan",
- "pais": "South Korea",
- "sitio_web": "https://www.unist.ac.kr",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unist.ac.kr"
+  "id": "ulsan-national-institute-of-science-and",
+  "nombre": "Ulsan National Institute of Science and Technology",
+  "ciudad": "Ulsan",
+  "pais": "South Korea",
+  "sitio_web": "https://www.unist.ac.kr",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Engineering (College of Information and Biotechnology)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "sin verificar (UNIST enseña mucho en inglés)",
+      "duracion_anios": 4,
+      "url": "https://admu-intl.unist.ac.kr/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.unist.ac.kr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unist.ac.kr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 299,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Admisión especial para extranjeros por revisión de documentos y entrevista si hace falta (evalúa capacidad académica, plan de estudio, visión, potencial y actitud). Plazos y bachillerato guatemalteco no verificados. Requisito de inglés o coreano no verificado: no se pudo abrir el reglamento de admisión."
+  },
+  "becas": [
+    {
+      "nombre": "Exención de matrícula UNIST",
+      "cobertura": "Total el primer semestre; después total o 50% según GPA",
+      "convocatoria": "Automática",
+      "via_indesgua": false,
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Global UNISTAR Gold/Silver y Global Dream",
+      "cobertura": "630.000 / 330.000 / 130.000 KRW al mes, con comidas",
+      "convocatoria": "Se asigna al admitir, sin solicitud aparte",
+      "via_indesgua": false,
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Global Korea Scholarship (GKS-U)",
+      "cobertura": "Sin detalle visto",
+      "convocatoria": "Vía de embajada, convocatoria 2026 revisada (2025-10-02)",
+      "via_indesgua": false,
+      "url": "http://admu-intl.unist.ac.kr/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Ulsan National Institute of Science and Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/ulsan-national-institute-of-science-and/01.jpg",
+      "alt": "Campus de Ulsan National Institute of Science and Technology",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_2).jpg"
+    },
+    {
+      "archivo": "assets/campus/ulsan-national-institute-of-science-and/02.jpg",
+      "alt": "Campus de Ulsan National Institute of Science and Technology",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_5).jpg"
+    },
+    {
+      "archivo": "assets/campus/ulsan-national-institute-of-science-and/03.jpg",
+      "alt": "Campus de Ulsan National Institute of Science and Technology",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_4).jpg"
+    },
+    {
+      "archivo": "assets/campus/ulsan-national-institute-of-science-and/04.jpg",
+      "alt": "Campus de Ulsan National Institute of Science and Technology",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_6).jpg"
+    }
+  ],
+  "fotos_enlace": "https://www.unist.ac.kr",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula anual real no confirmada: la cifra publicada no dice el período."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Sin cifra anual confiable: UNIST publica 3.316.500 KRW para ingeniería, sin aclarar si es por semestre. Todos los estudiantes de primer ingreso reciben exención total de matrícula el primer semestre; luego exención total o media según GPA (2,7 o 2,0) con 12 créditos.",
+    "aceptacion.tasa_pct": "No se halló en fuente oficial.",
+    "costo_anual.vida": "Seguro médico 75.000 KRW al mes (UNIST lo reembolsa); costos de residencia no vistos."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 299,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Ulsan National Institute of Science and Technology campus",
- "fotos": [],
- "fotos_enlace": "https://www.unist.ac.kr",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

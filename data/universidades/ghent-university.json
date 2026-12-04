@@ -1,79 +1,122 @@
 {
- "id": "ghent-university",
- "nombre": "Ghent University",
- "ciudad": "Ghent",
- "pais": "Belgium",
- "sitio_web": "https://www.ugent.be",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ugent.be"
+  "id": "ghent-university",
+  "nombre": "Ghent University",
+  "ciudad": "Ghent",
+  "pais": "Belgium",
+  "sitio_web": "https://www.ugent.be",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science in Computer Science (Informatica)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "neerlandés",
+      "duracion_anios": 3,
+      "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy_of_tuitionbalinkprepa20262027"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ugent.be"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 12557.7,
+      "fuente": "https://www.ugent.be/plone_portal/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy2_of_tuitionbalinkprepa20272028",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa nueva para estudiantes no-EEE que se inscriben por primera vez desde 2027-28: cuota fija 317,70 EUR más créditos; total de 60 créditos = 12.557,70 EUR. En 2026-27 un no-EEE en programa en neerlandés pagaba 1.181,40 EUR por 60 créditos."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ugent.be"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 150,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 148,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "abierta",
+    "nota": "No verificado en fuente oficial en esta pasada: requisitos de admisión, plazo, reconocimiento del bachillerato guatemalteco y nivel de neerlandés. Solo se verificó la matrícula. El programa es en neerlandés: se exige prueba de neerlandés, no inglés. Requisito exacto de idioma no verificado."
+  },
+  "becas": [
+    {
+      "nombre": "VLIR-UOS",
+      "cobertura": "Titulares pagan tarifa EEE (1.229,70 EUR por 60 créditos en 2027-28)",
+      "convocatoria": "Sin verificar",
+      "via_indesgua": false,
+      "url": "https://www.ugent.be/plone_portal/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy2_of_tuitionbalinkprepa20272028",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Ghent University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/ghent-university/01.jpg",
+      "alt": "Campus de Ghent University",
+      "autor": "rvanhegelsom",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ghent_University_campus_Ledeganck.jpg"
+    },
+    {
+      "archivo": "assets/campus/ghent-university/02.jpg",
+      "alt": "Campus de Ghent University",
+      "autor": "长安街上的灯",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:20211023_%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81S9%E5%8F%B7%E7%BA%BF_%E7%9F%B3%E8%87%BC%E6%B9%96%E7%89%B9%E5%A4%A7%E6%A1%A5.jpg"
+    },
+    {
+      "archivo": "assets/campus/ghent-university/03.jpg",
+      "alt": "Campus de Ghent University",
+      "autor": "Alexander-93",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:MG_S9_EV_GIMS_2024_1X7A2294.jpg"
+    },
+    {
+      "archivo": "assets/campus/ghent-university/04.jpg",
+      "alt": "Campus de Ghent University",
+      "autor": "Alexander Migl",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hongqi_S9_at_IAA_2019_IMG_0578.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Boekentoren%202010PM%201184%2021H9022.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachelor en Informática es en neerlandés; no hay versión en inglés verificada."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Desde 2027-28 los no-EEE nuevos pagan unos 12.558 EUR por 60 créditos, frente a 1.181 EUR en 2026-27."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada en fuentes oficiales; acceso en Flandes es abierto para bachelor, salvo algunos programas.",
+    "costo_anual.vida": "No se encontró estimación oficial de costo de vida de UGent en las páginas consultadas (la página 'fees' hallada era del campus de Corea)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 150,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 148,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Ghent University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Boekentoren%202010PM%201184%2021H9022.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,79 +1,117 @@
 {
- "id": "university-of-engineering-and-technology",
- "nombre": "University of Engineering and Technology Lahore",
- "ciudad": "Lahore",
- "pais": "Pakistan",
- "sitio_web": "https://www.uet.edu.pk/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uet.edu.pk/"
+  "id": "university-of-engineering-and-technology",
+  "nombre": "University of Engineering and Technology Lahore",
+  "ciudad": "Lahore",
+  "pais": "Pakistan",
+  "sitio_web": "https://www.uet.edu.pk/",
+  "carreras": [
+    {
+      "nombre": "BSc Computer Science (campus principal Lahore)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://admission.uet.edu.pk/foreign-students"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uet.edu.pk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 272330,
+      "fuente": "https://admission.uet.edu.pk/uploads/foreign-students/fee/0b6bd937e2b543f79870eb4083f53576.jpeg",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "PKR",
+    "anio_academico": "2026-27",
+    "nota": "Primer año (semestres 1 y 2) en la categoría 'parcialmente subsidiada' que pagan los extranjeros: 74.040 + 85.250 + 113.040 PKR. Los 8 semestres suman 1.085.430 PKR y suben cada semestre. Leído de una imagen de la tabla de cuotas del prospecto Fall 2026."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uet.edu.pk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "791-800",
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 201,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admission.uet.edu.pk/Images/foreign-students/programs/2.png",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Debe tener nacionalidad extranjera o doble; bachillerato (A-levels, grado 12) con Matemática, Física y Química o Matemática, Física y Computación o similar; 50% de notas y ECAT 2025 o SAT (leído de imágenes, el recorte de Computer Science se cortó entre dos imágenes y no tiene puntaje SAT mínimo). Quienes no vengan de juntas paquistaníes deben dar certificado de equivalencia IBCC. La web mostraba la convocatoria cerrada; no vi fechas del ciclo 2027. No encontré requisito de inglés publicado."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Engineering and Technology Lahore campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-engineering-and-technology/01.jpg",
+      "alt": "Campus de University of Engineering and Technology Lahore",
+      "autor": "Abdur Razzaq Sindhu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Narowal_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-engineering-and-technology/02.jpg",
+      "alt": "Campus de University of Engineering and Technology Lahore",
+      "autor": "Asadwarraich",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Department_of_civil_engineering,_UET_Taxila.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-engineering-and-technology/03.jpg",
+      "alt": "Campus de University of Engineering and Technology Lahore",
+      "autor": "HAMID NAWAZ 943",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:20170112357709419dbj.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-engineering-and-technology/04.jpg",
+      "alt": "Campus de University of Engineering and Technology Lahore",
+      "autor": "Seemi Zameer",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_National_College_of_Arts_birdhouse_in_Istanbul_Square,_Lahore_1.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UET%20Main%20Block.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Datos clave están en imágenes (cuotas y requisitos) y los tomé de ahí; conviene confirmar con admission@uet.edu.pk. Advertencias de viaje y seguridad en Pakistán deben revisarse aparte."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No hallé becas de pregrado específicas para extranjeros; la página cita becas por 1.440 millones de PKR para 10.500 estudiantes sin indicar si aplican a extranjeros.",
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación para estudiantes extranjeros.",
+    "costo_anual.vida": "Solo hay hostal publicado: 17.750 PKR por semestre (dormitorio) o 24.170 (cubículo) para parcialmente subsidiada; sin costo de vida total."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": "791-800",
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 201,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Engineering and Technology Lahore campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UET%20Main%20Block.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

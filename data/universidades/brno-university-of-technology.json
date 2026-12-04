@@ -1,79 +1,117 @@
 {
- "id": "brno-university-of-technology",
- "nombre": "Brno University of Technology",
- "ciudad": "Brno",
- "pais": "Czechia",
- "sitio_web": "https://www.vut.cz",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.vut.cz"
+  "id": "brno-university-of-technology",
+  "nombre": "Brno University of Technology",
+  "ciudad": "Brno",
+  "pais": "Czechia",
+  "sitio_web": "https://www.vut.cz",
+  "carreras": [
+    {
+      "nombre": "Electrical Engineering - Electronics and Communication Technologies (bachelor, FEKT; el FIT de Brno no ofrece pregrado en inglés)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.fekt.vut.cz/en/applicants/studies_in_english/study_programmes"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.vut.cz"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 4500,
+      "fuente": "https://www.fekt.vut.cz/en/applicants/studies_in_english/fees",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "EUR 4,500 al año para no UE en FEKT; EUR 1,000 para UE y ucranianos. Pago solo en euros antes del 15 de septiembre. La página no indica el año exacto de la tarifa (las reglas citadas son de 2026)."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.vut.cz"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 588,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.fekt.vut.cz/en/applicants/studies_in_english/entrance_exam",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Examen escrito propio (matemáticas, física e informática) del 22 al 25 de marzo de 2027 más evaluación de inglés. Tasa de solicitud EUR 28, plazo 31 de marzo. No verifiqué si el bachillerato guatemalteco requiere nostrificación. La exención de IELTS/TOEFL que menciona la página es solo para maestría."
+  },
+  "becas": [],
+  "fotos_busqueda": "Brno University of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/brno-university-of-technology/01.jpg",
+      "alt": "Campus de Brno University of Technology",
+      "autor": "Michal Klajban",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Technologicky_inkubator_VUT,_Krpole.JPG"
+    },
+    {
+      "archivo": "assets/campus/brno-university-of-technology/02.jpg",
+      "alt": "Campus de Brno University of Technology",
+      "autor": "JiriMatejicek",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Brno_Technicka_VUT_lavka_B2.jpg"
+    },
+    {
+      "archivo": "assets/campus/brno-university-of-technology/03.jpg",
+      "alt": "Campus de Brno University of Technology",
+      "autor": "JiriMatejicek",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Brno_Technicka_VUT_lavka_B1_b.jpg"
+    },
+    {
+      "archivo": "assets/campus/brno-university-of-technology/04.jpg",
+      "alt": "Campus de Brno University of Technology",
+      "autor": "JiriMatejicek",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Brno_Technicka_b.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/FIT%20VUT%20v%20Brn%C4%9B%20%28n%C3%A1dvo%C5%99%C3%AD%29.jpeg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachelor de Informática del FIT de Brno (BIT) no se imparte en inglés; el FIT solo ofrece maestría y doctorado en inglés. El programa listado es de Ingeniería Eléctrica, no de Computer Science."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La página de solicitud solo enlaza a una sección general de becas; no encontré becas de pregrado para internacionales.",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por BUT/FEKT; solo se informa examen de admisión.",
+    "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas de FEKT consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 588,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Brno University of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/FIT%20VUT%20v%20Brn%C4%9B%20%28n%C3%A1dvo%C5%99%C3%AD%29.jpeg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

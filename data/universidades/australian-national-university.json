@@ -1,125 +1,154 @@
 {
- "id": "australian-national-university",
- "nombre": "Australian National University",
- "ciudad": "Canberra",
- "pais": "Australia",
- "sitio_web": "https://www.anu.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computing (BCOMP)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://programsandcourses.anu.edu.au/program/BCOMP"
+  "id": "australian-national-university",
+  "nombre": "Australian National University",
+  "ciudad": "Canberra",
+  "pais": "Australia",
+  "sitio_web": "https://www.anu.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computing (BCOMP)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://programsandcourses.anu.edu.au/program/BCOMP"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.anu.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.anu.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 57640,
+      "fuente": "https://programsandcourses.anu.edu.au/program/BCOMP",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "AUD",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa anual indicativa internacional que muestra la página del programa; no indica año y advierte que sube cada año."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.anu.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.anu.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 29,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": 44,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 81,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS, TOEFL iBT, Cambridge C1 Advanced, PTE Academic (página ANU); también por estudios previos en inglés",
+      "fuente": "https://uac.edu.au/institutions/australian-national-university/english-language-proficiency",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Selección por rango equivalente calculado de la calificación (referencia ATAR 80, IB 31). Exige matemáticas previas (IB: Applications and Interpretations HL o Analysis and Approaches SL/HL). Fechas límite de 2027 no verificadas. Equivalencia del bachillerato guatemalteco no verificada. Cifras leídas en la página de UAC (tercero), no en ANU, por eso aproximadas: IELTS 6.5 con 6.0 por banda; TOEFL 81 con mínimos 16 lectura/escucha y 19 habla/escritura; sin Home Edition; vigencia 2 años. Escala 1-6 no publicada. ANU remite a su política de inglés para el detalle."
+  },
+  "becas": [
+    {
+      "nombre": "ANU International Achievement Award",
+      "cobertura": "Hasta 50% de la matrícula, hasta 4 años",
+      "convocatoria": "Abierta a internacionales con alto rendimiento; ciclo 2027 no verificado",
+      "via_indesgua": false,
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "ANU Vice-Chancellor's International Achievement Award",
+      "cobertura": "20% de la matrícula del primer año; se considera automáticamente al postular",
+      "convocatoria": "Automática al postular",
+      "via_indesgua": false,
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-vice-chancellors-international-achievement-award",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Australian National University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/australian-national-university/01.jpg",
+      "alt": "Campus de Australian National University",
+      "autor": "Bidgee",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Australian_Catholic_University_-_Signadou_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/australian-national-university/02.jpg",
+      "alt": "Campus de Australian National University",
+      "autor": "Sardaka (talk) 11:38, 2 May 2014 (UTC)",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:(1)Mount_Royal_(Australian_Catholic_University)_Strathfield-1.jpg"
+    },
+    {
+      "archivo": "assets/campus/australian-national-university/03.jpg",
+      "alt": "Campus de Australian National University",
+      "autor": "Thennicke",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Telstra_Tower_from_ANU_campus,_Canberra_Australia.jpg"
+    },
+    {
+      "archivo": "assets/campus/australian-national-university/04.jpg",
+      "alt": "Campus de Australian National University",
+      "autor": "Ben Campbell",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Acu-melbourne.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20House%20ANU%20Canberra%20%282948649223%29.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Admisión competitiva por rango; cumplir el mínimo no garantiza plaza."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Por verificar si el bachillerato guatemalteco cumple la equivalencia; podría pedirse un año de preparación."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cifras de inglés vienen de UAC, no de ANU: confirmar en la política oficial."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "ANU no publica tasa de aceptación por programa; solo dice que la admisión es competitiva.",
+    "costo_anual.vida": "ANU publica solo rangos (resumen de búsqueda): 33 000 a 39 000 AUD al año, o 24 000 a 28 500 AUD en el año académico de febrero a noviembre 2026; más 2 500 a 5 850 AUD de instalación."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 57640,
-   "fuente": "https://programsandcourses.anu.edu.au/program/BCOMP",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "AUD",
-  "anio_academico": "2026-27",
-  "nota": "Tarifa anual indicativa internacional que muestra la página del programa; no indica año y advierte que sube cada año."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 29,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": 44,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 81,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS, TOEFL iBT, Cambridge C1 Advanced, PTE Academic (página ANU); también por estudios previos en inglés",
-   "fuente": "https://uac.edu.au/institutions/australian-national-university/english-language-proficiency",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Selección por rango equivalente calculado de la calificación (referencia ATAR 80, IB 31). Exige matemáticas previas (IB: Applications and Interpretations HL o Analysis and Approaches SL/HL). Fechas límite de 2027 no verificadas. Equivalencia del bachillerato guatemalteco no verificada. Cifras leídas en la página de UAC (tercero), no en ANU, por eso aproximadas: IELTS 6.5 con 6.0 por banda; TOEFL 81 con mínimos 16 lectura/escucha y 19 habla/escritura; sin Home Edition; vigencia 2 años. Escala 1-6 no publicada. ANU remite a su política de inglés para el detalle."
- },
- "becas": [
-  {
-   "nombre": "ANU International Achievement Award",
-   "cobertura": "Hasta 50% de la matrícula, hasta 4 años",
-   "convocatoria": "Abierta a internacionales con alto rendimiento; ciclo 2027 no verificado",
-   "via_indesgua": false,
-   "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "ANU Vice-Chancellor's International Achievement Award",
-   "cobertura": "20% de la matrícula del primer año; se considera automáticamente al postular",
-   "convocatoria": "Automática al postular",
-   "via_indesgua": false,
-   "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-vice-chancellors-international-achievement-award",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Australian National University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20House%20ANU%20Canberra%20%282948649223%29.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Admisión competitiva por rango; cumplir el mínimo no garantiza plaza."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Por verificar si el bachillerato guatemalteco cumple la equivalencia; podría pedirse un año de preparación."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cifras de inglés vienen de UAC, no de ANU: confirmar en la política oficial."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "ANU no publica tasa de aceptación por programa; solo dice que la admisión es competitiva.",
-  "costo_anual.vida": "ANU publica solo rangos (resumen de búsqueda): 33 000 a 39 000 AUD al año, o 24 000 a 28 500 AUD en el año académico de febrero a noviembre 2026; más 2 500 a 5 850 AUD de instalación."
- }
 }

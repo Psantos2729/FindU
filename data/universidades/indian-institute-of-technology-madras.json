@@ -1,100 +1,129 @@
 {
- "id": "indian-institute-of-technology-madras",
- "nombre": "Indian Institute of Technology Madras",
- "ciudad": "Chennai",
- "pais": "India",
- "sitio_web": "https://www.iitm.ac.in/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iitm.ac.in/"
+  "id": "indian-institute-of-technology-madras",
+  "nombre": "Indian Institute of Technology Madras",
+  "ciudad": "Chennai",
+  "pais": "India",
+  "sitio_web": "https://www.iitm.ac.in/",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iitm.ac.in/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iitm.ac.in/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iitm.ac.in/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 1000000,
+      "fuente": "https://www.iitm.ac.in/sites/default/files/Others/UG_Admission_2025.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "INR",
+    "anio_academico": "2025-26",
+    "nota": "Circular oficial de admisión 2025-26: matrícula de extranjeros INR 500,000 por semestre; el valor anual es 2 x 500,000 (aproximado). Además: cuotas únicas de INR 50,000 al ingresar, más cuotas semestrales y hostal aparte (total primer año pagable según la circular: INR 592,892 en el primer pago). El PDF oficial de cuotas 2026-27 (fees.iitm.ac.in) devolvió error 403 y no se pudo leer; un resumen de búsqueda sugiere cifras distintas (US$10,000 por semestre) pero no se verificó. Aplica el año 2025-26, no 2027-28."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iitm.ac.in/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iitm.ac.in/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 170,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "El ingreso a B.Tech es por JEE Advanced (examen conjunto de los IIT) seguido de asignación de asientos (JoSAA), según resumen de búsqueda. Los extranjeros pueden inscribirse directo a JEE Advanced sin JEE Main (fuente: jeeadv.ac.in, leída solo en resumen de búsqueda), máximo 2 intentos. Se pide pasaporte y visa, y seguro médico vigente. No se verificó la ruta DASA ni los plazos de 2027 (el folleto JEE Advanced 2027 sale entre dic 2026 y ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026). No se encontró requisito oficial de examen de inglés para pregrado."
+  },
+  "becas": [],
+  "fotos_busqueda": "Indian Institute of Technology Madras campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-madras/01.jpg",
+      "alt": "Campus de Indian Institute of Technology Madras",
+      "autor": "Tester051005",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Monkeys_at_IIT_Madras_campus_2.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-madras/02.jpg",
+      "alt": "Campus de Indian Institute of Technology Madras",
+      "autor": "Tester051005",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:IIT_Madras_campus_main_gate.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-madras/03.jpg",
+      "alt": "Campus de Indian Institute of Technology Madras",
+      "autor": "Tester051005",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Monkeys_at_IIT_Madras_campus_3.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-madras/04.jpg",
+      "alt": "Campus de Indian Institute of Technology Madras",
+      "autor": "Tester051005",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:IIT_Madras_campus_main_gate_3.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITMmensa.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Solo se entra aprobando JEE Advanced, un examen muy competitivo; hay que confirmar si se puede rendir desde Guatemala (el IIT Kharagpur lista sedes extranjeras como Singapur, Dubái, Dacca, Katmandú, Adís Abeba y Colombo)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Costo alto para extranjeros: más de INR 1,000,000 al año solo de matrícula (2025-26)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se confirmó la ruta DASA ni si Guatemala es elegible."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontró beca de pregrado abierta a extranjeros en páginas oficiales.",
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced.",
+    "costo_anual.vida": "No se encontró una cifra anual oficial única de costo de vida; hostal y comida se cobran por semestre en circulares aparte (ccw.iitm.ac.in)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 1000000,
-   "fuente": "https://www.iitm.ac.in/sites/default/files/Others/UG_Admission_2025.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "INR",
-  "anio_academico": "2025-26",
-  "nota": "Circular oficial de admisión 2025-26: matrícula de extranjeros INR 500,000 por semestre; el valor anual es 2 x 500,000 (aproximado). Además: cuotas únicas de INR 50,000 al ingresar, más cuotas semestrales y hostal aparte (total primer año pagable según la circular: INR 592,892 en el primer pago). El PDF oficial de cuotas 2026-27 (fees.iitm.ac.in) devolvió error 403 y no se pudo leer; un resumen de búsqueda sugiere cifras distintas (US$10,000 por semestre) pero no se verificó. Aplica el año 2025-26, no 2027-28."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 170,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "El ingreso a B.Tech es por JEE Advanced (examen conjunto de los IIT) seguido de asignación de asientos (JoSAA), según resumen de búsqueda. Los extranjeros pueden inscribirse directo a JEE Advanced sin JEE Main (fuente: jeeadv.ac.in, leída solo en resumen de búsqueda), máximo 2 intentos. Se pide pasaporte y visa, y seguro médico vigente. No se verificó la ruta DASA ni los plazos de 2027 (el folleto JEE Advanced 2027 sale entre dic 2026 y ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026). No se encontró requisito oficial de examen de inglés para pregrado."
- },
- "becas": [],
- "fotos_busqueda": "Indian Institute of Technology Madras campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITMmensa.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Solo se entra aprobando JEE Advanced, un examen muy competitivo; hay que confirmar si se puede rendir desde Guatemala (el IIT Kharagpur lista sedes extranjeras como Singapur, Dubái, Dacca, Katmandú, Adís Abeba y Colombo)."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Costo alto para extranjeros: más de INR 1,000,000 al año solo de matrícula (2025-26)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No se confirmó la ruta DASA ni si Guatemala es elegible."
-  }
- ],
- "sin_dato": {
-  "becas": "No se encontró beca de pregrado abierta a extranjeros en páginas oficiales.",
-  "aceptacion.tasa_pct": "No hay tasa de aceptación oficial para extranjeros; el ingreso depende del puntaje de JEE Advanced.",
-  "costo_anual.vida": "No se encontró una cifra anual oficial única de costo de vida; hostal y comida se cobran por semestre en circulares aparte (ccw.iitm.ac.in)."
- }
 }

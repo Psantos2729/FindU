@@ -1,118 +1,147 @@
 {
- "id": "newcastle-university",
- "nombre": "Newcastle University",
- "ciudad": "Newcastle upon Tyne",
- "pais": "United Kingdom",
- "sitio_web": "https://www.ncl.ac.uk",
- "carreras": [
-  {
-   "nombre": "Computer Science BSc Honours (G400)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/"
+  "id": "newcastle-university",
+  "nombre": "Newcastle University",
+  "ciudad": "Newcastle upon Tyne",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.ncl.ac.uk",
+  "carreras": [
+    {
+      "nombre": "Computer Science BSc Honours (G400)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ncl.ac.uk"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ncl.ac.uk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 31500,
+      "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Cuota internacional del año 1; las cuotas pueden subir cada año."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ncl.ac.uk"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ncl.ac.uk"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 149,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 90,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, PTE Academic, Cambridge C1/C2, Duolingo (125), Trinity ISE III/IV, IB English A/B",
+      "fuente": "http://www.ncl.ac.uk/international/language/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta típica AAB en A-level o 34 puntos IB. No se verificó si aceptan el bachillerato guatemalteco directamente; probablemente piden año de fundación o IB/A-level. Inicio septiembre 2027. IELTS 6.5 global con mínimo 5.5 por habilidad; TOEFL nuevo 4.5 global (lectura 3.5, escritura 3, escucha 3, habla 3). La página del programa no pide más."
+  },
+  "becas": [
+    {
+      "nombre": "Vice-Chancellor's International Scholarships",
+      "cobertura": "Monto no verificado para 2027",
+      "convocatoria": "Automática, por mérito académico",
+      "via_indesgua": false,
+      "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Newcastle University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/newcastle-university/01.jpg",
+      "alt": "Campus de Newcastle University",
+      "autor": "Geoff Holland",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:%27Five_Figures%27,_Northumbria_University_Campus,_Newcastle_Upon_Tyne_-_geograph.org.uk_-_8035402.jpg"
+    },
+    {
+      "archivo": "assets/campus/newcastle-university/02.jpg",
+      "alt": "Campus de Newcastle University",
+      "autor": "Geoff Holland",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:City_Campus_East,_Northumbria_University,_Newcastle_Upon_Tyne_-_geograph.org.uk_-_8000692.jpg"
+    },
+    {
+      "archivo": "assets/campus/newcastle-university/03.jpg",
+      "alt": "Campus de Newcastle University",
+      "autor": "Ultra7",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Coffee_%26_Culture_Lab,_Newcastle_University,_5_September_2013.jpg"
+    },
+    {
+      "archivo": "assets/campus/newcastle-university/04.jpg",
+      "alt": "Campus de Newcastle University",
+      "autor": "Sarah Cossom",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Newcastle_University_campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ncle%20Union%202012.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cuota internacional de 31,500 GBP al año, unos 94,500 GBP en 3 años sin contar vivienda."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se verificó equivalencia del bachillerato guatemalteco; podría requerir año de fundación o IB/A-level."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 31500,
-   "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "GBP",
-  "anio_academico": "2027-28",
-  "nota": "Cuota internacional del año 1; las cuotas pueden subir cada año."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 149,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 90,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic, TOEFL iBT, PTE Academic, Cambridge C1/C2, Duolingo (125), Trinity ISE III/IV, IB English A/B",
-   "fuente": "http://www.ncl.ac.uk/international/language/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Oferta típica AAB en A-level o 34 puntos IB. No se verificó si aceptan el bachillerato guatemalteco directamente; probablemente piden año de fundación o IB/A-level. Inicio septiembre 2027. IELTS 6.5 global con mínimo 5.5 por habilidad; TOEFL nuevo 4.5 global (lectura 3.5, escritura 3, escucha 3, habla 3). La página del programa no pide más."
- },
- "becas": [
-  {
-   "nombre": "Vice-Chancellor's International Scholarships",
-   "cobertura": "Monto no verificado para 2027",
-   "convocatoria": "Automática, por mérito académico",
-   "via_indesgua": false,
-   "url": "https://www.ncl.ac.uk/undergraduate/2027/degrees/g400/",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Newcastle University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ncle%20Union%202012.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cuota internacional de 31,500 GBP al año, unos 94,500 GBP en 3 años sin contar vivienda."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "No se verificó equivalencia del bachillerato guatemalteco; podría requerir año de fundación o IB/A-level."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación."
- }
 }

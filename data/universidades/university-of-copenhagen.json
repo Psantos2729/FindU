@@ -1,80 +1,121 @@
 {
- "id": "university-of-copenhagen",
- "nombre": "University of Copenhagen",
- "ciudad": "Copenhagen",
- "pais": "Denmark",
- "sitio_web": "https://www.ku.dk",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ku.dk"
+  "id": "university-of-copenhagen",
+  "nombre": "University of Copenhagen",
+  "ciudad": "Copenhagen",
+  "pais": "Denmark",
+  "sitio_web": "https://www.ku.dk",
+  "carreras": [
+    {
+      "nombre": "BSc in Computer Science (Datalogi)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "danés",
+      "duracion_anios": 3,
+      "url": "https://www.ku.dk/studier/bachelor/datalogi"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ku.dk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ku.dk"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 90,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.ku.dk/studier/bachelor/datalogi",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Todos los bachelor de UCPH son en danés. Requisitos: examen de acceso con promedio mínimo 6.0 (escala danesa) o examen más prueba KU de cuota 2; Dansk A, Engelsk B y Matematik A. Con título internacional se aplica antes del 15 de marzo a las 12:00. No encontré vía para bachillerato guatemalteco sin danés. Se exige Engelsk B y además Dansk A y Matematik A. No encontré equivalencias en TOEFL/IELTS."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Copenhagen campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-copenhagen/01.jpg",
+      "alt": "Campus de University of Copenhagen",
+      "autor": "Benj5378",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Frederiksberg_Campus_H%C3%B8jhuset.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-copenhagen/02.jpg",
+      "alt": "Campus de University of Copenhagen",
+      "autor": "Doyle of London",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Campus,_University_of_Copenhagen_(North_Wing_-_Southeast_View_-_01).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-copenhagen/03.jpg",
+      "alt": "Campus de University of Copenhagen",
+      "autor": "Doyle of London",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Campus,_University_of_Copenhagen_(Tumuli_-_02).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-copenhagen/04.jpg",
+      "alt": "Campus de University of Copenhagen",
+      "autor": "Doyle of London",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Campus,_University_of_Copenhagen_(Tumuli_-_01).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20Main%20Building.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Todo bachelor de la Universidad de Copenhague es en danés y exige Dansk A (nivel muy alto de danés): casi inviable para Paolo sin años previos del idioma."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes no UE/EEE pagan matrícula completa en UCPH según páginas de maestría; no encontré el monto para pregrado."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La página del programa no menciona matrícula y está en danés; no encontré el monto de tarifa para no UE en pregrado.",
+    "becas": "No encontré becas de pregrado para internacionales; al ser un programa en danés, no aplican las becas habituales para programas en inglés.",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada para el programa.",
+    "costo_anual.vida": "No encontré estimación de costo de vida en las páginas del programa."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 90,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Copenhagen campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20Main%20Building.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

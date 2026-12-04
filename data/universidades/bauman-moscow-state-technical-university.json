@@ -1,79 +1,125 @@
 {
- "id": "bauman-moscow-state-technical-university",
- "nombre": "Bauman Moscow State Technical University",
- "ciudad": "Moscow",
- "pais": "Russia",
- "sitio_web": "https://www.bmstu.ru/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bmstu.ru/"
+  "id": "bauman-moscow-state-technical-university",
+  "nombre": "Bauman Moscow State Technical University",
+  "ciudad": "Moscow",
+  "pais": "Russia",
+  "sitio_web": "https://www.bmstu.ru/",
+  "carreras": [
+    {
+      "nombre": "Informatics and Computer Engineering (09.03.01) / Applied Mathematics and Computer Science (01.03.02)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "ruso",
+      "duracion_anios": 4,
+      "url": "https://bmstu.ru/foreigners-preparation"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.bmstu.ru/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bmstu.ru/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 318,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Hay dos vías para extranjeros: concurso general (según resultados de exámenes de ingreso o documentos de estudios) y cupo del Gobierno ruso vía Rossotrudnichestvo (plazas limitadas). Exámenes principales: matemáticas, física y ruso. Documentos con traducción notarial y apostilla/legalización consular. No verifiqué si el bachillerato guatemalteco se acepta directo ni plazos 2026-27. Los programas de pregrado se imparten en ruso (la página de la facultad preparatoria dice que todos los programas son en ruso, con algunas excepciones no identificadas). No encontré requisito de inglés."
+  },
+  "becas": [
+    {
+      "nombre": "Cupo del Gobierno ruso (Rossotrudnichestvo)",
+      "cobertura": "No especificada en la fuente consultada; plazas limitadas y competitivas",
+      "convocatoria": "Por medio de Rossotrudnichestvo en el país de origen; fechas no verificadas",
+      "via_indesgua": false,
+      "url": "https://studyinrussia.ru/en/university-show/99/admission-rules",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Bauman Moscow State Technical University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/bauman-moscow-state-technical-university/01.jpg",
+      "alt": "Campus de Bauman Moscow State Technical University",
+      "autor": "Artyom Svetlov",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Central_cluster_of_the_Bauman_Moscow_State_Technical_University_2025-08_1755624183.jpg"
+    },
+    {
+      "archivo": "assets/campus/bauman-moscow-state-technical-university/02.jpg",
+      "alt": "Campus de Bauman Moscow State Technical University",
+      "autor": "Artyom Svetlov",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Central_cluster_of_the_Bauman_Moscow_State_Technical_University_2025-08_1755626663.jpg"
+    },
+    {
+      "archivo": "assets/campus/bauman-moscow-state-technical-university/03.jpg",
+      "alt": "Campus de Bauman Moscow State Technical University",
+      "autor": "Artyom Svetlov",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Central_cluster_of_the_Bauman_Moscow_State_Technical_University_2025-08_1755624380.jpg"
+    },
+    {
+      "archivo": "assets/campus/bauman-moscow-state-technical-university/04.jpg",
+      "alt": "Campus de Bauman Moscow State Technical University",
+      "autor": "Artyom Svetlov",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Central_cluster_of_the_Bauman_Moscow_State_Technical_University_2025-08_1755627088.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%20MSTU%20Bauman%20main%20building%20asv2021-08.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El pregrado se imparte en ruso: se necesita año preparatorio de ruso (235,000 RUB según una página de BMSTU, sin año verificado) o dominio previo del idioma."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Contexto de Rusia: sanciones internacionales, dificultades para transferir dinero y restricciones de viaje; revisar la situación vigente antes de considerarla."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El sitio fiep.bmstu.ru (facultad de extranjeros) mostraba un aviso de acceso restringido al consultarlo; los datos para extranjeros no se pudieron confirmar."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Busqué en bmstu.ru y en páginas de precios del sitio (isot.bmstu.ru, kf.bmstu.ru): las tablas 2026/27 son para ciudadanos rusos y no hay precio publicado para extranjeros en pregrado. Solo apareció 235,000 RUB para el curso preparatorio (año no indicado).",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad ni en fuentes oficiales.",
+    "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas oficiales consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 318,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Bauman Moscow State Technical University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%20MSTU%20Bauman%20main%20building%20asv2021-08.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

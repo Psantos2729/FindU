@@ -1,105 +1,113 @@
 {
- "id": "indian-institute-of-technology-kanpur",
- "nombre": "Indian Institute of Technology Kanpur",
- "ciudad": "Kanpur",
- "pais": "India",
- "sitio_web": "https://www.iitk.ac.in",
- "carreras": [
-  {
-   "nombre": "B.Tech. Computer Science and Engineering",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://www.iitk.ac.in"
+  "id": "indian-institute-of-technology-kanpur",
+  "nombre": "Indian Institute of Technology Kanpur",
+  "ciudad": "Kanpur",
+  "pais": "India",
+  "sitio_web": "https://www.iitk.ac.in",
+  "carreras": [
+    {
+      "nombre": "B.Tech. Computer Science and Engineering",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://www.iitk.ac.in"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iitk.ac.in"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iitk.ac.in"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iitk.ac.in"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iitk.ac.in"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 221,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": null,
+      "verificado_en": null
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "B.Tech se admite una vez al año (julio) via JEE Advanced y JoSAA (https://www.iitk.ac.in/doaa/admission-procedure). Extranjeros y OCI-PIO(F) se registran directo en JEE Advanced sin JEE Main; en 2026 el registro fue 6/04-2/05 (resumen de busqueda); fechas 2027 pendientes (jeeadv.ac.in dice que se actualizara). DASA no incluye IITs (brochure DASA 2026 lista NITs, IIEST, IIITs y otros). Nombre exacto del programa tomado de portales, no de pagina oficial leida. No encontre requisito oficial de TOEFL/IELTS; ingreso por JEE Advanced."
+  },
+  "becas": [],
+  "fotos_busqueda": "Indian Institute of Technology Kanpur campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-kanpur/01.jpg",
+      "alt": "Campus de Indian Institute of Technology Kanpur",
+      "autor": "Amar",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Mango_blossoms.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITKLibrary.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Ingreso solo por JEE Advanced (examen muy competitivo); extranjeros compiten por plazas supernumerarias limitadas (resumen de busqueda: unas 45 en IIT Kanpur, no oficial)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Debe rendir JEE Advanced en abril-mayo 2027; confirmar centros de examen y registro para extranjeros cuando se publique el folleto 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matricula para extranjeros no verificada; no usar cifras de portales."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "IIT Kanpur no publica en paginas accesibles la tabla de matricula para extranjeros de B.Tech; la pagina de DoSA remite a un portal interno. Cifras de portales (INR 8-9 lakh por 4 años) no son oficiales y no se usan.",
+    "becas": "No encontre becas de pregrado para extranjeros en IIT Kanpur; un resumen de busqueda cita una beca de instituto sin confirmar elegibilidad de pregrado.",
+    "aceptacion.tasa_pct": "No hay tasa de aceptacion oficial de extranjeros.",
+    "costo_anual.vida": "IIT Kanpur no publica cifra anual unica de costo de vida accesible."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 221,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": null,
-   "verificado_en": null
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "B.Tech se admite una vez al año (julio) via JEE Advanced y JoSAA (https://www.iitk.ac.in/doaa/admission-procedure). Extranjeros y OCI-PIO(F) se registran directo en JEE Advanced sin JEE Main; en 2026 el registro fue 6/04-2/05 (resumen de busqueda); fechas 2027 pendientes (jeeadv.ac.in dice que se actualizara). DASA no incluye IITs (brochure DASA 2026 lista NITs, IIEST, IIITs y otros). Nombre exacto del programa tomado de portales, no de pagina oficial leida. No encontre requisito oficial de TOEFL/IELTS; ingreso por JEE Advanced."
- },
- "becas": [],
- "fotos_busqueda": "Indian Institute of Technology Kanpur campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITKLibrary.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Ingreso solo por JEE Advanced (examen muy competitivo); extranjeros compiten por plazas supernumerarias limitadas (resumen de busqueda: unas 45 en IIT Kanpur, no oficial)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Debe rendir JEE Advanced en abril-mayo 2027; confirmar centros de examen y registro para extranjeros cuando se publique el folleto 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matricula para extranjeros no verificada; no usar cifras de portales."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "IIT Kanpur no publica en paginas accesibles la tabla de matricula para extranjeros de B.Tech; la pagina de DoSA remite a un portal interno. Cifras de portales (INR 8-9 lakh por 4 años) no son oficiales y no se usan.",
-  "becas": "No encontre becas de pregrado para extranjeros en IIT Kanpur; un resumen de busqueda cita una beca de instituto sin confirmar elegibilidad de pregrado.",
-  "aceptacion.tasa_pct": "No hay tasa de aceptacion oficial de extranjeros.",
-  "costo_anual.vida": "IIT Kanpur no publica cifra anual unica de costo de vida accesible."
- }
 }

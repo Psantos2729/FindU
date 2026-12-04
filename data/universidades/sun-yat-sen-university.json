@@ -1,109 +1,138 @@
 {
- "id": "sun-yat-sen-university",
- "nombre": "Sun Yat-sen University",
- "ciudad": "Guangzhou",
- "pais": "China",
- "sitio_web": "https://www.sysu.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science and Technology (Guangzhou School of Computer Science and Engineering)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "chino",
-   "duracion_anios": 4,
-   "url": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm"
+  "id": "sun-yat-sen-university",
+  "nombre": "Sun Yat-sen University",
+  "ciudad": "Guangzhou",
+  "pais": "China",
+  "sitio_web": "https://www.sysu.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (Guangzhou School of Computer Science and Engineering)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino",
+      "duracion_anios": 4,
+      "url": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.sysu.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.sysu.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 33800,
+      "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2025-26",
+    "nota": "Tarifa para ciencias naturales, ingeniería y agricultura según la guía de ingreso 2025 para licenciatura; no se encontró guía 2027. Seguro adicional 800 CNY/año."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sysu.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sysu.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 258,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Bachillerato o equivalente, pasaporte vigente, 2 cartas de recomendación, plan de estudios, examen médico, antecedentes penales, prueba de fondos de 100.000 CNY o más; revisión de documentos y entrevista (a veces examen escrito). Plazo guía 2025: 25 de abril de 2025 (plazo 2027 no publicado)."
+  },
+  "becas": [
+    {
+      "nombre": "Chinese Government Scholarship (Bilateral Program)",
+      "cobertura": "Total o parcial",
+      "convocatoria": "Normalmente enero a principios de abril, vía embajada o consulado chino",
+      "via_indesgua": false,
+      "url": "https://iso.sysu.edu.cn/en/application/scholarship/1417807.htm",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Sun Yat-sen University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/sun-yat-sen-university/01.jpg",
+      "alt": "Campus de Sun Yat-sen University",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SCUT_Sun_Yat-sen_Statue_Photosphere.jpg"
+    },
+    {
+      "archivo": "assets/campus/sun-yat-sen-university/02.jpg",
+      "alt": "Campus de Sun Yat-sen University",
+      "autor": "Nrya",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_First_Affiliated_Hospital_of_Sun_Yat-sen_University_Nam_Sa_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/sun-yat-sen-university/03.jpg",
+      "alt": "Campus de Sun Yat-sen University",
+      "autor": "Yu tptw",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:National_Sun_Yat-sen_University_campus_20260210.jpg"
+    },
+    {
+      "archivo": "assets/campus/sun-yat-sen-university/04.jpg",
+      "alt": "Campus de Sun Yat-sen University",
+      "autor": "Nissangeniss",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Gate_of_the_South_Campus_of_Sun_Yat-sen_University_in_2018_02.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhongda%20ZH3.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El grado de Computer Science es solo en chino; exige HSK V (180+), lo que implica años previos de estudio de chino."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las cifras corresponden a la guía de ingreso 2025; confirmar la guía de ingreso 2027 cuando se publique."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación para internacionales."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 33800,
-   "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "CNY",
-  "anio_academico": "2025-26",
-  "nota": "Tarifa para ciencias naturales, ingeniería y agricultura según la guía de ingreso 2025 para licenciatura; no se encontró guía 2027. Seguro adicional 800 CNY/año."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 258,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://iso.sysu.edu.cn/en/application/guide/1417776.htm",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Bachillerato o equivalente, pasaporte vigente, 2 cartas de recomendación, plan de estudios, examen médico, antecedentes penales, prueba de fondos de 100.000 CNY o más; revisión de documentos y entrevista (a veces examen escrito). Plazo guía 2025: 25 de abril de 2025 (plazo 2027 no publicado)."
- },
- "becas": [
-  {
-   "nombre": "Chinese Government Scholarship (Bilateral Program)",
-   "cobertura": "Total o parcial",
-   "convocatoria": "Normalmente enero a principios de abril, vía embajada o consulado chino",
-   "via_indesgua": false,
-   "url": "https://iso.sysu.edu.cn/en/application/scholarship/1417807.htm",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Sun Yat-sen University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhongda%20ZH3.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El grado de Computer Science es solo en chino; exige HSK V (180+), lo que implica años previos de estudio de chino."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las cifras corresponden a la guía de ingreso 2025; confirmar la guía de ingreso 2027 cuando se publique."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación para internacionales."
- }
 }

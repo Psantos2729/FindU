@@ -1,79 +1,139 @@
 {
- "id": "united-arab-emirates-university",
- "nombre": "United Arab Emirates University",
- "ciudad": "Al Ain",
- "pais": "United Arab Emirates",
- "sitio_web": "https://www.uaeu.ac.ae",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uaeu.ac.ae"
+  "id": "united-arab-emirates-university",
+  "nombre": "United Arab Emirates University",
+  "ciudad": "Al Ain",
+  "pais": "United Arab Emirates",
+  "sitio_web": "https://www.uaeu.ac.ae",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science in Computer Science (College of Computing and Artificial Intelligence)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uaeu.ac.ae"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 79830,
+      "fuente": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "AED",
+    "anio_academico": "2026-27",
+    "nota": "2,661 AED por crédito x 30 créditos al año (120 créditos totales = 319,320 AED). El valor anual es una división propia entre 4 años; la moneda no aparece en la tabla pero corresponde a AED."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uaeu.ac.ae"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 217,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": 555,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uaeu.ac.ae/en/admission/undergraduate-admissions-current-student.shtml",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 61,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 5.0, TOEFL iBT 61, TOEFL ITP 500",
+      "fuente": "https://www.uaeu.ac.ae/en/admission/undergraduate-admissions-current-student.shtml",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "College of Computing and AI: promedio de secundaria 80% o equivalente; matemáticas con evidencia (SAT Math 555, AP 3, IB HL 4 o A-Level C) y una ciencia (Física o Ciencias de la Computación). SAT es una de varias opciones de evidencia, no un requisito aislado. Se aplica por el portal del Ministerio de Educación Superior en periodos anunciados. Prioridad a ciudadanos emiratíes; admisión competitiva y sujeta a cupo. No verifiqué la equivalencia del bachillerato guatemalteco. No se aceptan IELTS Indicator, TOEFL Home Edition, TOEFL ITP fuera de EAU ni Duolingo."
+  },
+  "becas": [
+    {
+      "nombre": "Descuento de matrícula para internacionales",
+      "cobertura": "Descuento solo en matrícula, sujeto a cupos; GPA acumulado mínimo 3.8 (primer nivel) o 3.6 (segundo), mínimo 15 créditos por semestre",
+      "convocatoria": "Para ingresos desde 2025/2026",
+      "via_indesgua": false,
+      "url": "https://www.uaeu.ac.ae/en/admission/undergraduate-scholarships-for-international-students.shtml",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "United Arab Emirates University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/united-arab-emirates-university/01.jpg",
+      "alt": "Campus de United Arab Emirates University",
+      "autor": "Bin Al Stroker",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:TROY_UNIVERSITY_U.S.A_SHARJAH_CAMPUS_-_Industrial_Area_8_-_Sharjah_-_United_Arab_Emirates_-_panoramio.jpg"
+    },
+    {
+      "archivo": "assets/campus/united-arab-emirates-university/02.jpg",
+      "alt": "Campus de United Arab Emirates University",
+      "autor": "Bin Al Stroker",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:TROY_UNIVERSITY_U.S.A_SHARJAH_CAMPUS_-_Industrial_Area_8_-_Sharjah_-_United_Arab_Emirates_-_panoramio_(1).jpg"
+    },
+    {
+      "archivo": "assets/campus/united-arab-emirates-university/03.jpg",
+      "alt": "Campus de United Arab Emirates University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Lena_Wilson_and_FM_open_new_%C2%A335m_Heriot-Watt_campus_in_Dubai.jpg"
+    },
+    {
+      "archivo": "assets/campus/united-arab-emirates-university/04.jpg",
+      "alt": "Campus de United Arab Emirates University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:FM_opens_new_%C2%A335m_Heriot-Watt_campus_in_Dubai_(6308150457).jpg"
+    }
+  ],
+  "fotos_enlace": "https://www.uaeu.ac.ae",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Prioridad de admisión a emiratíes; los internacionales entran solo según capacidad y la matrícula es alta frente a otras universidades públicas."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La beca de descuento exige mantener GPA 3.6 a 3.8, y la universidad puede cambiar tarifas sin previo aviso."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada.",
+    "costo_anual.vida": "No encontré costo de vida oficial; una página antigua de vivienda indica 5,000 por semestre pero no se pudo confirmar."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 217,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "United Arab Emirates University campus",
- "fotos": [],
- "fotos_enlace": "https://www.uaeu.ac.ae",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

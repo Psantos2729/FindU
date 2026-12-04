@@ -1,79 +1,122 @@
 {
- "id": "linkping-university",
- "nombre": "Linköping University",
- "ciudad": "Linköping",
- "pais": "Sweden",
- "sitio_web": "https://liu.se/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://liu.se/"
+  "id": "linkping-university",
+  "nombre": "Linköping University",
+  "ciudad": "Linköping",
+  "pais": "Sweden",
+  "sitio_web": "https://liu.se/",
+  "carreras": [
+    {
+      "nombre": "Computer Engineering, Bachelor of Science in Engineering (el único bachelor en inglés de LiU es de Biomedicina; los de computación son en sueco)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "sueco",
+      "duracion_anios": 3,
+      "url": "https://liu.se/en/education/program/6idat"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://liu.se/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 163667,
+      "fuente": "https://liu.se/en/education/program/6idat",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "SEK",
+    "anio_academico": "2026-27",
+    "nota": "La página publica SEK 491,000 para no UE/EEE/Suiza (180 créditos) sin aclarar si es total; dividido en 3 años da ~163,667 al año (cálculo mío). LiU cobra por créditos, no por semestres."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://liu.se/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 308,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://liu.se/en/education/program/6idat",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Selección por notas (67%) y SweSAT (33%). Ingreso otoño 2026 y 2027. No verifiqué requisitos exactos ni plazo, ni si aceptan el bachillerato guatemalteco. Los no UE pagan tasa de solicitud (SEK 900 según fuente no oficial). El programa es en sueco; requiere dominio de sueco, no de inglés."
+  },
+  "becas": [],
+  "fotos_busqueda": "Linköping University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/linkping-university/01.jpg",
+      "alt": "Campus de Linköping University",
+      "autor": "Toheeb Adigun",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Link%C3%B6ping_University_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/linkping-university/02.jpg",
+      "alt": "Campus de Linköping University",
+      "autor": "Erik And30",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_valla_link%C3%B6ping_above.jpg"
+    },
+    {
+      "archivo": "assets/campus/linkping-university/03.jpg",
+      "alt": "Campus de Linköping University",
+      "autor": "Autor no indicado",
+      "licencia": "CC BY-SA 2.5",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ing%C3%A5ngen_till_Campus_Norrk%C3%B6ping,_Norrk%C3%B6ping,_juli_2005.jpg"
+    },
+    {
+      "archivo": "assets/campus/linkping-university/04.jpg",
+      "alt": "Campus de Linköping University",
+      "autor": "Ragnar Öberg (Wiki Takes Norrköping 1 participant)",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:WTNkpng1_Ragnar_%C3%96berg_Campus_Norrk%C3%B6ping.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Link%C3%B6ping%20University%20admin%20building.jpeg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "LiU no ofrece bachelor de Computer Science en inglés: el único bachelor en inglés es Experimental and Industrial Biomedicine (SEK 607,000). Los bachelors de computación (Computer Engineering, Programming) son en sueco."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Otra página de LiU (bachelor en Programming) lista SEK 489,200 para no UE; los totales rondan SEK 490,000 por 3 años."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No consulté becas de pregrado; la lista de LiU International Scholarship de 2026 existe pero no verifiqué que aplique a este programa.",
+    "aceptacion.tasa_pct": "La página no publica tasa de aceptación; selección por notas (67%) y prueba sueca SweSAT (33%).",
+    "costo_anual.vida": "No encontré estimación de costo de vida de LiU en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 308,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Linköping University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Link%C3%B6ping%20University%20admin%20building.jpeg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

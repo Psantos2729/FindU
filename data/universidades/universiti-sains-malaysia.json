@@ -1,116 +1,145 @@
 {
- "id": "universiti-sains-malaysia",
- "nombre": "Universiti Sains Malaysia",
- "ciudad": "George Town",
- "pais": "Malaysia",
- "sitio_web": "https://www.usm.my",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science with Honours (Intelligent Computing / Computing Infrastructure)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés (no confirmado en el folleto)",
-   "duracion_anios": 4,
-   "url": "https://admission.usm.my/index.php/course-ug-international/bachelor-of-computer-science-intelligent-computing-with-honours"
+  "id": "universiti-sains-malaysia",
+  "nombre": "Universiti Sains Malaysia",
+  "ciudad": "George Town",
+  "pais": "Malaysia",
+  "sitio_web": "https://www.usm.my",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science with Honours (Intelligent Computing / Computing Infrastructure)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés (no confirmado en el folleto)",
+      "duracion_anios": 4,
+      "url": "https://admission.usm.my/index.php/course-ug-international/bachelor-of-computer-science-intelligent-computing-with-honours"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.usm.my"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.usm.my"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 3750,
+      "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "2024-25",
+    "nota": "Folleto internacional 2024-25: 1,875 USD por semestre (15,000 USD por 4 años) más 1,325 USD de registro único; el folleto 2027 no se obtuvo. Software Engineering cuesta 2,500 USD por semestre. Cifra del folleto internacional 2024-25; no se halló la del ciclo 2027.",
+    "vida": {
+      "valor": 2840,
+      "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+      "verificado_en": "2026-11-28"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.usm.my"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.usm.my"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 128,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": 40,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 5.0, TOEFL iBT 40, TOEFL Essentials 7.5, Cambridge 154, PTE 47, MUET 3.5",
+      "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "12 años de educación primaria y secundaria con certificado de secundaria (A-level, IB, etc.) o diploma afín; algunos programas piden entrevista. Ingresos octubre (cierre 15 julio) y marzo (cierre 15 enero). Tasa de solicitud RM100. Folleto 2024-25; pueden no coincidir con el ciclo 2027."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universiti Sains Malaysia campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universiti-sains-malaysia/01.jpg",
+      "alt": "Campus de Universiti Sains Malaysia",
+      "autor": "*angys*",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Engineering_Campus,_Universiti_Sains_Malaysia_(240913).jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-sains-malaysia/02.jpg",
+      "alt": "Campus de Universiti Sains Malaysia",
+      "autor": "Benjy8769",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Kkhsignboard.jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-sains-malaysia/03.jpg",
+      "alt": "Campus de Universiti Sains Malaysia",
+      "autor": "Benjy8769",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tamanilmugate.jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-sains-malaysia/04.jpg",
+      "alt": "Campus de Universiti Sains Malaysia",
+      "autor": "Benjy8769",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Maingatekkj.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20gate%20at%20the%20Universiti%20Sains%20Malaysia.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cifras de matrícula y requisitos provienen del folleto 2024-25; verificar para 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El sitio de admisiones bloqueó la lectura de las páginas del programa, por lo que no se verificó el idioma de enseñanza."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontró beca de pregrado para internacionales en las páginas consultadas.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 3750,
-   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "USD",
-  "anio_academico": "2024-25",
-  "nota": "Folleto internacional 2024-25: 1,875 USD por semestre (15,000 USD por 4 años) más 1,325 USD de registro único; el folleto 2027 no se obtuvo. Software Engineering cuesta 2,500 USD por semestre. Cifra del folleto internacional 2024-25; no se halló la del ciclo 2027.",
-  "vida": {
-   "valor": 2840,
-   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
-   "verificado_en": "2026-11-28"
-  }
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 128,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": 40,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS 5.0, TOEFL iBT 40, TOEFL Essentials 7.5, Cambridge 154, PTE 47, MUET 3.5",
-   "fuente": "https://admission.usm.my/images/Download___INT/booklet_international_2024-2025_v6.pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "12 años de educación primaria y secundaria con certificado de secundaria (A-level, IB, etc.) o diploma afín; algunos programas piden entrevista. Ingresos octubre (cierre 15 julio) y marzo (cierre 15 enero). Tasa de solicitud RM100. Folleto 2024-25; pueden no coincidir con el ciclo 2027."
- },
- "becas": [],
- "fotos_busqueda": "Universiti Sains Malaysia campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20gate%20at%20the%20Universiti%20Sains%20Malaysia.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cifras de matrícula y requisitos provienen del folleto 2024-25; verificar para 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El sitio de admisiones bloqueó la lectura de las páginas del programa, por lo que no se verificó el idioma de enseñanza."
-  }
- ],
- "sin_dato": {
-  "becas": "No se encontró beca de pregrado para internacionales en las páginas consultadas.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación."
- }
 }

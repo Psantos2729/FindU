@@ -1,117 +1,146 @@
 {
- "id": "university-of-science-and-technology-of",
- "nombre": "University of Science and Technology of China",
- "ciudad": "Hefei",
- "pais": "China",
- "sitio_web": "https://ustc.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science and Technology (Escuela de Computer Science and Technology)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "chino (con algunas asignaturas en inglés o bilingües)",
-   "duracion_anios": 4,
-   "url": "https://ic.ustc.edu.cn/?abroad=schools-programs"
+  "id": "university-of-science-and-technology-of",
+  "nombre": "University of Science and Technology of China",
+  "ciudad": "Hefei",
+  "pais": "China",
+  "sitio_web": "https://ustc.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (Escuela de Computer Science and Technology)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino (con algunas asignaturas en inglés o bilingües)",
+      "duracion_anios": 4,
+      "url": "https://ic.ustc.edu.cn/?abroad=schools-programs"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://ustc.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://ustc.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 26000,
+      "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2027-28",
+    "nota": "Guía de admisión 2027 para pregrado internacional; más seguro médico 800 CNY/año y residencia 500-1000 CNY/mes. La tarifa es general, no específica de Computer Science."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://ustc.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://ustc.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 134,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Instrucción en chino: HSK 5 o superior (nuevo sistema, más de 60 en cada parte). Se evalúa con examen CSCA (chino profesional STEM y matemáticas, más física o química) y evaluación de la universidad (abril-mayo). Solicitud en línea del 25 oct 2026 al 31 mar 2027; resultados en junio-julio 2027. Sin cuota de solicitud. Menores de 18 al 1 sep 2027 necesitan tutor legal en China. El requisito de idioma real es HSK nivel 5 o más, con más de 60 puntos en cada sección."
+  },
+  "becas": [
+    {
+      "nombre": "USTC Fellowship para pregrado (nivel completo)",
+      "cobertura": "Exención de matrícula, seguro médico, estipendio mensual y alojamiento o subsidio; el nivel parcial cubre solo matrícula",
+      "convocatoria": "25 oct 2026 al 31 mar 2027; menores de 25 años al 1 sep 2027; no aplica quien tenga otra beca china para 2027-28",
+      "via_indesgua": false,
+      "url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-undergraduate-programs",
+      "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Chinese Government Scholarship (CSC)",
+      "cobertura": "No se verificó la cobertura exacta en la página de USTC",
+      "convocatoria": "Se solicita a través de la embajada o consulado de China en el país de origen",
+      "via_indesgua": false,
+      "url": "https://ic.ustc.edu.cn/?abroad=4801",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "University of Science and Technology of China campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-science-and-technology-of/01.jpg",
+      "alt": "Campus de University of Science and Technology of China",
+      "autor": "中少",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Guangzhou_Vocational_University_of_Science_and_Technology_Guangzhou_Campus_20250228.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-science-and-technology-of/02.jpg",
+      "alt": "Campus de University of Science and Technology of China",
+      "autor": "中少",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Guangzhou_Vocational_University_of_Science_and_Technology_Guangzhou_Campus_20250401.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-science-and-technology-of/03.jpg",
+      "alt": "Campus de University of Science and Technology of China",
+      "autor": "中少",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Guangzhou_Vocational_University_of_Science_and_Technology_Guangzhou_Campus_20250428-02.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-science-and-technology-of/04.jpg",
+      "alt": "Campus de University of Science and Technology of China",
+      "autor": "中少",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Guangzhou_Vocational_University_of_Science_and_Technology_Guangzhou_Campus_20250403-02.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Gate%20of%20USTC.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El pregrado se imparte en chino: exige HSK 5 aprobado (más de 60 por sección); sin eso no hay admisión salvo ser hablante nativo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El proceso incluye el examen CSCA y una evaluación propia de USTC en abril-mayo; no está confirmado dónde se rinde el CSCA desde Guatemala."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 26000,
-   "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "CNY",
-  "anio_academico": "2027-28",
-  "nota": "Guía de admisión 2027 para pregrado internacional; más seguro médico 800 CNY/año y residencia 500-1000 CNY/mes. La tarifa es general, no específica de Computer Science."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 134,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Instrucción en chino: HSK 5 o superior (nuevo sistema, más de 60 en cada parte). Se evalúa con examen CSCA (chino profesional STEM y matemáticas, más física o química) y evaluación de la universidad (abril-mayo). Solicitud en línea del 25 oct 2026 al 31 mar 2027; resultados en junio-julio 2027. Sin cuota de solicitud. Menores de 18 al 1 sep 2027 necesitan tutor legal en China. El requisito de idioma real es HSK nivel 5 o más, con más de 60 puntos en cada sección."
- },
- "becas": [
-  {
-   "nombre": "USTC Fellowship para pregrado (nivel completo)",
-   "cobertura": "Exención de matrícula, seguro médico, estipendio mensual y alojamiento o subsidio; el nivel parcial cubre solo matrícula",
-   "convocatoria": "25 oct 2026 al 31 mar 2027; menores de 25 años al 1 sep 2027; no aplica quien tenga otra beca china para 2027-28",
-   "via_indesgua": false,
-   "url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-undergraduate-programs",
-   "verificado_en": "2026-11-28"
-  },
-  {
-   "nombre": "Chinese Government Scholarship (CSC)",
-   "cobertura": "No se verificó la cobertura exacta en la página de USTC",
-   "convocatoria": "Se solicita a través de la embajada o consulado de China en el país de origen",
-   "via_indesgua": false,
-   "url": "https://ic.ustc.edu.cn/?abroad=4801",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "University of Science and Technology of China campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Gate%20of%20USTC.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El pregrado se imparte en chino: exige HSK 5 aprobado (más de 60 por sección); sin eso no hay admisión salvo ser hablante nativo."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El proceso incluye el examen CSCA y una evaluación propia de USTC en abril-mayo; no está confirmado dónde se rinde el CSCA desde Guatemala."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn."
- }
 }

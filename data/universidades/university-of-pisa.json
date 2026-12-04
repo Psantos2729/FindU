@@ -1,107 +1,136 @@
 {
- "id": "university-of-pisa",
- "nombre": "University of Pisa",
- "ciudad": "Pisa",
- "pais": "Italy",
- "sitio_web": "https://www.unipi.it",
- "carreras": [
-  {
-   "nombre": "Informatica (Computer Science), Laurea L-31",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "italiano",
-   "duracion_anios": 3,
-   "url": "https://www.unipi.it/en/education/courses/bachelor-and-single-cycle-master-degree/computer-science-infr-l-en/"
+  "id": "university-of-pisa",
+  "nombre": "University of Pisa",
+  "ciudad": "Pisa",
+  "pais": "Italy",
+  "sitio_web": "https://www.unipi.it",
+  "carreras": [
+    {
+      "nombre": "Informatica (Computer Science), Laurea L-31",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "italiano",
+      "duracion_anios": 3,
+      "url": "https://www.unipi.it/en/education/courses/bachelor-and-single-cycle-master-degree/computer-science-infr-l-en/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.unipi.it"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.unipi.it"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Matrícula anual para no residentes en Italia según grupo de renta del país: 290 / 580 / 1,160 / 2,900 EUR (máximo 2,900) más 140 EUR de tasa regional (y 16 EUR de timbre en primera matrícula). No se verificó en qué grupo cae Guatemala; el rango cubre todos los grupos (min = 290+140, max = 2,900+140).",
+    "matricula_rango": {
+      "min": 430,
+      "max": 3040,
+      "nota": "Matrícula anual para no residentes en Italia según grupo de renta del país: 290 / 580 / 1,160 / 2,900 EUR (máximo 2,900) más 140 EUR de tasa regional (y 16 EUR de timbre en primera matrícula). No se verificó en qué grupo cae Guatemala; el rango cubre todos los grupos (min = 290+140, max = 2,900+140)."
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unipi.it"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unipi.it"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 341,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.unipi.it/en/education/courses/bachelor-and-single-cycle-master-degree/computer-science-infr-l-en/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "abierta",
+    "nota": "Programa solo en italiano (no hay bachelor de CS en inglés; las carreras en inglés de Pisa son maestrías). Estudiantes no UE con visa deben acreditar italiano nivel B2 (TEST ITA L2 mínimo 55/72 más entrevista oral, o certificado CLIQ B2). Preinscripción en Universitaly (plazo 2026-27: 30-sep-2026; visas emitidas hasta 30-nov-2026; cupos limitados para no UE). Prueba de evaluación no selectiva al inicio. Plazos 2027-28 no verificados."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Pisa campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-pisa/01.jpg",
+      "alt": "Campus de University of Pisa",
+      "autor": "Draupnir3",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus%EF%BC%88Universit%C3%A0_di_Pisa%EF%BC%89.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-pisa/02.jpg",
+      "alt": "Campus de University of Pisa",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_6).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-pisa/03.jpg",
+      "alt": "Campus de University of Pisa",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_2).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-pisa/04.jpg",
+      "alt": "Campus de University of Pisa",
+      "autor": "U.S. Government. 3/4/1789",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Treaty_Between_the_United_States_of_America_and_the_Tabeguache,_Muache_(Moache),_Capote,_Weeminuche_(Wiminuche),_Yampa,_Grand_River,_and_Uintah_(Uinta)_Bands_of_-_DPLA_-_4548c9bb995fa431afec3cdf30607e6b_(page_5).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/555PisaPalazzoAllaGiornata.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachelor de Informática es solo en italiano y exige italiano B2 certificado para estudiantes no UE con visa; sin programa de pregrado en inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cupos limitados para estudiantes no UE que requieren visa y plazos tempranos de preinscripción en Universitaly."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 430–3040 EUR.",
+    "becas": "El llamado oficial de programas internacionales de Pisa indica que la universidad no ofrece becas propias a internacionales; existen becas externas (MAECI, DSU Toscana, Invest Your Talent in Italy) pero no se verificó su aplicabilidad a pregrado desde Guatemala.",
+    "aceptacion.tasa_pct": "Acceso libre ('Admission: Free'); no hay tasa de aceptación."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null,
-   "fuente": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Matrícula anual para no residentes en Italia según grupo de renta del país: 290 / 580 / 1,160 / 2,900 EUR (máximo 2,900) más 140 EUR de tasa regional (y 16 EUR de timbre en primera matrícula). No se verificó en qué grupo cae Guatemala; el rango cubre todos los grupos (min = 290+140, max = 2,900+140).",
-  "matricula_rango": {
-   "min": 430,
-   "max": 3040,
-   "nota": "Matrícula anual para no residentes en Italia según grupo de renta del país: 290 / 580 / 1,160 / 2,900 EUR (máximo 2,900) más 140 EUR de tasa regional (y 16 EUR de timbre en primera matrícula). No se verificó en qué grupo cae Guatemala; el rango cubre todos los grupos (min = 290+140, max = 2,900+140)."
-  }
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 341,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.unipi.it/en/education/courses/bachelor-and-single-cycle-master-degree/computer-science-infr-l-en/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "abierta",
-  "nota": "Programa solo en italiano (no hay bachelor de CS en inglés; las carreras en inglés de Pisa son maestrías). Estudiantes no UE con visa deben acreditar italiano nivel B2 (TEST ITA L2 mínimo 55/72 más entrevista oral, o certificado CLIQ B2). Preinscripción en Universitaly (plazo 2026-27: 30-sep-2026; visas emitidas hasta 30-nov-2026; cupos limitados para no UE). Prueba de evaluación no selectiva al inicio. Plazos 2027-28 no verificados."
- },
- "becas": [],
- "fotos_busqueda": "University of Pisa campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/555PisaPalazzoAllaGiornata.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El bachelor de Informática es solo en italiano y exige italiano B2 certificado para estudiantes no UE con visa; sin programa de pregrado en inglés."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cupos limitados para estudiantes no UE que requieren visa y plazos tempranos de preinscripción en Universitaly."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "No hay cifra única; rango oficial 430–3040 EUR.",
-  "becas": "El llamado oficial de programas internacionales de Pisa indica que la universidad no ofrece becas propias a internacionales; existen becas externas (MAECI, DSU Toscana, Invest Your Talent in Italy) pero no se verificó su aplicabilidad a pregrado desde Guatemala.",
-  "aceptacion.tasa_pct": "Acceso libre ('Admission: Free'); no hay tasa de aceptación."
- }
 }

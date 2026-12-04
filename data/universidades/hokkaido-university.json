@@ -1,79 +1,130 @@
 {
- "id": "hokkaido-university",
- "nombre": "Hokkaido University",
- "ciudad": "Sapporo",
- "pais": "Japan",
- "sitio_web": "https://www.global.hokudai.ac.jp/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.global.hokudai.ac.jp/"
+  "id": "hokkaido-university",
+  "nombre": "Hokkaido University",
+  "ciudad": "Sapporo",
+  "pais": "Japan",
+  "sitio_web": "https://www.global.hokudai.ac.jp/",
+  "carreras": [
+    {
+      "nombre": "Modern Japanese Studies Program (MJSP), bachelor bilingüe inglés-japonés (no hay CS en inglés)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés y japonés",
+      "duracion_anios": 4,
+      "url": "https://www.oia.hokudai.ac.jp/mjsp/about-mjsp/curriculum"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.global.hokudai.ac.jp/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 535800,
+      "fuente": "https://www.oia.hokudai.ac.jp/mjsp/application/fees-scholarships/",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "JPY",
+    "anio_academico": "2027-28",
+    "nota": "Tuition anual del bachelor MJSP; además matrícula de ingreso de 282.000 JPY y cuota de solicitud 5.000 JPY. Se exonera matrícula de ingreso y tuition del primer año para ingreso en abril 2028 (no aplica a becarios MEXT). Del 2.º año, exención parcial o total según notas."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.global.hokudai.ac.jp/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 179,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 169,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "MJSP: registro en línea (1.ª convocatoria 27 oct-4 nov 2026; 2.ª 2-9 feb 2027), cartas de recomendación, ensayo personal y entrevista en línea. Empieza con un curso intensivo de japonés (oct 2027) y el bachelor en abril 2028. No pude verificar SAT/EJU, inglés ni si aceptan bachillerato guatemalteco (PDF de guías no accesible). Los requisitos de inglés están en el PDF de Application Guidelines, que no pude abrir."
+  },
+  "becas": [
+    {
+      "nombre": "MEXT (recomendación universitaria, selección especial)",
+      "cobertura": "Beca del gobierno japonés; unos 4 aceptados de la 1.ª convocatoria al curso intensivo de oct 2027",
+      "convocatoria": "1.ª convocatoria",
+      "via_indesgua": false,
+      "url": "https://www.oia.hokudai.ac.jp/mjsp/application/fees-scholarships/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Exención MJSP",
+      "cobertura": "Matrícula de ingreso y tuition del 1.er año; del 2.º año exención total o parcial por notas",
+      "convocatoria": "Automática al ingresar en abril 2028 (excepto MEXT)",
+      "via_indesgua": false,
+      "url": "https://www.oia.hokudai.ac.jp/mjsp/application/fees-scholarships/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Hokkaido University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/hokkaido-university/01.jpg",
+      "alt": "Campus de Hokkaido University",
+      "autor": "ノボホショコロトソ",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Sapporo_Campus_of_Hokkaido_University_in_winter.jpg"
+    },
+    {
+      "archivo": "assets/campus/hokkaido-university/02.jpg",
+      "alt": "Campus de Hokkaido University",
+      "autor": "十字軍ちゃん",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hokkaido_University_clocktower.jpg"
+    },
+    {
+      "archivo": "assets/campus/hokkaido-university/03.jpg",
+      "alt": "Campus de Hokkaido University",
+      "autor": "ノボホショコロトソ",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Snow_in_Sapporo_Campus,_Hokkaido_University_19.jpg"
+    },
+    {
+      "archivo": "assets/campus/hokkaido-university/04.jpg",
+      "alt": "Campus de Hokkaido University",
+      "autor": "ノボホショコロトソ",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Snow_in_Sapporo_Campus,_Hokkaido_University_07.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HokkaidoDaigakuSapporoKyanpasuSeimon2005-2.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Hokkaido NO ofrece un bachelor de Computer Science en inglés para internacionales. El único bachelor en inglés es MJSP (estudios japoneses: historia, cultura, sociedad, economía política); informática solo como curso introductorio. Las carreras de ingeniería e información son en japonés."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "MJSP se vuelve mayormente en japonés hacia el 4.º año y apunta a JLPT N1 al final del 3.er año."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación del MJSP en las páginas consultadas.",
+    "costo_anual.vida": "No hallé una estimación de costo de vida de Hokkaido en las páginas global.hokudai.ac.jp y oia.hokudai.ac.jp/mjsp consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 179,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 169,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Hokkaido University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HokkaidoDaigakuSapporoKyanpasuSeimon2005-2.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,108 +1,137 @@
 {
- "id": "technical-university-of-denmark",
- "nombre": "Technical University of Denmark",
- "ciudad": "Kongens Lyngby",
- "pais": "Denmark",
- "sitio_web": "https://dtu.dk",
- "carreras": [
-  {
-   "nombre": "BSc in General Engineering (especialización Cyber Systems)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://www.dtu.dk/english/education/undergraduate/general-engineering"
+  "id": "technical-university-of-denmark",
+  "nombre": "Technical University of Denmark",
+  "ciudad": "Kongens Lyngby",
+  "pais": "Denmark",
+  "sitio_web": "https://dtu.dk",
+  "carreras": [
+    {
+      "nombre": "BSc in General Engineering (especialización Cyber Systems)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://www.dtu.dk/english/education/undergraduate/general-engineering"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://dtu.dk"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://dtu.dk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 15000,
+      "fuente": "https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Pago de EUR 7,500 por semestre; la página no indica el año académico. Tarifa de solicitud EUR 100 para no UE/EEE. Solo el BSc en General Engineering se dicta en inglés; el resto del pregrado, incluida informática, es en danés."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://dtu.dk"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://dtu.dk"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 105,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 42,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 88,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5; TOEFL iBT 88 o 4.5 (pruebas desde el 21 de enero); no se acepta IELTS One Skill Retake",
+      "fuente": "https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "DTU evalúa niveles y notas del diploma extranjero; se pide Matemática A y, según un resumen de búsqueda, Física B, Química B e Inglés B. Plazo 15 de marzo (diploma internacional) y diploma final antes del 5 de julio. Tarifa de solicitud EUR 100. El inglés B de secundaria no exime del examen. Resultados válidos 2 años."
+  },
+  "becas": [],
+  "fotos_busqueda": "Technical University of Denmark campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/technical-university-of-denmark/01.jpg",
+      "alt": "Campus de Technical University of Denmark",
+      "autor": "Askholmer",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:DTU%27s_campus_in_Sisimiut..jpg"
+    },
+    {
+      "archivo": "assets/campus/technical-university-of-denmark/02.jpg",
+      "alt": "Campus de Technical University of Denmark",
+      "autor": "Leif Jørgensen",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Construction_of_Hovedstadens_Letbane_on_Anker_Engelunds_Vej_02.jpg"
+    },
+    {
+      "archivo": "assets/campus/technical-university-of-denmark/03.jpg",
+      "alt": "Campus de Technical University of Denmark",
+      "autor": "Leif Jørgensen",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Construction_of_Hovedstadens_Letbane_on_Asmussens_All%C3%A9_02.jpg"
+    },
+    {
+      "archivo": "assets/campus/technical-university-of-denmark/04.jpg",
+      "alt": "Campus de Technical University of Denmark",
+      "autor": "Leif Jørgensen",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ladestation_for_elbiler_ved_Nils_Koppels_All%C3%A9.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/DTU%2003-05-06%2003.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Sin becas en pregrado y matrícula de EUR 15,000 al año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La única carrera de pregrado en inglés es General Engineering; no es Computer Science puro."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Plazo 15 de marzo de 2027; el diploma guatemalteco se evalúa caso por caso por niveles de materia."
+    }
+  ],
+  "sin_dato": {
+    "becas": "DTU indica en su página oficial que no ofrece becas ni exenciones de matrícula en pregrado.",
+    "aceptacion.tasa_pct": "DTU no publica tasa de aceptación del programa.",
+    "costo_anual.vida": "No se encontró cifra anual oficial."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 15000,
-   "fuente": "https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Pago de EUR 7,500 por semestre; la página no indica el año académico. Tarifa de solicitud EUR 100 para no UE/EEE. Solo el BSc en General Engineering se dicta en inglés; el resto del pregrado, incluida informática, es en danés."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 105,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 42,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 88,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic 6.5; TOEFL iBT 88 o 4.5 (pruebas desde el 21 de enero); no se acepta IELTS One Skill Retake",
-   "fuente": "https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "DTU evalúa niveles y notas del diploma extranjero; se pide Matemática A y, según un resumen de búsqueda, Física B, Química B e Inglés B. Plazo 15 de marzo (diploma internacional) y diploma final antes del 5 de julio. Tarifa de solicitud EUR 100. El inglés B de secundaria no exime del examen. Resultados válidos 2 años."
- },
- "becas": [],
- "fotos_busqueda": "Technical University of Denmark campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/DTU%2003-05-06%2003.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Sin becas en pregrado y matrícula de EUR 15,000 al año."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La única carrera de pregrado en inglés es General Engineering; no es Computer Science puro."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Plazo 15 de marzo de 2027; el diploma guatemalteco se evalúa caso por caso por niveles de materia."
-  }
- ],
- "sin_dato": {
-  "becas": "DTU indica en su página oficial que no ofrece becas ni exenciones de matrícula en pregrado.",
-  "aceptacion.tasa_pct": "DTU no publica tasa de aceptación del programa.",
-  "costo_anual.vida": "No se encontró cifra anual oficial."
- }
 }

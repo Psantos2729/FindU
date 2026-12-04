@@ -1,104 +1,133 @@
 {
- "id": "keio-university",
- "nombre": "Keio University",
- "ciudad": "Tokyo",
- "pais": "Japan",
- "sitio_web": "https://www.keio.ac.jp",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.keio.ac.jp"
+  "id": "keio-university",
+  "nombre": "Keio University",
+  "ciudad": "Tokyo",
+  "pais": "Japan",
+  "sitio_web": "https://www.keio.ac.jp",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.keio.ac.jp"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.keio.ac.jp"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.keio.ac.jp"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.keio.ac.jp"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.keio.ac.jp"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 213,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solo ingreso en septiembre. Plazos septiembre 2027: periodo I 21-oct-2026 a 2-dic-2026; periodo II 4-dic-2026 a 27-ene-2027; periodo III 24-feb-2027 a 7-abr-2027. Elegibilidad del bachillerato guatemalteco no verificada (está en la guía de solicitud PEARL, PDF no legible). Keio indica que no hay puntaje mínimo de corte."
+  },
+  "becas": [],
+  "fotos_busqueda": "Keio University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/keio-university/01.jpg",
+      "alt": "Campus de Keio University",
+      "autor": "yuichi hayakawa from tokyo, japan",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Keio_University_Shonan_Fujisawa_campus_2015-12-08_(23502820342).jpg"
+    },
+    {
+      "archivo": "assets/campus/keio-university/02.jpg",
+      "alt": "Campus de Keio University",
+      "autor": "Kakidai",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Keio_University_Hiyoshi_Campus_(4).jpg"
+    },
+    {
+      "archivo": "assets/campus/keio-university/03.jpg",
+      "alt": "Campus de Keio University",
+      "autor": "Kakidai",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Keio_University_Hiyoshi_Campus_(5).jpg"
+    },
+    {
+      "archivo": "assets/campus/keio-university/04.jpg",
+      "alt": "Campus de Keio University",
+      "autor": "Unknown authorUnknown author",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Keio_University_Hiyoshi_campus_circa_1936.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Keio%20University%20from%20Tokyo%20Tower.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No se encontró ningún bachelor de Computer Science o Ciencia y Tecnología impartido en inglés en Keio; el único programa de pregrado en inglés encontrado (PEARL) es de Economía, no de CS."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula de PEARL no verificada: revisar el PDF oficial AY2027 Academic Fees en keio.ac.jp/en/admissions/fee/faculty/."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se encontró pregrado de Computer Science en inglés; el único programa en inglés hallado (PEARL) es de Economía."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Las páginas de Keio solo enlazan PDFs de tarifas (AY2027 Academic Fees) que no se pudieron leer con herramientas web; no hay cifra verificada.",
+    "becas": "Keio ofrece becas propias (página de Scholarships no leída en detalle); las becas MEXT no están disponibles para estudiantes PEARL.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 213,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": true,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Solo ingreso en septiembre. Plazos septiembre 2027: periodo I 21-oct-2026 a 2-dic-2026; periodo II 4-dic-2026 a 27-ene-2027; periodo III 24-feb-2027 a 7-abr-2027. Elegibilidad del bachillerato guatemalteco no verificada (está en la guía de solicitud PEARL, PDF no legible). Keio indica que no hay puntaje mínimo de corte."
- },
- "becas": [],
- "fotos_busqueda": "Keio University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Keio%20University%20from%20Tokyo%20Tower.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No se encontró ningún bachelor de Computer Science o Ciencia y Tecnología impartido en inglés en Keio; el único programa de pregrado en inglés encontrado (PEARL) es de Economía, no de CS."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula de PEARL no verificada: revisar el PDF oficial AY2027 Academic Fees en keio.ac.jp/en/admissions/fee/faculty/."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "No se encontró pregrado de Computer Science en inglés; el único programa en inglés hallado (PEARL) es de Economía."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Las páginas de Keio solo enlazan PDFs de tarifas (AY2027 Academic Fees) que no se pudieron leer con herramientas web; no hay cifra verificada.",
-  "becas": "Keio ofrece becas propias (página de Scholarships no leída en detalle); las becas MEXT no están disponibles para estudiantes PEARL.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación de PEARL en las páginas consultadas."
- }
 }

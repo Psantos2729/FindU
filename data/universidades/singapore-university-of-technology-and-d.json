@@ -1,80 +1,135 @@
 {
- "id": "singapore-university-of-technology-and-d",
- "nombre": "Singapore University of Technology and Design",
- "ciudad": "Singapore",
- "pais": "Singapore",
- "sitio_web": "https://www.sutd.edu.sg",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sutd.edu.sg"
+  "id": "singapore-university-of-technology-and-d",
+  "nombre": "Singapore University of Technology and Design",
+  "ciudad": "Singapore",
+  "pais": "Singapore",
+  "sitio_web": "https://www.sutd.edu.sg",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Engineering (Computer Science and Design)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.sutd.edu.sg"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 62076,
+      "fuente": "https://sutd.edu.sg/fees",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "SGD",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa no subsidiada para 'all other international students' (incluye 9% GST). La tabla de la página es ambigua en cuál columna corresponde a cada monto; la misma cifra aparece como tarifa AY2025 en otra búsqueda. Aparte: cuotas misceláneas 232 SGD por término."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sutd.edu.sg"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 266,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications/criteria-for-admission/",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Revisión integral de logros académicos y no académicos; resultados de grado 10 y 12, pasaporte, cartas opcionales y logros de liderazgo o investigación. Los preseleccionados rinden el examen de ingreso propio (UEE). El SAT/ACT no es obligatorio. La solicitud 2027 abre el 4 de enero de 2027; la fecha límite no estaba publicada. La página no menciona Guatemala, pero acepta 'otras calificaciones internacionales'. Sin mínimo publicado."
+  },
+  "becas": [
+    {
+      "nombre": "SUTD Trailblazers (International) Scholarship",
+      "cobertura": "Matrícula subsidiada (después de la Tuition Grant) por hasta 4 años, sin bond; exige tomar el Tuition Grant Scheme",
+      "convocatoria": "Se solicita junto con la admisión; sin plazo listado",
+      "via_indesgua": false,
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-trailblazers-scholarship-intl/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Singapore University of Technology and Design campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/singapore-university-of-technology-and-d/01.jpg",
+      "alt": "Campus de Singapore University of Technology and Design",
+      "autor": "Wzhkevin",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Singapore_University_of_Technology_and_Design_(SUTD)_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/singapore-university-of-technology-and-d/02.jpg",
+      "alt": "Campus de Singapore University of Technology and Design",
+      "autor": "Smuconlaw",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SUTD_Library,_Singapore_University_of_Technology_and_Design_-_20150602-02.jpg"
+    },
+    {
+      "archivo": "assets/campus/singapore-university-of-technology-and-d/03.jpg",
+      "alt": "Campus de Singapore University of Technology and Design",
+      "autor": "Smuconlaw",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SUTD_Library,_Singapore_University_of_Technology_and_Design_-_20150602-01.jpg"
+    },
+    {
+      "archivo": "assets/campus/singapore-university-of-technology-and-d/04.jpg",
+      "alt": "Campus de Singapore University of Technology and Design",
+      "autor": "Smuconlaw",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Material_samples,_SUTD_Library,_Singapore_University_of_Technology_and_Design_-_20150602-01.jpg"
+    }
+  ],
+  "fotos_enlace": "https://www.sutd.edu.sg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La tarifa de 62,076 SGD al año (cerca de 46,000 USD) es muy alta sin beca; la beca Trailblazers solo cubre la tarifa subsidiada, no toda la no subsidiada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La tabla de tarifas es ambigua y no se pudo confirmar el año; tratar la cifra como aproximada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El nombre exacto del grado (Computer Science and Design) se tomó de la oferta general de SUTD; no se abrió la página específica del programa."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales.",
+    "costo_anual.vida": "La página de tarifas remite a una página 'Financial estimates' que no se pudo abrir; no se encontró estimado de la universidad. Se buscó en sutd.edu.sg."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 266,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Singapore University of Technology and Design campus",
- "fotos": [],
- "fotos_enlace": "https://www.sutd.edu.sg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

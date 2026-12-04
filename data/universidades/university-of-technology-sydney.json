@@ -1,128 +1,157 @@
 {
- "id": "university-of-technology-sydney",
- "nombre": "University of Technology Sydney",
- "ciudad": "Sydney",
- "pais": "Australia",
- "sitio_web": "https://www.uts.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computing Science (C10476)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://www.uts.edu.au/courses/bachelor-of-computing-science"
+  "id": "university-of-technology-sydney",
+  "nombre": "University of Technology Sydney",
+  "ciudad": "Sydney",
+  "pais": "Australia",
+  "sitio_web": "https://www.uts.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computing Science (C10476)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://www.uts.edu.au/courses/bachelor-of-computing-science"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uts.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uts.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 57240,
+      "fuente": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027-28",
+    "nota": "La tabla oficial 2027 lista 28 620 AUD por sesión y duración de 6 sesiones (3 años). Anual = 2 sesiones x 28 620 = 57 240 AUD, cálculo propio. Año de calendario 2027."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uts.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uts.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 87,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": 45,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, PTE, Cambridge C1/C2 y otros listados en la página",
+      "fuente": "https://www.uts.edu.au/courses/bachelor-of-computing-science",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "La tabla oficial 2027 da equivalencias de ingreso para este programa: ATAR 75, IB 27 (32 predicho), SAT 1120; el SAT es una vía de equivalencia, no requisito único. Ingresos feb y jul. Asumido HSC Matemáticas Advanced. Equivalencia del bachillerato guatemalteco no verificada. El SAT es una vía opcional: equivale a la nota de corte con 1120. IELTS 6.5 con escritura 6.0; TOEFL 79 con escritura 21; PTE 58 (escritura 50); Cambridge 176 (escritura 169). Escala 1-6 no verificada."
+  },
+  "becas": [
+    {
+      "nombre": "UTS Academic Excellence International Scholarship",
+      "cobertura": "30% de la matrícula",
+      "convocatoria": "Ingresos 2025 a 2028",
+      "via_indesgua": false,
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "UTS Academic Merit International Scholarship",
+      "cobertura": "15% de la matrícula (ingresos 2026)",
+      "convocatoria": "Ingresos hasta primavera 2028",
+      "via_indesgua": false,
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-merit-international-scholarship",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "University of Technology Sydney campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-technology-sydney/01.jpg",
+      "alt": "Campus de University of Technology Sydney",
+      "autor": "UTS Library",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Blake_Library_(City_Campus).JPG"
+    },
+    {
+      "archivo": "assets/campus/university-of-technology-sydney/02.jpg",
+      "alt": "Campus de University of Technology Sydney",
+      "autor": "UTS Library",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Kuring-gai_Campus_Library.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-technology-sydney/03.jpg",
+      "alt": "Campus de University of Technology Sydney",
+      "autor": "J Bar",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chippendale_UTS_Blackfriars_Campus.JPG"
+    },
+    {
+      "archivo": "assets/campus/university-of-technology-sydney/04.jpg",
+      "alt": "Campus de University of Technology Sydney",
+      "autor": "Gronk Oz",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UTS_KuRingGai_atrium.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ultimo%20UTS%20Tower.JPG",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La tabla de matrícula es por sesión; el anual (57 240 AUD) es cálculo propio."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Por verificar si el bachillerato guatemalteco cumple la equivalencia de ingreso."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UTS no publica tasa de aceptación; solo notas de corte (selección 75 para este programa en la tabla).",
+    "costo_anual.vida": "UTS da solo un rango (resumen de búsqueda): mínimo de visa 29 710 AUD al año y presupuesto sugerido de 29 710 a 37 037 AUD, sin matrícula."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 57240,
-   "fuente": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027-28",
-  "nota": "La tabla oficial 2027 lista 28 620 AUD por sesión y duración de 6 sesiones (3 años). Anual = 2 sesiones x 28 620 = 57 240 AUD, cálculo propio. Año de calendario 2027."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 87,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": 45,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {
-   "minimo": 79,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic, TOEFL iBT, PTE, Cambridge C1/C2 y otros listados en la página",
-   "fuente": "https://www.uts.edu.au/courses/bachelor-of-computing-science",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "La tabla oficial 2027 da equivalencias de ingreso para este programa: ATAR 75, IB 27 (32 predicho), SAT 1120; el SAT es una vía de equivalencia, no requisito único. Ingresos feb y jul. Asumido HSC Matemáticas Advanced. Equivalencia del bachillerato guatemalteco no verificada. El SAT es una vía opcional: equivale a la nota de corte con 1120. IELTS 6.5 con escritura 6.0; TOEFL 79 con escritura 21; PTE 58 (escritura 50); Cambridge 176 (escritura 169). Escala 1-6 no verificada."
- },
- "becas": [
-  {
-   "nombre": "UTS Academic Excellence International Scholarship",
-   "cobertura": "30% de la matrícula",
-   "convocatoria": "Ingresos 2025 a 2028",
-   "via_indesgua": false,
-   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "UTS Academic Merit International Scholarship",
-   "cobertura": "15% de la matrícula (ingresos 2026)",
-   "convocatoria": "Ingresos hasta primavera 2028",
-   "via_indesgua": false,
-   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-merit-international-scholarship",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "University of Technology Sydney campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ultimo%20UTS%20Tower.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La tabla de matrícula es por sesión; el anual (57 240 AUD) es cálculo propio."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Por verificar si el bachillerato guatemalteco cumple la equivalencia de ingreso."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "UTS no publica tasa de aceptación; solo notas de corte (selección 75 para este programa en la tabla).",
-  "costo_anual.vida": "UTS da solo un rango (resumen de búsqueda): mínimo de visa 29 710 AUD al año y presupuesto sugerido de 29 710 a 37 037 AUD, sin matrícula."
- }
 }

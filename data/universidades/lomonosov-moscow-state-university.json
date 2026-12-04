@@ -1,70 +1,115 @@
 {
- "id": "lomonosov-moscow-state-university",
- "nombre": "Lomonosov Moscow State University",
- "ciudad": "Moscow",
- "pais": "Russia",
- "sitio_web": "https://msu.ru/en/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://msu.ru/en/"
-  }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
+  "id": "lomonosov-moscow-state-university",
+  "nombre": "Lomonosov Moscow State University",
+  "ciudad": "Moscow",
+  "pais": "Russia",
+  "sitio_web": "https://msu.ru/en/",
+  "carreras": [
+    {
+      "nombre": "Applied Mathematics and Informatics (Facultad de Matemática Computacional y Cibernética, CMC)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "ruso",
+      "duracion_anios": 4,
+      "url": "https://cs.msu.ru/node/1026"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://cs.msu.ru/node/1026",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "RUB",
+    "anio_academico": "2026-27",
+    "nota": "Rango anual para Applied Mathematics and Informatics y Fundamental Informatics, por contrato (pago propio). La cuota queda fija todo el período de estudios.",
+    "matricula_rango": {
+      "min": 557580,
+      "max": 586130,
+      "nota": "Rango anual para Applied Mathematics and Informatics y Fundamental Informatics, por contrato (pago propio). La cuota queda fija todo el período de estudios."
+    },
+    "vida": {
+      "valor": 360000,
+      "fuente": "https://cs.msu.ru/node/1026",
+      "verificado_en": "2026-12-04"
+    }
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 115,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 115,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 143,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
   },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 143,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Certificado de secundaria legalizado, traducción notarial al ruso, pasaporte y reconocimiento de estudios en el exterior (trámite gratuito). Solicitud en línea desde el 1 de junio de 2026 en webanketa.msu.ru; hay exámenes de ingreso. Si el bachillerato guatemalteco necesita apostilla o legalización adicional no se confirmó. Idioma de instrucción: ruso. El requisito de nivel de ruso no se encontró en la página."
+  },
+  "becas": [],
+  "fotos_busqueda": "Lomonosov Moscow State University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/lomonosov-moscow-state-university/01.jpg",
+      "alt": "Campus de Lomonosov Moscow State University",
+      "autor": "Nemoralis",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moskva_D%C3%B6vl%C9%99t_Universitetinin_Bak%C4%B1_filial%C4%B1_-_Birinci_bina_3.jpg"
+    },
+    {
+      "archivo": "assets/campus/lomonosov-moscow-state-university/02.jpg",
+      "alt": "Campus de Lomonosov Moscow State University",
+      "autor": "Nemoralis",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moskva_D%C3%B6vl%C9%99t_Universitetinin_Bak%C4%B1_filial%C4%B1_-_Birinci_bina_4.jpg"
+    },
+    {
+      "archivo": "assets/campus/lomonosov-moscow-state-university/03.jpg",
+      "alt": "Campus de Lomonosov Moscow State University",
+      "autor": "© Pierre André",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moscou_Campus_de_Sciences.jpg"
+    },
+    {
+      "archivo": "assets/campus/lomonosov-moscow-state-university/04.jpg",
+      "alt": "Campus de Lomonosov Moscow State University",
+      "autor": "© Pierre André",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moscou_Campus_de_Sciences_(1).JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%93%D0%A3%2C%20%D0%B2%D0%B8%D0%B4%20%D1%81%20%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa solo en ruso; hace falta dominar el idioma para los exámenes y las clases."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Rusia está bajo sanciones internacionales y en conflicto armado con Ucrania: transferir dinero, viajar desde Guatemala y reconocer el título fuera de Rusia pueden ser difíciles."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 557580–586130 RUB.",
+    "becas": "La página de la facultad no menciona becas para estudiantes de pago; la cuota del gobierno ruso para extranjeros no se verificó en esta búsqueda.",
+    "aceptacion.tasa_pct": "MSU CMC no publica tasa de aceptación para extranjeros; no apareció en su página."
   }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Lomonosov Moscow State University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%93%D0%A3%2C%20%D0%B2%D0%B8%D0%B4%20%D1%81%20%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

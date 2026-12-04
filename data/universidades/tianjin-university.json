@@ -1,79 +1,156 @@
 {
- "id": "tianjin-university",
- "nombre": "Tianjin University",
- "ciudad": "Tianjin",
- "pais": "China",
- "sitio_web": "https://www.tju.edu.cn/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tju.edu.cn/"
+  "id": "tianjin-university",
+  "nombre": "Tianjin University",
+  "ciudad": "Tianjin",
+  "pais": "China",
+  "sitio_web": "https://www.tju.edu.cn/",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino (no confirmado)",
+      "duracion_anios": 4,
+      "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.tju.edu.cn/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2027-28",
+    "nota": "Aviso oficial: programas generales 20,000 CNY al año; Architecture y Software Engineering 26,000; institutos en Shenzhen, Fuzhou, Hainan y conjunto internacional 100,000 a 130,000. No se pudo confirmar en qué categoría cae Computer Science (el catálogo de programas no se leyó); según agregadores podría ser el instituto de Shenzhen, en inglés.",
+    "matricula_rango": {
+      "min": 20000,
+      "max": 130000,
+      "nota": "Aviso oficial: programas generales 20,000 CNY al año; Architecture y Software Engineering 26,000; institutos en Shenzhen, Fuzhou, Hainan y conjunto internacional 100,000 a 130,000. No se pudo confirmar en qué categoría cae Computer Science (el catálogo de programas no se leyó); según agregadores podría ser el instituto de Shenzhen, en inglés."
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tju.edu.cn/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 235,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 149,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "Programas en inglés: IELTS 6.0 o TOEFL 80 (o certificado de secundaria en inglés). Programas en chino: HSK 5 con 180 puntos o más",
+      "fuente": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Menor de 25 años con secundaria completa, examen CSCA obligatorio, certificado de antecedentes penales, examen médico y garantía financiera. Solicitudes del 30 de septiembre de 2026 al 31 de mayo de 2027 (para becas, antes del 1 de abril de 2027). Depósito de 7,000 CNY y tasa de 500 CNY al ser admitido. Si aceptan el bachillerato guatemalteco con certificado de notas notariado se infiere de la lista de documentos, no está dicho expresamente. Solo 13 programas se ofrecen en inglés y el aviso no nombra Computer Science entre ellos."
+  },
+  "becas": [
+    {
+      "nombre": "Chinese Government Scholarship",
+      "cobertura": "No verificada en esta búsqueda",
+      "convocatoria": "Aplicar antes del 1 de abril para becas",
+      "via_indesgua": false,
+      "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Tianjin University International Student Scholarship",
+      "cobertura": "No verificada; sujeta al aviso de admisión",
+      "convocatoria": "Aplicar antes del 1 de abril de 2027",
+      "via_indesgua": false,
+      "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Tianjin University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/tianjin-university/01.jpg",
+      "alt": "Campus de Tianjin University",
+      "autor": "Joseruiz1986",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tianjin_University_Beiyang_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/tianjin-university/02.jpg",
+      "alt": "Campus de Tianjin University",
+      "autor": "Iamcannon",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Peiyang_Campus,_Tianjin_University,_24-11-2019.jpg"
+    },
+    {
+      "archivo": "assets/campus/tianjin-university/03.jpg",
+      "alt": "Campus de Tianjin University",
+      "autor": "Amazingloong",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Peiyang_University_Monument_Pavilion_in_Tianjin_University_Weijin_Road_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/tianjin-university/04.jpg",
+      "alt": "Campus de Tianjin University",
+      "autor": "Amazingloong",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Qingnian_Lake_of_Tianjin_University_2015-08-04.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TJU%20Gate.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No se confirmó que Computer Science se enseñe en inglés; en programas en chino se exige HSK 5 con 180 puntos o más."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula varía de 20,000 a 130,000 CNY según el instituto; ver el catálogo de programas antes de decidir."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El examen CSCA es obligatorio y las becas tienen cupo limitado."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 20000–130000 CNY.",
+    "aceptacion.tasa_pct": "TJU no publica tasa de aceptación para internacionales.",
+    "costo_anual.vida": "TJU solo publica alojamiento (15 a 60 CNY por cama por día) y seguro de 800 CNY al año; no un costo de vida total."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 235,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 149,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Tianjin University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TJU%20Gate.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

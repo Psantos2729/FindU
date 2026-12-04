@@ -1,107 +1,136 @@
 {
- "id": "oxford-brookes-university",
- "nombre": "Oxford Brookes University",
- "ciudad": "Oxford",
- "pais": "United Kingdom",
- "sitio_web": "https://www.brookes.ac.uk/",
- "carreras": [
-  {
-   "nombre": "BSc (Hons) Computer Science (UCAS G403)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.brookes.ac.uk/courses/undergraduate/computer-science"
+  "id": "oxford-brookes-university",
+  "nombre": "Oxford Brookes University",
+  "ciudad": "Oxford",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.brookes.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "BSc (Hons) Computer Science (UCAS G403)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.brookes.ac.uk/courses/undergraduate/computer-science"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.brookes.ac.uk/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.brookes.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 19300,
+      "fuente": "https://www.brookes.ac.uk/courses/undergraduate/computer-science",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa internacional a tiempo completo; en 2026-27 es de GBP 18,250. La universidad avisa que puede subir en años posteriores. Opción de 4 años con año de prácticas."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.brookes.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.brookes.ac.uk/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 411,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4,
+      "escala": "1-6",
+      "minimo_escala_anterior": 80,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, Pearson PTE 65, LanguageCert Academic 65, Duolingo 110, Cambridge C1/C2",
+      "fuente": "https://www.brookes.ac.uk/study/international-students/applying-to-arriving/how-to-apply/english-language-requirements",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta típica: 112 puntos UCAS (88 con oferta contextual), A-level BBC, BTEC DMM o IB 27, más GCSE de inglés y matemáticas con nota 4 o superior. Otras calificaciones se evalúan caso por caso; no se verificó la equivalencia del bachillerato guatemalteco. La visa de estudiante exige además cumplir el requisito de inglés de UKVI. Requisito general de pregrado (no hay uno específico para Computer Science): IELTS 6.0 global con 6.0 en lectura y escritura y 5.5 en comprensión oral y expresión oral. TOEFL: 80 en exámenes anteriores al 21-01-2026 y 4 (escala nueva) desde esa fecha."
+  },
+  "becas": [
+    {
+      "nombre": "International Student Scholarship",
+      "cobertura": "GBP 2,000 como descuento de matrícula, solo para quien financia sus estudios de forma privada",
+      "convocatoria": "Las páginas encontradas cubren ingreso septiembre 2026 y enero 2027; para septiembre 2027 no hay convocatoria publicada aún",
+      "via_indesgua": false,
+      "url": "https://www.brookes.ac.uk/study/international-students/fees-and-funding/scholarships-and-financial-support",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Oxford Brookes University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/oxford-brookes-university/01.jpg",
+      "alt": "Campus de Oxford Brookes University",
+      "autor": "Vieve Forward",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Playing_field,_Harcourt_Hill_Campus,_Oxford_Brookes_University_-_geograph.org.uk_-_6217767.jpg"
+    },
+    {
+      "archivo": "assets/campus/oxford-brookes-university/02.jpg",
+      "alt": "Campus de Oxford Brookes University",
+      "autor": "-wuppertaler",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:ENG_Oxford_Brookes_Campus_114.jpg"
+    },
+    {
+      "archivo": "assets/campus/oxford-brookes-university/03.jpg",
+      "alt": "Campus de Oxford Brookes University",
+      "autor": "-wuppertaler",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:ENG_Oxford_Brookes_Campus_072.jpg"
+    },
+    {
+      "archivo": "assets/campus/oxford-brookes-university/04.jpg",
+      "alt": "Campus de Oxford Brookes University",
+      "autor": "-wuppertaler",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:ENG_Oxford_Brookes_Campus_211.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Oxford%20brookes%20headington%20hill.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachillerato guatemalteco no figura entre las calificaciones listadas en la página del programa; podría requerirse un año de foundation (Computer Science with Foundation Year), lo que añadiría un año de costo. Sin verificar en la página de requisitos por país."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en la página del programa ni en las páginas de admisión consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 19300,
-   "fuente": "https://www.brookes.ac.uk/courses/undergraduate/computer-science",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "GBP",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa internacional a tiempo completo; en 2026-27 es de GBP 18,250. La universidad avisa que puede subir en años posteriores. Opción de 4 años con año de prácticas."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 411,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 4,
-   "escala": "1-6",
-   "minimo_escala_anterior": 80,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic, TOEFL iBT, Pearson PTE 65, LanguageCert Academic 65, Duolingo 110, Cambridge C1/C2",
-   "fuente": "https://www.brookes.ac.uk/study/international-students/applying-to-arriving/how-to-apply/english-language-requirements",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Oferta típica: 112 puntos UCAS (88 con oferta contextual), A-level BBC, BTEC DMM o IB 27, más GCSE de inglés y matemáticas con nota 4 o superior. Otras calificaciones se evalúan caso por caso; no se verificó la equivalencia del bachillerato guatemalteco. La visa de estudiante exige además cumplir el requisito de inglés de UKVI. Requisito general de pregrado (no hay uno específico para Computer Science): IELTS 6.0 global con 6.0 en lectura y escritura y 5.5 en comprensión oral y expresión oral. TOEFL: 80 en exámenes anteriores al 21-01-2026 y 4 (escala nueva) desde esa fecha."
- },
- "becas": [
-  {
-   "nombre": "International Student Scholarship",
-   "cobertura": "GBP 2,000 como descuento de matrícula, solo para quien financia sus estudios de forma privada",
-   "convocatoria": "Las páginas encontradas cubren ingreso septiembre 2026 y enero 2027; para septiembre 2027 no hay convocatoria publicada aún",
-   "via_indesgua": false,
-   "url": "https://www.brookes.ac.uk/study/international-students/fees-and-funding/scholarships-and-financial-support",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Oxford Brookes University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Oxford%20brookes%20headington%20hill.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El bachillerato guatemalteco no figura entre las calificaciones listadas en la página del programa; podría requerirse un año de foundation (Computer Science with Foundation Year), lo que añadiría un año de costo. Sin verificar en la página de requisitos por país."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en la página del programa ni en las páginas de admisión consultadas."
- }
 }

@@ -1,121 +1,150 @@
 {
- "id": "tongji-university",
- "nombre": "Tongji University",
- "ciudad": "Shanghai",
- "pais": "China",
- "sitio_web": "https://www.tongji.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tongji.edu.cn"
+  "id": "tongji-university",
+  "nombre": "Tongji University",
+  "ciudad": "Shanghai",
+  "pais": "China",
+  "sitio_web": "https://www.tongji.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.tongji.edu.cn"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.tongji.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.tongji.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tongji.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tongji.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 146,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": null,
+      "verificado_en": null
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Pregrado 2027 (otoño): solicitud para la beca del Gobierno Municipal de Shanghai y autofinanciada del 10/12/2026 al 31/03/2027 (pagina oficial leida; un resumen de busqueda decia 10/01-20/03/2027). Guia 2026: CSCA obligatorio, HSK 5 >=180, edad 18-25 (becarios), primer año a prueba (25 creditos o expulsion). No encontre un programa de Computer Science en ingles; el nombre exacto del programa en chino no esta confirmado (catalogo no leido)."
+  },
+  "becas": [
+    {
+      "nombre": "Shanghai Municipal Government Scholarship (solo programas en chino)",
+      "cobertura": "No leida (pagina de detalle no accesible)",
+      "convocatoria": "10/12/2026 a 31/03/2027",
+      "via_indesgua": false,
+      "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Beca del Gobierno Chino bilateral Type A (solo programas en chino)",
+      "cobertura": "Completa o parcial segun acuerdo bilateral",
+      "convocatoria": "Via embajada china, usualmente nov-mar",
+      "via_indesgua": false,
+      "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Tongji University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/tongji-university/01.jpg",
+      "alt": "Campus de Tongji University",
+      "autor": "Dr. Mirko Junge",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tongji_Teststrecke_Strator_Detail.jpg"
+    },
+    {
+      "archivo": "assets/campus/tongji-university/02.jpg",
+      "alt": "Campus de Tongji University",
+      "autor": "Dr. Mirko Junge",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tongji_Teststrecke_Wartungshalle_mit_Weiche.jpg"
+    },
+    {
+      "archivo": "assets/campus/tongji-university/03.jpg",
+      "alt": "Campus de Tongji University",
+      "autor": "4084470 0.smil",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Bei%27an_Cross-Line_at_Guokang_Rd._@_Siping_Rd._in_Shanghai,_China_20260228.jpg"
+    },
+    {
+      "archivo": "assets/campus/tongji-university/04.jpg",
+      "alt": "Campus de Tongji University",
+      "autor": "Dr. Mirko Junge",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:CM1_Dolphin_Fahrwerk.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongjidaxue%20Tushuguan.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Computer Science se imparte en chino: HSK 5 (180+) obligatorio salvo educacion previa en chino."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Guatemala no tiene relaciones diplomaticas con la RPC (reconoce a Taiwan): verificar como se tramita la visa de estudiante y si hay embajada o consulado que atienda el tramite; las becas CSC bilaterales via embajada probablemente no aplican."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "CSCA obligatorio y primer año a prueba; plazo 31/03/2027."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La guia 2026 de programas en chino remite a un catalogo con la matricula que no pude abrir; no hay cifra para Computer Science. La unica carrera de pregrado en ingles localizada (Civil Engineering, clase internacional) cuesta CNY 35,000/año (guia 2026), no es CS.",
+    "aceptacion.tasa_pct": "Tongji no publica tasa de aceptacion de internacionales.",
+    "costo_anual.vida": "Tongji no publica cifra anual oficial de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 146,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": null,
-   "verificado_en": null
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Pregrado 2027 (otoño): solicitud para la beca del Gobierno Municipal de Shanghai y autofinanciada del 10/12/2026 al 31/03/2027 (pagina oficial leida; un resumen de busqueda decia 10/01-20/03/2027). Guia 2026: CSCA obligatorio, HSK 5 >=180, edad 18-25 (becarios), primer año a prueba (25 creditos o expulsion). No encontre un programa de Computer Science en ingles; el nombre exacto del programa en chino no esta confirmado (catalogo no leido)."
- },
- "becas": [
-  {
-   "nombre": "Shanghai Municipal Government Scholarship (solo programas en chino)",
-   "cobertura": "No leida (pagina de detalle no accesible)",
-   "convocatoria": "10/12/2026 a 31/03/2027",
-   "via_indesgua": false,
-   "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "Beca del Gobierno Chino bilateral Type A (solo programas en chino)",
-   "cobertura": "Completa o parcial segun acuerdo bilateral",
-   "convocatoria": "Via embajada china, usualmente nov-mar",
-   "via_indesgua": false,
-   "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Tongji University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongjidaxue%20Tushuguan.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Computer Science se imparte en chino: HSK 5 (180+) obligatorio salvo educacion previa en chino."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Guatemala no tiene relaciones diplomaticas con la RPC (reconoce a Taiwan): verificar como se tramita la visa de estudiante y si hay embajada o consulado que atienda el tramite; las becas CSC bilaterales via embajada probablemente no aplican."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "CSCA obligatorio y primer año a prueba; plazo 31/03/2027."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La guia 2026 de programas en chino remite a un catalogo con la matricula que no pude abrir; no hay cifra para Computer Science. La unica carrera de pregrado en ingles localizada (Civil Engineering, clase internacional) cuesta CNY 35,000/año (guia 2026), no es CS.",
-  "aceptacion.tasa_pct": "Tongji no publica tasa de aceptacion de internacionales.",
-  "costo_anual.vida": "Tongji no publica cifra anual oficial de costo de vida."
- }
 }

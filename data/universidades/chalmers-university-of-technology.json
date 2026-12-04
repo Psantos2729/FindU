@@ -1,98 +1,127 @@
 {
- "id": "chalmers-university-of-technology",
- "nombre": "Chalmers University of Technology",
- "ciudad": "Gothenburg",
- "pais": "Sweden",
- "sitio_web": "https://www.chalmers.se",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.chalmers.se"
+  "id": "chalmers-university-of-technology",
+  "nombre": "Chalmers University of Technology",
+  "ciudad": "Gothenburg",
+  "pais": "Sweden",
+  "sitio_web": "https://www.chalmers.se",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.chalmers.se"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.chalmers.se"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.chalmers.se"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.chalmers.se"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.chalmers.se"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 174,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 77,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Bachelor en sueco con prueba de sueco (Svenska 3 o Tisus). Chalmers ofrece año preparatorio de ingeniería (presencial o a distancia). Plazos 2027, requisitos para títulos extranjeros y SweSAT no figuran en la página leída (guidance@chalmers.se). Admisión condicionada al pago íntegro de la primera tasa; no hay pago en cuotas. Los bachelor se enseñan en sueco; se exige Svenska 3 (Svenska nivå 3) o el test Tisus. El requisito de inglés no figura en la página leída."
+  },
+  "becas": [],
+  "fotos_busqueda": "Chalmers University of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/chalmers-university-of-technology/01.jpg",
+      "alt": "Campus de Chalmers University of Technology",
+      "autor": "Adrian Grycuk",
+      "licencia": "CC BY 3.0 pl",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Wijkanders_Chalmers_University_of_Technology_2026.jpg"
+    },
+    {
+      "archivo": "assets/campus/chalmers-university-of-technology/02.jpg",
+      "alt": "Campus de Chalmers University of Technology",
+      "autor": "Adrian Grycuk",
+      "licencia": "CC BY 3.0 pl",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chalmers_University_of_Technology_2026.jpg"
+    },
+    {
+      "archivo": "assets/campus/chalmers-university-of-technology/03.jpg",
+      "alt": "Campus de Chalmers University of Technology",
+      "autor": "Johan Bodell (Chalmers)",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chalmers_University_of_Technology_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/chalmers-university-of-technology/04.jpg",
+      "alt": "Campus de Chalmers University of Technology",
+      "autor": "Anver_Hisham",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chalmers_Lindholmen_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chalmers%20University%20of%20Technology%202026.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Los bachelor de Chalmers se imparten en sueco y exigen Svenska 3 o Tisus; no hay CS de pregrado en inglés confirmado."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de bachelor para no UE no publicada; la de master es SEK 80,000 por semestre en 2026-27."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Existe un año preparatorio de ingeniería; fechas 2027 sin confirmar."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Chalmers no publica el monto de bachelor; se informa en julio a los admitidos (tuitionfees@chalmers.se).",
+    "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
+    "costo_anual.vida": "No se halló cifra anual oficial que incluya alojamiento."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 174,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 77,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Bachelor en sueco con prueba de sueco (Svenska 3 o Tisus). Chalmers ofrece año preparatorio de ingeniería (presencial o a distancia). Plazos 2027, requisitos para títulos extranjeros y SweSAT no figuran en la página leída (guidance@chalmers.se). Admisión condicionada al pago íntegro de la primera tasa; no hay pago en cuotas. Los bachelor se enseñan en sueco; se exige Svenska 3 (Svenska nivå 3) o el test Tisus. El requisito de inglés no figura en la página leída."
- },
- "becas": [],
- "fotos_busqueda": "Chalmers University of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chalmers%20University%20of%20Technology%202026.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Los bachelor de Chalmers se imparten en sueco y exigen Svenska 3 o Tisus; no hay CS de pregrado en inglés confirmado."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula de bachelor para no UE no publicada; la de master es SEK 80,000 por semestre en 2026-27."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Existe un año preparatorio de ingeniería; fechas 2027 sin confirmar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Chalmers no publica el monto de bachelor; se informa en julio a los admitidos (tuitionfees@chalmers.se).",
-  "becas": "Las becas de Chalmers para estudiantes con tasa son para master; no se halló una de pregrado abierta a guatemaltecos.",
-  "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-  "costo_anual.vida": "No se halló cifra anual oficial que incluya alojamiento."
- }
 }

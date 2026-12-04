@@ -1,79 +1,147 @@
 {
- "id": "hanyang-university",
- "nombre": "Hanyang University",
- "ciudad": "Seoul",
- "pais": "South Korea",
- "sitio_web": "https://www.hanyang.ac.kr/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hanyang.ac.kr/"
+  "id": "hanyang-university",
+  "nombre": "Hanyang University",
+  "ciudad": "Seoul",
+  "pais": "South Korea",
+  "sitio_web": "https://www.hanyang.ac.kr/",
+  "carreras": [
+    {
+      "nombre": "Data Science (English Track, College of Engineering); Computer Science se ofrece en Korean Track",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/01/2024-1_undergraduate_en.pdf"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.hanyang.ac.kr/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 12026000,
+      "fuente": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/01/2024-1_undergraduate_en.pdf",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "KRW",
+    "anio_academico": "2023-24 (guía de admisión 2024)",
+    "nota": "Ingeniería: 6,013,000 KRW por semestre x 2. Cifra de la guía 2024 (Fall 2023), sujeta a cambio; no obtuve la guía 2026-27."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hanyang.ac.kr/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 155,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 102,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/01/2024-1_undergraduate_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 80 o IELTS 6.0 para English Tracks (International Studies: TOEFL 89 o IELTS 6.5)",
+      "fuente": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/01/2024-1_undergraduate_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Guía 2024 (la más reciente que pude abrir). Entran extranjeros con 12 años de educación; se evalúa expediente y capacidad académica. SAT, A-Level o IB aparecen como documentos extracurriculares, no obligatorios. English Track exige certificado TOEFL o IELTS. Solo Data Science (Ingeniería) está en English Track entre las carreras de computación. Plazos 2024: primavera sep-oct, otoño marzo-abril. Guatemala no figura entre países exentos de inglés. No verifiqué requisitos 2026-27. Aplica al English Track. Computer Science está en el Korean Track, impartido en coreano, con estándar de coreano (TOPIK 4 o superior) para empezar el grado."
+  },
+  "becas": [
+    {
+      "nombre": "Hanyang International Scholarship Program (HISP)",
+      "cobertura": "Reducción de matrícula de 100%, 70% o 50% según evaluación",
+      "convocatoria": "Se otorga con la admisión, según guía 2024",
+      "via_indesgua": false,
+      "url": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/01/2024-1_undergraduate_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "GKS-G (Beca del Gobierno de Corea, vía universidad)",
+      "cobertura": "Beca gubernamental; cobertura no detallada en la fuente consultada",
+      "convocatoria": "2026: 11 feb a 3 mar 2026; fechas de 2027 no verificadas",
+      "via_indesgua": false,
+      "url": "https://oia.hanyang.ac.kr/sub4_01/1814504",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Hanyang University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/hanyang-university/01.jpg",
+      "alt": "Campus de Hanyang University",
+      "autor": "HYH031277777",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hanyang_University_Erica_Campus_Fountain_(South_Korea)_-_2024.jpg"
+    },
+    {
+      "archivo": "assets/campus/hanyang-university/02.jpg",
+      "alt": "Campus de Hanyang University",
+      "autor": "Roci xu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Erica_campus_main_gate.jpg"
+    },
+    {
+      "archivo": "assets/campus/hanyang-university/03.jpg",
+      "alt": "Campus de Hanyang University",
+      "autor": "Piotrus",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Construction_of_Hanyang_University_ERICA_Station_for_Shin_Ansan_line.jpg"
+    },
+    {
+      "archivo": "assets/campus/hanyang-university/04.jpg",
+      "alt": "Campus de Hanyang University",
+      "autor": "Ddccxl",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hanyang_University_Erica.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Computer Science en la sede de Seúl se imparte en coreano (Korean Track); se necesita TOPIK 4 o similar para iniciar el grado. La opción en inglés cercana es Data Science."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula, el plazo y los requisitos vienen de la guía 2024 (Fall 2023); se marcan aproximados. Una página de terceros sugiere que la matrícula subió a más de 5.2 millones KRW por semestre en humanidades en 2026, así que ingeniería probablemente también subió."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación oficial para internacionales de pregrado.",
+    "costo_anual.vida": "La guía de admisión solo lista dormitorios (aprox. 1,100,000 a 2,600,000 KRW por semestre); no hay estimación anual de la universidad."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 155,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 102,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Hanyang University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

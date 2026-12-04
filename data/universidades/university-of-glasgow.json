@@ -1,111 +1,140 @@
 {
- "id": "university-of-glasgow",
- "nombre": "University of Glasgow",
- "ciudad": "Glasgow",
- "pais": "United Kingdom",
- "sitio_web": "https://www.gla.ac.uk/",
- "carreras": [
-  {
-   "nombre": "Computing Science BSc (Hons) (G400)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 4,
-   "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/"
+  "id": "university-of-glasgow",
+  "nombre": "University of Glasgow",
+  "ciudad": "Glasgow",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.gla.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "Computing Science BSc (Hons) (G400)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.gla.ac.uk/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.gla.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 33708,
+      "fuente": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa internacional publicada para Science, Engineering, Nursing y College of MVLS; Computing Science no figura por separado y se asume en esa categoría (confirmar con la universidad). 2026-27: GBP 33,210."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.gla.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.gla.ac.uk/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 80,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 92,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT (tests desde el 21 de enero de 2026)",
+      "fuente": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "La página del programa no detalla notas para internacionales ni si aceptan el bachillerato guatemalteco; quienes tienen calificaciones menores pueden pasar por Glasgow International College (foundation). Plazo para internacionales: 30 de junio. IELTS 6.5 global y no menos de 6.0 por habilidad; TOEFL iBT 92 global y no menos de 4.5 por subprueba, según la página. La vigencia máxima del examen es 2 años 5 meses al inicio del programa."
+  },
+  "becas": [
+    {
+      "nombre": "World Changers Global Excellence Scholarship",
+      "cobertura": "Descuento de GBP 10,000 al año en matrícula para estudiantes del College of Science & Engineering, mientras se mantenga progreso académico.",
+      "convocatoria": "Sin fecha verificada; ver página de becas.",
+      "via_indesgua": false,
+      "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "University of Glasgow campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-glasgow/01.jpg",
+      "alt": "Campus de University of Glasgow",
+      "autor": "The Integer Club",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Glasgow_University_Campus_(6881443707).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-glasgow/02.jpg",
+      "alt": "Campus de University of Glasgow",
+      "autor": "Atreides83",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:St_Gabriel%27s_Orthodox_Church_on_the_campus_of_the_University_of_Glasgow.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-glasgow/03.jpg",
+      "alt": "Campus de University of Glasgow",
+      "autor": "Richard Webb",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Strathclyde_campus_-_geograph.org.uk_-_7968757.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-glasgow/04.jpg",
+      "alt": "Campus de University of Glasgow",
+      "autor": "MrGRA",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Glasgow_University_Hospital.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Glasgow%20Gilbert%20Scott%20Building%20-%20Feb%202008.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula internacional alta (GBP 33,708 en 2027-28) y la carrera dura 4 años."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No está claro si el bachillerato guatemalteco basta para ingreso directo; hay ruta de foundation vía Glasgow International College."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 33708,
-   "fuente": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "GBP",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa internacional publicada para Science, Engineering, Nursing y College of MVLS; Computing Science no figura por separado y se asume en esa categoría (confirmar con la universidad). 2026-27: GBP 33,210."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 80,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 92,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic, TOEFL iBT (tests desde el 21 de enero de 2026)",
-   "fuente": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "La página del programa no detalla notas para internacionales ni si aceptan el bachillerato guatemalteco; quienes tienen calificaciones menores pueden pasar por Glasgow International College (foundation). Plazo para internacionales: 30 de junio. IELTS 6.5 global y no menos de 6.0 por habilidad; TOEFL iBT 92 global y no menos de 4.5 por subprueba, según la página. La vigencia máxima del examen es 2 años 5 meses al inicio del programa."
- },
- "becas": [
-  {
-   "nombre": "World Changers Global Excellence Scholarship",
-   "cobertura": "Descuento de GBP 10,000 al año en matrícula para estudiantes del College of Science & Engineering, mientras se mantenga progreso académico.",
-   "convocatoria": "Sin fecha verificada; ver página de becas.",
-   "via_indesgua": false,
-   "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "University of Glasgow campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Glasgow%20Gilbert%20Scott%20Building%20-%20Feb%202008.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula internacional alta (GBP 33,708 en 2027-28) y la carrera dura 4 años."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No está claro si el bachillerato guatemalteco basta para ingreso directo; hay ruta de foundation vía Glasgow International College."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
- }
 }

@@ -1,124 +1,153 @@
 {
- "id": "the-university-of-queensland",
- "nombre": "The University of Queensland",
- "ciudad": "Brisbane",
- "pais": "Australia",
- "sitio_web": "https://www.uq.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027"
+  "id": "the-university-of-queensland",
+  "nombre": "The University of Queensland",
+  "ciudad": "Brisbane",
+  "pais": "Australia",
+  "sitio_web": "https://www.uq.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uq.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uq.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 60952,
+      "fuente": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027-28",
+    "nota": "Cifra indicativa de 2027 para 16 unidades al año; UQ revisa las tarifas cada año y pueden subir. Año calendario 2027."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uq.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uq.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 40,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 87,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 6.5 (ninguna banda bajo 6), TOEFL iBT 87 (escuchar 19, leer 19, escribir 21, hablar 19), PTE 64, Cambridge CES 176; OET no se acepta",
+      "fuente": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Secundaria de Queensland Year 12 o equivalente con inglés y Mathematical Methods (Units 3 y 4, nivel C); se recomienda Specialist Mathematics. Puntaje de entrada: ATAR/rank 84 o IB 32 (menor ajustado ofertado en S1 2026); cumplirlo no garantiza el cupo. Inicio: semestre 1 el 22 feb 2027 (cierre 30 nov 2026) y semestre 2 el 26 jul 2027 (cierre 31 may 2027). No se verificó cómo se equipara el bachillerato guatemalteco."
+  },
+  "becas": [
+    {
+      "nombre": "UQ International Excellence Scholarship",
+      "cobertura": "Reducción de 25% de la matrícula por semestre durante el programa",
+      "convocatoria": "Sin solicitud aparte; se evalúa con la postulación y se notifica con la oferta",
+      "via_indesgua": false,
+      "url": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "UQ International High Achievers Award",
+      "cobertura": "Reducción de 20% de la matrícula por semestre durante el programa",
+      "convocatoria": "Sin solicitud aparte; se notifica con la oferta (no se confirmó si Guatemala es elegible)",
+      "via_indesgua": false,
+      "url": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "The University of Queensland campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/the-university-of-queensland/01.jpg",
+      "alt": "Campus de The University of Queensland",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Lake_at_the_University_of_Queensland,_St_Lucia_Campus,_03.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-queensland/02.jpg",
+      "alt": "Campus de The University of Queensland",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Australia_Post_Parcel_Lockers_at_the_University_of_Queensland_St_Lucia_Campus,_2021.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-queensland/03.jpg",
+      "alt": "Campus de The University of Queensland",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Alfresco_Study_Zone_by_the_Lake_at_the_University_of_Queensland,_St_Lucia_Campus,_2020.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-queensland/04.jpg",
+      "alt": "Campus de The University of Queensland",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Advanced_Engineering_Building,_Lake_at_the_University_of_Queensland,_St_Lucia_Campus,_2020.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UQ-SteeleBldg800.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El cierre de postulación para el semestre 1 de 2027 es el 30 de noviembre de 2026, a 10 días; el siguiente intake cierra el 31 de mayo de 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula muy alta (AUD 60,952 al año) que puede subir; las becas de UQ son reducciones de 20-25%, no cubren el total."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se confirmó la equivalencia del bachillerato guatemalteco con el Year 12 ni con el puntaje ATAR 84."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hay tasa de aceptación publicada; el ingreso depende del puntaje de entrada (ATAR 84 o IB 32 el menor admitido en S1 2026, sin etiquetar para internacionales).",
+    "costo_anual.vida": "UQ solo publica componentes (renta desde A$339 por semana en residencia, seguro OSHC cerca de A$1,200-1,400 al año); no da una cifra anual única. El visa exige demostrar A$29,710 al año según un resumen de búsqueda."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 60952,
-   "fuente": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027-28",
-  "nota": "Cifra indicativa de 2027 para 16 unidades al año; UQ revisa las tarifas cada año y pueden subir. Año calendario 2027."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 40,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 87,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS 6.5 (ninguna banda bajo 6), TOEFL iBT 87 (escuchar 19, leer 19, escribir 21, hablar 19), PTE 64, Cambridge CES 176; OET no se acepta",
-   "fuente": "https://study.uq.edu.au/study-options/programs/bachelor-computer-science-2559?year=2027",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Secundaria de Queensland Year 12 o equivalente con inglés y Mathematical Methods (Units 3 y 4, nivel C); se recomienda Specialist Mathematics. Puntaje de entrada: ATAR/rank 84 o IB 32 (menor ajustado ofertado en S1 2026); cumplirlo no garantiza el cupo. Inicio: semestre 1 el 22 feb 2027 (cierre 30 nov 2026) y semestre 2 el 26 jul 2027 (cierre 31 may 2027). No se verificó cómo se equipara el bachillerato guatemalteco."
- },
- "becas": [
-  {
-   "nombre": "UQ International Excellence Scholarship",
-   "cobertura": "Reducción de 25% de la matrícula por semestre durante el programa",
-   "convocatoria": "Sin solicitud aparte; se evalúa con la postulación y se notifica con la oferta",
-   "via_indesgua": false,
-   "url": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "UQ International High Achievers Award",
-   "cobertura": "Reducción de 20% de la matrícula por semestre durante el programa",
-   "convocatoria": "Sin solicitud aparte; se notifica con la oferta (no se confirmó si Guatemala es elegible)",
-   "via_indesgua": false,
-   "url": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "The University of Queensland campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UQ-SteeleBldg800.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El cierre de postulación para el semestre 1 de 2027 es el 30 de noviembre de 2026, a 10 días; el siguiente intake cierra el 31 de mayo de 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula muy alta (AUD 60,952 al año) que puede subir; las becas de UQ son reducciones de 20-25%, no cubren el total."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No se confirmó la equivalencia del bachillerato guatemalteco con el Year 12 ni con el puntaje ATAR 84."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No hay tasa de aceptación publicada; el ingreso depende del puntaje de entrada (ATAR 84 o IB 32 el menor admitido en S1 2026, sin etiquetar para internacionales).",
-  "costo_anual.vida": "UQ solo publica componentes (renta desde A$339 por semana en residencia, seguro OSHC cerca de A$1,200-1,400 al año); no da una cifra anual única. El visa exige demostrar A$29,710 al año según un resumen de búsqueda."
- }
 }

@@ -1,110 +1,139 @@
 {
- "id": "universit-de-montral",
- "nombre": "Université de Montréal",
- "ciudad": "Montreal",
- "pais": "Canada",
- "sitio_web": "https://www.umontreal.ca",
- "carreras": [
-  {
-   "nombre": "Baccalauréat en informatique",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "francés",
-   "duracion_anios": 3,
-   "url": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/"
+  "id": "universit-de-montral",
+  "nombre": "Université de Montréal",
+  "ciudad": "Montreal",
+  "pais": "Canada",
+  "sitio_web": "https://www.umontreal.ca",
+  "carreras": [
+    {
+      "nombre": "Baccalauréat en informatique",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "francés",
+      "duracion_anios": 3,
+      "url": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.umontreal.ca"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.umontreal.ca"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 32164,
+      "fuente": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "CAD",
+    "anio_academico": "2025-26",
+    "nota": "La página del programa estima 16 082,02 CAD por trimestre completo de 15 créditos (matrícula 15 386,40 más 695,62 de otros cargos), cifra de 2025-26; el valor anual son 2 trimestres. No se encontró la tarifa 2027-28. La bolsa de exención de UdeM puede reducirla."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.umontreal.ca"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.umontreal.ca"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 162,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Programa en francés: B2 mínimo en una prueba reconocida. Cote R mínima 25 para el colegial de Quebec; los diplomas de fuera de Quebec se evalúan según país (la página lista países como Francia y Bélgica y el Bachillerato Internacional; no se verificó el bachillerato guatemalteco). Plazo de la prueba de francés para estudios fuera de Quebec: 15 feb 2027; las solicitudes abren el 1 abr 2027. Depósito de 1 000 CAD tras aceptar la oferta. Desde invierno 2026 hay una nueva exigencia de francés al ingreso."
+  },
+  "becas": [
+    {
+      "nombre": "Bourse d'exemption pour étudiants internationaux",
+      "cobertura": "Reduce la matrícula internacional; la página oficial no da el monto",
+      "convocatoria": "Automática tras recibir la oferta de admisión, sin formulario",
+      "via_indesgua": false,
+      "url": "https://admission.umontreal.ca/admission/vous-etes/etudiant-a-linternational/",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Université de Montréal campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universit-de-montral/01.jpg",
+      "alt": "Campus de Université de Montréal",
+      "autor": "Comm2021sles",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UdeM_Laval.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-de-montral/02.jpg",
+      "alt": "Campus de Université de Montréal",
+      "autor": "François Cartier",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Laval_ca_1970.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-de-montral/03.jpg",
+      "alt": "Campus de Université de Montréal",
+      "autor": "Photos institutionnelle - Université du Québec à Montréal",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Lucie_Sauv%C3%A9_(Professeure,_Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Montr%C3%A9al).jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-de-montral/04.jpg",
+      "alt": "Campus de Université de Montréal",
+      "autor": "art_inthecity from Montréal, CA",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_de_l%27Universit%C3%A9_de_Montr%C3%A9al_(5888180286).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9%20de%20Montr%C3%A9al%2C%20Pavillon%20Roger-Gaudry.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa en francés: exige B2 en una prueba reconocida; no se encontró un bachillerato en informática en inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las fechas límite publicadas son contradictorias entre páginas (1 abr, 1 feb); confirmar con el programa antes de aplicar."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UdeM no publica tasa de aceptación para el bachillerato en informática; se buscó en la página del programa y en admission.umontreal.ca."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 32164,
-   "fuente": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "CAD",
-  "anio_academico": "2025-26",
-  "nota": "La página del programa estima 16 082,02 CAD por trimestre completo de 15 créditos (matrícula 15 386,40 más 695,62 de otros cargos), cifra de 2025-26; el valor anual son 2 trimestres. No se encontró la tarifa 2027-28. La bolsa de exención de UdeM puede reducirla."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 162,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Programa en francés: B2 mínimo en una prueba reconocida. Cote R mínima 25 para el colegial de Quebec; los diplomas de fuera de Quebec se evalúan según país (la página lista países como Francia y Bélgica y el Bachillerato Internacional; no se verificó el bachillerato guatemalteco). Plazo de la prueba de francés para estudios fuera de Quebec: 15 feb 2027; las solicitudes abren el 1 abr 2027. Depósito de 1 000 CAD tras aceptar la oferta. Desde invierno 2026 hay una nueva exigencia de francés al ingreso."
- },
- "becas": [
-  {
-   "nombre": "Bourse d'exemption pour étudiants internationaux",
-   "cobertura": "Reduce la matrícula internacional; la página oficial no da el monto",
-   "convocatoria": "Automática tras recibir la oferta de admisión, sin formulario",
-   "via_indesgua": false,
-   "url": "https://admission.umontreal.ca/admission/vous-etes/etudiant-a-linternational/",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Université de Montréal campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9%20de%20Montr%C3%A9al%2C%20Pavillon%20Roger-Gaudry.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa en francés: exige B2 en una prueba reconocida; no se encontró un bachillerato en informática en inglés."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las fechas límite publicadas son contradictorias entre páginas (1 abr, 1 feb); confirmar con el programa antes de aplicar."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "UdeM no publica tasa de aceptación para el bachillerato en informática; se buscó en la página del programa y en admission.umontreal.ca."
- }
 }

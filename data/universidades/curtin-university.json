@@ -1,79 +1,154 @@
 {
- "id": "curtin-university",
- "nombre": "Curtin University",
- "ciudad": "Perth",
- "pais": "Australia",
- "sitio_web": "https://www.curtin.edu.au",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.curtin.edu.au"
+  "id": "curtin-university",
+  "nombre": "Curtin University",
+  "ciudad": "Perth",
+  "pais": "Australia",
+  "sitio_web": "https://www.curtin.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computing (major Computer Science)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.curtin.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 45112,
+      "fuente": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027",
+    "nota": "Tarifa indicativa del primer año con carga de 200 créditos (2026: 41.012 AUD). Varía según las unidades elegidas. Total del curso indicativo 135.336 AUD.",
+    "vida": {
+      "valor": 24700,
+      "fuente": "https://www.curtin.edu.au/study/international-students/living-australia/",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.curtin.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 189,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic 6.0 global, mínimo 6.0 en cada banda (página del curso); también aceptan TOEFL iBT, PTE y Duolingo según la tabla oficial de Curtin",
+      "fuente": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "ATAR 80 o equivalente internacional; Computer Science exige matemáticas con cálculo; inglés cumplido. Código CRICOS 0100817. Visa de estudiante 500 exige probar fondos de vida (29.710 AUD según guías externas). No verifiqué la equivalencia del bachillerato guatemalteco; Curtin la evalúa por país. La página general de Curtin habla de IELTS 6.5 para algunos cursos; la del curso dice 6.0. No verifiqué el puntaje TOEFL para este curso."
+  },
+  "becas": [
+    {
+      "nombre": "John Curtin Excellence Scholarship",
+      "cobertura": "40% de la tuition",
+      "convocatoria": "Según la página del curso",
+      "via_indesgua": false,
+      "url": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Merit Scholarship",
+      "cobertura": "20% de la tuition",
+      "convocatoria": "Según la página del curso",
+      "via_indesgua": false,
+      "url": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Global Future Leaders Scholarship",
+      "cobertura": "Crédito único de 10.000 AUD en tuition",
+      "convocatoria": "Según la página del curso",
+      "via_indesgua": false,
+      "url": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-computing--b-comp/?region=int",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Curtin University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/curtin-university/01.jpg",
+      "alt": "Campus de Curtin University",
+      "autor": "Evad37",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:E37_Railway_Square_precinct,_Midland_(April_2019)_35.JPG"
+    },
+    {
+      "archivo": "assets/campus/curtin-university/02.jpg",
+      "alt": "Campus de Curtin University",
+      "autor": "Evad37",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:E37_Railway_Square_precinct,_Midland_(April_2019)_34.JPG"
+    },
+    {
+      "archivo": "assets/campus/curtin-university/03.jpg",
+      "alt": "Campus de Curtin University",
+      "autor": "Orderinchaos",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Curtin_building_208_path.jpg"
+    },
+    {
+      "archivo": "assets/campus/curtin-university/04.jpg",
+      "alt": "Campus de Curtin University",
+      "autor": "Orderinchaos",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Curtin_building_401_from_NW.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Curtin%20University%20from%20Edinburgh%20Oval.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No existe un 'Bachelor of Science in Computer Science' en Curtin; el programa usado es el Bachelor of Computing con major en Computer Science. Costo de vida de 24.700 AUD sale de 475 AUD por semana recomendada por Curtin x 52."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Curtin no publica tasa de aceptación; solo pide ATAR 80 o equivalente (buscado en la página del curso)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 189,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Curtin University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Curtin%20University%20from%20Edinburgh%20Oval.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

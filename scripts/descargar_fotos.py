@@ -13,6 +13,8 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -26,9 +28,17 @@ LICENCIAS_ABIERTAS = ("cc by", "cc0", "public domain", "pd")
 
 
 def pedir(url: str) -> bytes:
+    """Pide con pausa entre llamadas; si Commons responde 429, espera y reintenta."""
     solicitud = urllib.request.Request(url, headers={"User-Agent": AGENTE})
-    with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
-        return respuesta.read()
+    for intento in range(4):
+        time.sleep(1)
+        try:
+            with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
+                return respuesta.read()
+        except urllib.error.HTTPError as error:
+            if error.code != 429 or intento == 3:
+                raise
+            time.sleep(int(error.headers.get("Retry-After") or 0) or 30 * (intento + 1))
 
 
 def limpiar(texto: str) -> str:

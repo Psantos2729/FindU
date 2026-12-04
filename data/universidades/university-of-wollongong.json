@@ -1,79 +1,122 @@
 {
- "id": "university-of-wollongong",
- "nombre": "University of Wollongong",
- "ciudad": "Wollongong",
- "pais": "Australia",
- "sitio_web": "https://www.uow.edu.au",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uow.edu.au"
+  "id": "university-of-wollongong",
+  "nombre": "University of Wollongong",
+  "ciudad": "Wollongong",
+  "pais": "Australia",
+  "sitio_web": "https://www.uow.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science (códigos CRICOS 012088K)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.uow.edu.au/study/courses/bachelor-of-computer-science/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uow.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 42816,
+      "fuente": "https://www.uow.edu.au/study/courses/bachelor-of-computer-science/",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2026",
+    "nota": "La página oficial da 21,408 AUD por sesión y 128,448 AUD por el programa de 3 años; anual = 2 sesiones (cálculo propio: 128,448 / 3). La cifra de 2027 no se mostró."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uow.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 195,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "IELTS",
+      "aceptados": "IELTS Académico 6.0 general y 6.0 en cada parte; o UOW College English for Tertiary Studies",
+      "fuente": "https://www.uow.edu.au/study/courses/bachelor-of-computer-science/",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "ATAR de referencia 75 (nacional). Para internacionales, solicitud en línea; el plazo para el ingreso 2026 fue el 9 de diciembre de 2025. Si el bachillerato guatemalteco se acepta directo o exige año previo no se confirmó. Ingreso en otoño y primavera; además hay OSHC y SSAF aparte."
+  },
+  "becas": [
+    {
+      "nombre": "University Excellence Scholarship",
+      "cobertura": "30 % de descuento en matrícula por la duración mínima",
+      "convocatoria": "Ingreso 2027; automática, sin solicitud",
+      "via_indesgua": false,
+      "url": "https://www.uow.edu.au/study/scholarships/international/university-excellence-scholarships/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "UOW Future Leaders Scholarship",
+      "cobertura": "100 % de la matrícula hasta 4 años",
+      "convocatoria": "Cupo limitado; solicitud con CV y declaración; promedio de 75 o más",
+      "via_indesgua": false,
+      "url": "https://www.uow.edu.au/study/scholarships/international/uow-future-leaders-scholarship/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Country Scholarship",
+      "cobertura": "20 % de descuento en matrícula",
+      "convocatoria": "Solo para países de una lista; si Guatemala está en ella no se verificó",
+      "via_indesgua": false,
+      "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "University of Wollongong campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-wollongong/01.jpg",
+      "alt": "Campus de University of Wollongong",
+      "autor": "Jynorkh",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UOWD_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UOW%20Smart%20Infrastructure%20Facility.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula internacional superior a 42,000 AUD al año, sin contar seguro de salud (OSHC) ni cuota estudiantil (SSAF)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UOW no publica tasa de aceptación; la página muestra solo el perfil de ingreso (45 % de la cohorte son internacionales).",
+    "costo_anual.vida": "UOW no publicó una cifra de costo de vida en la página del curso."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 195,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Wollongong campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UOW%20Smart%20Infrastructure%20Facility.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

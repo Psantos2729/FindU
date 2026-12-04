@@ -1,114 +1,143 @@
 {
- "id": "university-of-surrey",
- "nombre": "University of Surrey",
- "ciudad": "Guildford",
- "pais": "United Kingdom",
- "sitio_web": "https://www.surrey.ac.uk",
- "carreras": [
-  {
-   "nombre": "BSc (Hons) Computer Science",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.surrey.ac.uk/undergraduate/computer-science"
+  "id": "university-of-surrey",
+  "nombre": "University of Surrey",
+  "ciudad": "Guildford",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.surrey.ac.uk",
+  "carreras": [
+    {
+      "nombre": "BSc (Hons) Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.surrey.ac.uk/undergraduate/computer-science"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.surrey.ac.uk"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.surrey.ac.uk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 28100,
+      "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa overseas para entrada en septiembre 2027. Con año de práctica son 4 años; el año de práctica cuesta 2.010 GBP."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.surrey.ac.uk"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.surrey.ac.uk"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 246,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic (6.0 global, 5.5 por componente); se aceptan otras pruebas",
+      "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta típica A-levels ABB (BSc) o CCC con año de fundación; IB 33 puntos con Matemáticas HL5/SL6 (29 para fundación). No se mencionan SAT/AP. No se verificó si el bachillerato guatemalteco se acepta directamente o exige año de fundación. No se obtuvo cifra TOEFL iBT."
+  },
+  "becas": [
+    {
+      "nombre": "Vice-Chancellor's Future Leaders Award",
+      "cobertura": "7.500 GBP de descuento en matrícula",
+      "convocatoria": "Pregrado internacional; consultar plazos 2027 en la web de becas de Surrey",
+      "via_indesgua": false,
+      "url": "https://www.surrey.ac.uk/undergraduate/computer-science",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "University of Surrey campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-surrey/01.jpg",
+      "alt": "Campus de University of Surrey",
+      "autor": "Mr Ignavy",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Surrey_campus_-_geograph.org.uk_-_7947909.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-surrey/02.jpg",
+      "alt": "Campus de University of Surrey",
+      "autor": "Mr Ignavy",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Surrey_campus_-_geograph.org.uk_-_7947910.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-surrey/03.jpg",
+      "alt": "Campus de University of Surrey",
+      "autor": "Mertbiol",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Forge,_University_for_the_Creative_Arts_(Farnham_Campus),_Surrey_-_September_2025_-_03.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-surrey/04.jpg",
+      "alt": "Campus de University of Surrey",
+      "autor": "Mertbiol",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_Quad,_University_for_the_Creative_Arts_(Farnham_Campus),_Surrey_-_September_2025_-_01.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UniSSoM.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El plan con año de foundation (4 años) probablemente aplica a bachilleratos sin A-levels/IB; confirmar con admisiones."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Surrey no publica tasa de aceptación; no apareció en la página del programa ni en la búsqueda."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 28100,
-   "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "GBP",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa overseas para entrada en septiembre 2027. Con año de práctica son 4 años; el año de práctica cuesta 2.010 GBP."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 246,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": null,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.0,
-   "examen": "IELTS",
-   "aceptados": "IELTS Academic (6.0 global, 5.5 por componente); se aceptan otras pruebas",
-   "fuente": "https://www.surrey.ac.uk/undergraduate/computer-science",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Oferta típica A-levels ABB (BSc) o CCC con año de fundación; IB 33 puntos con Matemáticas HL5/SL6 (29 para fundación). No se mencionan SAT/AP. No se verificó si el bachillerato guatemalteco se acepta directamente o exige año de fundación. No se obtuvo cifra TOEFL iBT."
- },
- "becas": [
-  {
-   "nombre": "Vice-Chancellor's Future Leaders Award",
-   "cobertura": "7.500 GBP de descuento en matrícula",
-   "convocatoria": "Pregrado internacional; consultar plazos 2027 en la web de becas de Surrey",
-   "via_indesgua": false,
-   "url": "https://www.surrey.ac.uk/undergraduate/computer-science",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "University of Surrey campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UniSSoM.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El plan con año de foundation (4 años) probablemente aplica a bachilleratos sin A-levels/IB; confirmar con admisiones."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Surrey no publica tasa de aceptación; no apareció en la página del programa ni en la búsqueda."
- }
 }

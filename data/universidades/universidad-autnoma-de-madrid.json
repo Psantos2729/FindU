@@ -1,102 +1,131 @@
 {
- "id": "universidad-autnoma-de-madrid",
- "nombre": "Universidad Autónoma de Madrid",
- "ciudad": "Madrid",
- "pais": "Spain",
- "sitio_web": "https://www.uam.es",
- "carreras": [
-  {
-   "nombre": "Grado en Ingeniería Informática",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "español",
-   "duracion_anios": 4,
-   "url": "https://www.uam.es/uam/informatica"
+  "id": "universidad-autnoma-de-madrid",
+  "nombre": "Universidad Autónoma de Madrid",
+  "ciudad": "Madrid",
+  "pais": "Spain",
+  "sitio_web": "https://www.uam.es",
+  "carreras": [
+    {
+      "nombre": "Grado en Ingeniería Informática",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "español",
+      "duracion_anios": 4,
+      "url": "https://www.uam.es/uam/informatica"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uam.es"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uam.es"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 7714,
+      "fuente": "https://www.uam.es/uam/informatica",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Precio aproximado del curso en primera matrícula para estudiantes extracomunitarios que publica la página del grado (240 ECTS en total)."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uam.es"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uam.es"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 226,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uam.es/uam/informatica",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Acceso por nota; nota de corte 2026-27 de 10,531 sobre 14, muy alta. Requisitos específicos para extranjeros no detallados en la página; hay formulario de contacto 'Admisión para estudiantes extranjeros'."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universidad Autónoma de Madrid campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universidad-autnoma-de-madrid/01.jpg",
+      "alt": "Campus de Universidad Autónoma de Madrid",
+      "autor": "Zarateman",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_de_la_Universidad_Aut%C3%B3noma_de_Madrid_(UAM)-Rectorado_1.JPG"
+    },
+    {
+      "archivo": "assets/campus/universidad-autnoma-de-madrid/02.jpg",
+      "alt": "Campus de Universidad Autónoma de Madrid",
+      "autor": "Zarateman",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_de_la_Universidad_Aut%C3%B3noma_de_Madrid_(UAM)_05.JPG"
+    },
+    {
+      "archivo": "assets/campus/universidad-autnoma-de-madrid/03.jpg",
+      "alt": "Campus de Universidad Autónoma de Madrid",
+      "autor": "Zarateman",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_de_la_Universidad_Aut%C3%B3noma_de_Madrid_(UAM)_21.JPG"
+    },
+    {
+      "archivo": "assets/campus/universidad-autnoma-de-madrid/04.jpg",
+      "alt": "Campus de Universidad Autónoma de Madrid",
+      "autor": "Zarateman",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_de_la_Universidad_Aut%C3%B3noma_de_Madrid_(UAM)-Rectorado_2.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid%20-%20Campus%20de%20la%20Universidad%20Aut%C3%B3noma%20de%20Madrid%20%28UAM%29-Rectorado%201.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Grado impartido en español y con nota de corte alta (10,531)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La misma cifra de 7.714 EUR aparecía en la versión 2025-26 de la página; puede no estar actualizada."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontró convocatoria específica de pregrado para internacionales en dos intentos.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de corte 10,531 (curso 2026-27)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 7714,
-   "fuente": "https://www.uam.es/uam/informatica",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Precio aproximado del curso en primera matrícula para estudiantes extracomunitarios que publica la página del grado (240 ECTS en total)."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 226,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.uam.es/uam/informatica",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Acceso por nota; nota de corte 2026-27 de 10,531 sobre 14, muy alta. Requisitos específicos para extranjeros no detallados en la página; hay formulario de contacto 'Admisión para estudiantes extranjeros'."
- },
- "becas": [],
- "fotos_busqueda": "Universidad Autónoma de Madrid campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid%20-%20Campus%20de%20la%20Universidad%20Aut%C3%B3noma%20de%20Madrid%20%28UAM%29-Rectorado%201.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Grado impartido en español y con nota de corte alta (10,531)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La misma cifra de 7.714 EUR aparecía en la versión 2025-26 de la página; puede no estar actualizada."
-  }
- ],
- "sin_dato": {
-  "becas": "No se encontró convocatoria específica de pregrado para internacionales en dos intentos.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de corte 10,531 (curso 2026-27)."
- }
 }

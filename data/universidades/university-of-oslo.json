@@ -1,80 +1,130 @@
 {
- "id": "university-of-oslo",
- "nombre": "University of Oslo",
- "ciudad": "Oslo",
- "pais": "Norway",
- "sitio_web": "https://www.uio.no/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uio.no/"
+  "id": "university-of-oslo",
+  "nombre": "University of Oslo",
+  "ciudad": "Oslo",
+  "pais": "Norway",
+  "sitio_web": "https://www.uio.no/",
+  "carreras": [
+    {
+      "nombre": "Technology Systems: Science and Engineering (bachelor; programa más cercano en inglés, no es CS puro)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.uio.no/english/studies/programmes/technology-systems/index.html"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uio.no/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 218000,
+      "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "NOK",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa para no UE/EEE/Suiza, por año de estudio, ajustada anualmente. Aparte: cuota de semestre de unos 960 NOK.",
+    "vida": {
+      "valor": 183000,
+      "fuente": "https://www.uio.no/english/student-life/budget/",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uio.no/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 131,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Bachillerato más matemáticas equivalentes a R1 (AS-level) y una ciencia (física, química o biología). Exento de noruego solo en este programa; los demás bachelors de UiO, incluida informática, exigen noruego. Algunos países piden 1 o 2 años de educación superior (lista GSU de hkdir.no); no se verificó Guatemala. Portal abre el 15 de octubre, plazo 1 de diciembre, resultados en abril, inicio en agosto. Para visa hay que demostrar unos 170,368 NOK por año. Sin puntajes publicados en esa página."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Oslo campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-oslo/01.jpg",
+      "alt": "Campus de University of Oslo",
+      "autor": "GAD",
+      "licencia": "CC BY-SA 3.0 no",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Fontene_universitetet_oslo_id_165745.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-oslo/02.jpg",
+      "alt": "Campus de University of Oslo",
+      "autor": "Helge Høifødt",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitetet_i_Oslo_Blindern_plassen_foran_Frederikke.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-oslo/03.jpg",
+      "alt": "Campus de University of Oslo",
+      "autor": "Lars Krogh Berg",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_by_night.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-oslo/04.jpg",
+      "alt": "Campus de University of Oslo",
+      "autor": "Lars Krogh Berg",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_by_night_2.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20University%20of%20Oslo.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El único bachelor en inglés de UiO es Technology Systems, que no es Computer Science; los bachelors de informática (p. ej. Programming and System Architecture) se imparten en noruego y exigen noruego documentado."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de 218,000 NOK al año (más de 20,000 USD) para no UE/EEE; con visa se exige demostrar fondos adicionales (170,368 NOK)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se confirmó si el programa incluye contenidos de computación; la página del programa no lista cursos."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontraron becas de pregrado para estudiantes no UE/EEE en las páginas revisadas; el Quota Scheme no se verificó.",
+    "aceptacion.tasa_pct": "UiO no publica tasa de aceptación para este programa; se buscó en uio.no y en hkdir/samordna opptak sin cifra."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 131,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Oslo campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20University%20of%20Oslo.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

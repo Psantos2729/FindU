@@ -6,13 +6,13 @@
  "sitio_web": "https://iitg.ac.in",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "B.Tech en Computer Science and Engineering",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://iitg.ac.in"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://iitg.ac.in/acad/admission/bachelor/disciplines.php"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -26,11 +26,13 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 600000,
+   "fuente": "https://iitg.ac.in/acad/admission/imp_info/fee.php",
+   "verificado_en": "2026-12-04"
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "INR",
+  "anio_academico": "2026-27",
+  "nota": "Tuition de extranjeros de países no SAARC: 3,00,000 INR por semestre (1,50,000 para SAARC); anual = 2 semestres. No incluye cuotas de hostal, mess y otras (unas 46,602 INR por semestre para hosteleros). Guatemala es no SAARC."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -58,8 +60,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "El B.Tech de IIT Guwahati se asigna por JEE (Advanced) y consejería JoSAA. No se confirmó en fuentes oficiales una vía para extranjeros a pregrado; DASA (vía para extranjeros) no cubre los IIT según el sitio de DASA y fuentes secundarias. La instrucción es en inglés; no se halló un mínimo oficial."
  },
  "becas": [],
  "fotos_busqueda": "Indian Institute of Technology Guwahati campus",
@@ -67,13 +69,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IITG%20acad%20complex.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "No se pudo confirmar una vía de admisión de pregrado para extranjeros en IIT Guwahati: DASA es para NIT y otros institutos que no son IIT, y el B.Tech depende de JEE Advanced. Verificar con acad_admission@iitg.ac.in."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Los montos de tuition de extranjeros son por semestre (3,00,000 INR no SAARC), mucho más altos que los de estudiantes indios."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No se encontró beca de pregrado para extranjeros en IIT Guwahati (ICCR y otras no se confirmaron en fuentes oficiales).",
+  "aceptacion.tasa_pct": "No se encontró tasa de aceptación para extranjeros; el ingreso al B.Tech se decide por rango en JEE Advanced.",
+  "costo_anual.vida": "IIT Guwahati no publica un costo de vida anual; solo el desglose de cuotas por semestre."
  }
 }

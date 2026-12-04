@@ -1,111 +1,140 @@
 {
- "id": "deakin-university",
- "nombre": "Deakin University",
- "ciudad": "Burwood",
- "pais": "Australia",
- "sitio_web": "https://www.deakin.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science (Burwood, Melbourne)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.deakin.edu.au/course/bachelor-computer-science-international"
+  "id": "deakin-university",
+  "nombre": "Deakin University",
+  "ciudad": "Burwood",
+  "pais": "Australia",
+  "sitio_web": "https://www.deakin.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science (Burwood, Melbourne)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.deakin.edu.au/course/bachelor-computer-science-international"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.deakin.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.deakin.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 43800,
+      "fuente": "https://www.deakin.edu.au/course/bachelor-computer-science-international",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027",
+    "nota": "Estimado oficial por 1 año a tiempo completo (8 puntos de crédito) para ingreso 2027; Deakin sube las tarifas cada enero. Excluye libros y equipo."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.deakin.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.deakin.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 227,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic, TOEFL iBT (69 con Writing 21 según guía 2027), otros equivalentes; también estudios previos en inglés",
+      "fuente": "https://www.deakin.edu.au/international-students/entry-requirements/english",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ingreso por notas del secundario/equivalente; no se verificó la conversión del bachillerato guatemalteco ni plazos 2027 (la página de la carrera devolvió 403). Campus Burwood. IELTS 6.0 general sin banda menor a 6.0 (cifra vista en página de Deakin para carrera de TI y tabla general de pregrado; no se leyó la página exacta de CS porque devolvió 403). TOEFL 69 en escala 0-120."
+  },
+  "becas": [
+    {
+      "nombre": "Vice-Chancellor's International Scholarship",
+      "cobertura": "Reducción de matrícula del 100% o 50% por la duración normal de la carrera",
+      "convocatoria": "No verificada",
+      "via_indesgua": false,
+      "url": "https://www.deakin.edu.au/international-students/fees-and-scholarships",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Deakin University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/deakin-university/01.jpg",
+      "alt": "Campus de Deakin University",
+      "autor": "No machine-readable author provided. Donaldytong assumed (based on copyright claims).",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Deakin_University_Burwood_Campus_(Central).jpg"
+    },
+    {
+      "archivo": "assets/campus/deakin-university/02.jpg",
+      "alt": "Campus de Deakin University",
+      "autor": "Bob T",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Deakin_University_Burwood_Campus_Aerial_Panorama.jpg"
+    },
+    {
+      "archivo": "assets/campus/deakin-university/03.jpg",
+      "alt": "Campus de Deakin University",
+      "autor": "Donaldytong",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Deakin_University_Burwood_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/deakin-university/04.jpg",
+      "alt": "Campus de Deakin University",
+      "autor": "wanderingchina",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Deakin_University_Burwood_Campus_from_the_Sky_-_panoramio.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Deakin%20University%20Burwood%20Campus.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula muy alta (43,800 AUD por año en 2027), sin contar visa y costo de vida en Melbourne; sin beca sería inviable."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las tarifas suben cada enero; la cifra de 2027 es estimada."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Deakin no publica tasa de aceptación por programa."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 43800,
-   "fuente": "https://www.deakin.edu.au/course/bachelor-computer-science-international",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027",
-  "nota": "Estimado oficial por 1 año a tiempo completo (8 puntos de crédito) para ingreso 2027; Deakin sube las tarifas cada enero. Excluye libros y equipo."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 227,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": null,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.0,
-   "examen": "IELTS",
-   "aceptados": "IELTS Academic, TOEFL iBT (69 con Writing 21 según guía 2027), otros equivalentes; también estudios previos en inglés",
-   "fuente": "https://www.deakin.edu.au/international-students/entry-requirements/english",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Ingreso por notas del secundario/equivalente; no se verificó la conversión del bachillerato guatemalteco ni plazos 2027 (la página de la carrera devolvió 403). Campus Burwood. IELTS 6.0 general sin banda menor a 6.0 (cifra vista en página de Deakin para carrera de TI y tabla general de pregrado; no se leyó la página exacta de CS porque devolvió 403). TOEFL 69 en escala 0-120."
- },
- "becas": [
-  {
-   "nombre": "Vice-Chancellor's International Scholarship",
-   "cobertura": "Reducción de matrícula del 100% o 50% por la duración normal de la carrera",
-   "convocatoria": "No verificada",
-   "via_indesgua": false,
-   "url": "https://www.deakin.edu.au/international-students/fees-and-scholarships",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Deakin University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Deakin%20University%20Burwood%20Campus.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula muy alta (43,800 AUD por año en 2027), sin contar visa y costo de vida en Melbourne; sin beca sería inviable."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las tarifas suben cada enero; la cifra de 2027 es estimada."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Deakin no publica tasa de aceptación por programa."
- }
 }

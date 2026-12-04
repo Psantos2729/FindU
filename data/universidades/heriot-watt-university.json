@@ -1,79 +1,150 @@
 {
- "id": "heriot-watt-university",
- "nombre": "Heriot-Watt University",
- "ciudad": "Edinburgh",
- "pais": "United Kingdom",
- "sitio_web": "https://www.hw.ac.uk/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hw.ac.uk/"
+  "id": "heriot-watt-university",
+  "nombre": "Heriot-Watt University",
+  "ciudad": "Edinburgh",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.hw.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "BSc (Hons) Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.hw.ac.uk/study/uk/undergraduate/computer-science-bsc.htm"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.hw.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 26840,
+      "fuente": "https://www.hw.ac.uk/study/uk/undergraduate/computer-science-bsc.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa internacional para ingreso septiembre 2027 según la página del programa. Para 2026-27 fuentes secundarias indican 25,808 GBP. Duración 3-4 años (4 en Escocia).",
+    "vida": {
+      "valor": 8500,
+      "fuente": "https://www.hw.ac.uk/study/fees-and-funding/financial-support",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hw.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 325,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.hw.ac.uk/study/uk/undergraduate/computer-science-bsc.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 4,
+      "escala": "1-6",
+      "minimo_escala_anterior": 79,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.0 sin banda menor a 5.5; TOEFL iBT 79 (reading 18, listening 17, speaking 20, writing 21) para pruebas anteriores al 21 enero 2026; nuevo TOEFL 4 global sin sección bajo 4 (writing 4.5) desde esa fecha",
+      "fuente": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Entrada estándar: Highers ABBB, A-Levels BBC o IB 28 puntos con Matemáticas nivel superior 5. Para bachillerato guatemalteco no hay requisito publicado; hay que consultar el equivalente por la oficina de admisiones. Solicitud por UCAS (plazo principal habitual enero). Sin SAT. Para visa de estudiante se exige una prueba SELT (por ejemplo IELTS UKVI)."
+  },
+  "becas": [
+    {
+      "nombre": "Americas and Europe (Non-EU) Scholarship",
+      "cobertura": "3,000 a 5,000 GBP por año de estudio, por mérito (residentes de América del Norte, Central y del Sur)",
+      "convocatoria": "Página oficial: plazo 4 diciembre 2026, solo para ingreso enero 2027; la convocatoria septiembre 2027 no estaba publicada",
+      "via_indesgua": false,
+      "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/americas-and-europe-non-eu-scholarship",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "International Merit Scholarship",
+      "cobertura": "Premio de mérito a estudiantes internacionales; el monto varía por región",
+      "convocatoria": "Sin fechas publicadas para 2027; consultar al Regional Team Manager",
+      "via_indesgua": false,
+      "url": "https://hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Heriot-Watt University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/heriot-watt-university/01.jpg",
+      "alt": "Campus de Heriot-Watt University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Lena_Wilson_and_FM_open_new_%C2%A335m_Heriot-Watt_campus_in_Dubai.jpg"
+    },
+    {
+      "archivo": "assets/campus/heriot-watt-university/02.jpg",
+      "alt": "Campus de Heriot-Watt University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:FM_opens_new_%C2%A335m_Heriot-Watt_campus_in_Dubai_(6308639966).jpg"
+    },
+    {
+      "archivo": "assets/campus/heriot-watt-university/03.jpg",
+      "alt": "Campus de Heriot-Watt University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:FM_opens_new_%C2%A335m_Heriot-Watt_campus_in_Dubai_(6308150457).jpg"
+    },
+    {
+      "archivo": "assets/campus/heriot-watt-university/04.jpg",
+      "alt": "Campus de Heriot-Watt University",
+      "autor": "Scottish Government",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:FM_opens_new_%C2%A335m_Heriot-Watt_campus_in_Dubai_(6308639976).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Heriot%20Watt%20University%20Scottish%20Borders%20Campus%20-%20geograph.org.uk%20-%20210840.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El costo total del bachelor de 4 años ronda 100,000 GBP solo en matrícula, con aumentos anuales posibles; la beca para latinoamericanos cubre un máximo de 5,000 GBP por año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La web no publica criterios para bachillerato guatemalteco; hay que confirmar equivalencia antes de aplicar."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Heriot-Watt no publica tasa de aceptación del programa; se buscó en hw.ac.uk y en UCAS sin cifra."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 325,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Heriot-Watt University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Heriot%20Watt%20University%20Scottish%20Borders%20Campus%20-%20geograph.org.uk%20-%20210840.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

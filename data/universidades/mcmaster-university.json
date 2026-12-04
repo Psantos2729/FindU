@@ -1,79 +1,156 @@
 {
- "id": "mcmaster-university",
- "nombre": "McMaster University",
- "ciudad": "Hamilton",
- "pais": "Canada",
- "sitio_web": "https://www.mcmaster.ca",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mcmaster.ca"
+  "id": "mcmaster-university",
+  "nombre": "McMaster University",
+  "ciudad": "Hamilton",
+  "pais": "Canada",
+  "sitio_web": "https://www.mcmaster.ca",
+  "carreras": [
+    {
+      "nombre": "Computer Science (Level I, BSc/BASc, Faculty of Engineering/Science según listado)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/future-international-undergraduate-students/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.mcmaster.ca"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 56232.6,
+      "fuente": "https://financial-affairs.mcmaster.ca/app/uploads/2024/01/Final-2023-24-2024-25-Tuition-Fee-Schedule-May-30-2023.pdf",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "CAD",
+    "anio_academico": "2025-26",
+    "nota": "Cifra PROYECTADA en el calendario de matrícula del Office of Financial Affairs para Computer Science nivel 1 (internacional, anual). El calendario oficial 2026-27 es una hoja de cálculo que no se pudo abrir. Un agregador cita 59.606 CAD, sin confirmar."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mcmaster.ca"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 174,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 86,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL 86, IELTS 6.5, Duolingo 120, PTE 60 (fuente no oficial)",
+      "fuente": "https://collegedunia.com/canada/university/40-mcmaster-university-hamilton/bachelor-of-science-bs-computer-science-3562",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Promedio de admisión por programa. Plazo de solicitud 15 enero 2027, suplemento 28 enero 2027 y documentos 1 abril 2027 (fuente no oficial: uni2study). Reconocimiento del bachillerato guatemalteco no verificado. Cifras de un agregador; confirmar en el sitio de McMaster."
+  },
+  "becas": [
+    {
+      "nombre": "McMaster University Award of Excellence",
+      "cobertura": "35.000 CAD por año durante 4 años (5 becas)",
+      "convocatoria": "Solicitud por AwardSpring (Faculty of Engineering Entrance Award Application)",
+      "via_indesgua": false,
+      "url": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/future-international-undergraduate-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Dean's Global Distinction Award",
+      "cobertura": "7.500 CAD por año durante 4 años (10 reservadas para estudiantes caribeños)",
+      "convocatoria": "Igual, por AwardSpring",
+      "via_indesgua": false,
+      "url": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/future-international-undergraduate-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Computer Science International Scholar Award",
+      "cobertura": "10.000 CAD, pago único",
+      "convocatoria": "Igual, por AwardSpring",
+      "via_indesgua": false,
+      "url": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/future-international-undergraduate-students/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Automatic Entrance Award",
+      "cobertura": "3.000 CAD; requiere promedio mínimo de 97% en Computer Science",
+      "convocatoria": "Automática, sin solicitud",
+      "via_indesgua": false,
+      "url": "https://www.eng.mcmaster.ca/future-students/future-undergraduate-students/future-international-undergraduate-students/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "McMaster University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/mcmaster-university/01.jpg",
+      "alt": "Campus de McMaster University",
+      "autor": "Jokehoe",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:McMaster_University_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/mcmaster-university/02.jpg",
+      "alt": "Campus de McMaster University",
+      "autor": "JustSomePics",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_Hall_McMaster_2013.jpg"
+    },
+    {
+      "archivo": "assets/campus/mcmaster-university/03.jpg",
+      "alt": "Campus de McMaster University",
+      "autor": "JustSomePics",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hamilton_Hall_McMaster_2013.jpg"
+    },
+    {
+      "archivo": "assets/campus/mcmaster-university/04.jpg",
+      "alt": "Campus de McMaster University",
+      "autor": "w_lemay",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:McMaster_College,_University_of_South_Carolina,_Senate_Street_and_Pickens_Street,_Columbia,_SC.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/McMaster%20University%20campus.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La cifra de matrícula es proyección de 2025-26, no la tarifa oficial 2026-27 ni 2027-28; probablemente es mayor."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las becas fuertes exigen promedios muy altos (97% para la de ingreso automático)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
+    "costo_anual.vida": "El estimador de costos de future.mcmaster.ca no mostró cifras en el texto consultado."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 174,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "McMaster University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/McMaster%20University%20campus.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

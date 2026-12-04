@@ -20,10 +20,18 @@
     "TWD": 32.838,
     "TRY": 50.368,
     "CLP": 992.48,
-    "MYR": 4.0875
+    "MYR": 4.0875,
+    "THB": 33.9151,
+    "CZK": 22.0992,
+    "NOK": 9.5634,
+    "RUB": 82.9803,
+    "COP": 3301.91,
+    "PKR": 276.5206,
+    "AED": 3.6725,
+    "QAR": 3.64
   },
   "fuente": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
   "fecha_tasas": "2026-11-13",
   "verificado_en": "2026-11-14",
-  "nota": "Tipos de referencia del BCE por euro del 13 de noviembre de 2026, convertidos a unidades por dólar. INR y MXN agregados el 2026-11-20 con la misma fecha de tasas (histórico CSV del BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip). BRL agregado el 2026-11-20 con el mismo CSV del BCE. TWD no lo publica el BCE: cierre interbancario del Banco Central de Taiwán del 2026-11-13 (https://www.cbc.gov.tw/tw/lp-645-1.html). TRY agregado el 2026-11-20 con el mismo CSV del BCE. CLP agregado el 2026-11-28: dólar observado del 2026-11-13 publicado por el SII de Chile (https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm); el BCE no lo publica. MYR agregado el 2026-11-28 con el mismo CSV histórico del BCE (4,5175 MYR por EUR y 1,1052 USD por EUR el 2026-11-13)."
+  "nota": "Tipos de referencia del BCE por euro del 13 de noviembre de 2026, convertidos a unidades por dólar. INR y MXN agregados el 2026-11-20 con la misma fecha de tasas (histórico CSV del BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip). BRL agregado el 2026-11-20 con el mismo CSV del BCE. TWD no lo publica el BCE: cierre interbancario del Banco Central de Taiwán del 2026-11-13 (https://www.cbc.gov.tw/tw/lp-645-1.html). TRY agregado el 2026-11-20 con el mismo CSV del BCE. CLP agregado el 2026-11-28: dólar observado del 2026-11-13 publicado por el SII de Chile (https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm); el BCE no lo publica. MYR agregado el 2026-11-28 con el mismo CSV histórico del BCE (4,5175 MYR por EUR y 1,1052 USD por EUR el 2026-11-13). THB, CZK y NOK agregados el 2026-12-04 con el mismo CSV histórico del BCE (13-11-2026: 37,483 THB, 24,424 CZK y 10,5695 NOK por EUR; 1,1052 USD por EUR). RUB agregado el 2026-12-04: tasa oficial del Banco Central de Rusia del 2026-11-13 (https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=13.11.2026). COP agregado el 2026-12-04: TRM del 2026-11-13 (3.301,91) tomada de medios que citan la certificación de la Superintendencia Financiera (https://www.diariodelsur.com.co/noticias/dolar-alcanzo-su-nivel-mas-alto-en-mas-de-un-mes-este-13-de-noviembre); la página oficial no abrió, es fuente secundaria. PKR agregado el 2026-12-04: punto medio de compra 276,2921 y venta 276,7490 del promedio ponderado del State Bank of Pakistan del 13-11-2026 (https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-13-November-2026.pdf). AED y QAR agregados el 2026-12-04 con su paridad fija oficial con el dólar (3,6725 AED, Banco Central de los EAU, https://www.centralbank.ae ; 3,64 QAR, Banco Central de Qatar, https://www.qcb.gov.qa); el PDF del SBP del 13-11-2026 da 3,6728 AED por USD, coherente con la paridad."
 }

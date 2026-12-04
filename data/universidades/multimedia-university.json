@@ -1,103 +1,132 @@
 {
- "id": "multimedia-university",
- "nombre": "Multimedia University",
- "ciudad": "Malacca",
- "pais": "Malaysia",
- "sitio_web": "https://www.mmu.edu.my/",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science (Honours), sede Cyberjaya (especialidades: Software Engineering, Game Development, Data Science, Cybersecurity)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.mmu.edu.my/fee-structure-international/"
+  "id": "multimedia-university",
+  "nombre": "Multimedia University",
+  "ciudad": "Malacca",
+  "pais": "Malaysia",
+  "sitio_web": "https://www.mmu.edu.my/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science (Honours), sede Cyberjaya (especialidades: Software Engineering, Game Development, Data Science, Cybersecurity)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.mmu.edu.my/fee-structure-international/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.mmu.edu.my/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.mmu.edu.my/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 25750,
+      "fuente": "https://www.mmu.edu.my/fee-structure-international/",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "MYR",
+    "anio_academico": "sin año publicado",
+    "nota": "Total del programa de 3 años: RM 77,250 (RM 25,750 al año). La página no indica año académico. Aparte: inscripción RM 2,000, trámite de visa internacional RM 3,500, depósito RM 1,500 (total inicial RM 7,000) y cuota de trimestre RM 160 (largo) o RM 80 (corto)."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mmu.edu.my/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mmu.edu.my/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "771-780",
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 5.0,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS o equivalente",
+      "fuente": "https://www.mmu.edu.my/wp-content/uploads/2025/04/General-Guide-International.pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Se requiere foundation o matriculación con CGPA mínimo 2.00, o A-Level con grado C en dos materias, o diploma en ciencia y tecnología con CGPA 2.75, más un crédito de matemática avanzada (o matemática y una ciencia) a nivel O-Level; si no, hay que cursar y aprobar una matemática de refuerzo. El bachillerato guatemalteco no figura; probablemente se necesite foundation (por ejemplo Foundation in Computing, RM 12,000 por un año). La guía pide mínimo 5.0 de IELTS o equivalente; no se encontró cifra TOEFL oficial."
+  },
+  "becas": [],
+  "fotos_busqueda": "Multimedia University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/multimedia-university/01.jpg",
+      "alt": "Campus de Multimedia University",
+      "autor": "Chongkian",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Multimedia_University_Johor_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/multimedia-university/02.jpg",
+      "alt": "Campus de Multimedia University",
+      "autor": "*angys*",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Outdoor_student_terrace_and_branding_wall_at_Multimedia_University_Cyberjaya_(250423).jpg"
+    },
+    {
+      "archivo": "assets/campus/multimedia-university/03.jpg",
+      "alt": "Campus de Multimedia University",
+      "autor": "Chongkian",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Multimedia_University.JPG"
+    },
+    {
+      "archivo": "assets/campus/multimedia-university/04.jpg",
+      "alt": "Campus de Multimedia University",
+      "autor": "Baiemei Seizta Hwoap",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:HK_%E4%BD%95%E6%96%87%E7%94%B0_Ho_Man_Tin_main_campus_OUHK_%E9%A6%99%E6%B8%AF%E5%85%AC%E9%96%8B%E5%A4%A7%E5%AD%B8_Open_University_of_Hong_Kong_%E7%89%A7%E6%84%9B%E8%A1%97_Good_Shepherd_Street_OUHK_September_2019_SSG_41.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Multimedia%20University.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachillerato guatemalteco no aparece como entrada directa; probablemente se requiera un año de foundation (Foundation in Computing, RM 12,000), lo que añade un año y costo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La guía estima alojamiento en hostal de RM 250 a 350 al mes en Cyberjaya y comida de USD 150 a 200 al mes. La matrícula puede cambiar sin aviso y se paga en ringgit."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La guía internacional y la página de tarifas leídas no listan becas de pregrado para extranjeros; no se hizo una búsqueda adicional dedicada.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en la guía internacional ni en su sitio oficial."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 25750,
-   "fuente": "https://www.mmu.edu.my/fee-structure-international/",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "MYR",
-  "anio_academico": "sin año publicado",
-  "nota": "Total del programa de 3 años: RM 77,250 (RM 25,750 al año). La página no indica año académico. Aparte: inscripción RM 2,000, trámite de visa internacional RM 3,500, depósito RM 1,500 (total inicial RM 7,000) y cuota de trimestre RM 160 (largo) o RM 80 (corto)."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": "771-780",
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 5.0,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS o equivalente",
-   "fuente": "https://www.mmu.edu.my/wp-content/uploads/2025/04/General-Guide-International.pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Se requiere foundation o matriculación con CGPA mínimo 2.00, o A-Level con grado C en dos materias, o diploma en ciencia y tecnología con CGPA 2.75, más un crédito de matemática avanzada (o matemática y una ciencia) a nivel O-Level; si no, hay que cursar y aprobar una matemática de refuerzo. El bachillerato guatemalteco no figura; probablemente se necesite foundation (por ejemplo Foundation in Computing, RM 12,000 por un año). La guía pide mínimo 5.0 de IELTS o equivalente; no se encontró cifra TOEFL oficial."
- },
- "becas": [],
- "fotos_busqueda": "Multimedia University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Multimedia%20University.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El bachillerato guatemalteco no aparece como entrada directa; probablemente se requiera un año de foundation (Foundation in Computing, RM 12,000), lo que añade un año y costo."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La guía estima alojamiento en hostal de RM 250 a 350 al mes en Cyberjaya y comida de USD 150 a 200 al mes. La matrícula puede cambiar sin aviso y se paga en ringgit."
-  }
- ],
- "sin_dato": {
-  "becas": "La guía internacional y la página de tarifas leídas no listan becas de pregrado para extranjeros; no se hizo una búsqueda adicional dedicada.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en la guía internacional ni en su sitio oficial."
- }
 }

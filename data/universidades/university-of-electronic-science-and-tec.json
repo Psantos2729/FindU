@@ -1,79 +1,147 @@
 {
- "id": "university-of-electronic-science-and-tec",
- "nombre": "University of Electronic Science and Technology of China",
- "ciudad": "Chengdu",
- "pais": "China",
- "sitio_web": "https://www.uestc.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uestc.edu.cn"
+  "id": "university-of-electronic-science-and-tec",
+  "nombre": "University of Electronic Science and Technology of China",
+  "ciudad": "Chengdu",
+  "pais": "China",
+  "sitio_web": "https://www.uestc.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (English-instructed)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://en.uestc.edu.cn/UESTC_Admission_Brochure-CN.pdf"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uestc.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 20000,
+      "fuente": "https://en.uestc.edu.cn/__local/E/A0/DE/5F961D02C1823831A9F84F34362_681AE9AE_561F16.pdf?e=.pdf",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "CNY",
+    "anio_academico": "2022-23",
+    "nota": "Tarifa de programas en inglés según folletos oficiales (2022 y 'At a Glance'); no se encontró cifra 2026-27 (el folleto 2026 es un PDF de imagen ilegible). Un agregador repite 20,000 CNY para 2026. Aparte: dormitorio doble 6,000 CNY/año y seguro 3,000 CNY/año (guía 2025).",
+    "vida": {
+      "valor": 24000,
+      "fuente": "https://en.uestc.edu.cn/2025_Guidebook_for_UESTC_International_Students.pdf",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uestc.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 488,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 110,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://en.uestc.edu.cn/UESTC_Admission_Brochure-CN.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL 80 o IELTS 5.5 o nivel equivalente (guía de admisión 2026)",
+      "fuente": "https://en.uestc.edu.cn/UESTC_Admission_Brochure-CN.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Mayor de 18, bachillerato equivalente y resultado de la prueba china CSCA que cumpla el requisito de la universidad. Solo ingreso de otoño; solicitud en línea (ventana del 1 de enero al 30 de junio según página de la escuela); tasa de solicitud 420 CNY. No se verificó el bachillerato guatemalteco. Dato tomado del resumen de búsqueda del folleto 2026; el PDF es una imagen y no se pudo leer directamente."
+  },
+  "becas": [
+    {
+      "nombre": "Chengdu Sistership City Scholarship",
+      "cobertura": "Matrícula, alojamiento y seguro por hasta 4 años, solo para ciudadanos de ciudades hermanas de Chengdu",
+      "convocatoria": "Ver página",
+      "via_indesgua": false,
+      "url": "https://en.uestc.edu.cn/info/1103/2576.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "University of Electronic Science and Technology of China campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-electronic-science-and-tec/01.jpg",
+      "alt": "Campus de University of Electronic Science and Technology of China",
+      "autor": "瑾华琬琬",
+      "licencia": "CC BY 2.5",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Gingko_Avenue,_University_of_Electronic_Science_and_Technology_of_China.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-electronic-science-and-tec/02.jpg",
+      "alt": "Campus de University of Electronic Science and Technology of China",
+      "autor": "LimSoo-jung",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UESTC_-_Building_1.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-electronic-science-and-tec/03.jpg",
+      "alt": "Campus de University of Electronic Science and Technology of China",
+      "autor": "DragonSamYU",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Shaw_Science_Building_-_SCUT.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-electronic-science-and-tec/04.jpg",
+      "alt": "Campus de University of Electronic Science and Technology of China",
+      "autor": "MspreilsCN",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Stadium_of_UESTC,_lake_view.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UESTC%20-%20Building%201.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula 2026-27 no se pudo verificar: la cifra de 20,000 CNY viene de folletos de 2022 y de un agregador."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La lista de carreras en inglés (incluida CS) proviene del folleto 2023 vía búsqueda; el folleto oficial no se pudo abrir."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay becas de pregrado claras para guatemaltecos; se paga con fondos propios."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UESTC no publica tasa de aceptación para internacionales; se buscó en en.uestc.edu.cn y búsquedas generales."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 488,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 110,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Electronic Science and Technology of China campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/UESTC%20-%20Building%201.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

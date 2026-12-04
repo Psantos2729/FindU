@@ -1,115 +1,144 @@
 {
- "id": "technion-israel-institute-of-technology",
- "nombre": "Technion – Israel Institute of Technology",
- "ciudad": "Haifa",
- "pais": "Israel",
- "sitio_web": "http://www.technion.ac.il/",
- "carreras": [
-  {
-   "nombre": "Technion International School: BSc in Engineering or Science, primer año en inglés (CS no confirmado)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés el primer año; después no verificado",
-   "duracion_anios": 4,
-   "url": "https://slimud.technion.ac.il/?p=1154"
+  "id": "technion-israel-institute-of-technology",
+  "nombre": "Technion – Israel Institute of Technology",
+  "ciudad": "Haifa",
+  "pais": "Israel",
+  "sitio_web": "http://www.technion.ac.il/",
+  "carreras": [
+    {
+      "nombre": "Technion International School: BSc in Engineering or Science, primer año en inglés (CS no confirmado)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés el primer año; después no verificado",
+      "duracion_anios": 4,
+      "url": "https://slimud.technion.ac.il/?p=1154"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.technion.ac.il/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.technion.ac.il/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 15000,
+      "fuente": "https://slimud.technion.ac.il/?p=1154",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "2026-27",
+    "nota": "Matrícula anual del programa internacional pagada en NIS más cuotas adicionales (1.230 NIS al año). La página no confirma que Computer Science esté incluido ni la duración total."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.technion.ac.il/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.technion.ac.il/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 334,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": 120,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "Sección de inglés del Psicométrico israelí o AMIRAM con 120 o más, o puntaje equivalente en la sección de inglés de SAT/ACT",
+      "fuente": "https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Matemáticas del nivel más alto con nota muy alta y al menos una ciencia. Con diploma extranjero se calcula el Sekem (promedio de bachillerato más SAT/ACT/Psicométrico); la admisión general pide además test de hebreo (Yael) y de inglés (Amiram). Aceptación del bachillerato guatemalteco no verificada. Plazos 2027 no verificados. Dato leído en resultado de búsqueda; no se pudo abrir la página y no menciona TOEFL."
+  },
+  "becas": [],
+  "fotos_busqueda": "Technion – Israel Institute of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/technion-israel-institute-of-technology/01.jpg",
+      "alt": "Campus de Technion – Israel Institute of Technology",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_Entrance,_North_Campus,_Guangdong_Technion_-_Israel_Institute_of_Technology_20240609.jpg"
+    },
+    {
+      "archivo": "assets/campus/technion-israel-institute-of-technology/02.jpg",
+      "alt": "Campus de Technion – Israel Institute of Technology",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aerial_View,_South_Campus,_Guangdong_Technion_-_Israel_Institute_of_Technology_20240609-A.jpg"
+    },
+    {
+      "archivo": "assets/campus/technion-israel-institute-of-technology/03.jpg",
+      "alt": "Campus de Technion – Israel Institute of Technology",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aerial_View,_South_Campus,_Guangdong_Technion_-_Israel_Institute_of_Technology_20240609-B.jpg"
+    },
+    {
+      "archivo": "assets/campus/technion-israel-institute-of-technology/04.jpg",
+      "alt": "Campus de Technion – Israel Institute of Technology",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aerial_View,_South_Campus,_Guangdong_Technion_-_Israel_Institute_of_Technology_20240609-D.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Technion%20%E2%80%93%20Israel%20Institute%20of%20Technology19.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No se confirmó un bachelor de Computer Science en inglés en el Technion; la página internacional habla de ingeniería o ciencias con primer año en inglés."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Umbral Sekem estimado para CS (91) es alto y el diploma guatemalteco puede requerir evaluación especial; la admisión general exige además test de hebreo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las páginas oficiales int.technion.ac.il redirigían a error 404 al leerlas; datos tomados de resultados de búsqueda y de slimud.technion.ac.il."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos; las becas listadas son para estudiantes de intercambio.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; el Technion usa un puntaje Sekem (umbral estimado de CS: 91 en otoño 2026)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 15000,
-   "fuente": "https://slimud.technion.ac.il/?p=1154",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "USD",
-  "anio_academico": "2026-27",
-  "nota": "Matrícula anual del programa internacional pagada en NIS más cuotas adicionales (1.230 NIS al año). La página no confirma que Computer Science esté incluido ni la duración total."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 334,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": true,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": 120,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": null,
-   "examen": "TOEFL iBT",
-   "aceptados": "Sección de inglés del Psicométrico israelí o AMIRAM con 120 o más, o puntaje equivalente en la sección de inglés de SAT/ACT",
-   "fuente": "https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Matemáticas del nivel más alto con nota muy alta y al menos una ciencia. Con diploma extranjero se calcula el Sekem (promedio de bachillerato más SAT/ACT/Psicométrico); la admisión general pide además test de hebreo (Yael) y de inglés (Amiram). Aceptación del bachillerato guatemalteco no verificada. Plazos 2027 no verificados. Dato leído en resultado de búsqueda; no se pudo abrir la página y no menciona TOEFL."
- },
- "becas": [],
- "fotos_busqueda": "Technion – Israel Institute of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Technion%20%E2%80%93%20Israel%20Institute%20of%20Technology19.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No se confirmó un bachelor de Computer Science en inglés en el Technion; la página internacional habla de ingeniería o ciencias con primer año en inglés."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Umbral Sekem estimado para CS (91) es alto y el diploma guatemalteco puede requerir evaluación especial; la admisión general exige además test de hebreo."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las páginas oficiales int.technion.ac.il redirigían a error 404 al leerlas; datos tomados de resultados de búsqueda y de slimud.technion.ac.il."
-  }
- ],
- "sin_dato": {
-  "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos; las becas listadas son para estudiantes de intercambio.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación; el Technion usa un puntaje Sekem (umbral estimado de CS: 91 en otoño 2026)."
- }
 }

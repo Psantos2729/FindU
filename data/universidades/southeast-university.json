@@ -1,79 +1,128 @@
 {
- "id": "southeast-university",
- "nombre": "Southeast University",
- "ciudad": "Nanjing",
- "pais": "China",
- "sitio_web": "https://www.seu.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.seu.edu.cn"
+  "id": "southeast-university",
+  "nombre": "Southeast University",
+  "ciudad": "Nanjing",
+  "pais": "China",
+  "sitio_web": "https://www.seu.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Sin bachelor de CS, IA o datos en inglés; los programas de pregrado en inglés son Economía y Comercio Internacional, MBBS, Ingeniería de Transporte, Civil, Urbanismo y Arquitectura",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino (los programas sin etiqueta English-taught son en chino y requieren certificado HSK)",
+      "duracion_anios": null,
+      "url": "https://cis.seu.edu.cn/hwenglish/14047/list.htm"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.seu.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null,
+    "vida": {
+      "valor": 9000,
+      "fuente": "https://cis.seu.edu.cn/hwenglish/Procedures_54808/list.htm",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.seu.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 335,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 139,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://cis.seu.edu.cn/hwenglish/QwA/list.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud en línea del College of International Students; formulario médico notarizado; tasa de solicitud tras revisión inicial (monto no hallado, otras páginas citan CNY 400 a 800). Contacto: admission@seu.edu.cn. No verifiqué plazos de 2027 ni aceptación del bachillerato guatemalteco. Los programas en chino exigen HSK."
+  },
+  "becas": [
+    {
+      "nombre": "Beca CSC y becas de la universidad",
+      "cobertura": "CSC cubre matrícula, alojamiento y estipendio de vida",
+      "convocatoria": "Detalles en https://cis.seu.edu.cn/hwenglish/13931/list.htm",
+      "via_indesgua": false,
+      "url": "https://cis.seu.edu.cn/hwenglish/QwA/list.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Southeast University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/southeast-university/01.jpg",
+      "alt": "Campus de Southeast University",
+      "autor": "来斤小仓鼠吧",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Nanjing_Metro_SEU_Jiulonghu_Campus_Station-Platform.jpeg"
+    },
+    {
+      "archivo": "assets/campus/southeast-university/02.jpg",
+      "alt": "Campus de Southeast University",
+      "autor": "Doyle of London",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Campus,_University_of_Copenhagen_(North_Wing_-_Southeast_View_-_01).jpg"
+    },
+    {
+      "archivo": "assets/campus/southeast-university/03.jpg",
+      "alt": "Campus de Southeast University",
+      "autor": "Doyle of London",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Campus,_University_of_Copenhagen_(West_Wing_-_Southeast_View_-_01).jpg"
+    },
+    {
+      "archivo": "assets/campus/southeast-university/04.jpg",
+      "alt": "Campus de Southeast University",
+      "autor": "DF7C5200",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Nanjing_Metro_Line3_SEU_Jiulonghu_Campus_Station.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanjing%20Dongnan%20Daxue%202017.11.12%2011-06-36.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Ningún programa de pregrado en inglés es de Computer Science o IA; CS solo en chino con HSK."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No encontré tarifa oficial vigente de pregrado; solo fuentes de terceros o antiguas (MBBS CNY 32,000; ingeniería CNY 19,000 en aviso de 2020) y ninguna para CS.",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 335,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 139,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Southeast University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanjing%20Dongnan%20Daxue%202017.11.12%2011-06-36.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

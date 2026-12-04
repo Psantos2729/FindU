@@ -1,79 +1,148 @@
 {
- "id": "south-china-university-of-technology",
- "nombre": "South China University of Technology",
- "ciudad": "Guangzhou",
- "pais": "China",
- "sitio_web": "http://www.scut.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.scut.edu.cn"
+  "id": "south-china-university-of-technology",
+  "nombre": "South China University of Technology",
+  "ciudad": "Guangzhou",
+  "pais": "China",
+  "sitio_web": "http://www.scut.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (English Teaching Innovation Class)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.scut.edu.cn/en/wdmission/list.htm"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.scut.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 26000,
+      "fuente": "https://www2.scut.edu.cn/sie_en/1122/list.htm",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "CNY",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa para programas en inglés o bilingües publicada por la Escuela de Educación Internacional (SIE); más 450 CNY de solicitud. Vi la cifra solo en resultado de buscador porque la página de tarifas hoy da error; año no confirmado."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.scut.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 342,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 68,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 68, IELTS 5.5, Duolingo 100",
+      "fuente": "https://www.e-square.com.my/en/scut/international-undergraduate-admissions-2026",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud en línea en www.scut.edu.cn/apply, plazo habitual 30 de junio (puede variar por año), cuota de 450 CNY no reembolsable, ingreso en septiembre. Una fuente no oficial menciona una prueba CSCA. No pude verificar si aceptan el bachillerato guatemalteco ni los requisitos académicos. Fuente no oficial (agencia E-Square); no pude comprobarlo en SCUT."
+  },
+  "becas": [
+    {
+      "nombre": "Chinese Government Scholarship (CSC)",
+      "cobertura": "Beca del gobierno chino para pregrado",
+      "convocatoria": "Se solicita en la embajada o consulado de China",
+      "via_indesgua": false,
+      "url": "https://www2.scut.edu.cn/gzic_en/44834/list.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Guangdong Provincial Government Outstanding International Student Scholarship",
+      "cobertura": "No especificada",
+      "convocatoria": "Sin solicitud aparte; SCUT elige entre autofinanciados",
+      "via_indesgua": false,
+      "url": "https://www2.scut.edu.cn/gzic_en/44834/list.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "SCUT International Scholarship for Excellence",
+      "cobertura": "No especificada",
+      "convocatoria": "Sin solicitud aparte; SCUT elige entre autofinanciados",
+      "via_indesgua": false,
+      "url": "https://www2.scut.edu.cn/gzic_en/44834/list.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "South China University of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/south-china-university-of-technology/01.jpg",
+      "alt": "Campus de South China University of Technology",
+      "autor": "Tim Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SCUT_University_Town_Campus_Namestone.jpg"
+    },
+    {
+      "archivo": "assets/campus/south-china-university-of-technology/02.jpg",
+      "alt": "Campus de South China University of Technology",
+      "autor": "LPS.1",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_China_University_of_Technology_South_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/south-china-university-of-technology/03.jpg",
+      "alt": "Campus de South China University of Technology",
+      "autor": "古海岸遗址",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_China_University_of_Technology_Building_No._8.jpg"
+    },
+    {
+      "archivo": "assets/campus/south-china-university-of-technology/04.jpg",
+      "alt": "Campus de South China University of Technology",
+      "autor": "LPS.1",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_China_University_of_Technology_South_Gate.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/South%20China%20University%20of%20Technology%20South%20Gate.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No pude confirmar en la web oficial que la carrera de Computer Science en inglés exista para 2027; solo vi un listado de SCUT que la nombra y la página de carreras de GZIC muestra IA y Data Science and Big Data Technology. Un sitio la marca como en chino. Confirmar con sieinfo@scut.edu.cn."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Tuition y requisitos de inglés salen de fuentes no totalmente oficiales o con fecha dudosa."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación en las páginas de SCUT.",
+    "costo_anual.vida": "SIE estima 46.000 CNY por un año de ciencias o ingeniería con tuition, alojamiento y vida; no desglosan la parte de vida y no pude abrir la página."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 342,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "South China University of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/South%20China%20University%20of%20Technology%20South%20Gate.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

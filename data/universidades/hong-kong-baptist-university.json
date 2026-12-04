@@ -1,71 +1,149 @@
 {
- "id": "hong-kong-baptist-university",
- "nombre": "Hong Kong Baptist University",
- "ciudad": "Hong Kong",
- "pais": "Hong Kong",
- "sitio_web": "https://www.hkbu.edu.hk",
- "carreras": [
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.hkbu.edu.hk"
-  }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
+  "id": "hong-kong-baptist-university",
+  "nombre": "Hong Kong Baptist University",
+  "ciudad": "Hong Kong",
+  "pais": "Hong Kong",
+  "sitio_web": "https://www.hkbu.edu.hk",
+  "carreras": [
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.hkbu.edu.hk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 240000,
+      "fuente": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "HKD",
+    "anio_academico": "2027-28",
+    "nota": "HK$240,000 al año para no locales en 2027/28 (sujeto a revisión anual). Otra página de HKBU (BBA) cita HK$190,000 para 2026-27."
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 216,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 216,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
   },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": 590,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://calendar.ar.hkbu.edu.hk/2026-2027/admission-of-students/undergraduate-admissions/general-entrance-requirements-ug",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 79 (PBT 60), IELTS Académico 6.0, SAT EBRW 590, ACT inglés y lectura 23, AP inglés 4+, otros equivalentes",
+      "fuente": "https://calendar.ar.hkbu.edu.hk/2026-2027/admission-of-students/undergraduate-admissions/general-entrance-requirements-ug",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Ingreso con calificaciones internacionales (IB, A-Level, etc.) a Year 1; el SAT sirve solo como prueba de inglés (EBRW 590, dato antiguo). Admisión no-JUPAS: solicitudes de octubre a inicios de enero, entrevistas de marzo a mayo (dato de página antigua). No verifiqué la aceptación del bachillerato guatemalteco. No se aceptan TOEFL MyBest ni IELTS One Skill Retake. Los mínimos de SAT/ACT vienen de la web de admisiones (antigua), no del Calendario."
+  },
+  "becas": [
+    {
+      "nombre": "Full Scholarship (no locales)",
+      "cobertura": "100% de matrícula (HK$240,000) más HK$52,500 de apoyo de vida",
+      "convocatoria": "Competitiva y con cupo; referencia AAA en A-Level o 37 en IB",
+      "via_indesgua": false,
+      "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Tuition-waiver Scholarship",
+      "cobertura": "100% de matrícula",
+      "convocatoria": "Competitiva y con cupo",
+      "via_indesgua": false,
+      "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Half Scholarship",
+      "cobertura": "50% de la Full Scholarship; referencia AAB en A-Level o 35 en IB",
+      "convocatoria": "Competitiva y con cupo",
+      "via_indesgua": false,
+      "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Belt and Road Scholarship",
+      "cobertura": "Matrícula anual, renovable, para nominados de países elegibles",
+      "convocatoria": "Por nominación",
+      "via_indesgua": false,
+      "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Hong Kong Baptist University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/hong-kong-baptist-university/01.jpg",
+      "alt": "Campus de Hong Kong Baptist University",
+      "autor": "Mk2010",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Dr._%26_Mrs._Hung_Hin_Shiu_Museum_of_Chinese_Medicine,_Hong_Kong_Baptist_University.jpg"
+    },
+    {
+      "archivo": "assets/campus/hong-kong-baptist-university/02.jpg",
+      "alt": "Campus de Hong Kong Baptist University",
+      "autor": "LN9267",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:College_of_International_Education,_Hong_Kong_Baptist_University_and_Hong_Kong_Baptist_University_Affiliated_School_Wong_Kam_Fai_Secondary_and_Primary_School_07-01-2026.jpg"
+    },
+    {
+      "archivo": "assets/campus/hong-kong-baptist-university/03.jpg",
+      "alt": "Campus de Hong Kong Baptist University",
+      "autor": "NAFAOLWUKC Hong25",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:HK_%E4%B9%9D%E9%BE%8D%E5%A1%98_Kln_Tong_%E7%AA%A9%E6%89%93%E8%80%81%E9%81%93_Waterloon_Road_%E9%A6%99%E6%B8%AF%E6%B5%B8%E6%9C%83%E5%A4%A7%E5%AD%B8_HKBU_Hong_Kong_Baptist_University_June_2022_Px3.jpg"
+    },
+    {
+      "archivo": "assets/campus/hong-kong-baptist-university/04.jpg",
+      "alt": "Campus de Hong Kong Baptist University",
+      "autor": "LN9267",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Baptist_University_College_of_International_Education_02-05-2025.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20BaptistUniversity%20HoSinHangCampus.JPG",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula de no locales subiría de HK$190,000 (2026-27, según página BBA) a HK$240,000 (2027-28)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por HKBU para este programa."
   }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Hong Kong Baptist University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20BaptistUniversity%20HoSinHangCampus.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

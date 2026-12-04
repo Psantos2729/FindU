@@ -1,79 +1,121 @@
 {
- "id": "universit-grenoble-alpes",
- "nombre": "Université Grenoble Alpes",
- "ciudad": "Saint-Martin-d'Hères",
- "pais": "France",
- "sitio_web": "https://www.univ-grenoble-alpes.fr",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.univ-grenoble-alpes.fr"
+  "id": "universit-grenoble-alpes",
+  "nombre": "Université Grenoble Alpes",
+  "ciudad": "Saint-Martin-d'Hères",
+  "pais": "France",
+  "sitio_web": "https://www.univ-grenoble-alpes.fr",
+  "carreras": [
+    {
+      "nombre": "Licence Informatique, parcours Mathématiques-informatique International",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "francés e inglés",
+      "duracion_anios": 3,
+      "url": "https://formations.univ-grenoble-alpes.fr/fr/catalogue-2021/licence-XA/licence-informatique-IAI7UC15/parcours-mathematiques-informatique-international-1re-et-2e-annee-grenoble-JF2DDBPK.html"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.univ-grenoble-alpes.fr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://www.univ-grenoble-alpes.fr/news/headlines/international-students-what-the-new-decree-changes-regarding-tuition-fees-at-uga-1775896.kjsp",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2025-26 (178); 2026-27 (2.902)",
+    "nota": "UGA indica 178 EUR de licence en 2025-26 para no-UE con exención, más 105 EUR de CVEC; 2026-27 aún no fijado. Una nueva norma (decreto 19 mayo 2026) limita las exenciones, con régimen nuevo desde 2027-28. El tope 2.902 EUR es la tarifa diferenciada nacional, vista solo en páginas de otras universidades.",
+    "matricula_rango": {
+      "min": 178,
+      "max": 2902,
+      "nota": "UGA indica 178 EUR de licence en 2025-26 para no-UE con exención, más 105 EUR de CVEC; 2026-27 aún no fijado. Una nueva norma (decreto 19 mayo 2026) limita las exenciones, con régimen nuevo desde 2027-28. El tope 2.902 EUR es la tarifa diferenciada nacional, vista solo en páginas de otras universidades."
+    }
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.univ-grenoble-alpes.fr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 387,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Los no-UE residentes fuera de la UE piden admisión previa (vía Campus France) para primer año; plazas limitadas, selección por nivel científico e inglés. Plazos y bachillerato guatemalteco no verificados. No publican puntaje mínimo; se espera nivel B de inglés y se prepara el IELTS. Gran parte de los cursos científicos es en inglés, pero se necesita francés."
+  },
+  "becas": [],
+  "fotos_busqueda": "Université Grenoble Alpes campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universit-grenoble-alpes/01.jpg",
+      "alt": "Campus de Université Grenoble Alpes",
+      "autor": "Agenomp",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UGA_Grenoble_IAE.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-grenoble-alpes/02.jpg",
+      "alt": "Campus de Université Grenoble Alpes",
+      "autor": "Guilhem Vellut from Paris, France",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Centre_Pierre-Mend%C3%A8s-France_@_University_@_Paris_(34246848310).jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-grenoble-alpes/03.jpg",
+      "alt": "Campus de Université Grenoble Alpes",
+      "autor": "Agenomp",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UGA_Facult%C3%A9_d%27Economie_de_Grenoble.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-grenoble-alpes/04.jpg",
+      "alt": "Campus de Université Grenoble Alpes",
+      "autor": "Agenomp",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UGA_Avenue_Centrale_et_Sciences_Po_Grenoble.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Grenoble%20Campus%202016.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El régimen de exenciones cambia desde 2027-28: el costo podría subir de unos 178 EUR a la tarifa diferenciada."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El catálogo consultado es de 2021 y la ficha muestra tarifas 2025-26."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 178–2902 EUR.",
+    "becas": "UGA da exención automática solo a becarios del gobierno francés y programas de movilidad; el resto, por recursos y con tope del 20%.",
+    "aceptacion.tasa_pct": "Selección por expediente, sin tasa publicada.",
+    "costo_anual.vida": "No se halló."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 387,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Université Grenoble Alpes campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Grenoble%20Campus%202016.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,109 +1,138 @@
 {
- "id": "pontificia-universidad-javeriana",
- "nombre": "Pontificia Universidad Javeriana",
- "ciudad": "Bogotá",
- "pais": "Colombia",
- "sitio_web": "https://www.javeriana.edu.co/",
- "carreras": [
-  {
-   "nombre": "Ingeniería de Sistemas (sede Bogotá)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "español",
-   "duracion_anios": 4,
-   "url": "https://www.javeriana.edu.co/carrera-ingenieria-de-sistemas"
+  "id": "pontificia-universidad-javeriana",
+  "nombre": "Pontificia Universidad Javeriana",
+  "ciudad": "Bogotá",
+  "pais": "Colombia",
+  "sitio_web": "https://www.javeriana.edu.co/",
+  "carreras": [
+    {
+      "nombre": "Ingeniería de Sistemas (sede Bogotá)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "español",
+      "duracion_anios": 4,
+      "url": "https://www.javeriana.edu.co/carrera-ingenieria-de-sistemas"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.javeriana.edu.co/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.javeriana.edu.co/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.javeriana.edu.co/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.javeriana.edu.co/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 395,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Programa de 8 semestres (4 años) en español. El perfil de ingreso pide buen desempeño en matemáticas, lenguaje y física. Los extranjeros sin nacionalidad colombiana deben presentar copia de pasaporte, visa y cédula de extranjería, según un documento de otra facultad (2023); sin verificar en la página de Ingeniería. Los requisitos concretos del proceso de admisión no se pudieron leer."
+  },
+  "becas": [
+    {
+      "nombre": "Beca Bachiller Destacado",
+      "cobertura": "80 % del valor de la matrícula; Ingeniería de Sistemas aparece en el área de Ciencias y Tecnología",
+      "convocatoria": "Convocatoria del primer semestre de 2026; la de 2027 no se verificó",
+      "via_indesgua": false,
+      "url": "https://www.javeriana.edu.co/recursosdb/d/estudia-en-la-javeriana/convoctoria-beca-bachiller-destacado-primer-semestre-de-2026-pdf",
+      "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Becas Ingresa de la Facultad de Ingeniería",
+      "cobertura": "Hasta el 50 % del valor de la matrícula para aspirantes a primer semestre",
+      "convocatoria": "Convocatoria 2026; la de 2027 no se verificó",
+      "via_indesgua": false,
+      "url": "https://ingenieria.javeriana.edu.co/becas-pregrados",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Pontificia Universidad Javeriana campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/pontificia-universidad-javeriana/01.jpg",
+      "alt": "Campus de Pontificia Universidad Javeriana",
+      "autor": "Afporty2007",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pontificia_Universidad_Javeriana.JPG"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-javeriana/02.jpg",
+      "alt": "Campus de Pontificia Universidad Javeriana",
+      "autor": "Felipe Restrepo Acosta",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Extremo_Suroccidental_ce_la_Javeriana.JPG"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-javeriana/03.jpg",
+      "alt": "Campus de Pontificia Universidad Javeriana",
+      "autor": "Felipe Restrepo Acosta",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Centro_%C3%81tico.JPG"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-javeriana/04.jpg",
+      "alt": "Campus de Pontificia Universidad Javeriana",
+      "autor": "Felipe Restrepo Acosta",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Edificio_en_construcci%C3%B3n_U_javeriana.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Extremo%20Suroccidental%20ce%20la%20Javeriana%20cut.png",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se pudo leer la matrícula oficial de 2026 ni la de 2027; no hay cifra verificada. La página indica que quien se matricule antes del 27-11-2026 podría pagar la tarifa vigente en lugar de la de 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se desconoce si las becas listadas aplican a estudiantes extranjeros; las convocatorias encontradas son de 2026."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La página del programa dice que el valor corresponde al costo fijado para 2026 pero no muestra la cifra; el anexo Bogotá 2026 del Acuerdo 781 está en el sitio de la universidad, pero la página bloqueó la lectura automática (captcha) y no se pudo leer la tabla de Ingeniería de Sistemas.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en la página del programa ni en las demás páginas oficiales consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 395,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Programa de 8 semestres (4 años) en español. El perfil de ingreso pide buen desempeño en matemáticas, lenguaje y física. Los extranjeros sin nacionalidad colombiana deben presentar copia de pasaporte, visa y cédula de extranjería, según un documento de otra facultad (2023); sin verificar en la página de Ingeniería. Los requisitos concretos del proceso de admisión no se pudieron leer."
- },
- "becas": [
-  {
-   "nombre": "Beca Bachiller Destacado",
-   "cobertura": "80 % del valor de la matrícula; Ingeniería de Sistemas aparece en el área de Ciencias y Tecnología",
-   "convocatoria": "Convocatoria del primer semestre de 2026; la de 2027 no se verificó",
-   "via_indesgua": false,
-   "url": "https://www.javeriana.edu.co/recursosdb/d/estudia-en-la-javeriana/convoctoria-beca-bachiller-destacado-primer-semestre-de-2026-pdf",
-   "verificado_en": "2026-11-28"
-  },
-  {
-   "nombre": "Becas Ingresa de la Facultad de Ingeniería",
-   "cobertura": "Hasta el 50 % del valor de la matrícula para aspirantes a primer semestre",
-   "convocatoria": "Convocatoria 2026; la de 2027 no se verificó",
-   "via_indesgua": false,
-   "url": "https://ingenieria.javeriana.edu.co/becas-pregrados",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Pontificia Universidad Javeriana campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Extremo%20Suroccidental%20ce%20la%20Javeriana%20cut.png",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No se pudo leer la matrícula oficial de 2026 ni la de 2027; no hay cifra verificada. La página indica que quien se matricule antes del 27-11-2026 podría pagar la tarifa vigente en lugar de la de 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Se desconoce si las becas listadas aplican a estudiantes extranjeros; las convocatorias encontradas son de 2026."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La página del programa dice que el valor corresponde al costo fijado para 2026 pero no muestra la cifra; el anexo Bogotá 2026 del Acuerdo 781 está en el sitio de la universidad, pero la página bloqueó la lectura automática (captcha) y no se pudo leer la tabla de Ingeniería de Sistemas.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en la página del programa ni en las demás páginas oficiales consultadas."
- }
 }

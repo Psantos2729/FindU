@@ -1,111 +1,140 @@
 {
- "id": "lund-university",
- "nombre": "Lund University",
- "ciudad": "Lund",
- "pais": "Sweden",
- "sitio_web": "https://www.lu.se",
- "carreras": [
-  {
-   "nombre": "Sciences, Mathematics (Bachelor's programme; no se encontró bachelor de Computer Science en inglés)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA"
+  "id": "lund-university",
+  "nombre": "Lund University",
+  "ciudad": "Lund",
+  "pais": "Sweden",
+  "sitio_web": "https://www.lu.se",
+  "carreras": [
+    {
+      "nombre": "Sciences, Mathematics (Bachelor's programme; no se encontró bachelor de Computer Science en inglés)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.lu.se"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.lu.se"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 185000,
+      "fuente": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "SEK",
+    "anio_academico": "2027-28",
+    "nota": "Total del programa SEK 555,000 (3 años; primer pago SEK 92,500); valor anual = total / 3. Es un programa de ciencias y matemáticas que se puede combinar con informática, no un grado en Computer Science."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.lu.se"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.lu.se"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 71,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5 (ninguna sección bajo 5.5), TOEFL iBT 90 con 20 en escritura",
+      "fuente": "https://www.lunduniversity.lu.se/admissions/bachelors-and-masters-studies/entry-requirements/english-requirements",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Requisitos generales de la universidad más estudios equivalentes a Matemáticas 4 sueca; plazo de postulación hacia el 15 de enero de 2027 para inicio de otoño (30 agosto 2027). Equivalencia del bachillerato guatemalteco no verificada. Requisito general de pregrado (equivale a inglés 6 sueco)."
+  },
+  "becas": [
+    {
+      "nombre": "Lund University Global Scholarship",
+      "cobertura": "Reducción de matrícula; en pregrado solo excepcionalmente (Development Studies, Mathematics, Physics, Physical Geography)",
+      "convocatoria": "Abre normalmente a inicios de febrero; la última cerró el 16 febrero 2026 (2027 no publicada)",
+      "via_indesgua": false,
+      "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Lund University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/lund-university/01.jpg",
+      "alt": "Campus de Lund University",
+      "autor": "Erik Bjäreholt",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Panorama_of_a_part_of_the_Faculty_of_Engineering_at_Lund_University_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/lund-university/02.jpg",
+      "alt": "Campus de Lund University",
+      "autor": "Ken Lund from Reno, Nevada, USA",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Back_Campus_Field,_University_of_Toronto,_Toronto,_Ontario_(29920134051).jpg"
+    },
+    {
+      "archivo": "assets/campus/lund-university/03.jpg",
+      "alt": "Campus de Lund University",
+      "autor": "Ken Lund from Reno, Nevada, USA",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Colorado_Anschutz_Medical_Campus,_Aurora,_Colorado_(43921872231).jpg"
+    },
+    {
+      "archivo": "assets/campus/lund-university/04.jpg",
+      "alt": "Campus de Lund University",
+      "autor": "Ken Lund from Reno, Nevada, USA",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Toronto_Campus_from_CN_Tower,_Toronto,_Ontario_(21652273488).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitetsbyggnaden%2C%20Lund.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No se encontró un bachelor de Computer Science impartido en inglés; la ingeniería informática (LTH) es en sueco. La opción en inglés más cercana es Sciences, Mathematics, que no es un grado en Computer Science."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de SEK 555,000 en total (unos SEK 185,000 al año) para estudiantes no UE."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Lund no publica tasa de aceptación para este programa; no apareció en dos búsquedas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 185000,
-   "fuente": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "SEK",
-  "anio_academico": "2027-28",
-  "nota": "Total del programa SEK 555,000 (3 años; primer pago SEK 92,500); valor anual = total / 3. Es un programa de ciencias y matemáticas que se puede combinar con informática, no un grado en Computer Science."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 71,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 90,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic 6.5 (ninguna sección bajo 5.5), TOEFL iBT 90 con 20 en escritura",
-   "fuente": "https://www.lunduniversity.lu.se/admissions/bachelors-and-masters-studies/entry-requirements/english-requirements",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Requisitos generales de la universidad más estudios equivalentes a Matemáticas 4 sueca; plazo de postulación hacia el 15 de enero de 2027 para inicio de otoño (30 agosto 2027). Equivalencia del bachillerato guatemalteco no verificada. Requisito general de pregrado (equivale a inglés 6 sueco)."
- },
- "becas": [
-  {
-   "nombre": "Lund University Global Scholarship",
-   "cobertura": "Reducción de matrícula; en pregrado solo excepcionalmente (Development Studies, Mathematics, Physics, Physical Geography)",
-   "convocatoria": "Abre normalmente a inicios de febrero; la última cerró el 16 febrero 2026 (2027 no publicada)",
-   "via_indesgua": false,
-   "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Lund University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitetsbyggnaden%2C%20Lund.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No se encontró un bachelor de Computer Science impartido en inglés; la ingeniería informática (LTH) es en sueco. La opción en inglés más cercana es Sciences, Mathematics, que no es un grado en Computer Science."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula de SEK 555,000 en total (unos SEK 185,000 al año) para estudiantes no UE."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Lund no publica tasa de aceptación para este programa; no apareció en dos búsquedas."
- }
 }

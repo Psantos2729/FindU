@@ -1,98 +1,127 @@
 {
- "id": "indian-institute-of-technology-kharagpur",
- "nombre": "Indian Institute of Technology Kharagpur",
- "ciudad": "Kharagpur",
- "pais": "India",
- "sitio_web": "http://www.iitkgp.ac.in/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.iitkgp.ac.in/"
+  "id": "indian-institute-of-technology-kharagpur",
+  "nombre": "Indian Institute of Technology Kharagpur",
+  "ciudad": "Kharagpur",
+  "pais": "India",
+  "sitio_web": "http://www.iitkgp.ac.in/",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.iitkgp.ac.in/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.iitkgp.ac.in/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.iitkgp.ac.in/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.iitkgp.ac.in/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.iitkgp.ac.in/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 205,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Ingreso solo por JEE Advanced (examen conjunto de los IIT). Los extranjeros están exentos de JEE Main y se inscriben directo a JEE Advanced (máximo 2 intentos según resumen de búsqueda). La página no da plazos ni mención de DASA; JEE Advanced 2027: brochure esperado dic 2026 a ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026. No hay requisito de inglés para pregrado en las páginas oficiales (IELTS 6.5 y TOEFL 80 son solo para el MS AARDO)."
+  },
+  "becas": [],
+  "fotos_busqueda": "Indian Institute of Technology Kharagpur campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-kharagpur/01.jpg",
+      "alt": "Campus de Indian Institute of Technology Kharagpur",
+      "autor": "Biswarup Ganguly",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Sir_J_C_Bose_Laboratory_Complex_-_Indian_Institute_of_Technology_Campus_-_Kharagpur_-_West_Midnapore_2015-01-24_5085.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-kharagpur/02.jpg",
+      "alt": "Campus de Indian Institute of Technology Kharagpur",
+      "autor": "Biswarup Ganguly",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_Road_-_Indian_Institute_of_Technology_Campus_-_Kharagpur_-_West_Midnapore_2015-01-24_4846.JPG"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-kharagpur/03.jpg",
+      "alt": "Campus de Indian Institute of Technology Kharagpur",
+      "autor": "Biswarup Ganguly",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_Road_-_Indian_Institute_of_Technology_Campus_-_Kharagpur_-_West_Midnapore_2015-01-24_4839.JPG"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-kharagpur/04.jpg",
+      "alt": "Campus de Indian Institute of Technology Kharagpur",
+      "autor": "Biswarup Ganguly",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_Road_-_Indian_Institute_of_Technology_Campus_-_Kharagpur_-_West_Midnapore_2015-01-24_4843.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IIT%20Kharagpur%20nameplate%20at%20the%20entrance.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El ingreso depende de aprobar JEE Advanced; la página lista sedes extranjeras de examen (Singapur, Dubái, Dacca, Katmandú, Adís Abeba, Colombo), ninguna en Latinoamérica."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de extranjeros no SAARC: INR 600,000 al año según cifra de 2022-23; puede haber subido."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los asientos de extranjeros son supernumerarios con tope de 10% por carrera."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Solo se encontró una tabla oficial de 2022-23 (INR 600.000 al año para extranjeros fuera de SAARC); está desactualizada.",
+    "becas": "No se halló beca de pregrado para extranjeros en la página oficial (la beca AARDO es para maestría).",
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; los asientos de extranjeros son supernumerarios con tope de 10% de cada carrera.",
+    "costo_anual.vida": "No hay una cifra anual oficial única; la página lista cobros de hostal y comida por semestre sin total."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 205,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Ingreso solo por JEE Advanced (examen conjunto de los IIT). Los extranjeros están exentos de JEE Main y se inscriben directo a JEE Advanced (máximo 2 intentos según resumen de búsqueda). La página no da plazos ni mención de DASA; JEE Advanced 2027: brochure esperado dic 2026 a ene 2027, y la inscripción de extranjeros fue de abril a mayo en 2026. No hay requisito de inglés para pregrado en las páginas oficiales (IELTS 6.5 y TOEFL 80 son solo para el MS AARDO)."
- },
- "becas": [],
- "fotos_busqueda": "Indian Institute of Technology Kharagpur campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IIT%20Kharagpur%20nameplate%20at%20the%20entrance.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El ingreso depende de aprobar JEE Advanced; la página lista sedes extranjeras de examen (Singapur, Dubái, Dacca, Katmandú, Adís Abeba, Colombo), ninguna en Latinoamérica."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula de extranjeros no SAARC: INR 600,000 al año según cifra de 2022-23; puede haber subido."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Los asientos de extranjeros son supernumerarios con tope de 10% por carrera."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Solo se encontró una tabla oficial de 2022-23 (INR 600.000 al año para extranjeros fuera de SAARC); está desactualizada.",
-  "becas": "No se halló beca de pregrado para extranjeros en la página oficial (la beca AARDO es para maestría).",
-  "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; los asientos de extranjeros son supernumerarios con tope de 10% de cada carrera.",
-  "costo_anual.vida": "No hay una cifra anual oficial única; la página lista cobros de hostal y comida por semestre sin total."
- }
 }

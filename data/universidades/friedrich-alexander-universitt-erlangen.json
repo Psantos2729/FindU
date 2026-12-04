@@ -1,79 +1,104 @@
 {
- "id": "friedrich-alexander-universitt-erlangen",
- "nombre": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
- "ciudad": "Erlangen",
- "pais": "Germany",
- "sitio_web": "https://www.fau.de/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.fau.de/"
+  "id": "friedrich-alexander-universitt-erlangen",
+  "nombre": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+  "ciudad": "Erlangen",
+  "pais": "Germany",
+  "sitio_web": "https://www.fau.de/",
+  "carreras": [
+    {
+      "nombre": "Informatik (B.Sc.)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "alemán",
+      "duracion_anios": null,
+      "url": "https://www.fau.eu/degree-program/informatik-b-sc/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.fau.de/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 4000,
+      "fuente": "https://www.fau.de/studium/international-studierende/bewerbung-und-einschreibung-fuer-internationale/studiengebuehren-fuer-studierende-aus-nicht-eu-staaten/",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "Desde el semestre de verano 2027 FAU cobra a estudiantes nuevos de fuera de la UE 2,000 EUR por semestre en Informatik B.Sc. (4,000 al año). El programa solo admite entrada en semestre de invierno. Aparte, cuota semestral de 82 EUR y tasa de solicitud de 100 EUR desde WS 2026/27. La tabla marca Informatik con asterisco que no se pudo leer."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.fau.de/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 218,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 136,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Alemán DSH-2 para solicitar. Plazo de solicitud internacional: 15 de julio para semestre de invierno (no hay entrada en verano). Se solicita directo a FAU por el portal campo. Si el bachillerato guatemalteco da acceso directo o exige Studienkolleg no se pudo confirmar; revisar con FAU o anabin. El programa se enseña completamente en alemán y no es un programa internacional."
+  },
+  "becas": [],
+  "fotos_busqueda": "Friedrich-Alexander-Universität Erlangen-Nürnberg campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/friedrich-alexander-universitt-erlangen/01.jpg",
+      "alt": "Campus de Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "autor": "Technokrat",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Uni_N%C3%BCrnberg_Campus_Lange_Gasse.jpg"
+    },
+    {
+      "archivo": "assets/campus/friedrich-alexander-universitt-erlangen/02.jpg",
+      "alt": "Campus de Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "autor": "Photo: Andreas Praefcke",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Campus_bei_Maxtormauer.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kollegienhaus%20universitaet-erlangen.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa solo en alemán con DSH-2 obligatorio; sin ese nivel no se puede aplicar."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Desde el semestre de verano 2027 FAU cobra matrícula a estudiantes de fuera de la UE (antes era gratuito); la cifra viene de un resultado de buscador de la página oficial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Tasa de solicitud no reembolsable de 100 EUR por solicitud desde WS 2026/27."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontró una beca de pregrado específica para internacionales en las páginas accesibles; no se investigó DAAD en detalle.",
+    "aceptacion.tasa_pct": "FAU no publica tasa de aceptación del programa; no apareció en fuentes accesibles.",
+    "costo_anual.vida": "FAU no dio una cifra anual en las páginas accesibles; varias páginas del sitio tienen bloqueo anti-bots (Anubis)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 218,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 136,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Friedrich-Alexander-Universität Erlangen-Nürnberg campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kollegienhaus%20universitaet-erlangen.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

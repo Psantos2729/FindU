@@ -1,131 +1,146 @@
 {
- "id": "sapienza-university-of-rome",
- "nombre": "Sapienza University of Rome",
- "ciudad": "Rome",
- "pais": "Italy",
- "sitio_web": "https://www.uniroma1.it",
- "carreras": [
-  {
-   "nombre": "Applied Computer Science and Artificial Intelligence (ACSAI), L-31",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://corsidilaurea.uniroma1.it/en/corso/2026/33502/home"
+  "id": "sapienza-university-of-rome",
+  "nombre": "Sapienza University of Rome",
+  "ciudad": "Rome",
+  "pais": "Italy",
+  "sitio_web": "https://www.uniroma1.it",
+  "carreras": [
+    {
+      "nombre": "Applied Computer Science and Artificial Intelligence (ACSAI), L-31",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://corsidilaurea.uniroma1.it/en/corso/2026/33502/home"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uniroma1.it"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uniroma1.it"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 300,
+      "fuente": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Para quien declara ingresos en el exterior (sin ISEE italiano) la tarifa fija depende del pais: Guatemala esta en la banda A = EUR 300/año (banda B 700, C 1,500). La pagina de admisiones habla de EUR 300-1,500 segun pais de residencia; confirmar si cuenta residencia o nacionalidad. Tarifa 2027-28 aun no publicada."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uniroma1.it"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uniroma1.it"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 111,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uniroma1.it/sites/default/files/field_file_allegati/14824_en_0.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "Nivel B2: IELTS Academic 5.5, TOEFL iBT 72, FCE/CAE/CPE, PTE Academic 42, IB diploma u otros (incluye home edition).",
+      "fuente": "https://www.uniroma1.it/sites/default/files/field_file_allegati/14824_en_0.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Convocatoria 2026-27: prueba de admision = TOLC-I/TOLC-S (UE), English TOLC-I, CEnT-S o SAT General Test (no UE); SAT es una de las vias, no requisito unico ni con corte propio. Ranking por puntaje, minimo 36/100. Plazas: 180 (120 UE, 60 no UE con visa, 5 del proyecto Marco Polo). Para no UE con visa: preseleccion en Move-In hasta 15/05/2026 y preinscripcion en Universitaly hasta 30/06/2026 (ya vencidas); convocatoria 2027-28 por publicar. Nivel B2 CEFR (Anexo 2 de la convocatoria 2026-27)."
+  },
+  "becas": [
+    {
+      "nombre": "Becas del gobierno italiano para extranjeros (via esteri.it)",
+      "cobertura": "No indicada en la pagina de Sapienza",
+      "convocatoria": "Segun convocatoria del MAECI; elegibilidad de Guatemala no verificada",
+      "via_indesgua": false,
+      "url": "https://www.uniroma1.it/en/pagina/scholarships",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "DiSCo Lazio (becas y alojamiento regional)",
+      "cobertura": "Beca regional y alojamiento por seleccion competitiva",
+      "convocatoria": "Ver laziodisco.it; reglas para extranjeros no verificadas",
+      "via_indesgua": false,
+      "url": "https://www.uniroma1.it/en/pagina/scholarships",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Sapienza University of Rome campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/sapienza-university-of-rome/01.jpg",
+      "alt": "Campus de Sapienza University of Rome",
+      "autor": "Andrea1926",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ingresso_UniSapienza_Notte.jpg"
+    },
+    {
+      "archivo": "assets/campus/sapienza-university-of-rome/02.jpg",
+      "alt": "Campus de Sapienza University of Rome",
+      "autor": "Unknown authorUnknown author",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RomeUniversity1938.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapienza%20entrance%20%2820040201351%29.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Ciclo 2026-27 cerrado para no UE (preseleccion 15/05/2026): apuntar a 2027-28 y vigilar la publicacion de la convocatoria."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Solo unas 55 plazas para no UE con visa (60 menos 5 Marco Polo), asignadas por ranking de TOLC-I/SAT."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Costos muy bajos (banda A) pero la banda depende del pais de residencia; confirmar con la secretaria."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba).",
+    "costo_anual.vida": "Sapienza no publica cifra anual unica de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 300,
-   "fuente": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Para quien declara ingresos en el exterior (sin ISEE italiano) la tarifa fija depende del pais: Guatemala esta en la banda A = EUR 300/año (banda B 700, C 1,500). La pagina de admisiones habla de EUR 300-1,500 segun pais de residencia; confirmar si cuenta residencia o nacionalidad. Tarifa 2027-28 aun no publicada."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 111,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.uniroma1.it/sites/default/files/field_file_allegati/14824_en_0.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {
-   "minimo": 72,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "Nivel B2: IELTS Academic 5.5, TOEFL iBT 72, FCE/CAE/CPE, PTE Academic 42, IB diploma u otros (incluye home edition).",
-   "fuente": "https://www.uniroma1.it/sites/default/files/field_file_allegati/14824_en_0.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Convocatoria 2026-27: prueba de admision = TOLC-I/TOLC-S (UE), English TOLC-I, CEnT-S o SAT General Test (no UE); SAT es una de las vias, no requisito unico ni con corte propio. Ranking por puntaje, minimo 36/100. Plazas: 180 (120 UE, 60 no UE con visa, 5 del proyecto Marco Polo). Para no UE con visa: preseleccion en Move-In hasta 15/05/2026 y preinscripcion en Universitaly hasta 30/06/2026 (ya vencidas); convocatoria 2027-28 por publicar. Nivel B2 CEFR (Anexo 2 de la convocatoria 2026-27)."
- },
- "becas": [
-  {
-   "nombre": "Becas del gobierno italiano para extranjeros (via esteri.it)",
-   "cobertura": "No indicada en la pagina de Sapienza",
-   "convocatoria": "Segun convocatoria del MAECI; elegibilidad de Guatemala no verificada",
-   "via_indesgua": false,
-   "url": "https://www.uniroma1.it/en/pagina/scholarships",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "DiSCo Lazio (becas y alojamiento regional)",
-   "cobertura": "Beca regional y alojamiento por seleccion competitiva",
-   "convocatoria": "Ver laziodisco.it; reglas para extranjeros no verificadas",
-   "via_indesgua": false,
-   "url": "https://www.uniroma1.it/en/pagina/scholarships",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Sapienza University of Rome campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapienza%20entrance%20%2820040201351%29.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ciclo 2026-27 cerrado para no UE (preseleccion 15/05/2026): apuntar a 2027-28 y vigilar la publicacion de la convocatoria."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Solo unas 55 plazas para no UE con visa (60 menos 5 Marco Polo), asignadas por ranking de TOLC-I/SAT."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Costos muy bajos (banda A) pero la banda depende del pais de residencia; confirmar con la secretaria."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No hay tasa oficial; solo cupos (55 plazas no UE con visa en 2026-27, por ranking de prueba).",
-  "costo_anual.vida": "Sapienza no publica cifra anual unica de costo de vida."
- }
 }

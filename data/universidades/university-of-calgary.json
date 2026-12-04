@@ -1,79 +1,131 @@
 {
- "id": "university-of-calgary",
- "nombre": "University of Calgary",
- "ciudad": "Calgary",
- "pais": "Canada",
- "sitio_web": "https://www.ucalgary.ca",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ucalgary.ca"
+  "id": "university-of-calgary",
+  "nombre": "University of Calgary",
+  "ciudad": "Calgary",
+  "pais": "Canada",
+  "sitio_web": "https://www.ucalgary.ca",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science (BSc) in Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://calendar.ucalgary.ca/programs/CPSCBSC/admissions-cMwRI"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ucalgary.ca"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 30782,
+      "fuente": "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "CAD",
+    "anio_academico": "2026-27",
+    "nota": "3,078.21 CAD por curso de 3 unidades (grupo A, Facultad de Ciencias, internacional); 10 cursos al año = 30,782. No incluye cuotas generales. La duración de 4 años viene de una fuente secundaria."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ucalgary.ca"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 249,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 179,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 86,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Académico 6.5, TOEFL iBT 86 (pruebas antes del 21 de enero de 2026) o 4.5 en la escala nueva, Duolingo 120",
+      "fuente": "https://www.ucalgary.ca/future-students/undergraduate/admissions/how-to-apply/english-language-requirements",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión por notas de secundaria; la lista de requisitos por país (incluye Guatemala) está en un selector interactivo que no se pudo leer. El inglés se puede probar con examen o con 3 años de secundaria en un colegio acreditado en inglés."
+  },
+  "becas": [
+    {
+      "nombre": "University of Calgary International Entrance Scholarship",
+      "cobertura": "20,000 CAD renovable (2 becas); renovación con promedio de 2.60 o más",
+      "convocatoria": "Para primer año en cualquier carrera de pregrado; plazo no verificado",
+      "via_indesgua": false,
+      "url": "https://www.ucalgary.ca/registrar/awards/university-calgary-international-entrance-scholarship",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "University of Calgary campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-calgary/01.jpg",
+      "alt": "Campus de University of Calgary",
+      "autor": "D'Arcy Norman from Calgary, Canada",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Prairie_Chicken_on_University_of_Calgary_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-calgary/02.jpg",
+      "alt": "Campus de University of Calgary",
+      "autor": "User:Thivierr",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Calgary_Arch_1.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-calgary/03.jpg",
+      "alt": "Campus de University of Calgary",
+      "autor": "User:Thivierr",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Calgary_Arch_2.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-calgary/04.jpg",
+      "alt": "Campus de University of Calgary",
+      "autor": "Awalli",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Libin_Institute_HRIC_atrium,_Health_Sciences_Campus,_University_o_f_Calgary.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor-Institute-east-exterior-schulich.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula internacional cercana a 31,000 CAD al año más cuotas, y sube cada año (aprobada una alza para 2026-27)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Solo 2 becas de entrada de 20,000 CAD para internacionales: muy competitivas."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UCalgary no publica tasa de aceptación para Computer Science en las páginas revisadas.",
+    "costo_anual.vida": "UCalgary solo publica un estimador interactivo de costos y un total de primer año (30,782 a 40,283 CAD) en su folleto internacional, que mezcla matrícula y gastos."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 249,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 179,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Calgary campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor-Institute-east-exterior-schulich.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

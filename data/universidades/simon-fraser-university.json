@@ -1,80 +1,128 @@
 {
- "id": "simon-fraser-university",
- "nombre": "Simon Fraser University",
- "ciudad": "Burnaby",
- "pais": "Canada",
- "sitio_web": "https://www.sfu.ca",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sfu.ca"
+  "id": "simon-fraser-university",
+  "nombre": "Simon Fraser University",
+  "ciudad": "Burnaby",
+  "pais": "Canada",
+  "sitio_web": "https://www.sfu.ca",
+  "carreras": [
+    {
+      "nombre": "Computing Science Major (BSc)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "http://www.sfu.ca/students/calendar/2027/spring/programs/computing-science/major/bachelor-of-science-or-bachelor-of-arts.html"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.sfu.ca"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 37886.4,
+      "fuente": "https://www.sfu.ca/students/financial-aid/plan/typical-costs/",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "CAD",
+    "anio_academico": "2026-27",
+    "nota": "18,943.20 CAD por término (15 unidades) x 2 términos (otoño y primavera). Los cursos de Computing Science de nivel 200 a 400 llevan recargo por unidad (mayor tarifa que la base, p. ej. 1,276.89 vs 1,214.31 CAD por unidad para ingreso 2024+). La tarifa puede subir hasta 6% al año. Cuota de solicitud 130 CAD y depósito de 5,000 CAD aplicado a matrícula.",
+    "vida": {
+      "valor": 17414,
+      "fuente": "https://www.sfu.ca/students/financial-aid/plan/typical-costs/",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.sfu.ca"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 312,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 88,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5 (ninguna sección bajo 6.0), TOEFL iBT 88 (escala anterior) o 4.5 (nueva), Duolingo 125, CAEL 70, PTE 65",
+      "fuente": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ingreso directo desde secundaria, por transferencia o por traslado interno. Para ingresar a la carrera dentro de SFU, la selección usa promedios (CRGPA y CGPA mínimo 2.40 para cursos CMPT de 200-400). Cuota de solicitud 130 CAD para internacionales. No verifiqué requisitos específicos para el bachillerato guatemalteco ni los plazos 2027. Co-op disponible para internacionales con permiso de estudio (máximo cuatro períodos). TOEFL: 20 por sección en la escala anterior, 4.0 por sección en la nueva. No se aceptan IELTS One Skill Retake ni TOEFL MyBest. Duolingo puede estar limitado a países sin otro examen."
+  },
+  "becas": [],
+  "fotos_busqueda": "Simon Fraser University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/simon-fraser-university/01.jpg",
+      "alt": "Campus de Simon Fraser University",
+      "autor": "Canmenwalker",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Simon_Fraser_University-Surrey_Campus_Grand_Hall_2024.jpg"
+    },
+    {
+      "archivo": "assets/campus/simon-fraser-university/02.jpg",
+      "alt": "Campus de Simon Fraser University",
+      "autor": "Canmenwalker",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Simon_Fraser_University-Surrey_Campus_interior_2024.jpg"
+    },
+    {
+      "archivo": "assets/campus/simon-fraser-university/03.jpg",
+      "alt": "Campus de Simon Fraser University",
+      "autor": "Northwest",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SFU_Surrey_(2025).jpg"
+    },
+    {
+      "archivo": "assets/campus/simon-fraser-university/04.jpg",
+      "alt": "Campus de Simon Fraser University",
+      "autor": "SFU and 4D LABS (used with permission)",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_TASC2_Building_on_the_Simon_Fraser_University_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Academic%20quad%20at%20sfu.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El estimado de matrícula excluye el recargo de Computing Science y el seguro médico inicial; las cifras son en CAD y la universidad advierte alzas de hasta 6% anual."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La página de costos suma unos 28,842 CAD por término en residencia; el estimado de vida usa 8,707 CAD por término (vivienda, comida y libros)."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No encontré becas de pregrado para internacionales en las páginas consultadas; conviene revisar sfu.ca/admission/undergraduate/fees-scholarships.html.",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por SFU en las páginas oficiales consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 312,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Simon Fraser University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Academic%20quad%20at%20sfu.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

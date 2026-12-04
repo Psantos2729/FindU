@@ -1,79 +1,130 @@
 {
- "id": "universitat-politcnica-de-valncia",
- "nombre": "Universitat Politècnica de València",
- "ciudad": "Valencia",
- "pais": "Spain",
- "sitio_web": "https://www.upv.es",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.upv.es"
+  "id": "universitat-politcnica-de-valncia",
+  "nombre": "Universitat Politècnica de València",
+  "ciudad": "Valencia",
+  "pais": "Spain",
+  "sitio_web": "https://www.upv.es",
+  "carreras": [
+    {
+      "nombre": "Grado en Ingeniería Informática (Campus de València)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "español",
+      "duracion_anios": 4,
+      "url": "https://www.upv.es/titulaciones/GII/index-es.html"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.upv.es"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 2081,
+      "fuente": "https://www.upv.es/admision/internacional/grados-acceso-internacional/",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Cálculo: precio por crédito 2026/27 de 17,34 EUR (página del grado) duplicado para extracomunitarios no residentes = 34,68 EUR por crédito (página de acceso internacional), por 60 créditos. La UPV estima unos 2.048 EUR por curso más unos 200 EUR de secretaría. Cifra derivada, sujeta a decreto de la Generalitat."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.upv.es"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 434,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 135,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.upv.es/admision/internacional/grados-acceso-internacional/",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Bachillerato terminado, acreditación por UNEDasiss con legalización y homologación (resto de países, el bachillerato cuenta con nota máxima 6 de 14). No se exige PAU; se pueden hacer las pruebas voluntarias PCE de la UNED para subir nota. Preinscripción de mediados de junio a finales de julio (plazo ampliado para internacionales); acreditación UNED y PCE se piden en febrero. Nota de corte 2026/27: 9,67. No se confirmó el trato específico a Guatemala. Guatemala es hispanohablante; no se exige certificado de idioma."
+  },
+  "becas": [
+    {
+      "nombre": "Becas Talento Internacional UPV",
+      "cobertura": "Apertura de expediente, seguro y carné por un año completo (60 ECTS), renovable hasta 240 ECTS; no cubre la matrícula",
+      "convocatoria": "2026-27: plazo 1 de junio de 2026; 22 plazas; países: Argentina, Brasil, Bulgaria, China, Colombia, Ecuador, Eslovaquia, Hungría, Polonia, Rep. Checa y Rumanía (Guatemala no figura)",
+      "via_indesgua": false,
+      "url": "https://www.upv.es/entidades/epsg/2026/04/29/becas-talento-internacional-2/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Universitat Politècnica de València campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universitat-politcnica-de-valncia/01.jpg",
+      "alt": "Campus de Universitat Politècnica de València",
+      "autor": "Joanbanjo",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Polit%C3%A8cnica_de_Val%C3%A8ncia,_jard%C3%AD_central.JPG"
+    },
+    {
+      "archivo": "assets/campus/universitat-politcnica-de-valncia/02.jpg",
+      "alt": "Campus de Universitat Politècnica de València",
+      "autor": "Joanbanjo",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Jard%C3%AD_Central_de_la_Universitat_Polit%C3%A8cnica_de_Val%C3%A8ncia,_gespa.JPG"
+    },
+    {
+      "archivo": "assets/campus/universitat-politcnica-de-valncia/03.jpg",
+      "alt": "Campus de Universitat Politècnica de València",
+      "autor": "Kippelboy",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Polit%C3%A8cnica_de_Val%C3%A8ncia-_Campus_de_Gandia_(6).JPG"
+    },
+    {
+      "archivo": "assets/campus/universitat-politcnica-de-valncia/04.jpg",
+      "alt": "Campus de Universitat Politècnica de València",
+      "autor": "Kippelboy",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Polit%C3%A8cnica_de_Val%C3%A8ncia-_Campus_de_Gandia_(7).JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Agora%20UPV%2002.JPG",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El bachillerato guatemalteco debe pasar por UNEDasiss con homologación; la nota de acceso cuenta con tope de 6 y la nota de corte del grado es 9,67 sobre 14, por lo que sin las pruebas PCE la admisión es difícil."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La cifra de 17,34 EUR por crédito es el precio general; para extracomunitarios no residentes se duplica. No confundir con el grado Computer Science and Technology de la UPV (en Hangzhou, China, 50,000 CNY al año), que es otro programa."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hay tasa de aceptación; la UPV publica nota de corte 9,67 (sobre 14) y 350 plazas más 50 PARS en 2026/27, que no equivalen a un porcentaje de aceptación.",
+    "costo_anual.vida": "La UPV no publica en las páginas revisadas un estimado de costo de vida anual; se buscó en upv.es (acceso internacional y página del grado)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 434,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 135,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Universitat Politècnica de València campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Agora%20UPV%2002.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

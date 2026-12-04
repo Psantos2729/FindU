@@ -1,79 +1,134 @@
 {
- "id": "university-of-bath",
- "nombre": "University of Bath",
- "ciudad": "Bath",
- "pais": "United Kingdom",
- "sitio_web": "https://www.bath.ac.uk/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bath.ac.uk/"
+  "id": "university-of-bath",
+  "nombre": "University of Bath",
+  "ciudad": "Bath",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.bath.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "BSc (Hons) Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/computer-science/bsc-computer-science/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.bath.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 32950,
+      "fuente": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Banda 3 (ciencias, ingeniería, salud y psicología) para estudiantes de tarifa overseas; la página no nombra Computer Science explícitamente. Presupuestar aumentos de hasta 8% por año de carrera. Existe versión con prácticas o estudio en el extranjero."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bath.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 125,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 184,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.bath.ac.uk/courses/undergraduate-2027/computer-science/bsc-computer-science/",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS 6.5 general con mínimo 6.0 por componente (si no se tiene GCSE English grado 4/C); otras pruebas equivalentes",
+      "fuente": "https://www.bath.ac.uk/courses/undergraduate-2027/computer-science/bsc-computer-science/",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta típica: A*A*A en tres A-levels con A en Matemáticas, o IB 36 puntos (7,7,6 en HL, con 6 en HL Matemáticas; no acepta Maths Applications & Interpretations). Se aplica por UCAS. No verifiqué si el bachillerato guatemalteco es aceptado directamente; es probable que se pida IB, A-levels o un año de foundation. No verifiqué la equivalencia de TOEFL en la página del curso."
+  },
+  "becas": [
+    {
+      "nombre": "Bath International Excellence Scholarship",
+      "cobertura": "Descuento de GBP 8,000 por año en matrícula (hasta GBP 24,000 en tres años); hasta 300 becas",
+      "convocatoria": "Ronda 1 cierra el 14 de febrero de 2027; ronda 2 el 31 de marzo de 2027 (ingreso septiembre 2027)",
+      "via_indesgua": false,
+      "url": "https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "University of Bath campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-bath/01.jpg",
+      "alt": "Campus de University of Bath",
+      "autor": "Autor no indicado",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Bath.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-bath/02.jpg",
+      "alt": "Campus de University of Bath",
+      "autor": "Autor no indicado",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Uni.of.bath.campus.arp.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-bath/03.jpg",
+      "alt": "Campus de University of Bath",
+      "autor": "Geof Sheppard",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Bath_North_Parade_-_First_33948_(YX66WFA).JPG"
+    },
+    {
+      "archivo": "assets/campus/university-of-bath/04.jpg",
+      "alt": "Campus de University of Bath",
+      "autor": "Bath Spa University",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Sion_Hill_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Bath.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Exigencia académica muy alta (A*A*A, o IB 36 con Matemáticas HL) y la tarifa sube hasta 8% anual."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No encontré una tasa de aceptación oficial de Bath para este programa.",
+    "costo_anual.vida": "No encontré una estimación de costo de vida de Bath en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 125,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 184,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Bath campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Bath.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,94 +1,123 @@
 {
- "id": "technische-universitt-dresden",
- "nombre": "Technische Universität Dresden",
- "ciudad": "Dresden",
- "pais": "Germany",
- "sitio_web": "https://tu-dresden.de",
- "carreras": [
-  {
-   "nombre": "Informatik (Bachelor of Science, PO 2025)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Alemán",
-   "duracion_anios": null,
-   "url": "https://tu-dresden.de/ing/informatik/studium/studienangebot/bachelor-studiengaenge/informatik-po-2025/index"
+  "id": "technische-universitt-dresden",
+  "nombre": "Technische Universität Dresden",
+  "ciudad": "Dresden",
+  "pais": "Germany",
+  "sitio_web": "https://tu-dresden.de",
+  "carreras": [
+    {
+      "nombre": "Informatik (Bachelor of Science, PO 2025)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Alemán",
+      "duracion_anios": null,
+      "url": "https://tu-dresden.de/ing/informatik/studium/studienangebot/bachelor-studiengaenge/informatik-po-2025/index"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://tu-dresden.de"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://tu-dresden.de/studium/vor-dem-studium/internationales/faq",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Sin matrícula para primer título según resumen de búsqueda de una página de TU Dresden (no leída directamente). Cuota semestral obligatoria de unos 360 EUR (361 EUR desde el semestre de invierno 2026/27 según el consejo estudiantil), que no es matrícula e incluye transporte; la FAQ oficial solo confirma que no es una tasa de estudios y ronda 360 EUR."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://tu-dresden.de"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 185,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 94,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Inicio solo en semestre de invierno; la página del programa indica plazo del 15 de septiembre vía solicitud en línea del International Office; extranjeros con título de fuera de la UE se postulan por uni-assist (el plazo puede ser anterior; confirmar). Exige Abitur o título equivalente; la página de uni-assist para Guatemala pide el Diploma de Bachiller y notas, pero no aclara si basta para acceso directo o si hace falta Studienkolleg (Leipzig o TUDIAS Dresden). Probablemente sin NC (no confirmado). Para el semestre de invierno 2027/28 el cierre sería el 15 de septiembre de 2027. Programa enseñado en alemán: se exige prueba de alemán nivel C1 (por ejemplo DSH o TestDaF). No hay requisito de inglés."
+  },
+  "becas": [],
+  "fotos_busqueda": "Technische Universität Dresden campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/technische-universitt-dresden/01.jpg",
+      "alt": "Campus de Technische Universität Dresden",
+      "autor": "Albrecht Voß",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Dresden,_Helmholtzstra%C3%9Fe_9b,_Technische_Universit%C3%A4t,_Campus_Feuerwehr,_17.6.2.40-050242.jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-dresden/02.jpg",
+      "alt": "Campus de Technische Universität Dresden",
+      "autor": "SchiDD",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:DD-TU-Alte-Mensa-1.jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-dresden/03.jpg",
+      "alt": "Campus de Technische Universität Dresden",
+      "autor": "SchiDD",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:DD-TU-Alte-Mensa-2.jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-dresden/04.jpg",
+      "alt": "Campus de Technische Universität Dresden",
+      "autor": "SchiDD",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:DD-TU-Alte-Mensa-3.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TU-Dresden-Georg-Schumann-Bau.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa en alemán: se exige C1 (DSH/TestDaF) antes de matricularse."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El Bachillerato guatemalteco podría requerir Studienkolleg o prueba de nivelación; acceso directo no confirmado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cuota semestral de unos 360 EUR obligatoria; los no UE deben probar fondos para la visa."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Plazo del 15 de septiembre para inicio en invierno; uni-assist puede pedir fechas anteriores."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se halló beca de pregrado de TU Dresden o DAAD abierta a guatemaltecos en las páginas leídas.",
+    "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas.",
+    "costo_anual.vida": "TU Dresden remite a DAAD y no publica una cifra anual con alojamiento."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 0,
-   "fuente": "https://tu-dresden.de/studium/vor-dem-studium/internationales/faq",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Sin matrícula para primer título según resumen de búsqueda de una página de TU Dresden (no leída directamente). Cuota semestral obligatoria de unos 360 EUR (361 EUR desde el semestre de invierno 2026/27 según el consejo estudiantil), que no es matrícula e incluye transporte; la FAQ oficial solo confirma que no es una tasa de estudios y ronda 360 EUR."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 185,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 94,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Inicio solo en semestre de invierno; la página del programa indica plazo del 15 de septiembre vía solicitud en línea del International Office; extranjeros con título de fuera de la UE se postulan por uni-assist (el plazo puede ser anterior; confirmar). Exige Abitur o título equivalente; la página de uni-assist para Guatemala pide el Diploma de Bachiller y notas, pero no aclara si basta para acceso directo o si hace falta Studienkolleg (Leipzig o TUDIAS Dresden). Probablemente sin NC (no confirmado). Para el semestre de invierno 2027/28 el cierre sería el 15 de septiembre de 2027. Programa enseñado en alemán: se exige prueba de alemán nivel C1 (por ejemplo DSH o TestDaF). No hay requisito de inglés."
- },
- "becas": [],
- "fotos_busqueda": "Technische Universität Dresden campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TU-Dresden-Georg-Schumann-Bau.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa en alemán: se exige C1 (DSH/TestDaF) antes de matricularse."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "El Bachillerato guatemalteco podría requerir Studienkolleg o prueba de nivelación; acceso directo no confirmado."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cuota semestral de unos 360 EUR obligatoria; los no UE deben probar fondos para la visa."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Plazo del 15 de septiembre para inicio en invierno; uni-assist puede pedir fechas anteriores."
-  }
- ],
- "sin_dato": {
-  "becas": "No se halló beca de pregrado de TU Dresden o DAAD abierta a guatemaltecos en las páginas leídas.",
-  "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas.",
-  "costo_anual.vida": "TU Dresden remite a DAAD y no publica una cifra anual con alojamiento."
- }
 }

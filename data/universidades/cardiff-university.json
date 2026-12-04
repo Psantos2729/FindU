@@ -1,79 +1,140 @@
 {
- "id": "cardiff-university",
- "nombre": "Cardiff University",
- "ciudad": "Cardiff",
- "pais": "United Kingdom",
- "sitio_web": "http://www.cardiff.ac.uk/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.cardiff.ac.uk/"
+  "id": "cardiff-university",
+  "nombre": "Cardiff University",
+  "ciudad": "Cardiff",
+  "pais": "United Kingdom",
+  "sitio_web": "http://www.cardiff.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "Computer Science (BSc), código UCAS G400",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.cardiff.ac.uk/study/undergraduate/courses/2026/computer-science-bsc"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.cardiff.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 30700,
+      "fuente": "https://www.cardiff.ac.uk/study/undergraduate/courses/2026/computer-science-bsc",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "GBP",
+    "anio_academico": "2026-27",
+    "nota": "Cifra de entrada 2026 según la página del curso (vista vía buscador, la página dio 403 al abrirla). Para 2027 la página aún dice que espera confirmar tarifas; el MSci 2027 figura en 31,700 GBP."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.cardiff.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 179,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS Académico 6.5 general con mínimo 5.5 en cada parte (mínimo general de la universidad); el curso puede pedir más",
+      "fuente": "https://www.cardiff.ac.uk/study/international/english-language-requirements/undergraduate",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Se aplica por UCAS (G400, 3 años). Piden GCSE English grado C/4 o IELTS. La oferta típica de A-level/IB y si el bachillerato guatemalteco se acepta directo o exige año de fundación no se pudo confirmar; consultar con la oficina internacional de Cardiff. El TOEFL equivalente y el requisito específico de Computer Science no se confirmaron."
+  },
+  "becas": [
+    {
+      "nombre": "Undergraduate International Excellence Scholarships",
+      "cobertura": "GBP 10,000, solo primer año",
+      "convocatoria": "Para ingreso 2026 cerró el 3 de abril de 2026; revisar fecha para 2027",
+      "via_indesgua": false,
+      "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/undergraduate-excellence-scholarships",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Vice-Chancellor's Undergraduate International Scholarship",
+      "cobertura": "Monto no encontrado",
+      "convocatoria": "Para ingreso septiembre 2026 las fuentes dan 30 jun o 31 jul 2026",
+      "via_indesgua": false,
+      "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Cardiff University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/cardiff-university/01.jpg",
+      "alt": "Campus de Cardiff University",
+      "autor": "Welshleprechaun",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UWIC_Llandaff_Cardiff.JPG"
+    },
+    {
+      "archivo": "assets/campus/cardiff-university/02.jpg",
+      "alt": "Campus de Cardiff University",
+      "autor": "Sionk",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Cardiff_Metropolitan_University_Llandaff_Campus_(2).jpg"
+    },
+    {
+      "archivo": "assets/campus/cardiff-university/03.jpg",
+      "alt": "Campus de Cardiff University",
+      "autor": "Sionk",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Cardiff_Metropolitan_University_Llandaff_Campus_(1)_01.jpg"
+    },
+    {
+      "archivo": "assets/campus/cardiff-university/04.jpg",
+      "alt": "Campus de Cardiff University",
+      "autor": "John Lord",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Glamorgan,_ATRiuM_campus,_Cardiff,_main_entrance_-_geograph.org.uk_-_1941129.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Cardiff%20University%20main%20building.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula internacional superior a 30,000 GBP al año; la cifra de 2027 todavía no estaba confirmada en la página del BSc."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se pudo abrir la página oficial del curso (403); la cifra de matrícula viene del buscador. Verificar en cardiff.ac.uk antes de decidir."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Cardiff no publica tasa de aceptación del programa; no apareció en fuentes oficiales.",
+    "costo_anual.vida": "Cardiff no publicó una cifra anual de costo de vida en las páginas que se pudieron abrir; las páginas oficiales dieron 403."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 179,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Cardiff University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Cardiff%20University%20main%20building.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

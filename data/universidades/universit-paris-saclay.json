@@ -1,98 +1,127 @@
 {
- "id": "universit-paris-saclay",
- "nombre": "Université Paris-Saclay",
- "ciudad": "Gif-sur-Yvette",
- "pais": "France",
- "sitio_web": "https://www.universite-paris-saclay.fr/",
- "carreras": [
-  {
-   "nombre": "Licence Informatique",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Francés",
-   "duracion_anios": 3,
-   "url": "https://www.universite-paris-saclay.fr/en/education/licence-undergraduate-programme/informatique/l2-informatique"
+  "id": "universit-paris-saclay",
+  "nombre": "Université Paris-Saclay",
+  "ciudad": "Gif-sur-Yvette",
+  "pais": "France",
+  "sitio_web": "https://www.universite-paris-saclay.fr/",
+  "carreras": [
+    {
+      "nombre": "Licence Informatique",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Francés",
+      "duracion_anios": 3,
+      "url": "https://www.universite-paris-saclay.fr/en/education/licence-undergraduate-programme/informatique/l2-informatique"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.universite-paris-saclay.fr/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.universite-paris-saclay.fr/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.universite-paris-saclay.fr/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.universite-paris-saclay.fr/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 76,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 50,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Postulación por plataforma e-candidat; la ventana de L2 fue 15 may a 7 jul 2026 y la de 2027 no se confirmó. Se pide certificado de francés. Procedimiento exacto para extranjeros en licence no leído. El programa es en francés; no se pide inglés. Nivel de francés B2 como mínimo general (de la facultad Jean Monnet, no de Ciencias)."
+  },
+  "becas": [],
+  "fotos_busqueda": "Université Paris-Saclay campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universit-paris-saclay/01.jpg",
+      "alt": "Campus de Université Paris-Saclay",
+      "autor": "Jmex",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moulon_Campus_juin24-2.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-paris-saclay/02.jpg",
+      "alt": "Campus de Université Paris-Saclay",
+      "autor": "Jmex",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Moulon-campus_fev.25.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-paris-saclay/03.jpg",
+      "alt": "Campus de Université Paris-Saclay",
+      "autor": "Jmex",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:MoulonCampus-Dec24.jpg"
+    },
+    {
+      "archivo": "assets/campus/universit-paris-saclay/04.jpg",
+      "alt": "Campus de Université Paris-Saclay",
+      "autor": "Jmex",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:MoulonCampus-jun25.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/All%C3%A9e%20des%20sciences%20Paris-Saclay.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Se enseña en francés: se pide B2 (DELF, TCF o TEF); el inglés no sirve."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula 2026-27 sin publicar; posible tarifa diferenciada para no UE con exención parcial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Ventana de postulación 2027 sin confirmar; la anterior cerró el 7 jul 2026."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Tarifas 2026-27 aún no publicadas. En 2025-26 la licence cuesta 178 EUR por año; los no UE con tarifa diferenciada reciben exención parcial que los iguala a la tarifa nacional (resolución CA-2026-013). Campus France cita 2 902 EUR como tarifa diferenciada nacional para licence 2026/27 (resumen de búsqueda). CVEC 105 EUR.",
+    "becas": "No se halló beca de pregrado para internacionales en páginas oficiales leídas.",
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
+    "costo_anual.vida": "No se halló cifra oficial de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 76,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 50,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Postulación por plataforma e-candidat; la ventana de L2 fue 15 may a 7 jul 2026 y la de 2027 no se confirmó. Se pide certificado de francés. Procedimiento exacto para extranjeros en licence no leído. El programa es en francés; no se pide inglés. Nivel de francés B2 como mínimo general (de la facultad Jean Monnet, no de Ciencias)."
- },
- "becas": [],
- "fotos_busqueda": "Université Paris-Saclay campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/All%C3%A9e%20des%20sciences%20Paris-Saclay.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Se enseña en francés: se pide B2 (DELF, TCF o TEF); el inglés no sirve."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula 2026-27 sin publicar; posible tarifa diferenciada para no UE con exención parcial."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ventana de postulación 2027 sin confirmar; la anterior cerró el 7 jul 2026."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Tarifas 2026-27 aún no publicadas. En 2025-26 la licence cuesta 178 EUR por año; los no UE con tarifa diferenciada reciben exención parcial que los iguala a la tarifa nacional (resolución CA-2026-013). Campus France cita 2 902 EUR como tarifa diferenciada nacional para licence 2026/27 (resumen de búsqueda). CVEC 105 EUR.",
-  "becas": "No se halló beca de pregrado para internacionales en páginas oficiales leídas.",
-  "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-  "costo_anual.vida": "No se halló cifra oficial de costo de vida."
- }
 }

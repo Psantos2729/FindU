@@ -1,109 +1,138 @@
 {
- "id": "pontificia-universidad-catlica-de-chile",
- "nombre": "Pontificia Universidad Católica de Chile",
- "ciudad": "Santiago",
- "pais": "Chile",
- "sitio_web": "https://www.uc.cl/",
- "carreras": [
-  {
-   "nombre": "Ingeniería UC: Licenciatura en Ciencias de la Ingeniería + Ingeniero Civil de Computación (major en Computación)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "español",
-   "duracion_anios": 5.5,
-   "url": "https://admision.uc.cl/carreras/ingenieria/"
+  "id": "pontificia-universidad-catlica-de-chile",
+  "nombre": "Pontificia Universidad Católica de Chile",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "sitio_web": "https://www.uc.cl/",
+  "carreras": [
+    {
+      "nombre": "Ingeniería UC: Licenciatura en Ciencias de la Ingeniería + Ingeniero Civil de Computación (major en Computación)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "español",
+      "duracion_anios": 5.5,
+      "url": "https://admision.uc.cl/carreras/ingenieria/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uc.cl/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uc.cl/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 10260000,
+      "fuente": "https://admision.uc.cl/carreras/ingenieria/",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "CLP",
+    "anio_academico": "2026",
+    "nota": "Arancel anual 2026 de Ingeniería (11 semestres), más derecho de matrícula único de 195,000 CLP. No se encontró el arancel 2027 ni uno distinto para extranjeros."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uc.cl/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uc.cl/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 119,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 99,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admision.uc.cl/vias-de-admision/ensenanza-media-en-el-extranjero/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Vía Admisión Especial para enseñanza media en el extranjero: al menos los dos últimos años de secundaria fuera de Chile, sin estudios universitarios, certificados de notas de 3 años, ranking, declaración jurada notarial y currículum con énfasis académico para Ingeniería. Documentos apostillados. Plazos del ciclo 2026: 24/08-24/09/2026 y 28/09-28/10/2026; el de 2027 no está publicado. No se publica promedio mínimo para Ingeniería."
+  },
+  "becas": [
+    {
+      "nombre": "Beca Juan Gómez Millas para extranjeros",
+      "cobertura": "No se publicó el monto",
+      "convocatoria": "Ver la página de estudiantes internacionales de UC",
+      "via_indesgua": false,
+      "url": "https://admision.uc.cl/informacion-para/estudiantes-internacionales/ven-a-estudiar-a-la-uc/",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Pontificia Universidad Católica de Chile campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/pontificia-universidad-catlica-de-chile/01.jpg",
+      "alt": "Campus de Pontificia Universidad Católica de Chile",
+      "autor": "Pontificia Universidad Católica de Chile from Santiago, Chile",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_San_Joaqu%C3%ADn_de_la_Pontificia_Universidad_Cat%C3%B3lica_de_Chile_(2).jpg"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-catlica-de-chile/02.jpg",
+      "alt": "Campus de Pontificia Universidad Católica de Chile",
+      "autor": "Jorge Láscar",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pontificia_Universidad_Cat%C3%B3lica_de_Chile%27s_Casa_Central_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-catlica-de-chile/03.jpg",
+      "alt": "Campus de Pontificia Universidad Católica de Chile",
+      "autor": "Pontificia Universidad Católica de Chile from Santiago, Chile",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Oriente_(34720893296).jpg"
+    },
+    {
+      "archivo": "assets/campus/pontificia-universidad-catlica-de-chile/04.jpg",
+      "alt": "Campus de Pontificia Universidad Católica de Chile",
+      "autor": "Aeveraal",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:20241027_Campus_Oriente_04.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Central%20Pontificia%20Universidad%20Catolica%20de%20Chile.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa solo en español y costo alto (10,26 millones de CLP al año); no se encontró arancel preferente ni ayuda para extranjeros sin residencia."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Duración de unos 11 semestres (Licenciatura de 8 semestres más título de 5 semestres, según el plan de Computación); las vacantes por carrera en Admisión Especial deben consultarse al Departamento de Admisión."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UC no publica tasa de aceptación; solo el puntaje del último matriculado (898,10 en 2026, 650 vacantes) por la vía PAES."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 10260000,
-   "fuente": "https://admision.uc.cl/carreras/ingenieria/",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "CLP",
-  "anio_academico": "2026",
-  "nota": "Arancel anual 2026 de Ingeniería (11 semestres), más derecho de matrícula único de 195,000 CLP. No se encontró el arancel 2027 ni uno distinto para extranjeros."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 119,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 99,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://admision.uc.cl/vias-de-admision/ensenanza-media-en-el-extranjero/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Vía Admisión Especial para enseñanza media en el extranjero: al menos los dos últimos años de secundaria fuera de Chile, sin estudios universitarios, certificados de notas de 3 años, ranking, declaración jurada notarial y currículum con énfasis académico para Ingeniería. Documentos apostillados. Plazos del ciclo 2026: 24/08-24/09/2026 y 28/09-28/10/2026; el de 2027 no está publicado. No se publica promedio mínimo para Ingeniería."
- },
- "becas": [
-  {
-   "nombre": "Beca Juan Gómez Millas para extranjeros",
-   "cobertura": "No se publicó el monto",
-   "convocatoria": "Ver la página de estudiantes internacionales de UC",
-   "via_indesgua": false,
-   "url": "https://admision.uc.cl/informacion-para/estudiantes-internacionales/ven-a-estudiar-a-la-uc/",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Pontificia Universidad Católica de Chile campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Central%20Pontificia%20Universidad%20Catolica%20de%20Chile.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa solo en español y costo alto (10,26 millones de CLP al año); no se encontró arancel preferente ni ayuda para extranjeros sin residencia."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Duración de unos 11 semestres (Licenciatura de 8 semestres más título de 5 semestres, según el plan de Computación); las vacantes por carrera en Admisión Especial deben consultarse al Departamento de Admisión."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "UC no publica tasa de aceptación; solo el puntaje del último matriculado (898,10 en 2026, 650 vacantes) por la vía PAES."
- }
 }

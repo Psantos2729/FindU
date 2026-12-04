@@ -1,79 +1,129 @@
 {
- "id": "birla-institute-of-technology-and-scienc",
- "nombre": "Birla Institute of Technology and Science, Pilani",
- "ciudad": "Pilāni",
- "pais": "India",
- "sitio_web": "http://www.bits-pilani.ac.in/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.bits-pilani.ac.in/"
+  "id": "birla-institute-of-technology-and-scienc",
+  "nombre": "Birla Institute of Technology and Science, Pilani",
+  "ciudad": "Pilāni",
+  "pais": "India",
+  "sitio_web": "http://www.bits-pilani.ac.in/",
+  "carreras": [
+    {
+      "nombre": "B.E. Computer Science (Integrated First Degree, campus Pilani)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://admissions.bits-pilani.ac.in/FD/FD.html"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.bits-pilani.ac.in/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 1401000,
+      "fuente": "https://admissions.bits-pilani.ac.in/ISA/downloads/ISA_Fee_Structure_(2025-26).pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "INR",
+    "anio_academico": "2025-26",
+    "nota": "Tuition de estudiante extranjero no-SAARC (700.500 INR por semestre x 2). Es la tabla ISA 2025-26; la de 2026-27 no pude abrirla y BITS avisa que sube cada año. No incluye cuota de admisión única (147.300 INR), hostal (149.500/año), ni comida/seguro/visa."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.bits-pilani.ac.in/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 575,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": 1160,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admissions.bits-pilani.ac.in/FD/downloads/Admission_Modality_FD.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Vía ISA para pasaporte no indio (2026-27): SAT mínimo 1160/1600 tomado desde el 1 feb 2024; 12.º grado con Física y Matemática más Química/Biología/similar, promedio 75% en esas materias y mínimo 60% en cada una; solo quienes terminan 12.º en 2026 o lo terminaron en 2025. Chemistry faltante se cubre con curso puente. No hallé si aceptan el bachillerato guatemalteco; tendría que consultarse con BITS. Cuota de solicitud 6.900 INR. La vía ISA exige 'adecuada competencia en inglés' sin puntaje mínimo publicado."
+  },
+  "becas": [
+    {
+      "nombre": "Exención de tuition por mérito (ISA)",
+      "cobertura": "Top 4% 80%, siguiente 10% 50%, siguiente 20% 30%, resto 15% de la tuition; continuidad exige CGPA 8.0 (80%) o 6.0 (otros niveles)",
+      "convocatoria": "Se anuncia al terminar las admisiones",
+      "via_indesgua": false,
+      "url": "https://admissions.bits-pilani.ac.in/ISA/downloads/ISA_Fee_Structure_(2025-26).pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Birla Institute of Technology and Science, Pilani campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/birla-institute-of-technology-and-scienc/01.jpg",
+      "alt": "Campus de Birla Institute of Technology and Science, Pilani",
+      "autor": "VasuVR",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RJ19_96_Douglas_DC3_Birla_Science_Centre_Pilani_small.jpg"
+    },
+    {
+      "archivo": "assets/campus/birla-institute-of-technology-and-scienc/02.jpg",
+      "alt": "Campus de Birla Institute of Technology and Science, Pilani",
+      "autor": "Muralikrishna m",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:BITS,_Pilani_%E2%80%93_Hyderabad_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/birla-institute-of-technology-and-scienc/03.jpg",
+      "alt": "Campus de Birla Institute of Technology and Science, Pilani",
+      "autor": "VasuVR",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RJ19_95_Double_helix_Birla_Science_Centre_Pilani_small.jpg"
+    },
+    {
+      "archivo": "assets/campus/birla-institute-of-technology-and-scienc/04.jpg",
+      "alt": "Campus de Birla Institute of Technology and Science, Pilani",
+      "autor": "Saravananb",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:BITS_GOA_Panorama_1-1-.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/BITS%20Clocktower.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La tabla de cuotas encontrada es de 2025-26; la de 2026-27 sube. Programa de ingeniería con 4 años y exigencia de Física y Matemática en 12.º grado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cuota de admisión única (147.300 INR) y depósito (32.000 INR) se pagan aparte de la tuition."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por BITS ni para la vía ISA (buscado en admissions.bits-pilani.ac.in y buscadores).",
+    "costo_anual.vida": "BITS no publica un costo de vida total; solo hostal e internet (74.750 INR/semestre) y adelantos de comida/electricidad (10.000 INR/semestre) en la tabla ISA 2025-26."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 575,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Birla Institute of Technology and Science, Pilani campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/BITS%20Clocktower.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

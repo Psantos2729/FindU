@@ -1,115 +1,144 @@
 {
- "id": "macquarie-university",
- "nombre": "Macquarie University",
- "ciudad": "Sydney",
- "pais": "Australia",
- "sitio_web": "https://www.mq.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Information Technology",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/"
+  "id": "macquarie-university",
+  "nombre": "Macquarie University",
+  "ciudad": "Sydney",
+  "pais": "Australia",
+  "sitio_web": "https://www.mq.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Information Technology",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.mq.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.mq.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 48900,
+      "fuente": "https://www.topuniversities.com/node/3210825",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027",
+    "nota": "Cifra de agregadores que la atribuyen a la web de Macquarie; la página oficial no se pudo leer (403). Otras listas muestran 46.300 AUD para la especialización en IA."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mq.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.mq.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 126,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic (6.5 global, mínimo 6.0 por banda) o equivalentes",
+      "fuente": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión por notas de secundaria (equivalente ATAR); la beca VC exige equivalente ATAR mínimo de 85. Ingresos en febrero y julio. No se verificó la equivalencia exacta del bachillerato guatemalteco ni si se pide año de fundación. Cifra de IELTS confirmada en la ficha y la guía 2027; no se obtuvo el equivalente TOEFL iBT."
+  },
+  "becas": [
+    {
+      "nombre": "Vice-Chancellor's International Scholarship",
+      "cobertura": "Hasta 10.000 AUD en matrícula",
+      "convocatoria": "Abierta todo el año, tras recibir oferta completa; ATAR equivalente mínimo 85",
+      "via_indesgua": false,
+      "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/vice-chancellor-s-international-scholarship/",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Macquarie University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/macquarie-university/01.jpg",
+      "alt": "Campus de Macquarie University",
+      "autor": "Content Charles Sturt",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Charles_Sturt_University_Port_Macquarie_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/macquarie-university/02.jpg",
+      "alt": "Campus de Macquarie University",
+      "autor": "Gronk",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Macquarie_University_observatory_2014-04-29.JPG"
+    },
+    {
+      "archivo": "assets/campus/macquarie-university/03.jpg",
+      "alt": "Campus de Macquarie University",
+      "autor": "Mw12310 at English Wikipedia",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Macquarie_Theatre.JPG"
+    },
+    {
+      "archivo": "assets/campus/macquarie-university/04.jpg",
+      "alt": "Campus de Macquarie University",
+      "autor": "Pru.mitchell",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Learning_Commons_CSU.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Macquarie%20University%20New%20Library%202011.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula de unos 48.900 AUD/año sin confirmar en fuente oficial; el costo de vida en Sydney y el visado estudiantil se suman."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Macquarie no publica tasa de aceptación por programa; no apareció en la búsqueda en mq.edu.au."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 48900,
-   "fuente": "https://www.topuniversities.com/node/3210825",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027",
-  "nota": "Cifra de agregadores que la atribuyen a la web de Macquarie; la página oficial no se pudo leer (403). Otras listas muestran 46.300 AUD para la especialización en IA."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 126,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": null,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "IELTS",
-   "aceptados": "IELTS Academic (6.5 global, mínimo 6.0 por banda) o equivalentes",
-   "fuente": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-information-technology/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Admisión por notas de secundaria (equivalente ATAR); la beca VC exige equivalente ATAR mínimo de 85. Ingresos en febrero y julio. No se verificó la equivalencia exacta del bachillerato guatemalteco ni si se pide año de fundación. Cifra de IELTS confirmada en la ficha y la guía 2027; no se obtuvo el equivalente TOEFL iBT."
- },
- "becas": [
-  {
-   "nombre": "Vice-Chancellor's International Scholarship",
-   "cobertura": "Hasta 10.000 AUD en matrícula",
-   "convocatoria": "Abierta todo el año, tras recibir oferta completa; ATAR equivalente mínimo 85",
-   "via_indesgua": false,
-   "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/vice-chancellor-s-international-scholarship/",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Macquarie University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Macquarie%20University%20New%20Library%202011.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula de unos 48.900 AUD/año sin confirmar en fuente oficial; el costo de vida en Sydney y el visado estudiantil se suman."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Macquarie no publica tasa de aceptación por programa; no apareció en la búsqueda en mq.edu.au."
- }
 }

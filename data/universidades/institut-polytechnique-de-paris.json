@@ -1,120 +1,149 @@
 {
- "id": "institut-polytechnique-de-paris",
- "nombre": "Institut Polytechnique de Paris",
- "ciudad": "Palaiseau",
- "pais": "France",
- "sitio_web": "https://www.ip-paris.fr",
- "carreras": [
-  {
-   "nombre": "Bachelor of Science in Mathematics and Computer Science (École Polytechnique, IP Paris)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 3,
-   "url": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq"
+  "id": "institut-polytechnique-de-paris",
+  "nombre": "Institut Polytechnique de Paris",
+  "ciudad": "Palaiseau",
+  "pais": "France",
+  "sitio_web": "https://www.ip-paris.fr",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science in Mathematics and Computer Science (École Polytechnique, IP Paris)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3,
+      "url": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ip-paris.fr"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ip-paris.fr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 19600,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa para estudiantes no UE/EEE, ingreso 2027. Dos depósitos no reembolsables de 1.500 EUR se descuentan de la matrícula del primer año. Sitios agregadores muestran 19.200 EUR, que no coincide con la página oficial.",
+    "vida": {
+      "valor": 12000,
+      "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
+      "verificado_en": "2026-11-20"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ip-paris.fr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ip-paris.fr"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 43,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 29,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT, IELTS o Cambridge CAE/CPE",
+      "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Sin notas mínimas; dirigido a estudiantes con matemáticas muy fuertes, buen GPA, inglés C1 y entrevista. Tres rondas de solicitud (portal o Parcoursup) sin fechas visibles. Para IB, Matemáticas HL y otra ciencia HL. Política de SAT no indicada. Reconocimiento del diploma guatemalteco no verificado. TOEFL 90; IELTS 6.5 con al menos 6 en cada habilidad; Cambridge 176 con 169 por habilidad. Resultados con menos de 2 años. No se listó mínimo en la nueva escala TOEFL 1-6."
+  },
+  "becas": [
+    {
+      "nombre": "Bourses (rúbrica de becas del sitio)",
+      "cobertura": "Rúbrica 'Bourses' citada en el menú; sin montos ni criterios en el texto leído",
+      "convocatoria": null,
+      "via_indesgua": null,
+      "url": "https://www.ip-paris.fr/education/informations-pratiques/international",
+      "verificado_en": "2026-11-16"
+    }
+  ],
+  "fotos_busqueda": "Institut Polytechnique de Paris campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/institut-polytechnique-de-paris/01.jpg",
+      "alt": "Campus de Institut Polytechnique de Paris",
+      "autor": "Ecole  polytechnique from Paris",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Institut_Polytechnique_de_Paris_(53598258317).jpg"
+    },
+    {
+      "archivo": "assets/campus/institut-polytechnique-de-paris/02.jpg",
+      "alt": "Campus de Institut Polytechnique de Paris",
+      "autor": "Ecole  polytechnique from Paris",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Institut_Polytechnique_de_Paris_(53599133621).jpg"
+    },
+    {
+      "archivo": "assets/campus/institut-polytechnique-de-paris/03.jpg",
+      "alt": "Campus de Institut Polytechnique de Paris",
+      "autor": "Ecole  polytechnique from Paris",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Institut_Polytechnique_de_Paris_(53599342368).jpg"
+    },
+    {
+      "archivo": "assets/campus/institut-polytechnique-de-paris/04.jpg",
+      "alt": "Campus de Institut Polytechnique de Paris",
+      "autor": "Ecole  polytechnique from Paris",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Institut_Polytechnique_de_Paris_(53599133611).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Campus%20Ecole%20polytechnique%20de%20palaiseau.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de 19.600 EUR al año para no UE más gastos de vida de unos 12.000 EUR."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa muy selectivo (sin tasa publicada); fechas de las rondas 2027 no confirmadas, revisarlas en el portal."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Alojamiento en campus 606 EUR/mes (ingreso 2026), revisado cada año."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publicada en la página del programa."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 19600,
-   "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "EUR",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa para estudiantes no UE/EEE, ingreso 2027. Dos depósitos no reembolsables de 1.500 EUR se descuentan de la matrícula del primer año. Sitios agregadores muestran 19.200 EUR, que no coincide con la página oficial.",
-  "vida": {
-   "valor": 12000,
-   "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
-   "verificado_en": "2026-11-20"
-  }
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 43,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 29,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 90,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT, IELTS o Cambridge CAE/CPE",
-   "fuente": "https://programmes.polytechnique.edu/en/bachelor/admissions/application-faq",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Sin notas mínimas; dirigido a estudiantes con matemáticas muy fuertes, buen GPA, inglés C1 y entrevista. Tres rondas de solicitud (portal o Parcoursup) sin fechas visibles. Para IB, Matemáticas HL y otra ciencia HL. Política de SAT no indicada. Reconocimiento del diploma guatemalteco no verificado. TOEFL 90; IELTS 6.5 con al menos 6 en cada habilidad; Cambridge 176 con 169 por habilidad. Resultados con menos de 2 años. No se listó mínimo en la nueva escala TOEFL 1-6."
- },
- "becas": [
-  {
-   "nombre": "Bourses (rúbrica de becas del sitio)",
-   "cobertura": "Rúbrica 'Bourses' citada en el menú; sin montos ni criterios en el texto leído",
-   "convocatoria": null,
-   "via_indesgua": null,
-   "url": "https://www.ip-paris.fr/education/informations-pratiques/international",
-   "verificado_en": "2026-11-16"
-  }
- ],
- "fotos_busqueda": "Institut Polytechnique de Paris campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Campus%20Ecole%20polytechnique%20de%20palaiseau.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula de 19.600 EUR al año para no UE más gastos de vida de unos 12.000 EUR."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Programa muy selectivo (sin tasa publicada); fechas de las rondas 2027 no confirmadas, revisarlas en el portal."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Alojamiento en campus 606 EUR/mes (ingreso 2026), revisado cada año."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publicada en la página del programa."
- }
 }

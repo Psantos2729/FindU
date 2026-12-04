@@ -1,80 +1,131 @@
 {
- "id": "university-of-helsinki",
- "nombre": "University of Helsinki",
- "ciudad": "Helsinki",
- "pais": "Finland",
- "sitio_web": "https://www.helsinki.fi/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.helsinki.fi/"
+  "id": "university-of-helsinki",
+  "nombre": "University of Helsinki",
+  "ciudad": "Helsinki",
+  "pais": "Finland",
+  "sitio_web": "https://www.helsinki.fi/",
+  "carreras": [
+    {
+      "nombre": "Bachelor's Programme in Science (especialización en ciencias de la computación y datos)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.helsinki.fi/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 13000,
+      "fuente": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "EUR 13,000 por año para ciudadanos no UE/EEE. Tasa de solicitud única de EUR 100 para no UE/EEE. No hay un bachelor llamado Computer Science; la página no nombra la duración (3 años es lo habitual, dato no verificado en la página).",
+    "vida": {
+      "valor": 14000,
+      "fuente": "https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/cost-living-and-financial-matters",
+      "verificado_en": "2026-12-04"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.helsinki.fi/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 123,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 92,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5 (mín. 6.0 por sección); TOEFL iBT nuevo 4.5 (mín. 4 por sección) para pruebas desde el 21 de enero de 2026, o 92 (mín. 22 en writing) en la escala antigua; Cambridge C1/C2",
+      "fuente": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/proving-your-english-language-skills",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Grupo 1 (sin examen finlandés de bachillerato, IB o similar): selección por SAT o ACT; mínimo no publicado en la página. Plazo Grupo 1: 5 al 19 de enero de 2027; Grupo 2: 9 al 23 de marzo de 2027. Un bachillerato guatemalteco probablemente cae en Grupo 1 (no verificado). La cifra 4.5 de TOEFL proviene de un resumen de búsqueda; confirmar en la página oficial."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Helsinki campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-helsinki/01.jpg",
+      "alt": "Campus de University of Helsinki",
+      "autor": "Lauren Stevens",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Helsinki_City_Centre_Campus_on_28th_September_2014_3.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-helsinki/02.jpg",
+      "alt": "Campus de University of Helsinki",
+      "autor": "Lauren Stevens",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Helsinki_City_Centre_Campus_on_28th_September_2014_2.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-helsinki/03.jpg",
+      "alt": "Campus de University of Helsinki",
+      "autor": "Saandraaa",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Armas_Lindgrenin_suunnittelema_vuonna_1931_valmistunut_Helsingin_yliopiston_hammasklinikka.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-helsinki/04.jpg",
+      "alt": "Campus de University of Helsinki",
+      "autor": "Josefiina Alanen",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Helsinki_City_Centre_Campus_Pride_Flags_2020-09-10.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Helsinki%2C%20Main%20Building%20%2852890870759%29.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No existe un bachelor llamado Computer Science: se estudia dentro de Bachelor of Science con especialización. Cupo sin becas de entrada."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La universidad no ofrece becas para este programa; solo exención de matrícula de maestría (100% con GPA 3.8/5, 50% con 3.4-3.7) para quien se gradúe a tiempo.",
+    "aceptacion.tasa_pct": "La página indica que hay estadísticas de admisión pero no da cifras; no las encontré."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 123,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Helsinki campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Helsinki%2C%20Main%20Building%20%2852890870759%29.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,112 +1,141 @@
 {
- "id": "taylor-s-university",
- "nombre": "Taylor's University",
- "ciudad": "Subang Jaya",
- "pais": "Malaysia",
- "sitio_web": "https://university.taylors.edu.my/",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science (Honours)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html"
+  "id": "taylor-s-university",
+  "nombre": "Taylor's University",
+  "ciudad": "Subang Jaya",
+  "pais": "Malaysia",
+  "sitio_web": "https://university.taylors.edu.my/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science (Honours)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://university.taylors.edu.my/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://university.taylors.edu.my/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 50520,
+      "fuente": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-computer-science/undergraduate/taylors-fees-schedule-ug-computer-science-usd.pdf",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "MYR",
+    "anio_academico": "2027-28",
+    "nota": "Calendario de tarifas 2027 (fechado 12/10/2026), ingreso septiembre 2027: matrícula de los primeros 12 meses = 21,132 + 8,256 (semestre corto) + 21,132 RM, suma calculada por nosotros. Total de matrícula del programa completo (9 semestres, con prácticas) = RM 127,776. No incluye el impuesto de servicio del 6 % a extranjeros ni cuotas (inscripción RM 2,800, seguro RM 644, cargo internacional RM 3,000, cuota anual RM 2,500, EMGS RM 2,920, depósito RM 3,000). Total de todas las cuotas del programa sin impuesto: RM 147,640."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://university.taylors.edu.my/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://university.taylors.edu.my/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 272,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 5.0,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS; o haber completado preuniversitario/diploma impartido en inglés",
+      "fuente": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Entradas aceptadas: A-Level con mínimo DD, IB con mínimo 24 puntos en 6 materias, o foundation con CGPA 2.0. Quien no tenga matemática avanzada (Additional Mathematics o nivel superior) debe aprobar un módulo puente, y quien no tenga experiencia en computación debe aprobar el módulo ITS70102 Fundamentals of IT. No se verificó si aceptan el bachillerato guatemalteco directamente; probablemente se requeriría foundation o evaluación de equivalencia. Ingreso en febrero, abril o septiembre. La página oficial pide IELTS 5.0 (o preuniversitario/diploma cursado en inglés); no se encontró equivalente TOEFL iBT oficial."
+  },
+  "becas": [
+    {
+      "nombre": "Becas y bursarios de pregrado de Taylor's",
+      "cobertura": "Varias; las encontradas abiertas a internacionales son solo para estudiantes de colegios TEG",
+      "convocatoria": "Brochure 2026; convocatoria 2027 sin verificar",
+      "via_indesgua": false,
+      "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/undergraduate-studies/brochures/taylors-scholarships-and-bursaries-UG-brochure-2026-v26112025.pdf",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Taylor's University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/taylor-s-university/01.jpg",
+      "alt": "Campus de Taylor's University",
+      "autor": "Skegeepedia",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Willcox_Hall_-Tuskegee_University_Robert_R._Taylor_School_of_Architecture_and_Construction_Science.jpg"
+    },
+    {
+      "archivo": "assets/campus/taylor-s-university/02.jpg",
+      "alt": "Campus de Taylor's University",
+      "autor": "Colgate University",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Colgate_University_Campus_Aerial.jpg"
+    },
+    {
+      "archivo": "assets/campus/taylor-s-university/03.jpg",
+      "alt": "Campus de Taylor's University",
+      "autor": "Md Shaifuzzaman Ayon",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Taylor%27s_Lakeside_Campus,_Subang_Jaya,_Malaysia.jpg"
+    },
+    {
+      "archivo": "assets/campus/taylor-s-university/04.jpg",
+      "alt": "Campus de Taylor's University",
+      "autor": "TheSource2001",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Euler_Science_Complex_-_Taylor_University_-_Oct_2012.jpg"
+    }
+  ],
+  "fotos_enlace": "https://university.taylors.edu.my/",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "A la matrícula se suma un impuesto de servicio del 6 % para extranjeros y varias cuotas obligatorias (visa EMGS, seguro, depósito, cargo internacional); el costo real del primer año sube bastante sobre la matrícula."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El programa total son 9 semestres con prácticas (alrededor de 3.5 años de cobro), aunque se anuncia como 3 años; los pagos se hacen en ringgit."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en su sitio oficial ni en las guías de admisión consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 50520,
-   "fuente": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-computer-science/undergraduate/taylors-fees-schedule-ug-computer-science-usd.pdf",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "MYR",
-  "anio_academico": "2027-28",
-  "nota": "Calendario de tarifas 2027 (fechado 12/10/2026), ingreso septiembre 2027: matrícula de los primeros 12 meses = 21,132 + 8,256 (semestre corto) + 21,132 RM, suma calculada por nosotros. Total de matrícula del programa completo (9 semestres, con prácticas) = RM 127,776. No incluye el impuesto de servicio del 6 % a extranjeros ni cuotas (inscripción RM 2,800, seguro RM 644, cargo internacional RM 3,000, cuota anual RM 2,500, EMGS RM 2,920, depósito RM 3,000). Total de todas las cuotas del programa sin impuesto: RM 147,640."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 272,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 5.0,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS; o haber completado preuniversitario/diploma impartido en inglés",
-   "fuente": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Entradas aceptadas: A-Level con mínimo DD, IB con mínimo 24 puntos en 6 materias, o foundation con CGPA 2.0. Quien no tenga matemática avanzada (Additional Mathematics o nivel superior) debe aprobar un módulo puente, y quien no tenga experiencia en computación debe aprobar el módulo ITS70102 Fundamentals of IT. No se verificó si aceptan el bachillerato guatemalteco directamente; probablemente se requeriría foundation o evaluación de equivalencia. Ingreso en febrero, abril o septiembre. La página oficial pide IELTS 5.0 (o preuniversitario/diploma cursado en inglés); no se encontró equivalente TOEFL iBT oficial."
- },
- "becas": [
-  {
-   "nombre": "Becas y bursarios de pregrado de Taylor's",
-   "cobertura": "Varias; las encontradas abiertas a internacionales son solo para estudiantes de colegios TEG",
-   "convocatoria": "Brochure 2026; convocatoria 2027 sin verificar",
-   "via_indesgua": false,
-   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/undergraduate-studies/brochures/taylors-scholarships-and-bursaries-UG-brochure-2026-v26112025.pdf",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Taylor's University campus",
- "fotos": [],
- "fotos_enlace": "https://university.taylors.edu.my/",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "A la matrícula se suma un impuesto de servicio del 6 % para extranjeros y varias cuotas obligatorias (visa EMGS, seguro, depósito, cargo internacional); el costo real del primer año sube bastante sobre la matrícula."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El programa total son 9 semestres con prácticas (alrededor de 3.5 años de cobro), aunque se anuncia como 3 años; los pagos se hacen en ringgit."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en su sitio oficial ni en las guías de admisión consultadas."
- }
 }

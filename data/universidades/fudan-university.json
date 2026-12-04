@@ -1,117 +1,146 @@
 {
- "id": "fudan-university",
- "nombre": "Fudan University",
- "ciudad": "Shanghai",
- "pais": "China",
- "sitio_web": "https://fudan.edu.cn",
- "carreras": [
-  {
-   "nombre": "Undergraduate International Program in Data Science and Big Data Technology (UIPDB)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm"
+  "id": "fudan-university",
+  "nombre": "Fudan University",
+  "ciudad": "Shanghai",
+  "pais": "China",
+  "sitio_web": "https://fudan.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Undergraduate International Program in Data Science and Big Data Technology (UIPDB)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://fudan.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://fudan.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 80000,
+      "fuente": "https://iso.fudan.edu.cn/_upload/article/files/44/63/7f95ce7f43ba893d49b9d8127ac5/21e4e31c-3c5e-4488-ae63-322dda408127.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "CNY",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa de referencia de la lista 2026 de programas de pregrado en inglés; Fudan indica que el monto exacto se confirma al matricularse. Cifra leída solo en un resumen de búsqueda: el PDF oficial no se pudo descargar. Programa más cercano a CS en inglés; no hay Computer Science en la lista vista."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://fudan.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://fudan.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 26,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": 37,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 90 (código C870), IELTS 6.5, Duolingo 110, PTE 61",
+      "fuente": "https://iso.fudan.edu.cn/_upload/article/files/bc/ed/37f712cb4e3f8316f4ec2ebc4ba2/6c9fce5d-d137-4934-b484-1c4630f18aa5.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "2026: fase 1 hasta 15 ene y fase 2 hasta 6 mar; tarifa de solicitud 800 CNY; la matrícula del primer año se paga a las 2 semanas de la preadmisión. Se exige el examen CSCA (Matemática y Física, en inglés). Datos del ciclo 2026; el de 2027 no está publicado. Leído solo en resumen de búsqueda del folleto oficial UIPDB 2026 (descarga bloqueada); aproximado."
+  },
+  "becas": [
+    {
+      "nombre": "Fudan University International Students Scholarship",
+      "cobertura": "No se leyó el monto",
+      "convocatoria": "Según desempeño académico y evaluación de admisión (ciclo 2026)",
+      "via_indesgua": false,
+      "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Fudan University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/fudan-university/01.jpg",
+      "alt": "Campus de Fudan University",
+      "autor": "Prcmise",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Fudan_University_Jiangwan_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/fudan-university/02.jpg",
+      "alt": "Campus de Fudan University",
+      "autor": "MNXANL",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:201704_Gate_of_Fudan_University_Jiangwan_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/fudan-university/03.jpg",
+      "alt": "Campus de Fudan University",
+      "autor": "No machine-readable author provided. Whw assumed (based on copyright claims).",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Fudan-building2.jpg"
+    },
+    {
+      "archivo": "assets/campus/fudan-university/04.jpg",
+      "alt": "Campus de Fudan University",
+      "autor": "No machine-readable author provided. Whw assumed (based on copyright claims).",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Fudan-building4.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fudan%20university.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Se exige examen CSCA de Matemática y Física; fechas para Guatemala sin confirmar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cambio de carrera no permitido y se pide muy buena base en Matemática y Física."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Plazos del ciclo 2026 (enero a marzo); confirmar el de ingreso 2027."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa.",
+    "costo_anual.vida": "No se encontró cifra anual oficial."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 80000,
-   "fuente": "https://iso.fudan.edu.cn/_upload/article/files/44/63/7f95ce7f43ba893d49b9d8127ac5/21e4e31c-3c5e-4488-ae63-322dda408127.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "CNY",
-  "anio_academico": "2026-27",
-  "nota": "Tarifa de referencia de la lista 2026 de programas de pregrado en inglés; Fudan indica que el monto exacto se confirma al matricularse. Cifra leída solo en un resumen de búsqueda: el PDF oficial no se pudo descargar. Programa más cercano a CS en inglés; no hay Computer Science en la lista vista."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 26,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": 37,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 90,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT 90 (código C870), IELTS 6.5, Duolingo 110, PTE 61",
-   "fuente": "https://iso.fudan.edu.cn/_upload/article/files/bc/ed/37f712cb4e3f8316f4ec2ebc4ba2/6c9fce5d-d137-4934-b484-1c4630f18aa5.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "2026: fase 1 hasta 15 ene y fase 2 hasta 6 mar; tarifa de solicitud 800 CNY; la matrícula del primer año se paga a las 2 semanas de la preadmisión. Se exige el examen CSCA (Matemática y Física, en inglés). Datos del ciclo 2026; el de 2027 no está publicado. Leído solo en resumen de búsqueda del folleto oficial UIPDB 2026 (descarga bloqueada); aproximado."
- },
- "becas": [
-  {
-   "nombre": "Fudan University International Students Scholarship",
-   "cobertura": "No se leyó el monto",
-   "convocatoria": "Según desempeño académico y evaluación de admisión (ciclo 2026)",
-   "via_indesgua": false,
-   "url": "https://iso.fudan.edu.cn/isoenglish/16217/list.htm",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Fudan University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fudan%20university.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Se exige examen CSCA de Matemática y Física; fechas para Guatemala sin confirmar."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cambio de carrera no permitido y se pide muy buena base en Matemática y Física."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Plazos del ciclo 2026 (enero a marzo); confirmar el de ingreso 2027."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa.",
-  "costo_anual.vida": "No se encontró cifra anual oficial."
- }
 }

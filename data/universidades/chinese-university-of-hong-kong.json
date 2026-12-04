@@ -1,127 +1,156 @@
 {
- "id": "chinese-university-of-hong-kong",
- "nombre": "Chinese University of Hong Kong",
- "ciudad": "Hong Kong",
- "pais": "Hong Kong",
- "sitio_web": "https://www.cuhk.edu.hk/",
- "carreras": [
-  {
-   "nombre": "BSc in Computer Science and Engineering (BCSEN); la página del departamento también lista Computer Science (CSCIN)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://admission.cuhk.edu.hk/programme/bcsen/"
+  "id": "chinese-university-of-hong-kong",
+  "nombre": "Chinese University of Hong Kong",
+  "ciudad": "Hong Kong",
+  "pais": "Hong Kong",
+  "sitio_web": "https://www.cuhk.edu.hk/",
+  "carreras": [
+    {
+      "nombre": "BSc in Computer Science and Engineering (BCSEN); la página del departamento también lista Computer Science (CSCIN)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://admission.cuhk.edu.hk/programme/bcsen/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.cuhk.edu.hk/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.cuhk.edu.hk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 230000,
+      "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "HKD",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa para estudiantes no locales; reajuste anual de la cohorte 2027 con tope de 3%. Programas de doble título pueden variar. Caution fee de HK$450 al matricularse.",
+    "vida": {
+      "valor": 45000,
+      "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+      "verificado_en": "2026-11-20"
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.cuhk.edu.hk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.cuhk.edu.hk/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 18,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": 28,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": 1190,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 80,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic o TOEFL iBT",
+      "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "SAT 1190/1600 más 2 AP con nota 3 aplica como requisito general para calificaciones de EE.UU.; otras vías: IB 30 de 45 o A-Level. Entrevistas solo para preseleccionados. Cada programa tiene requisitos propios (matemáticas) no leídos. Plazos 2027: ronda adelantada 12 nov 2026 (vencida); regular 7 enero 2027. No se verificó cómo evalúan el bachillerato guatemalteco. No acepta IELTS One Skill Retake, IELTS Indicator ni Online, ni TOEFL Home Edition ni Best Scores. Resultados válidos 2 años. SAT EBRW 590 o ACT English 23 también prueban inglés."
+  },
+  "becas": [
+    {
+      "nombre": "Becas de admisión de CUHK",
+      "cobertura": "Los admitidos a tiempo completo son considerados automáticamente; la oferta llega con la carta de admisión; monto no publicado en la página leída",
+      "convocatoria": "Automática, sin solicitud aparte",
+      "via_indesgua": false,
+      "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Chinese University of Hong Kong campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/chinese-university-of-hong-kong/01.jpg",
+      "alt": "Campus de Chinese University of Hong Kong",
+      "autor": "Citobun",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chinese_University_of_Hong_Kong_%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8.JPG"
+    },
+    {
+      "archivo": "assets/campus/chinese-university-of-hong-kong/02.jpg",
+      "alt": "Campus de Chinese University of Hong Kong",
+      "autor": "LN9267",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_Chinese_University_of_Hong_Kong_(Tai_Po_Road_-_Ma_Liu_Shui_entry)_01-12-2025.jpg"
+    },
+    {
+      "archivo": "assets/campus/chinese-university-of-hong-kong/03.jpg",
+      "alt": "Campus de Chinese University of Hong Kong",
+      "autor": "LN9267",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:HKMU_Main_Campus_Bank_of_China_(Hong_Kong)_14-08-2026.jpg"
+    },
+    {
+      "archivo": "assets/campus/chinese-university-of-hong-kong/04.jpg",
+      "alt": "Campus de Chinese University of Hong Kong",
+      "autor": "LN9267",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:HKMU_Main_Campus_Bank_of_China(Hong_Kong)_11-01-2023.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20University%20of%20Hong%20Kong%20%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula no local de HK$230.000 al año y sin ayuda financiera para internacionales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La ronda adelantada ya cerró (12 nov 2026); queda la regular hasta el 7 enero 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Fuentes del sitio discrepan sobre la ruta de ingreso a CS (BCSEN vs CSCIN); confirmar con admisiones."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "CUHK no publica tasa de aceptación para internacionales en lo hallado."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 230000,
-   "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "HKD",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa para estudiantes no locales; reajuste anual de la cohorte 2027 con tope de 3%. Programas de doble título pueden variar. Caution fee de HK$450 al matricularse.",
-  "vida": {
-   "valor": 45000,
-   "fuente": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
-   "verificado_en": "2026-11-20"
-  }
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 18,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": 28,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": 1190,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 80,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic o TOEFL iBT",
-   "fuente": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "SAT 1190/1600 más 2 AP con nota 3 aplica como requisito general para calificaciones de EE.UU.; otras vías: IB 30 de 45 o A-Level. Entrevistas solo para preseleccionados. Cada programa tiene requisitos propios (matemáticas) no leídos. Plazos 2027: ronda adelantada 12 nov 2026 (vencida); regular 7 enero 2027. No se verificó cómo evalúan el bachillerato guatemalteco. No acepta IELTS One Skill Retake, IELTS Indicator ni Online, ni TOEFL Home Edition ni Best Scores. Resultados válidos 2 años. SAT EBRW 590 o ACT English 23 también prueban inglés."
- },
- "becas": [
-  {
-   "nombre": "Becas de admisión de CUHK",
-   "cobertura": "Los admitidos a tiempo completo son considerados automáticamente; la oferta llega con la carta de admisión; monto no publicado en la página leída",
-   "convocatoria": "Automática, sin solicitud aparte",
-   "via_indesgua": false,
-   "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Chinese University of Hong Kong campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20University%20of%20Hong%20Kong%20%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula no local de HK$230.000 al año y sin ayuda financiera para internacionales."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La ronda adelantada ya cerró (12 nov 2026); queda la regular hasta el 7 enero 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Fuentes del sitio discrepan sobre la ruta de ingreso a CS (BCSEN vs CSCIN); confirmar con admisiones."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "CUHK no publica tasa de aceptación para internacionales en lo hallado."
- }
 }

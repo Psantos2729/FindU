@@ -1,80 +1,102 @@
 {
- "id": "king-abdullah-university-of-science-and",
- "nombre": "King Abdullah University of Science and Technology",
- "ciudad": "Jeddah",
- "pais": "Saudi Arabia",
- "sitio_web": "https://www.kaust.edu.sa",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.kaust.edu.sa"
+  "id": "king-abdullah-university-of-science-and",
+  "nombre": "King Abdullah University of Science and Technology",
+  "ciudad": "Jeddah",
+  "pais": "Saudi Arabia",
+  "sitio_web": "https://www.kaust.edu.sa",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.kaust.edu.sa"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.kaust.edu.sa"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.kaust.edu.sa"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 56,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solo posgrado (Master y PhD) con título de bachelor previo. Para Spring 2027 solo se abrió PhD. KGSP (KAUST Gifted Student Program) financia pregrado en el extranjero pero es para estudiantes saudíes y por invitación."
+  },
+  "becas": [],
+  "fotos_busqueda": "King Abdullah University of Science and Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/king-abdullah-university-of-science-and/01.jpg",
+      "alt": "Campus de King Abdullah University of Science and Technology",
+      "autor": "Mohammed Alwelyee",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:KAUST%27s_campus_with_the_mosque_appearing_on_the_left.jpg"
+    },
+    {
+      "archivo": "assets/campus/king-abdullah-university-of-science-and/02.jpg",
+      "alt": "Campus de King Abdullah University of Science and Technology",
+      "autor": "Arbitrarily0",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:KAUST_campus_2013.jpg"
+    },
+    {
+      "archivo": "assets/campus/king-abdullah-university-of-science-and/03.jpg",
+      "alt": "Campus de King Abdullah University of Science and Technology",
+      "autor": "juhotski",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:KAUST_Campus_-_panoramio.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/KAUST%20beacon.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "KAUST no ofrece bachelor: solo maestría y doctorado (https://www.kaust.edu.sa/en/study/applying-to-kaust). No sirve como destino de pregrado en 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Podría ser meta de posgrado: la KAUST Fellowship cubre matrícula, estipendio y vivienda."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "KAUST no ofrece pregrado; sus maestrías y doctorados cubren la matrícula completa con la beca KAUST Fellowship (https://www.kaust.edu.sa/en/study/applying-to-kaust).",
+    "becas": "No hay becas de pregrado porque no existe pregrado; la KAUST Fellowship es solo para posgrado.",
+    "aceptacion.tasa_pct": "No se publica tasa de aceptación y no hay admisión a pregrado.",
+    "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "posicion": null
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 56,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Solo posgrado (Master y PhD) con título de bachelor previo. Para Spring 2027 solo se abrió PhD. KGSP (KAUST Gifted Student Program) financia pregrado en el extranjero pero es para estudiantes saudíes y por invitación."
- },
- "becas": [],
- "fotos_busqueda": "King Abdullah University of Science and Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/KAUST%20beacon.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "KAUST no ofrece bachelor: solo maestría y doctorado (https://www.kaust.edu.sa/en/study/applying-to-kaust). No sirve como destino de pregrado en 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Podría ser meta de posgrado: la KAUST Fellowship cubre matrícula, estipendio y vivienda."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "KAUST no ofrece pregrado; sus maestrías y doctorados cubren la matrícula completa con la beca KAUST Fellowship (https://www.kaust.edu.sa/en/study/applying-to-kaust).",
-  "becas": "No hay becas de pregrado porque no existe pregrado; la KAUST Fellowship es solo para posgrado.",
-  "aceptacion.tasa_pct": "No se publica tasa de aceptación y no hay admisión a pregrado.",
-  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
- }
 }

@@ -1,108 +1,137 @@
 {
- "id": "national-taiwan-university",
- "nombre": "National Taiwan University",
- "ciudad": "Taipei",
- "pais": "Taiwan",
- "sitio_web": "https://www.ntu.edu.tw/",
- "carreras": [
-  {
-   "nombre": "Department of Computer Science and Information Engineering (College of Electrical Engineering and Computer Science)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Chino",
-   "duracion_anios": null,
-   "url": "https://admissions.ntu.edu.tw/apply/international-applications/"
+  "id": "national-taiwan-university",
+  "nombre": "National Taiwan University",
+  "ciudad": "Taipei",
+  "pais": "Taiwan",
+  "sitio_web": "https://www.ntu.edu.tw/",
+  "carreras": [
+    {
+      "nombre": "Department of Computer Science and Information Engineering (College of Electrical Engineering and Computer Science)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Chino",
+      "duracion_anios": null,
+      "url": "https://admissions.ntu.edu.tw/apply/international-applications/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ntu.edu.tw/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ntu.edu.tw/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 117880,
+      "fuente": "https://admissions.ntu.edu.tw/apply/tuition-fees/",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "TWD",
+    "anio_academico": "2026-27",
+    "nota": "La página oficial lista TWD 58,940 por semestre para el área Engineering, Electrical Engineering & Computer Science; el anual es 2 x 58,940 (aproximado). La página no indica el año académico; se asumió el vigente."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ntu.edu.tw/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ntu.edu.tw/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 54,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Postulación en línea con hasta 5 departamentos; cada comité decide según documentos y algunos piden examen o entrevista. Septiembre 2027: 1.ª ronda 29 sep al 19 nov 2026 (cerrada), 2.ª ronda 1 dic 2026 al 28 ene 2027 (resultados 22 abr 2027). Se piden 2 cartas de recomendación, diploma de secundaria reconocido por el Ministerio de Educación de Taiwán (si no es reconocido, se cancela la oferta) y fondos demostrables. La carrera se dicta en chino. La guía 2024 pide certificado de chino nivel CEFR A2 o más para programas en chino (TOCFL nivel 2 o HSK 4 según una convocatoria hermana); cada departamento puede exigir más y un resumen de búsqueda menciona B1 para esta carrera sin confirmarlo en la fuente oficial. El inglés (CEFR B2) solo aplica a programas en inglés."
+  },
+  "becas": [
+    {
+      "nombre": "Becas NTU para estudiantes internacionales de grado",
+      "cobertura": "Montos no publicados en la página consultada",
+      "convocatoria": "Se solicita dentro de la postulación en línea, sin documentos extra",
+      "via_indesgua": false,
+      "url": "https://admissions.ntu.edu.tw/apply/scholarships/",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "National Taiwan University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/national-taiwan-university/01.jpg",
+      "alt": "Campus de National Taiwan University",
+      "autor": "CEphoto, Uwe Aranas",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Taiwan-University-Hospital-03.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university/02.jpg",
+      "alt": "Campus de National Taiwan University",
+      "autor": "Battlesnake1",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tax_Protest_Outside_National_Taiwan_University.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university/03.jpg",
+      "alt": "Campus de National Taiwan University",
+      "autor": "Battlesnake1",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Corrected_Vending_Machine_Engrish_at_NTU_CLD.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university/04.jpg",
+      "alt": "Campus de National Taiwan University",
+      "autor": "Battlesnake1",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Rainbow_near_National_Taiwan_University_(NTU).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Taiwan%20University%20Library%2020060802.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La carrera se enseña en chino: hay que acreditar chino (mínimo A2 en la guía general; el departamento puede pedir más), o aceptar una oferta condicionada con un año de chino en NTU."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La 1.ª ronda para ingreso 2027 cerró el 19 nov 2026; queda la 2.ª ronda hasta el 28 ene 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El diploma de secundaria debe estar reconocido por el Ministerio de Educación de Taiwán; confirmar el caso del bachillerato guatemalteco."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; solo el cupo general de pregrado internacional (346 en la guía 2024, por confirmar).",
+    "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida. La guía pide demostrar fondos de TWD 200,000 en el banco (autofinanciado)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 117880,
-   "fuente": "https://admissions.ntu.edu.tw/apply/tuition-fees/",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "TWD",
-  "anio_academico": "2026-27",
-  "nota": "La página oficial lista TWD 58,940 por semestre para el área Engineering, Electrical Engineering & Computer Science; el anual es 2 x 58,940 (aproximado). La página no indica el año académico; se asumió el vigente."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 54,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Postulación en línea con hasta 5 departamentos; cada comité decide según documentos y algunos piden examen o entrevista. Septiembre 2027: 1.ª ronda 29 sep al 19 nov 2026 (cerrada), 2.ª ronda 1 dic 2026 al 28 ene 2027 (resultados 22 abr 2027). Se piden 2 cartas de recomendación, diploma de secundaria reconocido por el Ministerio de Educación de Taiwán (si no es reconocido, se cancela la oferta) y fondos demostrables. La carrera se dicta en chino. La guía 2024 pide certificado de chino nivel CEFR A2 o más para programas en chino (TOCFL nivel 2 o HSK 4 según una convocatoria hermana); cada departamento puede exigir más y un resumen de búsqueda menciona B1 para esta carrera sin confirmarlo en la fuente oficial. El inglés (CEFR B2) solo aplica a programas en inglés."
- },
- "becas": [
-  {
-   "nombre": "Becas NTU para estudiantes internacionales de grado",
-   "cobertura": "Montos no publicados en la página consultada",
-   "convocatoria": "Se solicita dentro de la postulación en línea, sin documentos extra",
-   "via_indesgua": false,
-   "url": "https://admissions.ntu.edu.tw/apply/scholarships/",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "National Taiwan University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Taiwan%20University%20Library%2020060802.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "La carrera se enseña en chino: hay que acreditar chino (mínimo A2 en la guía general; el departamento puede pedir más), o aceptar una oferta condicionada con un año de chino en NTU."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La 1.ª ronda para ingreso 2027 cerró el 19 nov 2026; queda la 2.ª ronda hasta el 28 ene 2027."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El diploma de secundaria debe estar reconocido por el Ministerio de Educación de Taiwán; confirmar el caso del bachillerato guatemalteco."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; solo el cupo general de pregrado internacional (346 en la guía 2024, por confirmar).",
-  "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida. La guía pide demostrar fondos de TWD 200,000 en el banco (autofinanciado)."
- }
 }

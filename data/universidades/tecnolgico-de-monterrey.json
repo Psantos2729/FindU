@@ -1,117 +1,146 @@
 {
- "id": "tecnolgico-de-monterrey",
- "nombre": "Tecnológico de Monterrey",
- "ciudad": "Monterrey",
- "pais": "Mexico",
- "sitio_web": "https://tec.mx/",
- "carreras": [
-  {
-   "nombre": "Ingeniería en Tecnologías Computacionales (ITC)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Español",
-   "duracion_anios": null,
-   "url": "https://tec.mx/en/undergraduate"
+  "id": "tecnolgico-de-monterrey",
+  "nombre": "Tecnológico de Monterrey",
+  "ciudad": "Monterrey",
+  "pais": "Mexico",
+  "sitio_web": "https://tec.mx/",
+  "carreras": [
+    {
+      "nombre": "Ingeniería en Tecnologías Computacionales (ITC)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Español",
+      "duracion_anios": null,
+      "url": "https://tec.mx/en/undergraduate"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://tec.mx/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://tec.mx/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://tec.mx/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://tec.mx/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 188,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 48,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://tec.mx/en/undergraduate",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Prueba de Aptitud Académica (PAA) propia; SAT o ACT solo si la lengua materna es inglés. Se piden certificado con promedio, pasaporte, ensayo y currículum; ingreso en olas hasta julio (2026); fechas 2027 por publicar. Reserva de lugar de 5 000 a 8 000 MXN. Becas con ingreso agosto 2027. Sin mínimo de ingreso: A1 o A2 exige cursos de nivelación y todos deben llegar a B2 para graduarse. Programa en español."
+  },
+  "becas": [
+    {
+      "nombre": "Líderes del Mañana (LATAM, incluye Guatemala)",
+      "cobertura": "100% de la colegiatura",
+      "convocatoria": "Registro hasta 26 feb 2027; promedio 90 o más, PAA 1 360 o más, estudio socioeconómico y proyecto comunitario",
+      "via_indesgua": false,
+      "url": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Beca al Talento Académico",
+      "cobertura": "20% a 60% de la colegiatura",
+      "convocatoria": "Admisión hasta 20 ene 2027; promedio 90 o más y PAA 1 360 o más; resultados 18 feb 2027",
+      "via_indesgua": false,
+      "url": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Tecnológico de Monterrey campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/tecnolgico-de-monterrey/01.jpg",
+      "alt": "Campus de Tecnológico de Monterrey",
+      "autor": "Dan",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:ITESM_Campus_Puebla.jpg"
+    },
+    {
+      "archivo": "assets/campus/tecnolgico-de-monterrey/02.jpg",
+      "alt": "Campus de Tecnológico de Monterrey",
+      "autor": "CC-MTY",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tecnol%C3%B3gico_de_Monterrey,_Campus_Monterrey_-_panoramio.jpg"
+    },
+    {
+      "archivo": "assets/campus/tecnolgico-de-monterrey/03.jpg",
+      "alt": "Campus de Tecnológico de Monterrey",
+      "autor": "Dzo22",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tecnol%C3%B3gico_de_Monterrey,_Campus_Monterrey.jpg"
+    },
+    {
+      "archivo": "assets/campus/tecnolgico-de-monterrey/04.jpg",
+      "alt": "Campus de Tecnológico de Monterrey",
+      "autor": "Carmalvi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Trees_at_Tecnol%C3%B3gico_de_Monterrey.jpg"
+    }
+  ],
+  "fotos_enlace": "https://tec.mx/",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Colegiatura aprox. 180 000 MXN por semestre según prensa, sin confirmar en tec.mx."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las mejores becas cierran pronto: Talento Académico con admisión antes del 20 ene 2027."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No se leyó el simulador oficial de tec.mx. Prensa (resumen de búsqueda, El Imparcial, jul 2026) reporta 180 720 MXN por semestre en carreras estándar como ingenierías (agosto a diciembre 2026). No se anualizó.",
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
+    "costo_anual.vida": "No se halló cifra oficial de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 188,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 48,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://tec.mx/en/undergraduate",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Prueba de Aptitud Académica (PAA) propia; SAT o ACT solo si la lengua materna es inglés. Se piden certificado con promedio, pasaporte, ensayo y currículum; ingreso en olas hasta julio (2026); fechas 2027 por publicar. Reserva de lugar de 5 000 a 8 000 MXN. Becas con ingreso agosto 2027. Sin mínimo de ingreso: A1 o A2 exige cursos de nivelación y todos deben llegar a B2 para graduarse. Programa en español."
- },
- "becas": [
-  {
-   "nombre": "Líderes del Mañana (LATAM, incluye Guatemala)",
-   "cobertura": "100% de la colegiatura",
-   "convocatoria": "Registro hasta 26 feb 2027; promedio 90 o más, PAA 1 360 o más, estudio socioeconómico y proyecto comunitario",
-   "via_indesgua": false,
-   "url": "https://tec.mx/es/profesional/becas",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "Beca al Talento Académico",
-   "cobertura": "20% a 60% de la colegiatura",
-   "convocatoria": "Admisión hasta 20 ene 2027; promedio 90 o más y PAA 1 360 o más; resultados 18 feb 2027",
-   "via_indesgua": false,
-   "url": "https://tec.mx/es/profesional/becas",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Tecnológico de Monterrey campus",
- "fotos": [],
- "fotos_enlace": "https://tec.mx/",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Colegiatura aprox. 180 000 MXN por semestre según prensa, sin confirmar en tec.mx."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las mejores becas cierran pronto: Talento Académico con admisión antes del 20 ene 2027."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "No se leyó el simulador oficial de tec.mx. Prensa (resumen de búsqueda, El Imparcial, jul 2026) reporta 180 720 MXN por semestre en carreras estándar como ingenierías (agosto a diciembre 2026). No se anualizó.",
-  "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-  "costo_anual.vida": "No se halló cifra oficial de costo de vida."
- }
 }

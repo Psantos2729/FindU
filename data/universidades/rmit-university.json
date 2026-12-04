@@ -1,115 +1,144 @@
 {
- "id": "rmit-university",
- "nombre": "RMIT University",
- "ciudad": "Melbourne",
- "pais": "Australia",
- "sitio_web": "https://www.rmit.edu.au/",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science (Professional) (BP347)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347"
+  "id": "rmit-university",
+  "nombre": "RMIT University",
+  "ciudad": "Melbourne",
+  "pais": "Australia",
+  "sitio_web": "https://www.rmit.edu.au/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science (Professional) (BP347)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.rmit.edu.au/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.rmit.edu.au/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 45120,
+      "fuente": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027-28",
+    "nota": "AUD 45,120 por año (2027); total indicativo del programa AUD 192,000. Aparte: SSAF max AUD 386 y seguro OSHC."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.rmit.edu.au/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.rmit.edu.au/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 119,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": null,
+      "verificado_en": null
+    },
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS Academic 6.5 (ninguna banda <6.0), TOEFL iBT 79 (13/12/18/21), PTE 58, CAE 176; no acepta pruebas en casa; TOEFL en escala 1-6 no se acepta (desde 21/01/2026 solo TOEFL iBT Australia).",
+      "fuente": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ingreso con calificacion equivalente a VCE con promedio minimo 85% y matematicas nivel VCE 20; sin tarea de seleccion; cumplir el minimo no garantiza plaza. Inicio febrero (campus City, Melbourne). No localice fecha limite de postulacion internacional. TOEFL iBT 79 (escala 0-120) pero exige la version 'Australia'; no lo registro como minimo para no inducir a error."
+  },
+  "becas": [],
+  "fotos_busqueda": "RMIT University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/rmit-university/01.jpg",
+      "alt": "Campus de RMIT University",
+      "autor": "Donaldytong",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:(VIC)_RMIT_University_City_Campus_Building_2_%26_4_Nov_2010.jpg"
+    },
+    {
+      "archivo": "assets/campus/rmit-university/02.jpg",
+      "alt": "Campus de RMIT University",
+      "autor": "Donaldytong",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RMIT_University_City_Campus_(Building_4).jpg"
+    },
+    {
+      "archivo": "assets/campus/rmit-university/03.jpg",
+      "alt": "Campus de RMIT University",
+      "autor": "Prenn",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RMIT_University_Vietnam_-_Campus_(2).JPG"
+    },
+    {
+      "archivo": "assets/campus/rmit-university/04.jpg",
+      "alt": "Campus de RMIT University",
+      "autor": "Yu Chu Chin",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:RMIT_University_on_19_July_2025.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/RMIT%20University%20Building%2001.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Inicio febrero 2027: fecha limite no localizada; confirmar de inmediato o apuntar a julio 2027."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El bachillerato guatemalteco debe reconocerse como equivalente a VCE con promedio >=85%; verificar con la calculadora y admisiones."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matricula AUD 45,120 al año sin becas accesibles desde el exterior."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La Medibank High Achiever (AUD 20,000) exige postular desde Australia siendo alumno de Year 12/IB alli (excluye solicitantes en el exterior). Otras becas de CS (Tech Ignite hasta AUD 60,000, Women in Computing) no confirman elegibilidad de internacionales offshore.",
+    "aceptacion.tasa_pct": "RMIT no publica tasa de aceptacion de internacionales.",
+    "costo_anual.vida": "No lei una cifra anual oficial de costo de vida de RMIT en la pagina del programa."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 45120,
-   "fuente": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027-28",
-  "nota": "AUD 45,120 por año (2027); total indicativo del programa AUD 192,000. Aparte: SSAF max AUD 386 y seguro OSHC."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 119,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": null,
-   "verificado_en": null
-  },
-  "ingles": {
-   "minimo": null,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "IELTS",
-   "aceptados": "IELTS Academic 6.5 (ninguna banda <6.0), TOEFL iBT 79 (13/12/18/21), PTE 58, CAE 176; no acepta pruebas en casa; TOEFL en escala 1-6 no se acepta (desde 21/01/2026 solo TOEFL iBT Australia).",
-   "fuente": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp347",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Ingreso con calificacion equivalente a VCE con promedio minimo 85% y matematicas nivel VCE 20; sin tarea de seleccion; cumplir el minimo no garantiza plaza. Inicio febrero (campus City, Melbourne). No localice fecha limite de postulacion internacional. TOEFL iBT 79 (escala 0-120) pero exige la version 'Australia'; no lo registro como minimo para no inducir a error."
- },
- "becas": [],
- "fotos_busqueda": "RMIT University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/RMIT%20University%20Building%2001.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Inicio febrero 2027: fecha limite no localizada; confirmar de inmediato o apuntar a julio 2027."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "El bachillerato guatemalteco debe reconocerse como equivalente a VCE con promedio >=85%; verificar con la calculadora y admisiones."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matricula AUD 45,120 al año sin becas accesibles desde el exterior."
-  }
- ],
- "sin_dato": {
-  "becas": "La Medibank High Achiever (AUD 20,000) exige postular desde Australia siendo alumno de Year 12/IB alli (excluye solicitantes en el exterior). Otras becas de CS (Tech Ignite hasta AUD 60,000, Women in Computing) no confirman elegibilidad de internacionales offshore.",
-  "aceptacion.tasa_pct": "RMIT no publica tasa de aceptacion de internacionales.",
-  "costo_anual.vida": "No lei una cifra anual oficial de costo de vida de RMIT en la pagina del programa."
- }
 }

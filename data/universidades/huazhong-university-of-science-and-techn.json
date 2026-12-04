@@ -1,101 +1,130 @@
 {
- "id": "huazhong-university-of-science-and-techn",
- "nombre": "Huazhong University of Science and Technology",
- "ciudad": "Wuhan",
- "pais": "China",
- "sitio_web": "http://english.hust.edu.cn/",
- "carreras": [
-  {
-   "nombre": "Computer Science and Technology (en chino; no se encontró CS en inglés)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "chino",
-   "duracion_anios": 4,
-   "url": "https://iso.hust.edu.cn/info/1194/4638.htm"
+  "id": "huazhong-university-of-science-and-techn",
+  "nombre": "Huazhong University of Science and Technology",
+  "ciudad": "Wuhan",
+  "pais": "China",
+  "sitio_web": "http://english.hust.edu.cn/",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (en chino; no se encontró CS en inglés)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino",
+      "duracion_anios": 4,
+      "url": "https://iso.hust.edu.cn/info/1194/4638.htm"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://english.hust.edu.cn/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 25000,
+      "fuente": "https://iso.hust.edu.cn/info/1194/4638.htm",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa oficial para ingeniería y ciencias en programas en chino (4-5 años). Los programas en inglés cuestan 28,000-35,000 CNY pero ninguno es Computer Science. Cifra de la guía 2026; la de 2027 aún no se publica."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://english.hust.edu.cn/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 307,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 94,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 80 o IELTS 5.5 (solo programas en inglés; no aplica a CS en chino)",
+      "fuente": "https://iso.hust.edu.cn/info/1194/4638.htm",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud en línea del 15-oct-2025 al 15-jun-2026 para el ingreso 2026 (el calendario 2027 no está publicado). Cuota de solicitud 600 CNY o 100 USD. Se exige HSK 4 (180+) para CS en chino. El PDF oficial de programas 2026 no se pudo leer, así que el idioma exacto de CS es inferencia: los 6 programas en inglés listados no incluyen CS. Alojamiento 700-1,200 CNY al mes (página con copyright 2013, posiblemente desactualizada). Para CS en chino se exige HSK 4 con mínimo 180 puntos (ciencias e ingeniería); la School of Artificial Intelligence pide HSK 5 con 180."
+  },
+  "becas": [
+    {
+      "nombre": "Becas de HUST y del gobierno chino (China Link y otras)",
+      "cobertura": "No se pudo confirmar la cobertura por programa",
+      "convocatoria": "Ver la guía oficial de solicitud",
+      "via_indesgua": false,
+      "url": "https://iso.hust.edu.cn/info/1194/3858.htm",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Huazhong University of Science and Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/huazhong-university-of-science-and-techn/01.jpg",
+      "alt": "Campus de Huazhong University of Science and Technology",
+      "autor": "User:Vmenkov",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Huazhong_University_of_Science_and_Technology_-_snow_-_P1050011.JPG"
+    },
+    {
+      "archivo": "assets/campus/huazhong-university-of-science-and-techn/02.jpg",
+      "alt": "Campus de Huazhong University of Science and Technology",
+      "autor": "User:Vmenkov",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Huazhong_University_of_Science_and_Technology_-_snow_-_P1050010.JPG"
+    },
+    {
+      "archivo": "assets/campus/huazhong-university-of-science-and-techn/03.jpg",
+      "alt": "Campus de Huazhong University of Science and Technology",
+      "autor": "User:Vmenkov",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Huazhong_University_of_Science_and_Technology_-_snow_-_P1050014.JPG"
+    },
+    {
+      "archivo": "assets/campus/huazhong-university-of-science-and-techn/04.jpg",
+      "alt": "Campus de Huazhong University of Science and Technology",
+      "autor": "User:Vmenkov",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Huazhong_University_of_Science_and_Technology_-_a_festive_snowman_outside_of_the_campus_post_office_-_P1050150.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HUST-Main-building-4111.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No se encontró Computer Science en inglés para pregrado: los 6 programas en inglés son Telecommunication Engineering, Mechanical Design, Biomedical Engineering, International Economics and Business, Medicina y Farmacia. CS exige chino (HSK 4, y HSK 5 para IA); sin chino no se puede ingresar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La guía de 2027 aún no está publicada; las cifras y fechas son de la guía 2026 y deben reconfirmarse en iso.hust.edu.cn o apply@hust.edu.cn."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "HUST no publica tasa de aceptación para estudiantes internacionales; no aparece en la guía oficial ni en la búsqueda."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 25000,
-   "fuente": "https://iso.hust.edu.cn/info/1194/4638.htm",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "CNY",
-  "anio_academico": "2026-27",
-  "nota": "Tarifa oficial para ingeniería y ciencias en programas en chino (4-5 años). Los programas en inglés cuestan 28,000-35,000 CNY pero ninguno es Computer Science. Cifra de la guía 2026; la de 2027 aún no se publica."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 307,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 94,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 80,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT 80 o IELTS 5.5 (solo programas en inglés; no aplica a CS en chino)",
-   "fuente": "https://iso.hust.edu.cn/info/1194/4638.htm",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Solicitud en línea del 15-oct-2025 al 15-jun-2026 para el ingreso 2026 (el calendario 2027 no está publicado). Cuota de solicitud 600 CNY o 100 USD. Se exige HSK 4 (180+) para CS en chino. El PDF oficial de programas 2026 no se pudo leer, así que el idioma exacto de CS es inferencia: los 6 programas en inglés listados no incluyen CS. Alojamiento 700-1,200 CNY al mes (página con copyright 2013, posiblemente desactualizada). Para CS en chino se exige HSK 4 con mínimo 180 puntos (ciencias e ingeniería); la School of Artificial Intelligence pide HSK 5 con 180."
- },
- "becas": [
-  {
-   "nombre": "Becas de HUST y del gobierno chino (China Link y otras)",
-   "cobertura": "No se pudo confirmar la cobertura por programa",
-   "convocatoria": "Ver la guía oficial de solicitud",
-   "via_indesgua": false,
-   "url": "https://iso.hust.edu.cn/info/1194/3858.htm",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Huazhong University of Science and Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/HUST-Main-building-4111.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No se encontró Computer Science en inglés para pregrado: los 6 programas en inglés son Telecommunication Engineering, Mechanical Design, Biomedical Engineering, International Economics and Business, Medicina y Farmacia. CS exige chino (HSK 4, y HSK 5 para IA); sin chino no se puede ingresar."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La guía de 2027 aún no está publicada; las cifras y fechas son de la guía 2026 y deben reconfirmarse en iso.hust.edu.cn o apply@hust.edu.cn."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "HUST no publica tasa de aceptación para estudiantes internacionales; no aparece en la guía oficial ni en la búsqueda."
- }
 }

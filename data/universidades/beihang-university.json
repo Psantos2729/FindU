@@ -1,79 +1,158 @@
 {
- "id": "beihang-university",
- "nombre": "Beihang University",
- "ciudad": "Beijing",
- "pais": "China",
- "sitio_web": "https://buaa.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://buaa.edu.cn"
+  "id": "beihang-university",
+  "nombre": "Beihang University",
+  "ciudad": "Beijing",
+  "pais": "China",
+  "sitio_web": "https://buaa.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (Bachelor, impartido en inglés)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://is.buaa.edu.cn/en/info/1028/2893.htm"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://buaa.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 30000,
+      "fuente": "https://is.buaa.edu.cn/en/lxsq/Undergraduate.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2027-28",
+    "nota": "Programas en inglés: 30,000 CNY por año (80,000 CNY solo en el Instituto Politécnico Beihang-Valencia). Aparte: seguro 3,200 CNY por los 4 años y dormitorio doble 30 CNY por cama por día en Beijing. La cifra 2027 está en la página de pregrado 2027; la lista de carreras en inglés con CS está en la página de la admisión 2025."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://buaa.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 349,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL 90, IELTS 6.0 (vigentes 2 años) o certificado de que todo el bachillerato fue en inglés; Duolingo 105 en la convocatoria 2025",
+      "fuente": "https://is.buaa.edu.cn/en/lxsq/Undergraduate.htm",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Edad 18 a 22 años (convocatoria 2025), diploma de bachillerato con boletas completas, prueba CSCA obligatoria para la convocatoria 2026 y 2027, examen/entrevista de admisión de la universidad, carta de garante financiero y certificados de salud y de antecedentes. Solicitud en línea (abre cada 1 de noviembre; plazo 30 de junio, convocatoria 2025/2026). Bachillerato guatemalteco: no se encontró mención específica; el requisito es diploma de secundaria superior. Tasa de solicitud 400 CNY. Los requisitos de TOEFL 90 e IELTS 6.0 figuran para la convocatoria 2027; Duolingo 105 solo aparece en la página 2025."
+  },
+  "becas": [
+    {
+      "nombre": "Outstanding Talents Scholarship (primer año)",
+      "cobertura": "Matrícula, alojamiento y estipendio por 4 años, sujeto a revisión anual",
+      "convocatoria": "Se solicita junto con la admisión (convocatoria 2025: hasta 30 de junio 2025)",
+      "via_indesgua": false,
+      "url": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Beijing Government-Beihang Self-Supported Scholarship for Freshmen",
+      "cobertura": "Matrícula del año académico",
+      "convocatoria": "Se solicita junto con la admisión",
+      "via_indesgua": false,
+      "url": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Program and Cooperation Foreign Students Scholarship",
+      "cobertura": "Matrícula; requiere recomendación de una organización socia de Beihang",
+      "convocatoria": "Se solicita junto con la admisión",
+      "via_indesgua": false,
+      "url": "https://is.buaa.edu.cn/en/info/1028/2893.htm",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Beihang University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/beihang-university/01.jpg",
+      "alt": "Campus de Beihang University",
+      "autor": "BoyuZhang1998",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_Gate_of_BUAA_Shahe_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/beihang-university/02.jpg",
+      "alt": "Campus de Beihang University",
+      "autor": "HoweyYuan",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_view_of_Beihang_University_Shahe_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/beihang-university/03.jpg",
+      "alt": "Campus de Beihang University",
+      "autor": "HoweyYuan",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Street_view_of_Beihang_University_Shahe_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/beihang-university/04.jpg",
+      "alt": "Campus de Beihang University",
+      "autor": "HoweyYuan",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_building_of_Beihang_University_Shahe_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/BUAAtile.png",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Desde la convocatoria 2026-27 hay que rendir primero la prueba china CSCA antes de aplicar. Revisar el documento de materias CSCA 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La página oficial de la convocatoria 2027 no mostró la lista de carreras en inglés; que Computer Science and Technology siga en inglés se confirma solo con la página 2025. Verificar al aplicar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El requisito de edad (18 a 22) y la exigencia de ser 'amigable con China' vienen de la convocatoria 2025."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Beihang no publica tasa de aceptación; se buscó en is.buaa.edu.cn y en búsquedas generales sin encontrar cifra oficial ni de ranking.",
+    "costo_anual.vida": "La universidad no publica un estimado de costo de vida; solo dormitorio (30 CNY por cama por día) y seguro. Se buscó en is.buaa.edu.cn (páginas de pregrado 2025 y 2027)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 349,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Beihang University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/BUAAtile.png",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

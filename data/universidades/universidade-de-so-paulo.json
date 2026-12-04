@@ -1,112 +1,141 @@
 {
- "id": "universidade-de-so-paulo",
- "nombre": "Universidade de São Paulo",
- "ciudad": "São Paulo",
- "pais": "Brazil",
- "sitio_web": "https://www5.usp.br",
- "carreras": [
-  {
-   "nombre": "Bacharelado em Ciência da Computação (IME-USP)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Portugués",
-   "duracion_anios": 4,
-   "url": "https://bcc.ime.usp.br/"
+  "id": "universidade-de-so-paulo",
+  "nombre": "Universidade de São Paulo",
+  "ciudad": "São Paulo",
+  "pais": "Brazil",
+  "sitio_web": "https://www5.usp.br",
+  "carreras": [
+    {
+      "nombre": "Bacharelado em Ciência da Computação (IME-USP)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Portugués",
+      "duracion_anios": 4,
+      "url": "https://bcc.ime.usp.br/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www5.usp.br"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www5.usp.br"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://www.iag.usp.br/en/internacional/graduacao-estrangeiros",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "BRL",
+    "anio_academico": "2026-27",
+    "nota": "La pagina del IAG-USP dice que los programas de grado no cobran matricula ni mensualidad a estudiantes brasileños ni extranjeros (pagina leida; es de un instituto de la USP, no de la rectoria)."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www5.usp.br"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": 7.6,
+      "fuente": "https://www.fuvest.br/wp-content/uploads/fuvest2027-relacao-candidato-vagas.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "ambito": "el programa"
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www5.usp.br"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 133,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": null,
+      "verificado_en": null
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Ingreso por el vestibular FUVEST (prueba propia). FUVEST 2027: inscripcion 17/08/2026 a 09/10/2026 (ya cerrada); el siguiente ciclo seria FUVEST 2028 (fechas no publicadas). Estudios en el exterior solo participan con certificado de equivalencia al Ensino Médio emitido por la Secretaría de Educación (no vale el protocolo de solicitud) y documentos apostillados, mas documento de identidad de extranjero que acredite condicion temporal o permanente en Brasil (resolucion FUVEST 2027: https://www.fuvest.br/wp-content/uploads/fuvest2027-resolucao-DOE.pdf). Las clases son en portugues; la pagina IAG dice que no se exige comprobante de idioma para postular, pero el examen FUVEST es en portugues. No hay minimo de TOEFL/IELTS."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universidade de São Paulo campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universidade-de-so-paulo/01.jpg",
+      "alt": "Campus de Universidade de São Paulo",
+      "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Sao_Paulo_campus_2016_008.jpg"
+    },
+    {
+      "archivo": "assets/campus/universidade-de-so-paulo/02.jpg",
+      "alt": "Campus de Universidade de São Paulo",
+      "autor": "Sandra Soster",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universidade_de_S%C3%A3o_Paulo_-_campus_S%C3%A3o_Carlos_(31).jpg"
+    },
+    {
+      "archivo": "assets/campus/universidade-de-so-paulo/03.jpg",
+      "alt": "Campus de Universidade de São Paulo",
+      "autor": "Sandra Soster",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universidade_de_S%C3%A3o_Paulo_-_campus_S%C3%A3o_Carlos_(3).jpg"
+    },
+    {
+      "archivo": "assets/campus/universidade-de-so-paulo/04.jpg",
+      "alt": "Campus de Universidade de São Paulo",
+      "autor": "Sandra Soster",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universidade_de_S%C3%A3o_Paulo_-_campus_S%C3%A3o_Carlos_(32).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Cidade%20universit%C3%A1ria%20da%20Universidade%20de%20S%C3%A3o%20Paulo%20%28USP%29.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Ensenanza 100% en portugues y examen FUVEST en portugues; sin dominio avanzado no es viable."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "FUVEST exige certificado de equivalencia de estudios (Secretaria de Educacion), apostilla y documento de extranjero con residencia en Brasil: en la practica exige estar en Brasil antes de postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "FUVEST 2027 ya cerro inscripciones (09/10/2026); la proxima oportunidad es FUVEST 2028."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Competencia alta: unos 13 inscritos por vaga en Computação (FUVEST 2027, todos los candidatos)."
+    }
+  ],
+  "sin_dato": {
+    "becas": "Fuentes USP (ICB y PRPG, vistas solo en resumen de busqueda) indican que no ofrece becas a extranjeros por no cobrar matricula. No verifique apoyos de permanencia para extranjeros.",
+    "costo_anual.vida": "USP no publica una cifra anual unica de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 0,
-   "fuente": "https://www.iag.usp.br/en/internacional/graduacao-estrangeiros",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "BRL",
-  "anio_academico": "2026-27",
-  "nota": "La pagina del IAG-USP dice que los programas de grado no cobran matricula ni mensualidad a estudiantes brasileños ni extranjeros (pagina leida; es de un instituto de la USP, no de la rectoria)."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": 7.6,
-   "fuente": "https://www.fuvest.br/wp-content/uploads/fuvest2027-relacao-candidato-vagas.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "ambito": "el programa"
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 133,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": null,
-   "verificado_en": null
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Ingreso por el vestibular FUVEST (prueba propia). FUVEST 2027: inscripcion 17/08/2026 a 09/10/2026 (ya cerrada); el siguiente ciclo seria FUVEST 2028 (fechas no publicadas). Estudios en el exterior solo participan con certificado de equivalencia al Ensino Médio emitido por la Secretaría de Educación (no vale el protocolo de solicitud) y documentos apostillados, mas documento de identidad de extranjero que acredite condicion temporal o permanente en Brasil (resolucion FUVEST 2027: https://www.fuvest.br/wp-content/uploads/fuvest2027-resolucao-DOE.pdf). Las clases son en portugues; la pagina IAG dice que no se exige comprobante de idioma para postular, pero el examen FUVEST es en portugues. No hay minimo de TOEFL/IELTS."
- },
- "becas": [],
- "fotos_busqueda": "Universidade de São Paulo campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Cidade%20universit%C3%A1ria%20da%20Universidade%20de%20S%C3%A3o%20Paulo%20%28USP%29.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Ensenanza 100% en portugues y examen FUVEST en portugues; sin dominio avanzado no es viable."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "FUVEST exige certificado de equivalencia de estudios (Secretaria de Educacion), apostilla y documento de extranjero con residencia en Brasil: en la practica exige estar en Brasil antes de postular."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "FUVEST 2027 ya cerro inscripciones (09/10/2026); la proxima oportunidad es FUVEST 2028."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Competencia alta: unos 13 inscritos por vaga en Computação (FUVEST 2027, todos los candidatos)."
-  }
- ],
- "sin_dato": {
-  "becas": "Fuentes USP (ICB y PRPG, vistas solo en resumen de busqueda) indican que no ofrece becas a extranjeros por no cobrar matricula. No verifique apoyos de permanencia para extranjeros.",
-  "costo_anual.vida": "USP no publica una cifra anual unica de costo de vida."
- }
 }

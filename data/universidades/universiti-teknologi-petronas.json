@@ -6,13 +6,13 @@
  "sitio_web": "https://www.utp.edu.my/",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Bachelor of Computer Science (Hons)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.utp.edu.my/"
+   "idioma": "inglés",
+   "duracion_anios": 3.5,
+   "url": "https://www.utp.edu.my/Pages/Archive/ArchiveUGProgrammes/ARBachelor-of-Computer-Science-(Hons).aspx"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -55,11 +55,27 @@
   }
  },
  "requisitos": {
-  "sat": {},
-  "ingles": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.utp.edu.my/admissions/entry-requirements/",
+   "verificado_en": "2026-12-04"
+  },
+  "ingles": {
+   "minimo": 40,
+   "escala": null,
+   "minimo_escala_anterior": null,
+   "ielts": 5.0,
+   "examen": "TOEFL iBT",
+   "aceptados": "IELTS 5.0 o TOEFL iBT 40 (Ingeniería, Ciencias, Tecnología y Computer Science); alternativa: carta de enseñanza en inglés",
+   "fuente": "https://www.utp.edu.my/admissions/entry-requirements/",
+   "verificado_en": "2026-12-04"
+  },
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Acepta A-Levels, IB y diplomas de secundaria extranjeros evaluados contra los estándares MQA; todos hacen el UTP Admission Assessment y algunos programas piden entrevista. La ruta por IB pide mínimo 24 puntos y la de fundación CGPA 2.00. No hallé si el bachillerato guatemalteco entra directo o si requiere año de fundación. No confirmé que 'Bachelor of Computer Science (Hons)' se siga ofreciendo; la página es del archivo."
  },
  "becas": [],
  "fotos_busqueda": "Universiti Teknologi Petronas campus",
@@ -68,12 +84,13 @@
  "alertas": [
   {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Tuition 2026-27 de computación no confirmada: las cifras halladas son de una página sin fecha y los sitios agregadores se contradicen (de 31.000 a 157.000 MYR). La página oficial de tarifas dice que se factura en USD a internacionales."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "Sin cifra anual confiable: UTP publicó un total de 95.600 MYR para toda la carrera de programas de computación (incluye hostal estimado), sin año, y la página oficial actual de tarifas no muestra cifras. Los programas de ingeniería de 2026-27 muestran 165.000 MYR, así que el de computación puede ser mayor. Desde julio 2025 hay 6% de SST.",
+  "becas": "No hallé becas de pregrado de UTP para internacionales en las páginas consultadas.",
+  "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por UTP.",
+  "costo_anual.vida": "UTP no publica una cifra de costo de vida; solo un estimado de hostal incluido en el total de 95.600 MYR."
  }
 }

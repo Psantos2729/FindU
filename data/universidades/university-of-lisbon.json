@@ -1,79 +1,108 @@
 {
- "id": "university-of-lisbon",
- "nombre": "University of Lisbon",
- "ciudad": "Lisbon",
- "pais": "Portugal",
- "sitio_web": "https://www.ulisboa.pt",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ulisboa.pt"
+  "id": "university-of-lisbon",
+  "nombre": "University of Lisbon",
+  "ciudad": "Lisbon",
+  "pais": "Portugal",
+  "sitio_web": "https://www.ulisboa.pt",
+  "carreras": [
+    {
+      "nombre": "Licenciatura em Engenharia Informática e de Computadores (Instituto Superior Técnico, ULisboa)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": 3,
+      "url": "https://aai.tecnico.ulisboa.pt/files/sites/52/brochura_estudantes_internacionais_26_27_set_25.pdf"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ulisboa.pt"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 7000,
+      "fuente": "https://aai.tecnico.ulisboa.pt/files/sites/52/brochura_estudantes_internacionais_26_27_set_25.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Anuidad para estudiantes internacionales de licenciaturas del IST: reserva de vaga de 2,000 EUR más 5 cuotas mensuales de 1,000. Se elige IST por ser la escuela de ingeniería informática de ULisboa; FCUL también ofrece Informática y no se revisó."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ulisboa.pt"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 237,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Estatuto de estudiante internacional (sin nacionalidad UE ni residencia legal en Portugal de más de 2 años). Piden certificado oficial de secundaria con notas y promedio, comprobante de exámenes de acceso del país de origen, escala de notas y certificado de portugués. Plazos 2026: 1.ª fase enero-febrero, 2.ª abril-mayo; los de 2027 no se confirmaron. El programa es en portugués; el requisito exacto de nivel de portugués no se leyó."
+  },
+  "becas": [
+    {
+      "nombre": "Reducción de anuidad por mérito y nivel socioeconómico",
+      "cobertura": "Posible reducción de la anuidad de 7,000 EUR; monto no publicado",
+      "convocatoria": "No indicada en el folleto",
+      "via_indesgua": false,
+      "url": "https://aai.tecnico.ulisboa.pt/files/sites/52/brochura_estudantes_internacionais_26_27_set_25.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "University of Lisbon campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-lisbon/01.jpg",
+      "alt": "Campus de University of Lisbon",
+      "autor": "Pedro Ribeiro Simões from Lisboa, Portugal",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_fish_harbour_colors_at_the_end_of_the_day_(50080131752).jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-lisbon/02.jpg",
+      "alt": "Campus de University of Lisbon",
+      "autor": "Pedro Ribeiro Simões from Lisboa, Portugal",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Black_Child%27s_Room_(1962)_-_Jim_Dine_(1935)_(50069247562).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Reitoria%20Pardal%20Monteiro%204330.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa en portugués; se pide certificado de portugués si el bachillerato no fue en ese idioma."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Piden exámenes de acceso del país de origen; Guatemala no tiene un examen nacional estándar claro, hay que consultar al IST qué aceptan."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "IST no publica tasa de aceptación para internacionales; la DGES lista 183 vagas por el concurso nacional.",
+    "costo_anual.vida": "El folleto del IST da solo precios mensuales (cuarto 350 a 550 EUR, comidas unos 200 EUR) y no un total anual."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 237,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Lisbon campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Reitoria%20Pardal%20Monteiro%204330.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

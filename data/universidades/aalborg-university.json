@@ -1,101 +1,116 @@
 {
- "id": "aalborg-university",
- "nombre": "Aalborg University",
- "ciudad": "Aalborg",
- "pais": "Denmark",
- "sitio_web": "https://www.aau.dk",
- "carreras": [
-  {
-   "nombre": "Bachelor of Science (BSc) in Computer Science (datalogi)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Danés (por confirmar; la ficha del plan de estudios lista danés e inglés)",
-   "duracion_anios": 3,
-   "url": "https://www.aau.dk"
+  "id": "aalborg-university",
+  "nombre": "Aalborg University",
+  "ciudad": "Aalborg",
+  "pais": "Denmark",
+  "sitio_web": "https://www.aau.dk",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science (BSc) in Computer Science (datalogi)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Danés (por confirmar; la ficha del plan de estudios lista danés e inglés)",
+      "duracion_anios": 3,
+      "url": "https://www.aau.dk"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.aau.dk"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.aau.dk"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 329,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 68,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 85,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT (incl. Home Edition, código 8892), IELTS Academic (6.0 mínimo por sección), Cambridge CPE/CAE (180); MyBest scores no aceptados; vigencia menor a 2 años",
+      "fuente": "https://www.en.aau.dk/education/apply/bachelor/non-eu-eea-admission-requirements",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud y tasa de EUR 150 hasta el 15 de marzo (12:00 CET); documentos hasta el 1 de mayo; oferta final hacia el 28 de julio. Notas fuera de UE/EEE no se convierten: evaluación holística. La mayoría con título extranjero necesita un año adicional de estudios; la página no menciona Guatemala (consultar ufsn.dk o bacheloroptag@aau.dk). Fechas de 2027 no confirmadas, se asume ciclo igual. Mínimos 'English B' de la página para programas en inglés (TOEFL con al menos 20 por sección). Si CS se imparte en danés, además se pide Danish A."
+  },
+  "becas": [],
+  "fotos_busqueda": "Aalborg University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/aalborg-university/01.jpg",
+      "alt": "Campus de Aalborg University",
+      "autor": "© 2004 by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+      "licencia": "CC BY 2.5",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:2004_02_27_crane_-_Aalborg_ubt.jpg"
+    },
+    {
+      "archivo": "assets/campus/aalborg-university/02.jpg",
+      "alt": "Campus de Aalborg University",
+      "autor": "Sandro Katalina sandrokatalina",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Office_bridge_(Unsplash).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AAU%2020210406%203%20ubt.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El programa de Computer Science de AAU parece impartirse en danés (Danish A); verificar idioma antes de aplicar."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Con bachillerato de fuera de UE/EEE suelen pedir un año extra de estudios; reconocimiento de Guatemala no confirmado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Fecha límite 15 de marzo de 2027 (ciclo anterior); sin becas de pregrado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula no UE ronda 115,700 DKK/año en otras licenciaturas en inglés (2026); la de CS no está publicada."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Computer Science no aparece en la tabla de tarifas leída; sin cifra oficial para este programa ni para 2027.",
+    "becas": "AAU declara que no ofrece exenciones de matrícula ni becas para licenciaturas.",
+    "aceptacion.tasa_pct": "AAU no publica tasa de aceptación en las páginas leídas.",
+    "costo_anual.vida": "No se halló cifra anual oficial de AAU que incluya alojamiento."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 329,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 68,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 85,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT (incl. Home Edition, código 8892), IELTS Academic (6.0 mínimo por sección), Cambridge CPE/CAE (180); MyBest scores no aceptados; vigencia menor a 2 años",
-   "fuente": "https://www.en.aau.dk/education/apply/bachelor/non-eu-eea-admission-requirements",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Solicitud y tasa de EUR 150 hasta el 15 de marzo (12:00 CET); documentos hasta el 1 de mayo; oferta final hacia el 28 de julio. Notas fuera de UE/EEE no se convierten: evaluación holística. La mayoría con título extranjero necesita un año adicional de estudios; la página no menciona Guatemala (consultar ufsn.dk o bacheloroptag@aau.dk). Fechas de 2027 no confirmadas, se asume ciclo igual. Mínimos 'English B' de la página para programas en inglés (TOEFL con al menos 20 por sección). Si CS se imparte en danés, además se pide Danish A."
- },
- "becas": [],
- "fotos_busqueda": "Aalborg University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AAU%2020210406%203%20ubt.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El programa de Computer Science de AAU parece impartirse en danés (Danish A); verificar idioma antes de aplicar."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Con bachillerato de fuera de UE/EEE suelen pedir un año extra de estudios; reconocimiento de Guatemala no confirmado."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Fecha límite 15 de marzo de 2027 (ciclo anterior); sin becas de pregrado."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula no UE ronda 115,700 DKK/año en otras licenciaturas en inglés (2026); la de CS no está publicada."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Computer Science no aparece en la tabla de tarifas leída; sin cifra oficial para este programa ni para 2027.",
-  "becas": "AAU declara que no ofrece exenciones de matrícula ni becas para licenciaturas.",
-  "aceptacion.tasa_pct": "AAU no publica tasa de aceptación en las páginas leídas.",
-  "costo_anual.vida": "No se halló cifra anual oficial de AAU que incluya alojamiento."
- }
 }

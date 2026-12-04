@@ -1,108 +1,137 @@
 {
- "id": "queensland-university-of-technology",
- "nombre": "Queensland University of Technology",
- "ciudad": "Brisbane",
- "pais": "Australia",
- "sitio_web": "https://www.qut.edu.au/",
- "carreras": [
-  {
-   "nombre": "Bachelor of Information Technology",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.qut.edu.au/courses/bachelor-of-information-technology"
+  "id": "queensland-university-of-technology",
+  "nombre": "Queensland University of Technology",
+  "ciudad": "Brisbane",
+  "pais": "Australia",
+  "sitio_web": "https://www.qut.edu.au/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Information Technology",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.qut.edu.au/courses/bachelor-of-information-technology"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.qut.edu.au/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.qut.edu.au/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 46700,
+      "fuente": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "AUD",
+    "anio_academico": "2027",
+    "nota": "Tarifa anual para internacionales según la Quick Guide 2027 de QUT (96 puntos de crédito a tiempo completo); QUT la revisa cada año. El PDF devolvió 403 al descargarlo directamente, la cifra se leyó vía resumen de búsqueda."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.qut.edu.au/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.qut.edu.au/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 240,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 6.5,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic (6.5 general, ninguna banda bajo 6.0); otros exámenes no verificados",
+      "fuente": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ingreso por notas del secundario; QUT admite en febrero y julio. Requisitos académicos exactos para bachillerato guatemalteco no verificados (el sitio de QUT bloquea la descarga automática). No se verificó el mínimo de TOEFL iBT para este programa."
+  },
+  "becas": [
+    {
+      "nombre": "International Talent Scholarship",
+      "cobertura": "Reportada como cobertura de matrícula según logros académicos previos (detalle no verificado)",
+      "convocatoria": "No verificada para 2027",
+      "via_indesgua": false,
+      "url": "https://www.qut.edu.au/study/international-courses/bachelor-of-information-technology-honours",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Queensland University of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/queensland-university-of-technology/01.jpg",
+      "alt": "Campus de Queensland University of Technology",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Queensland_University_of_Technology,_Kelvin_Grove_campus_10.jpg"
+    },
+    {
+      "archivo": "assets/campus/queensland-university-of-technology/02.jpg",
+      "alt": "Campus de Queensland University of Technology",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Queensland_University_of_Technology,_Kelvin_Grove_campus_09.jpg"
+    },
+    {
+      "archivo": "assets/campus/queensland-university-of-technology/03.jpg",
+      "alt": "Campus de Queensland University of Technology",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Queensland_University_of_Technology,_Kelvin_Grove_campus_07.jpg"
+    },
+    {
+      "archivo": "assets/campus/queensland-university-of-technology/04.jpg",
+      "alt": "Campus de Queensland University of Technology",
+      "autor": "Kgbo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Queensland_University_of_Technology,_Kelvin_Grove_campus_03.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/QUT%20Gardens%20Point%20Campus.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula alta (AUD 46,700 al año) y visa de estudiante australiana; la tarifa sube cada año."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "QUT no publica tasa de aceptación; no apareció en dos búsquedas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 46700,
-   "fuente": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "AUD",
-  "anio_academico": "2027",
-  "nota": "Tarifa anual para internacionales según la Quick Guide 2027 de QUT (96 puntos de crédito a tiempo completo); QUT la revisa cada año. El PDF devolvió 403 al descargarlo directamente, la cifra se leyó vía resumen de búsqueda."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 240,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 6.5,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic (6.5 general, ninguna banda bajo 6.0); otros exámenes no verificados",
-   "fuente": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Ingreso por notas del secundario; QUT admite en febrero y julio. Requisitos académicos exactos para bachillerato guatemalteco no verificados (el sitio de QUT bloquea la descarga automática). No se verificó el mínimo de TOEFL iBT para este programa."
- },
- "becas": [
-  {
-   "nombre": "International Talent Scholarship",
-   "cobertura": "Reportada como cobertura de matrícula según logros académicos previos (detalle no verificado)",
-   "convocatoria": "No verificada para 2027",
-   "via_indesgua": false,
-   "url": "https://www.qut.edu.au/study/international-courses/bachelor-of-information-technology-honours",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Queensland University of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/QUT%20Gardens%20Point%20Campus.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula alta (AUD 46,700 al año) y visa de estudiante australiana; la tarifa sube cada año."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "QUT no publica tasa de aceptación; no apareció en dos búsquedas."
- }
 }

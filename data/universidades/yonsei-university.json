@@ -1,117 +1,146 @@
 {
- "id": "yonsei-university",
- "nombre": "Yonsei University",
- "ciudad": "Seoul",
- "pais": "South Korea",
- "sitio_web": "https://www.yonsei.ac.kr",
- "carreras": [
-  {
-   "nombre": "Computer Science & Engineering (School of Computing, College of Computing)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Coreano (algunos cursos en inglés)",
-   "duracion_anios": null,
-   "url": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf"
+  "id": "yonsei-university",
+  "nombre": "Yonsei University",
+  "ciudad": "Seoul",
+  "pais": "South Korea",
+  "sitio_web": "https://www.yonsei.ac.kr",
+  "carreras": [
+    {
+      "nombre": "Computer Science & Engineering (School of Computing, College of Computing)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Coreano (algunos cursos en inglés)",
+      "duracion_anios": null,
+      "url": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.yonsei.ac.kr"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.yonsei.ac.kr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "KRW",
+    "anio_academico": "2026-27",
+    "nota": "Tarifas oficiales 2026 por semestre: School of Computing KRW 6,218,000 (sem. 1) y 6,004,000 (sem. 2-8); Global Leaders College (primer año obligatorio de estudiantes internacionales) KRW 7,388,000 y 7,174,000. Mínimo = 2 x 6,004,000 (años 2 en adelante); máximo = 7,388,000 + 7,174,000 (primer año). Sumas aproximadas. No hay tarifas 2027 publicadas.",
+    "matricula_rango": {
+      "min": 12008000,
+      "max": 14562000,
+      "nota": "Tarifas oficiales 2026 por semestre: School of Computing KRW 6,218,000 (sem. 1) y 6,004,000 (sem. 2-8); Global Leaders College (primer año obligatorio de estudiantes internacionales) KRW 7,388,000 y 7,174,000. Mínimo = 2 x 6,004,000 (años 2 en adelante); máximo = 7,388,000 + 7,174,000 (primer año). Sumas aproximadas. No hay tarifas 2027 publicadas."
+    }
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.yonsei.ac.kr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.yonsei.ac.kr"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 42,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Evaluación 100% documental e integral (notas de secundaria, otros documentos); los resultados de SAT/AP/ACT son opcionales. Los estudiantes internacionales cursan el primer año en la División de Educación Básica Global con coreano intensivo y necesitan TOPIK 3 o más para declarar carrera. Padres y postulante no deben ser coreanos. Ingreso de primavera 2027: solicitud 1-17 sep 2026 (cerrada), resultados 4 dic 2026. Para otoño 2027 se espera una ventana hacia marzo 2027 (por analogía con 2026; sin confirmar). La guía no fija puntaje mínimo de TOEFL/IELTS; solo exige acreditar coreano o inglés. La carrera se dicta en coreano."
+  },
+  "becas": [
+    {
+      "nombre": "Outstanding Freshman Scholarship (Global Leaders College)",
+      "cobertura": "Matrícula completa o media; sin solicitud; con condiciones de renovación (dato de resumen de búsqueda, página no leída)",
+      "convocatoria": "Automática según el rendimiento de secundaria",
+      "via_indesgua": false,
+      "url": "https://glc.yonsei.ac.kr/en/scholarship/",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Yonsei University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/yonsei-university/01.jpg",
+      "alt": "Campus de Yonsei University",
+      "autor": "User:Allen R Francis",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Yonsei-university-main-building.jpg"
+    },
+    {
+      "archivo": "assets/campus/yonsei-university/02.jpg",
+      "alt": "Campus de Yonsei University",
+      "autor": "기나ㅏㄴ",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Yonsei_University_International_Campus_Underwood_Memorial_Library.jpg"
+    },
+    {
+      "archivo": "assets/campus/yonsei-university/03.jpg",
+      "alt": "Campus de Yonsei University",
+      "autor": "Christian Bolz",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Yonsei_University_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/yonsei-university/04.jpg",
+      "alt": "Campus de Yonsei University",
+      "autor": "Youngjin",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Yonsei_University_Mirae_Campus_04.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Yeonsei%20university%202011%20%2816%29.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La enseñanza es mayormente en coreano y el primer año es de coreano intensivo; hay que alcanzar TOPIK 3 para declarar carrera."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Ya cerró la convocatoria de primavera 2027; la de otoño 2027 se abriría hacia marzo 2027 (sin confirmar)."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 12008000–14562000 KRW.",
+    "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; el cupo no se publica por carrera.",
+    "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null,
-   "fuente": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "KRW",
-  "anio_academico": "2026-27",
-  "nota": "Tarifas oficiales 2026 por semestre: School of Computing KRW 6,218,000 (sem. 1) y 6,004,000 (sem. 2-8); Global Leaders College (primer año obligatorio de estudiantes internacionales) KRW 7,388,000 y 7,174,000. Mínimo = 2 x 6,004,000 (años 2 en adelante); máximo = 7,388,000 + 7,174,000 (primer año). Sumas aproximadas. No hay tarifas 2027 publicadas.",
-  "matricula_rango": {
-   "min": 12008000,
-   "max": 14562000,
-   "nota": "Tarifas oficiales 2026 por semestre: School of Computing KRW 6,218,000 (sem. 1) y 6,004,000 (sem. 2-8); Global Leaders College (primer año obligatorio de estudiantes internacionales) KRW 7,388,000 y 7,174,000. Mínimo = 2 x 6,004,000 (años 2 en adelante); máximo = 7,388,000 + 7,174,000 (primer año). Sumas aproximadas. No hay tarifas 2027 publicadas."
-  }
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 42,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www2.yonsei.ac.kr/entrance/2027/intl/2027_3_docu/2027_3_intl_plan_eng.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Evaluación 100% documental e integral (notas de secundaria, otros documentos); los resultados de SAT/AP/ACT son opcionales. Los estudiantes internacionales cursan el primer año en la División de Educación Básica Global con coreano intensivo y necesitan TOPIK 3 o más para declarar carrera. Padres y postulante no deben ser coreanos. Ingreso de primavera 2027: solicitud 1-17 sep 2026 (cerrada), resultados 4 dic 2026. Para otoño 2027 se espera una ventana hacia marzo 2027 (por analogía con 2026; sin confirmar). La guía no fija puntaje mínimo de TOEFL/IELTS; solo exige acreditar coreano o inglés. La carrera se dicta en coreano."
- },
- "becas": [
-  {
-   "nombre": "Outstanding Freshman Scholarship (Global Leaders College)",
-   "cobertura": "Matrícula completa o media; sin solicitud; con condiciones de renovación (dato de resumen de búsqueda, página no leída)",
-   "convocatoria": "Automática según el rendimiento de secundaria",
-   "via_indesgua": false,
-   "url": "https://glc.yonsei.ac.kr/en/scholarship/",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Yonsei University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Yeonsei%20university%202011%20%2816%29.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "La enseñanza es mayormente en coreano y el primer año es de coreano intensivo; hay que alcanzar TOPIK 3 para declarar carrera."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Ya cerró la convocatoria de primavera 2027; la de otoño 2027 se abriría hacia marzo 2027 (sin confirmar)."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "No hay cifra única; rango oficial 12008000–14562000 KRW.",
-  "aceptacion.tasa_pct": "No hay tasa de aceptación oficial; el cupo no se publica por carrera.",
-  "costo_anual.vida": "No se halló una cifra anual oficial de costo de vida en las páginas consultadas."
- }
 }

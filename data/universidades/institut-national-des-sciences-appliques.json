@@ -6,13 +6,13 @@
  "sitio_web": "https://www.insa-lyon.fr",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Cycle ingénieur INSA Lyon, departamento Informatique (vía filières internationales / GlobalINSA)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.insa-lyon.fr"
+   "idioma": "francés",
+   "duracion_anios": 5,
+   "url": "https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/flyer-globalinsa-2026.pdf"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -26,11 +26,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 2895,
+   "fuente": "https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/guide-fi-fr-2025-v4-2_v1.0.pdf",
+   "verificado_en": "2026-12-04",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2025-26",
+  "nota": "Derechos diferenciados para extracomunitarios, primeros dos años (3.941 EUR el tercero), según la guía 2025-26. El monto de 2026-27 no es definitivo. INSA exonera parcialmente a ciertos admitidos: se pagaron 628 EUR en 2025-26."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -54,8 +57,8 @@
   "sat": {},
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "Ingreso de bachilleres extranjeros por jurados específicos de las filières internationales. Requisitos, plazos y bachillerato guatemalteco no verificados. Hay exoneración parcial por situación social. Programa en francés: se exige nivel de francés; no verificado."
  },
  "becas": [],
  "fotos_busqueda": "Institut National des Sciences Appliquées de Lyon campus",
@@ -63,14 +66,18 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioth%C3%A8que%20Marie%20Curie%20%28INSA%20Lyon%29%2C%20rayonnage%20%281%29.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "Formación en francés."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Un proyecto ministerial podría bajar la exoneración posible al 10%, y los derechos 2026-27 estaban sujetos a cambio."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
+  "becas": "Solo se vio exoneración parcial de derechos (comisión social, jurados específicos); becas externas no buscadas.",
+  "aceptacion.tasa_pct": "No se halló.",
+  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
+  "costo_anual.vida": "No se halló."
  }
 }

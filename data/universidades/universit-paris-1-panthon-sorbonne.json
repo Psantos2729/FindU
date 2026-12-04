@@ -1,71 +1,86 @@
 {
- "id": "universit-paris-1-panthon-sorbonne",
- "nombre": "Université Paris 1 Panthéon-Sorbonne",
- "ciudad": "Paris",
- "pais": "France",
- "sitio_web": "https://www.pantheonsorbonne.fr",
- "carreras": [
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.pantheonsorbonne.fr"
-  }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
+  "id": "universit-paris-1-panthon-sorbonne",
+  "nombre": "Université Paris 1 Panthéon-Sorbonne",
+  "ciudad": "Paris",
+  "pais": "France",
+  "sitio_web": "https://www.pantheonsorbonne.fr",
+  "carreras": [
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.pantheonsorbonne.fr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 2902,
+      "fuente": "https://www.pantheonsorbonne.fr/inscription/frais-dinscription",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa de licence para extracomunitarios con derechos diferenciados (2,902 EUR); la tarifa estándar es 178 EUR. Hay exenciones (p. ej. países menos adelantados, convenios, estudiantes ya inscritos en 2025-26) y más la contribución CVEC. Una página de Paris 1 menciona 2,895 EUR, por lo que se marca aproximado. No encontré una tarifa propia de MIASHS."
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 246,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 246,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
   },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Sin licence en informática pura: MIASHS (matemáticas e informática aplicadas a ciencias humanas y sociales) es lo más cercano y es en francés. El ingreso se gestiona vía Parcoursup (182 plazas L1 en 2026) con revisión de expediente; los extranjeros fuera de la UE suelen usar un procedimiento de preinscripción propio, que no verifiqué. Sesiones de preinscripción presencial del 31 de agosto al 10 de septiembre de 2026. No verifiqué plazos 2027-28 ni equivalencia del bachillerato guatemalteco. El programa es en francés; no encontré el nivel exacto de francés exigido (se debe confirmar DELF/DALF/TCF)."
+  },
+  "becas": [],
+  "fotos_busqueda": "Université Paris 1 Panthéon-Sorbonne campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universit-paris-1-panthon-sorbonne/01.jpg",
+      "alt": "Campus de Université Paris 1 Panthéon-Sorbonne",
+      "autor": "David Monniaux",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:AG_Tolbiac_P1210052.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapelle%20Sainte-Ursule%20de%20la%20Sorbonne%2C%20Paris%20001.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El programa es íntegramente en francés y no es una licence de Computer Science sino de matemáticas e informática aplicadas a ciencias sociales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Paris 1 aplica parcialmente los derechos diferenciados en 2026-27 y las reglas de exención cambiaron por decreto de mayo de 2026; confirmar tarifa personal."
+    }
+  ],
+  "sin_dato": {
+    "becas": "Parcoursup indica que la formación da derecho a becas, pero no encontré becas específicas para internacionales de pregrado en Paris 1.",
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa.",
+    "costo_anual.vida": "No encontré estimación de costo de vida publicada por Paris 1 en las páginas consultadas."
   }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Université Paris 1 Panthéon-Sorbonne campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapelle%20Sainte-Ursule%20de%20la%20Sorbonne%2C%20Paris%20001.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,100 +1,129 @@
 {
- "id": "universitat-de-barcelona",
- "nombre": "Universitat de Barcelona",
- "ciudad": "Barcelona",
- "pais": "Spain",
- "sitio_web": "https://web.ub.edu",
- "carreras": [
-  {
-   "nombre": "Grau en Enginyeria Informàtica",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "catalán (67,5 %), español (22,8 %) e inglés (9,7 %)",
-   "duracion_anios": 4,
-   "url": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077"
+  "id": "universitat-de-barcelona",
+  "nombre": "Universitat de Barcelona",
+  "ciudad": "Barcelona",
+  "pais": "Spain",
+  "sitio_web": "https://web.ub.edu",
+  "carreras": [
+    {
+      "nombre": "Grau en Enginyeria Informàtica",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "catalán (67,5 %), español (22,8 %) e inglés (9,7 %)",
+      "duracion_anios": 4,
+      "url": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://web.ub.edu"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://web.ub.edu"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ub.edu"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ub.edu"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 165,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Acceso por nota del bachillerato homologado o UNEDasiss; nota de corte 10,246 en junio de 2025 con 70 plazas. No se verificó si se acepta el bachillerato guatemalteco ni el trámite exacto de homologación. Clases mayormente en catalán."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universitat de Barcelona campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universitat-de-barcelona/01.jpg",
+      "alt": "Campus de Universitat de Barcelona",
+      "autor": "Enric",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:159_Pl%C3%A0nol_del_Campus_Nord_de_la_Universitat_Polit%C3%A8cnica_de_Catalunya_(Barcelona).jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-de-barcelona/02.jpg",
+      "alt": "Campus de Universitat de Barcelona",
+      "autor": "Nmeseguer",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Barcelona_(UIC_Barcelona).jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-de-barcelona/03.jpg",
+      "alt": "Campus de Universitat de Barcelona",
+      "autor": "Lahi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Aut%C3%B2noma_de_Barcelona_Forest.jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-de-barcelona/04.jpg",
+      "alt": "Campus de Universitat de Barcelona",
+      "autor": "Jorge Franganillo",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Aut%C3%B2noma_de_Barcelona_-_panoramio_(2).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitat%20de%20Barcelona%20-%20panoramio%20%281%29.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Más de dos tercios de las clases son en catalán (67,5 %) y solo 9,7 % en inglés; hace falta dominio del catalán o español."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El título de bachillerato extranjero debe homologarse y se compite por nota de corte con solo 70 plazas."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La UB fija el precio por el decreto 96/2026 de la Generalitat; no se pudo leer el precio por crédito del grado de informática ni si hay recargo para no comunitarios (las páginas de precios solo dieron la referencia del decreto).",
+    "becas": "No se encontró en fuentes oficiales una beca de pregrado específica para estudiantes extracomunitarios en la UB; se revisaron las páginas de matrícula.",
+    "aceptacion.tasa_pct": "La UB no publica tasa de aceptación; solo nota de corte (10,246 en junio de 2025, 70 plazas) según el folleto de grados 2026-27."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 165,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://web.ub.edu/en/web/estudis/w/bachelordegree-g1077",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Acceso por nota del bachillerato homologado o UNEDasiss; nota de corte 10,246 en junio de 2025 con 70 plazas. No se verificó si se acepta el bachillerato guatemalteco ni el trámite exacto de homologación. Clases mayormente en catalán."
- },
- "becas": [],
- "fotos_busqueda": "Universitat de Barcelona campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitat%20de%20Barcelona%20-%20panoramio%20%281%29.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Más de dos tercios de las clases son en catalán (67,5 %) y solo 9,7 % en inglés; hace falta dominio del catalán o español."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El título de bachillerato extranjero debe homologarse y se compite por nota de corte con solo 70 plazas."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La UB fija el precio por el decreto 96/2026 de la Generalitat; no se pudo leer el precio por crédito del grado de informática ni si hay recargo para no comunitarios (las páginas de precios solo dieron la referencia del decreto).",
-  "becas": "No se encontró en fuentes oficiales una beca de pregrado específica para estudiantes extracomunitarios en la UB; se revisaron las páginas de matrícula.",
-  "aceptacion.tasa_pct": "La UB no publica tasa de aceptación; solo nota de corte (10,246 en junio de 2025, 70 plazas) según el folleto de grados 2026-27."
- }
 }

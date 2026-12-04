@@ -1,79 +1,119 @@
 {
- "id": "university-of-liverpool",
- "nombre": "University of Liverpool",
- "ciudad": "Liverpool",
- "pais": "United Kingdom",
- "sitio_web": "https://www.liverpool.ac.uk/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.liverpool.ac.uk/"
+  "id": "university-of-liverpool",
+  "nombre": "University of Liverpool",
+  "ciudad": "Liverpool",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.liverpool.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "Computer Science BSc (Hons)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.liverpool.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 33000,
+      "fuente": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa internacional por año, puede subir cada año."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.liverpool.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 139,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "201–250",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 88,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 6.0 (mínimo 5.5 por componente); TOEFL iBT nuevo 4.5 (mín. 4 por componente) o 88 en escala anterior",
+      "fuente": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta estándar AAB en A-level con Matemáticas o Computer Science; IB 34 puntos o 6,6,5 en tres HL con Matemáticas/CS. Plazo internacional 30 junio 2027, inicio 27 sept 2027. La página tiene selector por país para equivalencias; no se verificó el bachillerato guatemalteco (ruta típica: Foundation del Liverpool International College). SAT no listado."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Liverpool campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-liverpool/01.jpg",
+      "alt": "Campus de University of Liverpool",
+      "autor": "University of Liverpool Faculty of Health from Liverpool, United Kingdom",
+      "licencia": "CC BY 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Liverpool_campus_at_dusk.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-liverpool/02.jpg",
+      "alt": "Campus de University of Liverpool",
+      "autor": "Rodhullandemu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:3_Islington_Square,_Liverpool_2019.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-liverpool/03.jpg",
+      "alt": "Campus de University of Liverpool",
+      "autor": "LiverpoolJane",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Liverpool_University.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-liverpool/04.jpg",
+      "alt": "Campus de University of Liverpool",
+      "autor": "Rept0n1x",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:I_M_Marsh_Campus,_Liverpool_(11).JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Liverpool%20Building.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula alta (33.000 GBP/año) y sin becas internacionales visibles en la página del curso."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La página del curso solo lista becas para estudiantes del Reino Unido; no se buscó el buscador de becas internacionales.",
+    "aceptacion.tasa_pct": "No hallada en fuente oficial en esta pasada.",
+    "costo_anual.vida": "No aparece en la página del curso; no se buscó más allá de ella."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 139,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "201–250",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "University of Liverpool campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Liverpool%20Building.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

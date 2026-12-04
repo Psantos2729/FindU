@@ -1,118 +1,147 @@
 {
- "id": "shenzhen-university",
- "nombre": "Shenzhen University",
- "ciudad": "Shenzhen",
- "pais": "China",
- "sitio_web": "https://www.szu.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science (計算機類, College of Computer Science and Software Engineering)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "chino",
-   "duracion_anios": 4,
-   "url": "https://lxs.szu.edu.cn/info/1277/5767.htm"
+  "id": "shenzhen-university",
+  "nombre": "Shenzhen University",
+  "ciudad": "Shenzhen",
+  "pais": "China",
+  "sitio_web": "https://www.szu.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science (計算機類, College of Computer Science and Software Engineering)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino",
+      "duracion_anios": 4,
+      "url": "https://lxs.szu.edu.cn/info/1277/5767.htm"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.szu.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.szu.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 30000,
+      "fuente": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa anual de Ciencias e Ingeniería en el folleto 2026 para extranjeros; la de 2027 no está publicada. Cuota de solicitud de CNY 400 (USD 60) no reembolsable."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.szu.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.szu.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 416,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Programa de 4 años en chino: exige HSK4 con 180 o más (Ciencias e Ingeniería). Edad de 18 a 25 años, pasaporte extranjero vigente, bachillerato terminado (certificado oficial antes de matricularse), dos cartas de recomendación, plan de estudio de unas 500 palabras y examen médico. Solicitud en dos rondas: 1 enero a 20 marzo y 20 marzo a 31 mayo."
+  },
+  "becas": [
+    {
+      "nombre": "Liyuan International Scholarship",
+      "cobertura": "Clase 1: matrícula completa más CNY 1,000 al mes; clase 2: matrícula completa; clase 3: 50 % de la matrícula",
+      "convocatoria": "Folleto 2026; la de 2027 no se verificó",
+      "via_indesgua": false,
+      "url": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Guangdong Government Outstanding International Student Scholarship",
+      "cobertura": "CNY 10,000 al año",
+      "convocatoria": "Folleto 2026",
+      "via_indesgua": false,
+      "url": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Shenzhen Universiade Scholarship",
+      "cobertura": "CNY 30,000 al año",
+      "convocatoria": "Folleto 2026",
+      "via_indesgua": false,
+      "url": "https://en.szu.edu.cn/info/1023/1903.htm",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Shenzhen University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/shenzhen-university/01.jpg",
+      "alt": "Campus de Shenzhen University",
+      "autor": "H2NCH2COOH",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:SYSU_Shenzhen_Main_Entrance_20221208.jpg"
+    },
+    {
+      "archivo": "assets/campus/shenzhen-university/02.jpg",
+      "alt": "Campus de Shenzhen University",
+      "autor": "Perimeter Chou",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Shenzhen_University_Yuehai_Campus_Gate_2024-03-29.jpg"
+    },
+    {
+      "archivo": "assets/campus/shenzhen-university/03.jpg",
+      "alt": "Campus de Shenzhen University",
+      "autor": "Sparktour",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:PANO_of_the_Campus_of_Shenzhen_MSU-BIT_University.jpg"
+    },
+    {
+      "archivo": "assets/campus/shenzhen-university/04.jpg",
+      "alt": "Campus de Shenzhen University",
+      "autor": "Dinkun Chen",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Shenzhen_Southern_University_of_Science_and_Technology_Campus_(20).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Building%20of%20Humanities%20Yuehai%20Campus%2C%20Shenzhen%20University.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El programa de Computer Science es solo en chino y pide HSK4 con 180 o más; no hay versión en inglés en el listado de pregrado 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las reglas del Ministerio de Educación exigen haber tenido pasaporte extranjero válido al menos 4 años y haber vivido más de 2 años fuera de China en los últimos 4 años, hasta el 30 de abril del año de inscripción."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en el folleto de admisión 2026 ni en el listado de programas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 30000,
-   "fuente": "https://en.szu.edu.cn/info/1023/1903.htm",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "CNY",
-  "anio_academico": "2026-27",
-  "nota": "Tarifa anual de Ciencias e Ingeniería en el folleto 2026 para extranjeros; la de 2027 no está publicada. Cuota de solicitud de CNY 400 (USD 60) no reembolsable."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 416,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Programa de 4 años en chino: exige HSK4 con 180 o más (Ciencias e Ingeniería). Edad de 18 a 25 años, pasaporte extranjero vigente, bachillerato terminado (certificado oficial antes de matricularse), dos cartas de recomendación, plan de estudio de unas 500 palabras y examen médico. Solicitud en dos rondas: 1 enero a 20 marzo y 20 marzo a 31 mayo."
- },
- "becas": [
-  {
-   "nombre": "Liyuan International Scholarship",
-   "cobertura": "Clase 1: matrícula completa más CNY 1,000 al mes; clase 2: matrícula completa; clase 3: 50 % de la matrícula",
-   "convocatoria": "Folleto 2026; la de 2027 no se verificó",
-   "via_indesgua": false,
-   "url": "https://en.szu.edu.cn/info/1023/1903.htm",
-   "verificado_en": "2026-11-28"
-  },
-  {
-   "nombre": "Guangdong Government Outstanding International Student Scholarship",
-   "cobertura": "CNY 10,000 al año",
-   "convocatoria": "Folleto 2026",
-   "via_indesgua": false,
-   "url": "https://en.szu.edu.cn/info/1023/1903.htm",
-   "verificado_en": "2026-11-28"
-  },
-  {
-   "nombre": "Shenzhen Universiade Scholarship",
-   "cobertura": "CNY 30,000 al año",
-   "convocatoria": "Folleto 2026",
-   "via_indesgua": false,
-   "url": "https://en.szu.edu.cn/info/1023/1903.htm",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Shenzhen University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Building%20of%20Humanities%20Yuehai%20Campus%2C%20Shenzhen%20University.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El programa de Computer Science es solo en chino y pide HSK4 con 180 o más; no hay versión en inglés en el listado de pregrado 2026."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las reglas del Ministerio de Educación exigen haber tenido pasaporte extranjero válido al menos 4 años y haber vivido más de 2 años fuera de China en los últimos 4 años, hasta el 30 de abril del año de inscripción."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en el folleto de admisión 2026 ni en el listado de programas."
- }
 }

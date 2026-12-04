@@ -1,125 +1,154 @@
 {
- "id": "seoul-national-university",
- "nombre": "Seoul National University",
- "ciudad": "Seoul",
- "pais": "South Korea",
- "sitio_web": "https://www.snu.ac.kr",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.snu.ac.kr"
+  "id": "seoul-national-university",
+  "nombre": "Seoul National University",
+  "ciudad": "Seoul",
+  "pais": "South Korea",
+  "sitio_web": "https://www.snu.ac.kr",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.snu.ac.kr"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.snu.ac.kr"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.snu.ac.kr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://www.snu.ac.kr",
+      "verificado_en": "2026-11-16"
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.snu.ac.kr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.snu.ac.kr"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 38,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 24,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 80,
+      "escala": null,
+      "minimo_escala_anterior": 80,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT, IELTS o TEPS (o TOPIK nivel 3 como alternativa en coreano)",
+      "fuente": "https://en.snu.ac.kr/admission/overview/faq/admission",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Selección por notas, plan de estudio, ensayos y recomendaciones; entrevista o examen según departamento. Los puntajes SAT se envían aparte (código 7972) pero no se halló si son obligatorios. La ventana de otoño 2026 (6 a 9 julio 2026, según blog de terceros) ya cerró. Nueva Global Talent Division abre en otoño 2027 (cohorte de unos 36, sin carrera declarada). TEPS 551. Página actualizada en 2021: confirmar con snuadmit@snu.ac.kr. No se halló equivalente en la escala TOEFL 1-6. Se exige prueba de inglés o de coreano; la enseñanza de CS es mayormente en coreano (no verificado por departamento)."
+  },
+  "becas": [
+    {
+      "nombre": "Global Korea Scholarship (GKS)",
+      "cobertura": "Matrícula 8 semestres, 1.200.000 KRW/mes, pasaje aéreo y 1 año de coreano obligatorio (TOPIK 3 en un año)",
+      "convocatoria": "Septiembre, vía embajada de Corea en el país de origen",
+      "via_indesgua": false,
+      "url": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Global Talent Scholarship (SNU)",
+      "cobertura": "Cubre parcialmente matrícula y gastos de vida; cupo limitado",
+      "convocatoria": "Se anuncia con el resultado final de admisión (página de 2021)",
+      "via_indesgua": false,
+      "url": "https://en.snu.ac.kr/admission/overview/faq/admission",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Seoul National University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/seoul-national-university/01.jpg",
+      "alt": "Campus de Seoul National University",
+      "autor": "U2em",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Seoul_National_University_Yeongeon_Campus_at_Naksan_Park_view.jpg"
+    },
+    {
+      "archivo": "assets/campus/seoul-national-university/02.jpg",
+      "alt": "Campus de Seoul National University",
+      "autor": "고려",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_61st_Seoul_National_University_student_council_%22Neil%22_is_conducting_a_press_conference_against_the_appointment_of_Cho_Kuk,_the_nominee_for_justice_minister_(2).jpg"
+    },
+    {
+      "archivo": "assets/campus/seoul-national-university/03.jpg",
+      "alt": "Campus de Seoul National University",
+      "autor": "고려",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_61st_Seoul_National_University_student_council_%22Neil%22_is_conducting_a_press_conference_against_the_appointment_of_Cho_Kuk,_the_nominee_for_justice_minister_(5).jpg"
+    },
+    {
+      "archivo": "assets/campus/seoul-national-university/04.jpg",
+      "alt": "Campus de Seoul National University",
+      "autor": "고려",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:The_61st_Seoul_National_University_student_council_%22Neil%22_is_conducting_a_press_conference_against_the_appointment_of_Cho_Kuk,_the_nominee_for_justice_minister_(3).jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/SeoulNatlUnivMainGateAtNight.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La mayoría de las carreras de grado se imparten en coreano; requiere TOPIK o programa en inglés no confirmado para CS."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula y programa exacto sin datos oficiales vigentes; cifras halladas son de 2022-23."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La Global Talent Division (otoño 2027, solo extranjeros) aún no tiene fechas, idioma ni matrícula definidos; sus becas están en consideración."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No se halló tabla de matrícula oficial 2026 o 2027 para Ingeniería.",
+    "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado.",
+    "costo_anual.vida": "SNU no publica estimado oficial de costo de vida para pregrado internacional en lo hallado."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null,
-   "fuente": "https://www.snu.ac.kr",
-   "verificado_en": "2026-11-16"
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 38,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 24,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 80,
-   "escala": null,
-   "minimo_escala_anterior": 80,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT, IELTS o TEPS (o TOPIK nivel 3 como alternativa en coreano)",
-   "fuente": "https://en.snu.ac.kr/admission/overview/faq/admission",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Selección por notas, plan de estudio, ensayos y recomendaciones; entrevista o examen según departamento. Los puntajes SAT se envían aparte (código 7972) pero no se halló si son obligatorios. La ventana de otoño 2026 (6 a 9 julio 2026, según blog de terceros) ya cerró. Nueva Global Talent Division abre en otoño 2027 (cohorte de unos 36, sin carrera declarada). TEPS 551. Página actualizada en 2021: confirmar con snuadmit@snu.ac.kr. No se halló equivalente en la escala TOEFL 1-6. Se exige prueba de inglés o de coreano; la enseñanza de CS es mayormente en coreano (no verificado por departamento)."
- },
- "becas": [
-  {
-   "nombre": "Global Korea Scholarship (GKS)",
-   "cobertura": "Matrícula 8 semestres, 1.200.000 KRW/mes, pasaje aéreo y 1 año de coreano obligatorio (TOPIK 3 en un año)",
-   "convocatoria": "Septiembre, vía embajada de Corea en el país de origen",
-   "via_indesgua": false,
-   "url": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "Global Talent Scholarship (SNU)",
-   "cobertura": "Cubre parcialmente matrícula y gastos de vida; cupo limitado",
-   "convocatoria": "Se anuncia con el resultado final de admisión (página de 2021)",
-   "via_indesgua": false,
-   "url": "https://en.snu.ac.kr/admission/overview/faq/admission",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Seoul National University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/SeoulNatlUnivMainGateAtNight.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "La mayoría de las carreras de grado se imparten en coreano; requiere TOPIK o programa en inglés no confirmado para CS."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula y programa exacto sin datos oficiales vigentes; cifras halladas son de 2022-23."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La Global Talent Division (otoño 2027, solo extranjeros) aún no tiene fechas, idioma ni matrícula definidos; sus becas están en consideración."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "No se halló tabla de matrícula oficial 2026 o 2027 para Ingeniería.",
-  "aceptacion.tasa_pct": "No publicada; el cupo internacional no está predeterminado.",
-  "costo_anual.vida": "SNU no publica estimado oficial de costo de vida para pregrado internacional en lo hallado."
- }
 }

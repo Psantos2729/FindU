@@ -1,100 +1,129 @@
 {
- "id": "universitat-autnoma-de-barcelona",
- "nombre": "Universitat Autònoma de Barcelona",
- "ciudad": "Cerdanyola del Vallès",
- "pais": "Spain",
- "sitio_web": "https://www.uab.cat",
- "carreras": [
-  {
-   "nombre": "Grau en Enginyeria Informàtica (Bachelor's Degree in Computer Engineering)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "catalán y español (algunas optativas en inglés)",
-   "duracion_anios": 4,
-   "url": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646"
+  "id": "universitat-autnoma-de-barcelona",
+  "nombre": "Universitat Autònoma de Barcelona",
+  "ciudad": "Cerdanyola del Vallès",
+  "pais": "Spain",
+  "sitio_web": "https://www.uab.cat",
+  "carreras": [
+    {
+      "nombre": "Grau en Enginyeria Informàtica (Bachelor's Degree in Computer Engineering)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "catalán y español (algunas optativas en inglés)",
+      "duracion_anios": 4,
+      "url": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uab.cat"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uab.cat"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uab.cat"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uab.cat"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 211,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Acceso por nota (nota de admisión 9,182 en la página). Requisitos para estudiantes extranjeros (homologación del bachillerato, credencial UNEDasiss) no verificados en la página consultada."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universitat Autònoma de Barcelona campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universitat-autnoma-de-barcelona/01.jpg",
+      "alt": "Campus de Universitat Autònoma de Barcelona",
+      "autor": "Jorge Franganillo",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Aut%C3%B2noma_de_Barcelona_-_panoramio_(2).jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-autnoma-de-barcelona/02.jpg",
+      "alt": "Campus de Universitat Autònoma de Barcelona",
+      "autor": "Lahi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universitat_Aut%C3%B2noma_de_Barcelona_Forest.jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-autnoma-de-barcelona/03.jpg",
+      "alt": "Campus de Universitat Autònoma de Barcelona",
+      "autor": "Lahi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Nature_near_Universitat_Aut%C3%B2noma_de_Barcelona_1.jpg"
+    },
+    {
+      "archivo": "assets/campus/universitat-autnoma-de-barcelona/04.jpg",
+      "alt": "Campus de Universitat Autònoma de Barcelona",
+      "autor": "Lahi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Nature_near_Universitat_Aut%C3%B2noma_de_Barcelona_3.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20cuatro%20columnas%20en%20la%20UAB.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa impartido en catalán y español, no en inglés; solo algunas optativas en inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Precio para no comunitarios sin residencia no verificado: hay un PDF 'Fees for university academic and administrative services 2026-2027' en uab.cat que no se pudo leer."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La página del grado solo muestra 17,69 EUR por crédito sin indicar a qué grupo aplica (probablemente tarifa comunitaria); no se encontró el precio para no comunitarios sin residencia en dos intentos.",
+    "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 211,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.uab.cat/web/estudiar/ehea-degrees/general-information/computer-engineering-1216708259085.html?param1=1263367146646",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Acceso por nota (nota de admisión 9,182 en la página). Requisitos para estudiantes extranjeros (homologación del bachillerato, credencial UNEDasiss) no verificados en la página consultada."
- },
- "becas": [],
- "fotos_busqueda": "Universitat Autònoma de Barcelona campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20cuatro%20columnas%20en%20la%20UAB.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa impartido en catalán y español, no en inglés; solo algunas optativas en inglés."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Precio para no comunitarios sin residencia no verificado: hay un PDF 'Fees for university academic and administrative services 2026-2027' en uab.cat que no se pudo leer."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La página del grado solo muestra 17,69 EUR por crédito sin indicar a qué grupo aplica (probablemente tarifa comunitaria); no se encontró el precio para no comunitarios sin residencia en dos intentos.",
-  "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación; solo nota de admisión (9,182) y 190 plazas."
- }
 }

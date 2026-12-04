@@ -6,13 +6,13 @@
  "sitio_web": "https://www.yu.edu.jo",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Computer Science (Bachelor of Information Technology and Computer Sciences, major in Computer Science)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.yu.edu.jo"
+   "idioma": "inglés",
+   "duracion_anios": 4,
+   "url": "https://it.yu.edu.jo/index.php/en/bachelor-programs/computer-sciences"
   },
   {
    "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -65,11 +65,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://it.yu.edu.jo/index.php/en/bachelor-programs/computer-sciences",
+   "verificado_en": "2026-12-04"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "numerica",
+  "nota": "No jordanos: certificado de secundaria rama científica equivalente a Tawjihi, acreditado y aprobado por el Ministerio de Educación de Jordania, con promedio de 65% o más. Se evalúa por promedio según plazas disponibles. Solicitud en línea en talabat.yu.edu.jo. No se verificó cómo se equipara el bachillerato guatemalteco ni plazos."
  },
  "becas": [],
  "fotos_busqueda": "Yarmouk University campus",
@@ -77,13 +84,18 @@
  "fotos_enlace": "https://www.yu.edu.jo",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "No se pudo confirmar el costo de matrícula con fuente oficial; las cifras de terceros no son confiables."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Ranking QS 2024 de Yarmouk: 1001-1200 mundial; Computer Science en THE 601-800, según su FAQ oficial."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "costo_anual": "La página del departamento no da montos (solo dice que la única diferencia entre paralelo y regular es la tarifa) y no se halló lista oficial de pregrado. Un sitio de terceros indica USD 140 por hora crédito para CS (134 horas crédito), pero no es oficial y un anuncio de Yarmouk habla de igualar tarifas a las de estudiantes jordanos del programa paralelo; sin verificar.",
+  "becas": "No se encontraron becas de pregrado para internacionales en las páginas oficiales revisadas.",
+  "aceptacion.tasa_pct": "No publican tasa de aceptación; las plazas se asignan por promedio y según capacidad del departamento.",
+  "costo_anual.vida": "Yarmouk no publica un estimado de costo de vida para pregrado; se buscó en yu.edu.jo y langcenter.yu.edu.jo."
  }
 }

@@ -1,125 +1,154 @@
 {
- "id": "tohoku-university",
- "nombre": "Tohoku University",
- "ciudad": "Sendai",
- "pais": "Japan",
- "sitio_web": "http://www.tohoku.ac.jp/en/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.tohoku.ac.jp/en/"
+  "id": "tohoku-university",
+  "nombre": "Tohoku University",
+  "ciudad": "Sendai",
+  "pais": "Japan",
+  "sitio_web": "http://www.tohoku.ac.jp/en/",
+  "carreras": [
+    {
+      "nombre": "Computer Science (programa exacto por confirmar)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.tohoku.ac.jp/en/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.tohoku.ac.jp/en/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.tohoku.ac.jp/en/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 535800,
+      "fuente": "https://www.tohoku.ac.jp/en/admissions/tuition_fees.html",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "JPY",
+    "anio_academico": "2026-27 (año no definido en la página)",
+    "nota": "Matrícula anual de pregrado 535,800 JPY más cuota de admisión única 282,000 JPY y tasa de solicitud 17,000 JPY. La página no define el año académico; un folleto 2026 (resumen de búsqueda, no leído) menciona revisión de tarifas desde abril de 2027."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.tohoku.ac.jp/en/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.tohoku.ac.jp/en/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 102,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 89,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 79,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT (incl. Home Edition) y IELTS Academic; el IELTS 6.0 sale de la página FGL (ingreso octubre 2025)",
+      "fuente": "https://www.tohoku.ac.jp/en/admissions/admission_undergraduate.html",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Programas en japonés: EJU (junio o noviembre del año previo), TOEFL iBT 79 y examen propio en japonés (puede incluir entrevista). FGL en inglés: ingreso en octubre, solicitud típica en enero, aceptan A-Levels, IB, ACT, AP o EJU (SAT no mencionado). Ninguna oferta en inglés de CS o informática; fechas de octubre 2027 no publicadas. Gateway College (nuevo programa interdisciplinario en inglés) aún sin especializaciones anunciadas. TOEFL 79 se cita para los programas en japonés y también en FGL. Los programas en japonés se examinan en japonés."
+  },
+  "becas": [
+    {
+      "nombre": "MEXT Scholarship (vía FGL)",
+      "cobertura": "Estipendio mensual de JPY 119,000 durante 4 años, pasaje aéreo y exención de matrícula",
+      "convocatoria": "Hasta 8 recomendaciones entre los 3 cursos; datos de ingreso octubre 2025",
+      "via_indesgua": false,
+      "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "President Fellowship",
+      "cobertura": "Exención total o parcial de matrícula",
+      "convocatoria": "Se solicita al postular a FGL; datos de ingreso octubre 2025",
+      "via_indesgua": false,
+      "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Tohoku University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/tohoku-university/01.jpg",
+      "alt": "Campus de Tohoku University",
+      "autor": "石巻敎祖",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aobayama_New_Campus,_Tohoku_University,_1st_Nov_2025%E2%91%A1.jpg"
+    },
+    {
+      "archivo": "assets/campus/tohoku-university/02.jpg",
+      "alt": "Campus de Tohoku University",
+      "autor": "石巻敎祖",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aobayama_New_Campus,_Tohoku_University,_1st_Nov_2025%E2%91%A0.jpg"
+    },
+    {
+      "archivo": "assets/campus/tohoku-university/03.jpg",
+      "alt": "Campus de Tohoku University",
+      "autor": "石巻敎祖",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Tohoku_Gakuin_University_Itsutsubashi_Campus,_15th_Sep_2025.jpg"
+    },
+    {
+      "archivo": "assets/campus/tohoku-university/04.jpg",
+      "alt": "Campus de Tohoku University",
+      "autor": "ChampagneFight",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Seiryo_campus_of_Tohoku_University_in_2012.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawauchi%20campus%20of%20Tohoku%20University%2020220910a.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No hay licenciatura en inglés de Computer Science en Tohoku; las ingenierías se enseñan y se examinan en japonés."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El curso IMAC-U (mecánica) tendría su última cohorte en 2026 según una fuente secundaria; verificar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Fechas de octubre de 2027 no publicadas; solicitud típica en enero y EJU previo."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
+    "costo_anual.vida": "Solo hay rangos mensuales (80,000-150,000 JPY); no hay cifra anual oficial con alojamiento."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 535800,
-   "fuente": "https://www.tohoku.ac.jp/en/admissions/tuition_fees.html",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "JPY",
-  "anio_academico": "2026-27 (año no definido en la página)",
-  "nota": "Matrícula anual de pregrado 535,800 JPY más cuota de admisión única 282,000 JPY y tasa de solicitud 17,000 JPY. La página no define el año académico; un folleto 2026 (resumen de búsqueda, no leído) menciona revisión de tarifas desde abril de 2027."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 102,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 89,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 79,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT (incl. Home Edition) y IELTS Academic; el IELTS 6.0 sale de la página FGL (ingreso octubre 2025)",
-   "fuente": "https://www.tohoku.ac.jp/en/admissions/admission_undergraduate.html",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Programas en japonés: EJU (junio o noviembre del año previo), TOEFL iBT 79 y examen propio en japonés (puede incluir entrevista). FGL en inglés: ingreso en octubre, solicitud típica en enero, aceptan A-Levels, IB, ACT, AP o EJU (SAT no mencionado). Ninguna oferta en inglés de CS o informática; fechas de octubre 2027 no publicadas. Gateway College (nuevo programa interdisciplinario en inglés) aún sin especializaciones anunciadas. TOEFL 79 se cita para los programas en japonés y también en FGL. Los programas en japonés se examinan en japonés."
- },
- "becas": [
-  {
-   "nombre": "MEXT Scholarship (vía FGL)",
-   "cobertura": "Estipendio mensual de JPY 119,000 durante 4 años, pasaje aéreo y exención de matrícula",
-   "convocatoria": "Hasta 8 recomendaciones entre los 3 cursos; datos de ingreso octubre 2025",
-   "via_indesgua": false,
-   "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "President Fellowship",
-   "cobertura": "Exención total o parcial de matrícula",
-   "convocatoria": "Se solicita al postular a FGL; datos de ingreso octubre 2025",
-   "via_indesgua": false,
-   "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Tohoku University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawauchi%20campus%20of%20Tohoku%20University%2020220910a.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No hay licenciatura en inglés de Computer Science en Tohoku; las ingenierías se enseñan y se examinan en japonés."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "El curso IMAC-U (mecánica) tendría su última cohorte en 2026 según una fuente secundaria; verificar."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Fechas de octubre de 2027 no publicadas; solicitud típica en enero y EJU previo."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-  "costo_anual.vida": "Solo hay rangos mensuales (80,000-150,000 JPY); no hay cifra anual oficial con alojamiento."
- }
 }

@@ -1,99 +1,128 @@
 {
- "id": "universiti-putra-malaysia",
- "nombre": "Universiti Putra Malaysia",
- "ciudad": "Seri Kembangan",
- "pais": "Malaysia",
- "sitio_web": "https://upm.edu.my",
- "carreras": [
-  {
-   "nombre": "Bachelor of Computer Science with Honours (UP6481001)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 4,
-   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf"
+  "id": "universiti-putra-malaysia",
+  "nombre": "Universiti Putra Malaysia",
+  "ciudad": "Seri Kembangan",
+  "pais": "Malaysia",
+  "sitio_web": "https://upm.edu.my",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Computer Science with Honours (UP6481001)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://upm.edu.my"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://upm.edu.my"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 24000,
+      "fuente": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "MYR",
+    "anio_academico": "2026-27",
+    "nota": "MYR 12,000 por semestre (8 semestres, total MYR 96,000) según la tabla de la tesorería de UPM subida en abril de 2026; hay además cuotas de registro y seguro. No se halló tabla específica 2027-28."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://upm.edu.my"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://upm.edu.my"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 138,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 60,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 5.5, TOEFL iBT 60, PTE 43, Cambridge 154, MUET Band 3",
+      "fuente": "https://akademik.upm.edu.my/international_student_admission/bachelor/english_language_proficiency-66331",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Para A-Level o equivalente piden promedio mínimo 80% (o C en tres materias); IB y bachillerato guatemalteco no verificados para este programa; podría exigirse año de fundación o matriculación. Plazos 2027 no verificados. Mínimo general de la universidad; algunos programas piden más y no se verificó el de Computer Science."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universiti Putra Malaysia campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universiti-putra-malaysia/01.jpg",
+      "alt": "Campus de Universiti Putra Malaysia",
+      "autor": "Universiti Putra Malaysia",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Map_of_northern_side_of_UPM.jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-putra-malaysia/02.jpg",
+      "alt": "Campus de Universiti Putra Malaysia",
+      "autor": "Wee Hong",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Kompleks_Akademik_Pusat,_UPMKB.jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-putra-malaysia/03.jpg",
+      "alt": "Campus de Universiti Putra Malaysia",
+      "autor": "Wee Hong",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Taman_Rekreasi_Air_Terjun_UPM_Bintulu_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/universiti-putra-malaysia/04.jpg",
+      "alt": "Campus de Universiti Putra Malaysia",
+      "autor": "Wee Hong",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Panorama_of_a_hidden_lake_in_UPMKB.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Anjung%20Putra%2C%20UPM.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa de 4 años; la matrícula internacional subió de MYR 8,225 a 12,000 por semestre entre tablas sucesivas, así que puede volver a cambiar para 2027."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales consultadas.",
+    "aceptacion.tasa_pct": "UPM no publica tasa de aceptación para internacionales; no apareció en dos búsquedas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 24000,
-   "fuente": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "MYR",
-  "anio_academico": "2026-27",
-  "nota": "MYR 12,000 por semestre (8 semestres, total MYR 96,000) según la tabla de la tesorería de UPM subida en abril de 2026; hay además cuotas de registro y seguro. No se halló tabla específica 2027-28."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 138,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 60,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 5.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS 5.5, TOEFL iBT 60, PTE 43, Cambridge 154, MUET Band 3",
-   "fuente": "https://akademik.upm.edu.my/international_student_admission/bachelor/english_language_proficiency-66331",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Para A-Level o equivalente piden promedio mínimo 80% (o C en tres materias); IB y bachillerato guatemalteco no verificados para este programa; podría exigirse año de fundación o matriculación. Plazos 2027 no verificados. Mínimo general de la universidad; algunos programas piden más y no se verificó el de Computer Science."
- },
- "becas": [],
- "fotos_busqueda": "Universiti Putra Malaysia campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Anjung%20Putra%2C%20UPM.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Programa de 4 años; la matrícula internacional subió de MYR 8,225 a 12,000 por semestre entre tablas sucesivas, así que puede volver a cambiar para 2027."
-  }
- ],
- "sin_dato": {
-  "becas": "No se halló beca de pregrado para internacionales en las páginas oficiales consultadas.",
-  "aceptacion.tasa_pct": "UPM no publica tasa de aceptación para internacionales; no apareció en dos búsquedas."
- }
 }

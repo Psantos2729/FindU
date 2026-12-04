@@ -1,106 +1,135 @@
 {
- "id": "indian-institute-of-science-bangalore",
- "nombre": "Indian Institute of Science Bangalore",
- "ciudad": "Bengaluru",
- "pais": "India",
- "sitio_web": "https://www.iisc.ac.in/",
- "carreras": [
-  {
-   "nombre": "Bachelor of Technology (B.Tech) in Mathematics and Computing",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://www.iisc.ac.in/admissions/undergraduate-btech/"
+  "id": "indian-institute-of-science-bangalore",
+  "nombre": "Indian Institute of Science Bangalore",
+  "ciudad": "Bengaluru",
+  "pais": "India",
+  "sitio_web": "https://www.iisc.ac.in/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Technology (B.Tech) in Mathematics and Computing",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://www.iisc.ac.in/admissions/undergraduate-btech/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iisc.ac.in/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.iisc.ac.in/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 200000,
+      "fuente": "https://btech-ug.iisc.ac.in/admissions/fee-structure",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "INR",
+    "anio_academico": "2026-27",
+    "nota": "Matricula anual B.Tech categoria General INR 200,000 (total anual INR 220,800 con otras cuotas; INR 15,000 son depositos reembolsables). La pagina de admision dice que los extranjeros pagan la estructura de la categoria General (https://oir.iisc.ac.in/index.php/bachelor-of-technology-b-tech-program-2026-2027/). Tarifa 2027-28 aun no publicada."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iisc.ac.in/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.iisc.ac.in/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 221,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oir.iisc.ac.in/index.php/bachelor-of-science-research-program-2026-2027/",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "B.Tech Mathematics and Computing se admite exclusivamente via JoSAA con rango JEE Advanced (corte de extranjeros 856 en 2025-26; extranjeros no rinden JEE Main). Sin entrevista. SAT solo aplica al BS (Research), con minimo 1500 en 2026-27 (un aviso de admision 2026-27 sugiere SAT/ACT tambien para B.Tech, pero la pagina B.Tech dice solo JoSAA: dudoso). IISc no ofrece licenciatura pura en CS. El medio de instruccion es ingles; la pagina no lista TOEFL/IELTS."
+  },
+  "becas": [],
+  "fotos_busqueda": "Indian Institute of Science Bangalore campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/indian-institute-of-science-bangalore/01.jpg",
+      "alt": "Campus de Indian Institute of Science Bangalore",
+      "autor": "Rohit Suratekar",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:NCBS_Bangalore_Campus.JPG"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-science-bangalore/02.jpg",
+      "alt": "Campus de Indian Institute of Science Bangalore",
+      "autor": "Branstarx3",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:IISC_Bangalore_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-science-bangalore/03.jpg",
+      "alt": "Campus de Indian Institute of Science Bangalore",
+      "autor": "Jolinlp",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:IISc_campus.JPG"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-science-bangalore/04.jpg",
+      "alt": "Campus de Indian Institute of Science Bangalore",
+      "autor": "Biswarup Ganguly",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:NS_Dinesh_-_Lecture_Session_-_International_Capacity_Building_Workshop_on_Innovation_-_NCSM_-_Kolkata_2015-03-27_4501.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheeju%20iisc.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Ingreso por rango de JEE Advanced (muy competitivo); solo 5 plazas supernumerarias para extranjeros."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No hay Computer Science puro: lo mas cercano es B.Tech Mathematics and Computing (52 plazas, via JoSAA)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Necesitaria rendir JEE Advanced 2027 (registro de extranjeros usualmente abril-mayo)."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La pagina B.Tech menciona becas (Square Point, Synchronoss, ITTIAM) sin indicar que extranjeros sean elegibles; la IIScP se discontinuo desde 2026-27 (BS).",
+    "aceptacion.tasa_pct": "No hay tasa oficial; solo 5 plazas supernumerarias para extranjeros en B.Tech.",
+    "costo_anual.vida": "IISc no publica una cifra anual de costo de vida en las paginas leidas (hostal y comida no listados)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 200000,
-   "fuente": "https://btech-ug.iisc.ac.in/admissions/fee-structure",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "INR",
-  "anio_academico": "2026-27",
-  "nota": "Matricula anual B.Tech categoria General INR 200,000 (total anual INR 220,800 con otras cuotas; INR 15,000 son depositos reembolsables). La pagina de admision dice que los extranjeros pagan la estructura de la categoria General (https://oir.iisc.ac.in/index.php/bachelor-of-technology-b-tech-program-2026-2027/). Tarifa 2027-28 aun no publicada."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 221,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://oir.iisc.ac.in/index.php/bachelor-of-science-research-program-2026-2027/",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "B.Tech Mathematics and Computing se admite exclusivamente via JoSAA con rango JEE Advanced (corte de extranjeros 856 en 2025-26; extranjeros no rinden JEE Main). Sin entrevista. SAT solo aplica al BS (Research), con minimo 1500 en 2026-27 (un aviso de admision 2026-27 sugiere SAT/ACT tambien para B.Tech, pero la pagina B.Tech dice solo JoSAA: dudoso). IISc no ofrece licenciatura pura en CS. El medio de instruccion es ingles; la pagina no lista TOEFL/IELTS."
- },
- "becas": [],
- "fotos_busqueda": "Indian Institute of Science Bangalore campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheeju%20iisc.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Ingreso por rango de JEE Advanced (muy competitivo); solo 5 plazas supernumerarias para extranjeros."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No hay Computer Science puro: lo mas cercano es B.Tech Mathematics and Computing (52 plazas, via JoSAA)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Necesitaria rendir JEE Advanced 2027 (registro de extranjeros usualmente abril-mayo)."
-  }
- ],
- "sin_dato": {
-  "becas": "La pagina B.Tech menciona becas (Square Point, Synchronoss, ITTIAM) sin indicar que extranjeros sean elegibles; la IIScP se discontinuo desde 2026-27 (BS).",
-  "aceptacion.tasa_pct": "No hay tasa oficial; solo 5 plazas supernumerarias para extranjeros en B.Tech.",
-  "costo_anual.vida": "IISc no publica una cifra anual de costo de vida en las paginas leidas (hostal y comida no listados)."
- }
 }

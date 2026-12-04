@@ -1,106 +1,135 @@
 {
- "id": "istanbul-technical-university",
- "nombre": "Istanbul Technical University",
- "ciudad": "Istanbul",
- "pais": "Türkiye",
- "sitio_web": "https://www.itu.edu.tr",
- "carreras": [
-  {
-   "nombre": "Computer Engineering (Bilgisayar Mühendisliği), modelo 2+2 con ITU North Cyprus",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés (por confirmar; la página oficial no lo indica)",
-   "duracion_anios": 4,
-   "url": "https://kktc.itu.edu.tr/index.php/en/computerengineering"
+  "id": "istanbul-technical-university",
+  "nombre": "Istanbul Technical University",
+  "ciudad": "Istanbul",
+  "pais": "Türkiye",
+  "sitio_web": "https://www.itu.edu.tr",
+  "carreras": [
+    {
+      "nombre": "Computer Engineering (Bilgisayar Mühendisliği), modelo 2+2 con ITU North Cyprus",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés (por confirmar; la página oficial no lo indica)",
+      "duracion_anios": 4,
+      "url": "https://kktc.itu.edu.tr/index.php/en/computerengineering"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.itu.edu.tr"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.itu.edu.tr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.itu.edu.tr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.itu.edu.tr"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 279,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 91,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS."
+  },
+  "becas": [
+    {
+      "nombre": "Türkiye Scholarships (Türkiye Bursları)",
+      "cobertura": "Según resumen de búsqueda: exención de matrícula, estipendio, alojamiento, seguro médico y pasaje",
+      "convocatoria": "Ciclo habitual 10 de enero a 20 de febrero; menores de 21 años y 70% de promedio para pregrado; 2027 no confirmado",
+      "via_indesgua": false,
+      "url": "https://www.turkiyeburslari.gov.tr/calendar",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Istanbul Technical University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/istanbul-technical-university/01.jpg",
+      "alt": "Campus de Istanbul Technical University",
+      "autor": "Kurmanbek",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Istanbul_Technical_University_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/istanbul-technical-university/02.jpg",
+      "alt": "Campus de Istanbul Technical University",
+      "autor": "Dikkülah",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:A_bench_in_Istanbul_Technical_University_Ayazaga_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/istanbul-technical-university/03.jpg",
+      "alt": "Campus de Istanbul Technical University",
+      "autor": "Dikkülah",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Teknokent_Gate,_Istanbul_Technical_University_Ayazaga_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/istanbul-technical-university/04.jpg",
+      "alt": "Campus de Istanbul Technical University",
+      "autor": "Dikkülah",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Istanbul_Technical_University_Rectorate.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20asv2020-02%20img69%20Ma%C3%A7ka%20Armory.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Desde 2026-27 los dos primeros años de Computer Engineering se cursan en el campus ITU-TRNC (Famagusta) y los dos últimos en Estambul."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula 2026-27 sin cifra publicada; en 2025-26 el campus TRNC cobraba 1,023,750 TRY/año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La ronda de agosto de 2026 ya pasó; la de 2027 no está publicada."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Para ingreso 2026-27 los años 1-2 se cursan en el campus ITU-TRNC; la tabla oficial de 2026-27 no muestra cifras. La de 2025-26 es 1,023,750 TRY/año (511,875 por semestre; opción con beca 50%: 511,874). La tabla de cuota internacional en Estambul (94,500, moneda sin confirmar) viene de un resumen de búsqueda.",
+    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
+    "costo_anual.vida": "No se halló cifra anual oficial con alojamiento."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 279,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 91,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS."
- },
- "becas": [
-  {
-   "nombre": "Türkiye Scholarships (Türkiye Bursları)",
-   "cobertura": "Según resumen de búsqueda: exención de matrícula, estipendio, alojamiento, seguro médico y pasaje",
-   "convocatoria": "Ciclo habitual 10 de enero a 20 de febrero; menores de 21 años y 70% de promedio para pregrado; 2027 no confirmado",
-   "via_indesgua": false,
-   "url": "https://www.turkiyeburslari.gov.tr/calendar",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Istanbul Technical University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20asv2020-02%20img69%20Ma%C3%A7ka%20Armory.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Desde 2026-27 los dos primeros años de Computer Engineering se cursan en el campus ITU-TRNC (Famagusta) y los dos últimos en Estambul."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula 2026-27 sin cifra publicada; en 2025-26 el campus TRNC cobraba 1,023,750 TRY/año."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La ronda de agosto de 2026 ya pasó; la de 2027 no está publicada."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Para ingreso 2026-27 los años 1-2 se cursan en el campus ITU-TRNC; la tabla oficial de 2026-27 no muestra cifras. La de 2025-26 es 1,023,750 TRY/año (511,875 por semestre; opción con beca 50%: 511,874). La tabla de cuota internacional en Estambul (94,500, moneda sin confirmar) viene de un resumen de búsqueda.",
-  "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-  "costo_anual.vida": "No se halló cifra anual oficial con alojamiento."
- }
 }

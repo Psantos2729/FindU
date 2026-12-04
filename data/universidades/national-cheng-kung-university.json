@@ -1,101 +1,130 @@
 {
- "id": "national-cheng-kung-university",
- "nombre": "National Cheng Kung University",
- "ciudad": "Tainan",
- "pais": "Taiwan",
- "sitio_web": "https://web.ncku.edu.tw/",
- "carreras": [
-  {
-   "nombre": "Computer Science and Information Engineering (bachelor)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "chino con materiales en inglés (no confirmado en fuente oficial)",
-   "duracion_anios": 4,
-   "url": "https://oia.ncku.edu.tw/p/404-1032-229816.php?Lang=en"
+  "id": "national-cheng-kung-university",
+  "nombre": "National Cheng Kung University",
+  "ciudad": "Tainan",
+  "pais": "Taiwan",
+  "sitio_web": "https://web.ncku.edu.tw/",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Information Engineering (bachelor)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino con materiales en inglés (no confirmado en fuente oficial)",
+      "duracion_anios": 4,
+      "url": "https://oia.ncku.edu.tw/p/404-1032-229816.php?Lang=en"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://web.ncku.edu.tw/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://web.ncku.edu.tw/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ncku.edu.tw/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://web.ncku.edu.tw/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 191,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud en línea del 11 de diciembre de 2026 al 3 de marzo de 2027 (ingreso otoño 2027), cuota de solicitud NT$2,000, dos cartas de recomendación y hasta tres departamentos por solicitud. Idioma: TOCFL A2 si el programa es en chino; CEFR B1 si es en inglés. No se confirmó si CSIE de pregrado se imparte en inglés. Validez del bachillerato guatemalteco no aclarada; contactar overseas@ncku.edu.tw."
+  },
+  "becas": [
+    {
+      "nombre": "NCKU Distinguished International Student Scholarship",
+      "cobertura": "Exención de matrícula más estipendio mensual fijado por cada colegio (desde 2026-27).",
+      "convocatoria": "Sin solicitud aparte en primer año; se asigna en la revisión de admisión y se informa con la carta de admisión.",
+      "via_indesgua": false,
+      "url": "https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "National Cheng Kung University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/national-cheng-kung-university/01.jpg",
+      "alt": "Campus de National Cheng Kung University",
+      "autor": "Dquai",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_of_National_Cheng_Kung_University_02.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-cheng-kung-university/02.jpg",
+      "alt": "Campus de National Cheng Kung University",
+      "autor": "Dquai",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_of_National_Cheng_Kung_University_01.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-cheng-kung-university/03.jpg",
+      "alt": "Campus de National Cheng Kung University",
+      "autor": "Ralff Nestor Nacor",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Cheng_Kung_Lake,_NTHU_Hsinchu,_Nov_2024_(3).jpg"
+    },
+    {
+      "archivo": "assets/campus/national-cheng-kung-university/04.jpg",
+      "alt": "Campus de National Cheng Kung University",
+      "autor": "Dquai",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Little_West_Gate_and_Toyota_Zace_2008.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8%20026.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Es probable que la carrera de pregrado se enseñe mayormente en chino (dato de fuente no oficial); no se pudo confirmar un programa en inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula internacional no se pudo verificar; el PDF oficial no fue legible."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La tabla oficial de matrícula internacional está en un PDF del Registrar (reg-acad.ncku.edu.tw, 114for_fee.pdf) que no se pudo leer como texto; no hay cifra verificada.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 191,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Solicitud en línea del 11 de diciembre de 2026 al 3 de marzo de 2027 (ingreso otoño 2027), cuota de solicitud NT$2,000, dos cartas de recomendación y hasta tres departamentos por solicitud. Idioma: TOCFL A2 si el programa es en chino; CEFR B1 si es en inglés. No se confirmó si CSIE de pregrado se imparte en inglés. Validez del bachillerato guatemalteco no aclarada; contactar overseas@ncku.edu.tw."
- },
- "becas": [
-  {
-   "nombre": "NCKU Distinguished International Student Scholarship",
-   "cobertura": "Exención de matrícula más estipendio mensual fijado por cada colegio (desde 2026-27).",
-   "convocatoria": "Sin solicitud aparte en primer año; se asigna en la revisión de admisión y se informa con la carta de admisión.",
-   "via_indesgua": false,
-   "url": "https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "National Cheng Kung University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8%20026.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Es probable que la carrera de pregrado se enseñe mayormente en chino (dato de fuente no oficial); no se pudo confirmar un programa en inglés."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La matrícula internacional no se pudo verificar; el PDF oficial no fue legible."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La tabla oficial de matrícula internacional está en un PDF del Registrar (reg-acad.ncku.edu.tw, 114for_fee.pdf) que no se pudo leer como texto; no hay cifra verificada.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
- }
 }

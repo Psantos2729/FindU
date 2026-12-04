@@ -1,122 +1,151 @@
 {
- "id": "ko-university",
- "nombre": "Koç University",
- "ciudad": "Istanbul",
- "pais": "Türkiye",
- "sitio_web": "https://www.ku.edu.tr",
- "carreras": [
-  {
-   "nombre": "BSc Computer Engineering",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 4,
-   "url": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering"
+  "id": "ko-university",
+  "nombre": "Koç University",
+  "ciudad": "Istanbul",
+  "pais": "Türkiye",
+  "sitio_web": "https://www.ku.edu.tr",
+  "carreras": [
+    {
+      "nombre": "BSc Computer Engineering",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ku.edu.tr"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.ku.edu.tr"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 38000,
+      "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "USD",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa publicada para el ingreso de otoño 2027/28. Además: tasa de solicitud de 1.000 TRY no reembolsable y depósito único de 1.500 USD. Las becas de mérito rebajan solo la matrícula."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ku.edu.tr"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.ku.edu.tr"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 329,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 80,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT, Cambridge CAE (C, 180+), CPE (C, 200+), PTE Academic (67); IELTS no es aceptado por el Consejo de Educación Superior de Turquía",
+      "fuente": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Se pide un examen estándar internacional o calificación de diploma internacional (no aceptan resultados de más de 2 años), expediente de secundaria (o promedio previsto), carta de motivación en inglés y dos cartas de recomendación. Solicitud abierta del 15-12-2026 al 30-06-2027; clases inician 4-10-2027. No se verificó si el bachillerato guatemalteco se acepta directamente. 4.5/6 para exámenes desde el 21-01-2026; antes se pedía 80 con 20 en Writing. Quien no llegue puede entrar al año de inglés (ELC). Exentos quienes cursaron los últimos 3 años de secundaria en país de inglés oficial. IELTS no se acepta, por eso no hay cifra."
+  },
+  "becas": [
+    {
+      "nombre": "Becas de mérito de Koç University para internacionales",
+      "cobertura": "Evaluación automática para beca de matrícula completa (100%) o parcial (25%, 50% o 75%); solo cubre matrícula",
+      "convocatoria": "Automática al solicitar, ingreso 2027",
+      "via_indesgua": false,
+      "url": "https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "Koç University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/ko-university/01.jpg",
+      "alt": "Campus de Koç University",
+      "autor": "Delphic Ephemera",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ko%C3%A7_University_Rumelifeneri_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/ko-university/02.jpg",
+      "alt": "Campus de Koç University",
+      "autor": "Delphic Ephemera",
+      "licencia": "CC0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Koc_University_Rumelifeneri_Campus_double_rainbow.jpg"
+    },
+    {
+      "archivo": "assets/campus/ko-university/03.jpg",
+      "alt": "Campus de Koç University",
+      "autor": "Ken Eckert",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Modernist_Rock_Art,_Hanyang_Campus_(ERICA).jpg"
+    },
+    {
+      "archivo": "assets/campus/ko-university/04.jpg",
+      "alt": "Campus de Koç University",
+      "autor": "Yasu (talk)",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Nihon_University_Tokorozawa_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ko%C3%A7University2.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula de 38.000 USD/año es alta; depende de lograr una beca de mérito, que no está garantizada y no cubre vivienda ni manutención."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El depósito único de 1.500 USD y la tasa de solicitud de 1.000 TRY se pagan aparte."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "IELTS no es aceptado; hay que presentar TOEFL iBT (o PTE/Cambridge)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Koç no publica tasa de aceptación; no apareció en la ficha del programa ni en la búsqueda en ku.edu.tr."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 38000,
-   "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "USD",
-  "anio_academico": "2027-28",
-  "nota": "Tarifa publicada para el ingreso de otoño 2027/28. Además: tasa de solicitud de 1.000 TRY no reembolsable y depósito único de 1.500 USD. Las becas de mérito rebajan solo la matrícula."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 329,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://apply.ku.edu.tr/courses/course/29-bsc-computer-engineering",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 80,
-   "ielts": null,
-   "examen": "TOEFL iBT",
-   "aceptados": "TOEFL iBT, Cambridge CAE (C, 180+), CPE (C, 200+), PTE Academic (67); IELTS no es aceptado por el Consejo de Educación Superior de Turquía",
-   "fuente": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "holistica",
-  "nota": "Se pide un examen estándar internacional o calificación de diploma internacional (no aceptan resultados de más de 2 años), expediente de secundaria (o promedio previsto), carta de motivación en inglés y dos cartas de recomendación. Solicitud abierta del 15-12-2026 al 30-06-2027; clases inician 4-10-2027. No se verificó si el bachillerato guatemalteco se acepta directamente. 4.5/6 para exámenes desde el 21-01-2026; antes se pedía 80 con 20 en Writing. Quien no llegue puede entrar al año de inglés (ELC). Exentos quienes cursaron los últimos 3 años de secundaria en país de inglés oficial. IELTS no se acepta, por eso no hay cifra."
- },
- "becas": [
-  {
-   "nombre": "Becas de mérito de Koç University para internacionales",
-   "cobertura": "Evaluación automática para beca de matrícula completa (100%) o parcial (25%, 50% o 75%); solo cubre matrícula",
-   "convocatoria": "Automática al solicitar, ingreso 2027",
-   "via_indesgua": false,
-   "url": "https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "Koç University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Ko%C3%A7University2.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "La matrícula de 38.000 USD/año es alta; depende de lograr una beca de mérito, que no está garantizada y no cubre vivienda ni manutención."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El depósito único de 1.500 USD y la tasa de solicitud de 1.000 TRY se pagan aparte."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "IELTS no es aceptado; hay que presentar TOEFL iBT (o PTE/Cambridge)."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Koç no publica tasa de aceptación; no apareció en la ficha del programa ni en la búsqueda en ku.edu.tr."
- }
 }

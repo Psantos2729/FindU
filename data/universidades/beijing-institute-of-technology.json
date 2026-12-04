@@ -1,131 +1,160 @@
 {
- "id": "beijing-institute-of-technology",
- "nombre": "Beijing Institute of Technology",
- "ciudad": "Beijing",
- "pais": "China",
- "sitio_web": "https://bit.edu.cn",
- "carreras": [
-  {
-   "nombre": "Computer Science and Technology (English taught, campus Beijing)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm"
+  "id": "beijing-institute-of-technology",
+  "nombre": "Beijing Institute of Technology",
+  "ciudad": "Beijing",
+  "pais": "China",
+  "sitio_web": "https://bit.edu.cn",
+  "carreras": [
+    {
+      "nombre": "Computer Science and Technology (English taught, campus Beijing)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://bit.edu.cn"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://bit.edu.cn"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 30000,
+      "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "CNY",
+    "anio_academico": "2027-28",
+    "nota": "Programas en ingles: CNY 30,000/año (en chino: 23,000). Seguro CNY 800-1,800/año; permiso de residencia CNY 400/año; solicitud CNY 600; alojamiento Zhongguancun CNY 900-1,350/mes por persona."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://bit.edu.cn"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://bit.edu.cn"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 243,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": null,
+      "verificado_en": null
+    },
+    "ingles": {
+      "minimo": 85,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS 6.0, TOEFL iBT 85, Duolingo 110 u otro certificado reconocido por BIT (HSK5 >=180 si es en chino); hablantes nativos exentos.",
+      "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-11-20"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Fecha limite 1 de junio de 2027. Requiere CSCA (Matematicas + Fisica para Computer Science), entrevista en linea o revision de video, carta de motivacion, examen medico, garantia financiera y antecedentes penales; edad 18-25. Diploma y notas de secundaria notarizados (ingles o chino)."
+  },
+  "becas": [
+    {
+      "nombre": "Beijing Government Scholarship (solo campus Beijing)",
+      "cobertura": "Tipo A: matricula, alojamiento, estipendio y seguro; B: matricula, alojamiento y seguro; C: matricula",
+      "convocatoria": "Hasta 1 de mayo de 2027",
+      "via_indesgua": false,
+      "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "BIT International Student Scholarship",
+      "cobertura": "1er premio 4 años: matricula, alojamiento, estipendio y seguro; otros premios parciales (incluye 50% y 25% de matricula)",
+      "convocatoria": "Hasta 1 de mayo de 2027",
+      "via_indesgua": false,
+      "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Beijing Institute of Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/beijing-institute-of-technology/01.jpg",
+      "alt": "Campus de Beijing Institute of Technology",
+      "autor": "N509FZ",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:South_gate_of_BIT_Liangxiang_Campus,_Northeast_Wing_(20240423130325).jpg"
+    },
+    {
+      "archivo": "assets/campus/beijing-institute-of-technology/02.jpg",
+      "alt": "Campus de Beijing Institute of Technology",
+      "autor": "CNHowey",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Lake_of_Beijing_Institute_of_Technology_Liangxiang_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/beijing-institute-of-technology/03.jpg",
+      "alt": "Campus de Beijing Institute of Technology",
+      "autor": "CNHowey",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Alpaca_at_Beijing_Institute_of_Technology_Liangxiang_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/beijing-institute-of-technology/04.jpg",
+      "alt": "Campus de Beijing Institute of Technology",
+      "autor": "CNHowey",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:School_hall_of_Beijing_Institute_of_Technology_Liangxiang_Campus.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20gate%20of%20Beijing%20Institute%20of%20Technology%20main%20campus%20%2820210523072112%29.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Guatemala no tiene relaciones diplomaticas con la RPC (reconoce a Taiwan): verificar como se tramita la visa de estudiante y si hay embajada o consulado que atienda el tramite; las becas CSC bilaterales via embajada probablemente no aplican."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "CSCA obligatorio antes de la pre-admision; hay que registrarse con anticipacion."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Fecha limite 1/06/2027; las becas de Beijing y BIT cierran 1/05/2027."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "BIT no publica tasa de aceptacion de internacionales.",
+    "costo_anual.vida": "Solo tarifas de alojamiento por mes (rango); BIT no publica cifra anual de costo de vida."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 30000,
-   "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "CNY",
-  "anio_academico": "2027-28",
-  "nota": "Programas en ingles: CNY 30,000/año (en chino: 23,000). Seguro CNY 800-1,800/año; permiso de residencia CNY 400/año; solicitud CNY 600; alojamiento Zhongguancun CNY 900-1,350/mes por persona."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 243,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": null,
-   "verificado_en": null
-  },
-  "ingles": {
-   "minimo": 85,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS 6.0, TOEFL iBT 85, Duolingo 110 u otro certificado reconocido por BIT (HSK5 >=180 si es en chino); hablantes nativos exentos.",
-   "fuente": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
-   "verificado_en": "2026-11-20"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Fecha limite 1 de junio de 2027. Requiere CSCA (Matematicas + Fisica para Computer Science), entrevista en linea o revision de video, carta de motivacion, examen medico, garantia financiera y antecedentes penales; edad 18-25. Diploma y notas de secundaria notarizados (ingles o chino)."
- },
- "becas": [
-  {
-   "nombre": "Beijing Government Scholarship (solo campus Beijing)",
-   "cobertura": "Tipo A: matricula, alojamiento, estipendio y seguro; B: matricula, alojamiento y seguro; C: matricula",
-   "convocatoria": "Hasta 1 de mayo de 2027",
-   "via_indesgua": false,
-   "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
-   "verificado_en": "2026-11-20"
-  },
-  {
-   "nombre": "BIT International Student Scholarship",
-   "cobertura": "1er premio 4 años: matricula, alojamiento, estipendio y seguro; otros premios parciales (incluye 50% y 25% de matricula)",
-   "convocatoria": "Hasta 1 de mayo de 2027",
-   "via_indesgua": false,
-   "url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Beijing Institute of Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20gate%20of%20Beijing%20Institute%20of%20Technology%20main%20campus%20%2820210523072112%29.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Guatemala no tiene relaciones diplomaticas con la RPC (reconoce a Taiwan): verificar como se tramita la visa de estudiante y si hay embajada o consulado que atienda el tramite; las becas CSC bilaterales via embajada probablemente no aplican."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "CSCA obligatorio antes de la pre-admision; hay que registrarse con anticipacion."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Fecha limite 1/06/2027; las becas de Beijing y BIT cierran 1/05/2027."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "BIT no publica tasa de aceptacion de internacionales.",
-  "costo_anual.vida": "Solo tarifas de alojamiento por mes (rango); BIT no publica cifra anual de costo de vida."
- }
 }

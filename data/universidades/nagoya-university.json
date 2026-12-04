@@ -1,79 +1,147 @@
 {
- "id": "nagoya-university",
- "nombre": "Nagoya University",
- "ciudad": "Nagoya",
- "pais": "Japan",
- "sitio_web": "http://en.nagoya-u.ac.jp/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://en.nagoya-u.ac.jp/"
+  "id": "nagoya-university",
+  "nombre": "Nagoya University",
+  "ciudad": "Nagoya",
+  "pais": "Japan",
+  "sitio_web": "http://en.nagoya-u.ac.jp/",
+  "carreras": [
+    {
+      "nombre": "Automotive Engineering Program / Electrical, Electronic and Information Engineering Course (G30, School of Engineering)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://en.nagoya-u.ac.jp/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 535800,
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "JPY",
+    "anio_academico": "2027-28",
+    "nota": "Matrícula anual de 535,800 JPY (267,900 por semestre) más cuota de registro única de 282,000 JPY y 10,000 JPY de cuota de solicitud (la guía G30 indica 10,000; otra página indica 17,000). Los estudiantes con beca MEXT no pagan matrícula."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://en.nagoya-u.ac.jp/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": 3.0,
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/undergraduate/statistics/",
+      "verificado_en": "2026-12-04"
+    },
+    "ambito": "programa"
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 156,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 169,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 4.0,
+      "escala": "1-6",
+      "minimo_escala_anterior": 80,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 80 (escala anterior) o 4.0 (nueva), IELTS Academic 6.0, Duolingo 110, CEFR C1",
+      "fuente": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Admisión 2027-28 (ingreso otoño 2027). Dos etapas: revisión de documentos y ensayos, y entrevista/examen oral por video (45 min con matemáticas). Ronda 1: 2 nov a 19 nov 2026; Ronda 2: 5 ene a 21 ene 2027. Pasar por IB, A-Level, Abitur u otros; los demás sistemas, como un bachillerato guatemalteco, entran por revisión individual de elegibilidad. SAT, ACT o EJU recomendados, no obligatorios. Cuota de solicitud 10,000 JPY. Exención si se cursaron 3 años consecutivos de secundaria en inglés. No se aceptan TOEIC ni TOEFL ITP."
+  },
+  "becas": [
+    {
+      "nombre": "Global 30 Undergraduate Scholarship",
+      "cobertura": "No especificada en la fuente; todos los solicitantes son considerados si suben el formulario y el estado de ingresos del patrocinador",
+      "convocatoria": "Con la solicitud, rondas de nov 2026 y ene 2027",
+      "via_indesgua": false,
+      "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "MEXT (Gobierno de Japón)",
+      "cobertura": "Exención de matrícula (según Nagoya); detalles no verificados",
+      "convocatoria": "No verificada para pregrado desde Guatemala",
+      "via_indesgua": false,
+      "url": "https://life.gmc.nagoya-u.ac.jp/en/life-at-nu/tuition/",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Nagoya University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/nagoya-university/01.jpg",
+      "alt": "Campus de Nagoya University",
+      "autor": "円周率３パーセント (Enshuritsu 3 percent)",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chubu_University_Nagoya_Campus_20170527.jpg"
+    },
+    {
+      "archivo": "assets/campus/nagoya-university/02.jpg",
+      "alt": "Campus de Nagoya University",
+      "autor": "Abasaa",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chubu_University_Nagoya_Campus.JPG"
+    },
+    {
+      "archivo": "assets/campus/nagoya-university/03.jpg",
+      "alt": "Campus de Nagoya University",
+      "autor": "Alpsdake",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aichi_University_Nagoya_Campus_s2.jpg"
+    },
+    {
+      "archivo": "assets/campus/nagoya-university/04.jpg",
+      "alt": "Campus de Nagoya University",
+      "autor": "円周率３パーセント",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Chubu-daigaku_University_Nagoya_Campus_20141018.JPG"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya%20University%20dk4591.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Tasa de admisión de 3% en 2026 para Electrical, Electronic and Information Engineering: muy selectiva."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No hay carrera llamada Computer Science en G30; la más cercana es Electrical, Electronic and Information Engineering. El bachillerato guatemalteco requiere revisión individual de elegibilidad."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual.vida": "No encontré en las páginas G30 consultadas un costo de vida anual estimado por la universidad; solo el requisito de fondos para visa (1,000,000 JPY estándar)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 156,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 169,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Nagoya University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya%20University%20dk4591.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

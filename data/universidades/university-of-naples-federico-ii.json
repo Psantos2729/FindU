@@ -6,13 +6,13 @@
  "sitio_web": "https://www.unina.it",
  "carreras": [
   {
-   "nombre": "Computer Science (programa exacto por confirmar)",
+   "nombre": "Corso di Laurea in Informatica (L-31)",
    "areas": [
     "computer-science"
    ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unina.it"
+   "idioma": "italiano",
+   "duracion_anios": 3,
+   "url": "https://www.scuolapsb.unina.it/wp-content/uploads/2024/09/REG_DID_2024_TRIENNALE_INFORMATICA.pdf"
   },
   {
    "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -26,11 +26,14 @@
  ],
  "costo_anual": {
   "matricula": {
-   "valor": null
+   "valor": 2567.5,
+   "fuente": "https://www.unina.it/documents/d/guest/guida_rapida_studente_2026-27-pdf-1",
+   "verificado_en": "2026-12-04",
+   "aproximado": true
   },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
+  "moneda": "EUR",
+  "anio_academico": "2026-27",
+  "nota": "Primer año sin ISEEU (caso del extranjero sin documento de renta): contribución máxima 2,384 EUR + tasa regional máxima 167.50 EUR + 16 EUR de timbre. Con ISEEU hasta 30,000 EUR hay exención de contribución. Cifra de la guía general del ateneo, no específica de Informatica."
  },
  "aceptacion": {
   "tasa_pct": {
@@ -55,11 +58,18 @@
   }
  },
  "requisitos": {
-  "sat": {},
+  "sat": {
+   "requerido": false,
+   "minimo": null,
+   "p25": null,
+   "p75": null,
+   "fuente": "https://www.scuolapsb.unina.it/wp-content/uploads/2024/09/REG_DID_2024_TRIENNALE_INFORMATICA.pdf",
+   "verificado_en": "2026-12-04"
+  },
   "ingles": {},
   "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
+  "tipo_admision": "prueba-propia",
+  "nota": "Acceso con prueba del consorcio CISIA según el reglamento didáctico 2024. Los no UE residentes en el exterior hacen primero la preinscripción en el portal Universitaly (cupos reservados) y el código fiscal italiano se exige para matricularse. No verifiqué fechas 2026-27 ni valoración del bachillerato guatemalteco (suele requerir legalización y Dichiarazione di valore). El programa es en italiano; no encontré el certificado de italiano exigido a extranjeros no UE (suele pedirse nivel B1 o B2, sin verificar)."
  },
  "becas": [],
  "fotos_busqueda": "University of Naples Federico II campus",
@@ -67,13 +77,17 @@
  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A0%20degli%20Studi%20di%20Napoli%20Federico%20II%20%283542%29.jpg",
  "alertas": [
   {
+   "nivel": "riesgo",
+   "texto": "El grado es íntegramente en italiano; se requiere acreditar el idioma y pasar la prueba de acceso."
+  },
+  {
    "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
+   "texto": "Los extranjeros sin ISEEU pagan la contribución máxima; el monto depende del documento de renta y puede ser menor con exención."
   }
  ],
  "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
+  "becas": "No busqué becas regionales (DiSCo Campania) ni nacionales de forma verificada; queda pendiente.",
+  "aceptacion.tasa_pct": "No encontré tasa de aceptación; el acceso depende de test y plazas reservadas a extranjeros.",
+  "costo_anual.vida": "No encontré costo de vida estimado por la universidad en las páginas consultadas."
  }
 }

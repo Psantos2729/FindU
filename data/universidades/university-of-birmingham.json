@@ -1,110 +1,139 @@
 {
- "id": "university-of-birmingham",
- "nombre": "University of Birmingham",
- "ciudad": "Birmingham",
- "pais": "United Kingdom",
- "sitio_web": "http://www.birmingham.ac.uk/index.aspx",
- "carreras": [
-  {
-   "nombre": "Computer Science BSc (G400)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc"
+  "id": "university-of-birmingham",
+  "nombre": "University of Birmingham",
+  "ciudad": "Birmingham",
+  "pais": "United Kingdom",
+  "sitio_web": "http://www.birmingham.ac.uk/index.aspx",
+  "carreras": [
+    {
+      "nombre": "Computer Science BSc (G400)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.birmingham.ac.uk/index.aspx"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.birmingham.ac.uk/index.aspx"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.birmingham.ac.uk/index.aspx"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.birmingham.ac.uk/index.aspx"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 68,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 4.5,
+      "escala": "1-6",
+      "minimo_escala_anterior": 80,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, cursos presessional de inglés",
+      "fuente": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta A*AA en A-level con Matemáticas en A, o IB 32 puntos con 7,6,6 en Higher Level (6 en Matemáticas). El bachillerato guatemalteco no aparece en la página; se debe consultar equivalencia o ruta de foundation para internacionales. Plazo UCAS: 13 de enero de 2027 (18:00 GMT) para septiembre 2027. IELTS 6.0 global sin banda menor a 5.5. TOEFL nuevo 4.5 global y no menos de 4 por habilidad; escala anterior 80 con mínimos 19/19/21/19."
+  },
+  "becas": [
+    {
+      "nombre": "Becas para estudiantes internacionales (listado general)",
+      "cobertura": "Sin montos publicados en el listado; la universidad habla de más de GBP 7.5 millones en becas. Las convocatorias regionales listadas no incluyen Guatemala ni Latinoamérica.",
+      "convocatoria": "Según cada beca; ver listado.",
+      "via_indesgua": false,
+      "url": "https://www.birmingham.ac.uk/international/students/finance/scholarships/index.aspx",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "University of Birmingham campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-birmingham/01.jpg",
+      "alt": "Campus de University of Birmingham",
+      "autor": "Jaymay",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Alabama_at_Birmingham_Campus_from_Vulcan.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-birmingham/02.jpg",
+      "alt": "Campus de University of Birmingham",
+      "autor": "Rcsprinter123",
+      "licencia": "CC BY 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Birmingham_campus_from_the_north.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-birmingham/03.jpg",
+      "alt": "Campus de University of Birmingham",
+      "autor": "Brumbug",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:West_Midlands_-_Birmingham_School_of_Art_Margaret_Street_building_-_2025-09-29_16-08-01_002.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-birmingham/04.jpg",
+      "alt": "Campus de University of Birmingham",
+      "autor": "Brumbug",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:West_Midlands_-_Birmingham_School_of_Art_Margaret_Street_building_-_2025-09-29_16-08-01_003.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Aston%20Webb%20buildings%20in%20snow%2C%20The%20University%20of%20Birmingham%2C%20Dec%202009.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La exigencia académica es muy alta (A*AA con Matemáticas o IB 32) y el bachillerato guatemalteco no aparece como calificación aceptada en la página."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes internacionales deben pagar la matrícula completa; no tienen acceso a préstamos del Reino Unido."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "La página del programa solo muestra la cuota para Reino Unido/Irlanda (GBP 10,050 en 2027/28); la cuota internacional no apareció en la página del curso ni en la de tasas internacionales (se remite a la carta de oferta).",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 68,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 4.5,
-   "escala": "1-6",
-   "minimo_escala_anterior": 80,
-   "ielts": 6.0,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic, TOEFL iBT, cursos presessional de inglés",
-   "fuente": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Oferta A*AA en A-level con Matemáticas en A, o IB 32 puntos con 7,6,6 en Higher Level (6 en Matemáticas). El bachillerato guatemalteco no aparece en la página; se debe consultar equivalencia o ruta de foundation para internacionales. Plazo UCAS: 13 de enero de 2027 (18:00 GMT) para septiembre 2027. IELTS 6.0 global sin banda menor a 5.5. TOEFL nuevo 4.5 global y no menos de 4 por habilidad; escala anterior 80 con mínimos 19/19/21/19."
- },
- "becas": [
-  {
-   "nombre": "Becas para estudiantes internacionales (listado general)",
-   "cobertura": "Sin montos publicados en el listado; la universidad habla de más de GBP 7.5 millones en becas. Las convocatorias regionales listadas no incluyen Guatemala ni Latinoamérica.",
-   "convocatoria": "Según cada beca; ver listado.",
-   "via_indesgua": false,
-   "url": "https://www.birmingham.ac.uk/international/students/finance/scholarships/index.aspx",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "University of Birmingham campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Aston%20Webb%20buildings%20in%20snow%2C%20The%20University%20of%20Birmingham%2C%20Dec%202009.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "La exigencia académica es muy alta (A*AA con Matemáticas o IB 32) y el bachillerato guatemalteco no aparece como calificación aceptada en la página."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Los estudiantes internacionales deben pagar la matrícula completa; no tienen acceso a préstamos del Reino Unido."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "La página del programa solo muestra la cuota para Reino Unido/Irlanda (GBP 10,050 en 2027/28); la cuota internacional no apareció en la página del curso ni en la de tasas internacionales (se remite a la carta de oferta).",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
- }
 }

@@ -1,115 +1,144 @@
 {
- "id": "the-university-of-western-australia",
- "nombre": "The University of Western Australia",
- "ciudad": "Perth",
- "pais": "Australia",
- "sitio_web": "https://www.uwa.edu.au",
- "carreras": [
-  {
-   "nombre": "Bachelor of Science (major in Computer Science)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.uwa.edu.au/study/courses/computer-science"
+  "id": "the-university-of-western-australia",
+  "nombre": "The University of Western Australia",
+  "ciudad": "Perth",
+  "pais": "Australia",
+  "sitio_web": "https://www.uwa.edu.au",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Science (major in Computer Science)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.uwa.edu.au/study/courses/computer-science"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uwa.edu.au"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uwa.edu.au"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 52000,
+      "fuente": "https://www.fees.uwa.edu.au/Browse/BrowseCourses?feeType=INTUG&feeYear=2026",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "AUD",
+    "anio_academico": "2026",
+    "nota": "Tarifa anual 2026 del Bachelor of Science (48 puntos de crédito al año); la de 2027 aún no estaba publicada y UWA puede subirla hasta 7.5% al año."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uwa.edu.au"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uwa.edu.au"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 77,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": 6.5,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.5 (ninguna banda bajo 6.0); TOEFL no mencionado",
+      "fuente": "https://www.uwa.edu.au/study/courses/computer-science",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Plazo de ingreso internacional para semestre 1 de 2027: 11 de enero de 2027 (otros países). Equivalencia del bachillerato guatemalteco y nota mínima no verificadas; existe programa de fundación de UWA como vía alterna. No se verificó el mínimo de TOEFL iBT."
+  },
+  "becas": [
+    {
+      "nombre": "International Student Award",
+      "cobertura": "10% de descuento en matrícula durante todo el curso; Guatemala está en la lista de países elegibles",
+      "convocatoria": "Para inicio 2027; se evalúa automáticamente al postular",
+      "via_indesgua": false,
+      "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/international-student-award",
+      "verificado_en": "2026-11-28"
+    },
+    {
+      "nombre": "Global Excellence Scholarship",
+      "cobertura": "Hasta 20% de descuento en matrícula",
+      "convocatoria": "Plazo 2027 no verificado",
+      "via_indesgua": false,
+      "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "The University of Western Australia campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/the-university-of-western-australia/01.jpg",
+      "alt": "Campus de The University of Western Australia",
+      "autor": "Calistemon",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Edith_Cowan_University,_City_Campus,_May_2026_01.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-western-australia/02.jpg",
+      "alt": "Campus de The University of Western Australia",
+      "autor": "Calistemon",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Edith_Cowan_University,_City_Campus,_May_2026_02.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-western-australia/03.jpg",
+      "alt": "Campus de The University of Western Australia",
+      "autor": "Carlquist, Sherwin John, 1930-2021",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:(Campus_building_at_University_of_Western_Australia,_Australia)_-_DPLA_-_50dea209e851ee6eacda7a83760cfdec.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-western-australia/04.jpg",
+      "alt": "Campus de The University of Western Australia",
+      "autor": "Orderinchaos",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Murdoch_old_bus_stop_campus_dr.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AUS%20Perth%2C%20Central%20Business%20District%2C%20University%20of%20Western%20Australia%200008.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula alta (AUD 52,000 al año en 2026) y visa de estudiante australiana; el International Student Award puede bajarla 10%."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "UWA no publica tasa de aceptación; no apareció en dos búsquedas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 52000,
-   "fuente": "https://www.fees.uwa.edu.au/Browse/BrowseCourses?feeType=INTUG&feeYear=2026",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "AUD",
-  "anio_academico": "2026",
-  "nota": "Tarifa anual 2026 del Bachelor of Science (48 puntos de crédito al año); la de 2027 aún no estaba publicada y UWA puede subirla hasta 7.5% al año."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 77,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": 6.5,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "TOEFL iBT",
-   "aceptados": "IELTS Academic 6.5 (ninguna banda bajo 6.0); TOEFL no mencionado",
-   "fuente": "https://www.uwa.edu.au/study/courses/computer-science",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Plazo de ingreso internacional para semestre 1 de 2027: 11 de enero de 2027 (otros países). Equivalencia del bachillerato guatemalteco y nota mínima no verificadas; existe programa de fundación de UWA como vía alterna. No se verificó el mínimo de TOEFL iBT."
- },
- "becas": [
-  {
-   "nombre": "International Student Award",
-   "cobertura": "10% de descuento en matrícula durante todo el curso; Guatemala está en la lista de países elegibles",
-   "convocatoria": "Para inicio 2027; se evalúa automáticamente al postular",
-   "via_indesgua": false,
-   "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/international-student-award",
-   "verificado_en": "2026-11-28"
-  },
-  {
-   "nombre": "Global Excellence Scholarship",
-   "cobertura": "Hasta 20% de descuento en matrícula",
-   "convocatoria": "Plazo 2027 no verificado",
-   "via_indesgua": false,
-   "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "The University of Western Australia campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/AUS%20Perth%2C%20Central%20Business%20District%2C%20University%20of%20Western%20Australia%200008.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Matrícula alta (AUD 52,000 al año en 2026) y visa de estudiante australiana; el International Student Award puede bajarla 10%."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "UWA no publica tasa de aceptación; no apareció en dos búsquedas."
- }
 }

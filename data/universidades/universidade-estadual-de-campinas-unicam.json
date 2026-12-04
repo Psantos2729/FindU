@@ -1,93 +1,108 @@
 {
- "id": "universidade-estadual-de-campinas-unicam",
- "nombre": "Universidade Estadual de Campinas (UNICAMP)",
- "ciudad": "Campinas",
- "pais": "Brazil",
- "sitio_web": "https://www.unicamp.br",
- "carreras": [
-  {
-   "nombre": "Bacharelado em Ciência da Computação",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "portugués",
-   "duracion_anios": null,
-   "url": "https://ic.unicamp.br/en/graduacao/ciencia-da-computacao/"
+  "id": "universidade-estadual-de-campinas-unicam",
+  "nombre": "Universidade Estadual de Campinas (UNICAMP)",
+  "ciudad": "Campinas",
+  "pais": "Brazil",
+  "sitio_web": "https://www.unicamp.br",
+  "carreras": [
+    {
+      "nombre": "Bacharelado em Ciência da Computação",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": null,
+      "url": "https://ic.unicamp.br/en/graduacao/ciencia-da-computacao/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.unicamp.br"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.unicamp.br"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unicamp.br"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.unicamp.br"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 277,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Ingreso por Vestibular Unicamp (inscripción 2027: 3 a 31 ago 2026, ya cerrada; la de 2028 aún no está publicada). Quien terminó el bachillerato en el exterior debe presentar equivalencia emitida por la secretaría de educación brasileña. Extranjeros con CRNM deben dar CPF y regularizar su situación migratoria con la Policía Federal en 90 días."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universidade Estadual de Campinas (UNICAMP) campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universidade-estadual-de-campinas-unicam/01.jpg",
+      "alt": "Campus de Universidade Estadual de Campinas (UNICAMP)",
+      "autor": "Ricardosdag",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_de_Ensino_II_da_Faculdade_de_Ci%C3%AAncias_Aplicadas.jpg"
+    },
+    {
+      "archivo": "assets/campus/universidade-estadual-de-campinas-unicam/02.jpg",
+      "alt": "Campus de Universidade Estadual de Campinas (UNICAMP)",
+      "autor": "Ricardosdag",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Escadaria_da_Faculdade_de_Ci%C3%AAncias_Aplicadas.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrada%20Unicamp%202.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa solo en portugués y pruebas del vestibular regular en portugués."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Requiere equivalencia del bachillerato extranjero y regularización migratoria (CRNM, CPF)."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No encontré cifra de matrícula en las páginas leídas de UNICAMP; no vi declaración explícita de gratuidad.",
+    "becas": "Solo vi auxilios estudiantiles (vivienda y alimentación) vía DEAPE, sin becas específicas para internacionales.",
+    "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 277,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Ingreso por Vestibular Unicamp (inscripción 2027: 3 a 31 ago 2026, ya cerrada; la de 2028 aún no está publicada). Quien terminó el bachillerato en el exterior debe presentar equivalencia emitida por la secretaría de educación brasileña. Extranjeros con CRNM deben dar CPF y regularizar su situación migratoria con la Policía Federal en 90 días."
- },
- "becas": [],
- "fotos_busqueda": "Universidade Estadual de Campinas (UNICAMP) campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrada%20Unicamp%202.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa solo en portugués y pruebas del vestibular regular en portugués."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Requiere equivalencia del bachillerato extranjero y regularización migratoria (CRNM, CPF)."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "No encontré cifra de matrícula en las páginas leídas de UNICAMP; no vi declaración explícita de gratuidad.",
-  "becas": "Solo vi auxilios estudiantiles (vivienda y alimentación) vía DEAPE, sin becas específicas para internacionales.",
-  "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno)."
- }
 }

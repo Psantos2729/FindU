@@ -1,111 +1,140 @@
 {
- "id": "university-of-bristol",
- "nombre": "University of Bristol",
- "ciudad": "Bristol",
- "pais": "United Kingdom",
- "sitio_web": "https://www.bristol.ac.uk/",
- "carreras": [
-  {
-   "nombre": "BSc Computer Science (G400)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés",
-   "duracion_anios": 3,
-   "url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
+  "id": "university-of-bristol",
+  "nombre": "University of Bristol",
+  "ciudad": "Bristol",
+  "pais": "United Kingdom",
+  "sitio_web": "https://www.bristol.ac.uk/",
+  "carreras": [
+    {
+      "nombre": "BSc Computer Science (G400)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.bristol.ac.uk/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.bristol.ac.uk/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 34700,
+      "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+      "verificado_en": "2026-11-28"
+    },
+    "moneda": "GBP",
+    "anio_academico": "2027-28",
+    "nota": "Cifra del año 1; Bristol indica que sube cada año con la inflación."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bristol.ac.uk/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.bristol.ac.uk/"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 57,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {
+      "minimo": null,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "IELTS",
+      "aceptados": "IELTS 6.5 global con 6.0 en cada habilidad, GCSE English C/4, u otra calificación del perfil E",
+      "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+      "verificado_en": "2026-11-28"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Oferta estándar A*AA con A* en Matemáticas, o IB 38 puntos (18 en HL, 7 en HL Matemáticas). Para Guatemala: IB o A-levels, base nacional más 3 AP o 3 IB HL, primer año de licenciatura completado, o Foundation Programme. Solicitud por UCAS código G400; la página no da fecha límite. La página no menciona TOEFL."
+  },
+  "becas": [
+    {
+      "nombre": "Think Big scholarships",
+      "cobertura": "Ayudan a cubrir matrícula (monto no leído)",
+      "convocatoria": "Ver página de becas internacionales de Bristol",
+      "via_indesgua": false,
+      "url": "https://www.bristol.ac.uk/international/countries/guatemala.html",
+      "verificado_en": "2026-11-28"
+    }
+  ],
+  "fotos_busqueda": "University of Bristol campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-bristol/01.jpg",
+      "alt": "Campus de University of Bristol",
+      "autor": "Assimifne",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Law,_Bristol_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-bristol/02.jpg",
+      "alt": "Campus de University of Bristol",
+      "autor": "Eirian Evans",
+      "licencia": "CC BY-SA 2.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Bower_Ashton_Campus,_UWE_Bristol_-_geograph.org.uk_-_5911294.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-bristol/03.jpg",
+      "alt": "Campus de University of Bristol",
+      "autor": "Tadeusz Hare",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Construction_of_the_Barton_Hill_micro-campus_-_DSC_0616.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-bristol/04.jpg",
+      "alt": "Campus de University of Bristol",
+      "autor": "Rwendland",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:UWE_Bristol,_reception_and_SU_bar.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Bristol.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "El bachillerato guatemalteco solo no basta: se necesita IB, A-levels, 3 AP/IB HL, 1 año universitario o Foundation Programme."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Matrícula de GBP 34.700 al año más costo de vida, sin becas de pregrado específicas para Guatemala (Guatefuturo es solo posgrado)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Bristol no publica tasa de aceptación para este programa en la página leída."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 34700,
-   "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
-   "verificado_en": "2026-11-28"
-  },
-  "moneda": "GBP",
-  "anio_academico": "2027-28",
-  "nota": "Cifra del año 1; Bristol indica que sube cada año con la inflación."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 57,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {
-   "minimo": null,
-   "escala": null,
-   "minimo_escala_anterior": null,
-   "ielts": 6.5,
-   "examen": "IELTS",
-   "aceptados": "IELTS 6.5 global con 6.0 en cada habilidad, GCSE English C/4, u otra calificación del perfil E",
-   "fuente": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
-   "verificado_en": "2026-11-28"
-  },
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Oferta estándar A*AA con A* en Matemáticas, o IB 38 puntos (18 en HL, 7 en HL Matemáticas). Para Guatemala: IB o A-levels, base nacional más 3 AP o 3 IB HL, primer año de licenciatura completado, o Foundation Programme. Solicitud por UCAS código G400; la página no da fecha límite. La página no menciona TOEFL."
- },
- "becas": [
-  {
-   "nombre": "Think Big scholarships",
-   "cobertura": "Ayudan a cubrir matrícula (monto no leído)",
-   "convocatoria": "Ver página de becas internacionales de Bristol",
-   "via_indesgua": false,
-   "url": "https://www.bristol.ac.uk/international/countries/guatemala.html",
-   "verificado_en": "2026-11-28"
-  }
- ],
- "fotos_busqueda": "University of Bristol campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Bristol.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "El bachillerato guatemalteco solo no basta: se necesita IB, A-levels, 3 AP/IB HL, 1 año universitario o Foundation Programme."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Matrícula de GBP 34.700 al año más costo de vida, sin becas de pregrado específicas para Guatemala (Guatefuturo es solo posgrado)."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "Bristol no publica tasa de aceptación para este programa en la página leída."
- }
 }

@@ -1,79 +1,106 @@
 {
- "id": "czech-technical-university-in-prague",
- "nombre": "Czech Technical University in Prague",
- "ciudad": "Prague",
- "pais": "Czechia",
- "sitio_web": "https://www.cvut.cz",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.cvut.cz"
+  "id": "czech-technical-university-in-prague",
+  "nombre": "Czech Technical University in Prague",
+  "ciudad": "Prague",
+  "pais": "Czechia",
+  "sitio_web": "https://www.cvut.cz",
+  "carreras": [
+    {
+      "nombre": "Informatics (Bachelor), Facultad de Tecnologías de la Información (FIT)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.cvut.cz"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 128000,
+      "fuente": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "CZK",
+    "anio_academico": "2027-28",
+    "nota": "CZK 64,000 por semestre (la página de admisión da solo el primer semestre; el contrato de estudio 2025/26 fija el monto por cada semestre). Anual = 2 x 64,000. No cubre alojamiento, comida ni seguro."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.cvut.cz"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 432,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": "151–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "CEFR B2: IELTS 5.5, TOEFL iBT 72 (PBT 533), FCE, BEC 2, TELC B2; o secundaria cursada en inglés con confirmación oficial",
+      "fuente": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Examen de matemáticas del FIT (12 de mayo de 2027, 90 min, mínimo 50/100) o SCIO (percentil 70 mínimo); si se toman ambos, cuenta el mayor. Solicitud del 1 de enero al 31 de marzo de 2027, tasa CZK 1,050, una sola ronda; decisión el 28 de mayo; matrícula pagada antes del 15 de septiembre. No verifiqué si aceptan el bachillerato guatemalteco (puede requerir reconocimiento). No se acepta Duolingo. Comprobante hasta el 13 de septiembre de 2027."
+  },
+  "becas": [],
+  "fotos_busqueda": "Czech Technical University in Prague campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/czech-technical-university-in-prague/01.jpg",
+      "alt": "Campus de Czech Technical University in Prague",
+      "autor": "Czech Wikipedia user Packa",
+      "licencia": "CC BY-SA 2.5",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:CzechTech_Univ_Campus,_Prague_Dejvice.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/CVUT%20Karlovo%20namesti.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El monto anual es calculado por mí como el doble del semestre publicado; confirmar con el FIT."
+    }
+  ],
+  "sin_dato": {
+    "becas": "La página de admisión consultada no menciona becas para internacionales.",
+    "aceptacion.tasa_pct": "La página indica solo que el número de admitidos depende de la capacidad de la facultad; sin tasa publicada.",
+    "costo_anual.vida": "La página de admisión no da estimado de costo de vida; solo aclara que la matrícula no lo cubre."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 432,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": "151–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Czech Technical University in Prague campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/CVUT%20Karlovo%20namesti.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

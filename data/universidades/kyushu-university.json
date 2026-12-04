@@ -1,79 +1,150 @@
 {
- "id": "kyushu-university",
- "nombre": "Kyushu University",
- "ciudad": "Fukuoka",
- "pais": "Japan",
- "sitio_web": "http://www.kyushu-u.ac.jp/english/",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.kyushu-u.ac.jp/english/"
+  "id": "kyushu-university",
+  "nombre": "Kyushu University",
+  "ciudad": "Fukuoka",
+  "pais": "Japan",
+  "sitio_web": "http://www.kyushu-u.ac.jp/english/",
+  "carreras": [
+    {
+      "nombre": "International Undergraduate Program in Engineering: Electrical Engineering and Computer Science",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.kyushu-u.ac.jp/en/admission/faculty/foreign/foreign10/"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.kyushu-u.ac.jp/english/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 535800,
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "moneda": "JPY",
+    "anio_academico": "2027-28",
+    "nota": "Tuition anual; primer año con exención de la mitad (267.900 JPY) si vives fuera de Japón y entras con visa de estudiante. Además matrícula de ingreso única 282.000 JPY. Pago total del 1.er año con exención: 549.900 JPY."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.kyushu-u.ac.jp/english/"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 171,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 125,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": true,
+      "minimo": 710,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {
+      "minimo": 4.0,
+      "escala": "0-6",
+      "minimo_escala_anterior": 80,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 4.0 (nueva escala) u 80 (escala anterior), IELTS 6.5, o 4 años de secundaria en inglés",
+      "fuente": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Solicitud en línea del 7 al 11 dic 2026, ingreso en octubre 2027. Hay que presentar una prueba estandarizada; para EECS el mínimo es SAT Matemática 710 (o ACT 31, A-levels, AP, IB, EJU). El SAT puede ir con otra prueba. TOEFL/IELTS o prueba de 4 años estudiados en inglés. No hallé si aceptan el bachillerato guatemalteco; las guías piden una calificación de ingreso reconocida fuera de Japón. No hay transferencia: se empieza desde primer año. Duolingo no aparece en la lista."
+  },
+  "becas": [
+    {
+      "nombre": "MEXT (Gobierno de Japón)",
+      "cobertura": "117.000 JPY/mes por 4 años, exención de ingreso y tuition, pasajes de ida y vuelta",
+      "convocatoria": "Kyushu recomienda a unos pocos admitidos",
+      "via_indesgua": false,
+      "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Kyushu University International Undergraduate Scholarship",
+      "cobertura": "60.000 JPY/mes; hasta 10 admitidos de octubre, 2.º año en adelante con GPA mínimo 3.0",
+      "convocatoria": "Se marca en el formulario de solicitud",
+      "via_indesgua": false,
+      "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "nombre": "Exención de media tuition 1.er año",
+      "cobertura": "Mitad de la tuition del primer año (267.900 a 133.950 JPY por semestre)",
+      "convocatoria": "Automática si cumples los cuatro requisitos",
+      "via_indesgua": false,
+      "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "Kyushu University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/kyushu-university/01.jpg",
+      "alt": "Campus de Kyushu University",
+      "autor": "そらみみ",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:East_Zone_of_Ito_Campus_of_Kyushu_University_20181105.jpg"
+    },
+    {
+      "archivo": "assets/campus/kyushu-university/02.jpg",
+      "alt": "Campus de Kyushu University",
+      "autor": "WNakamura",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:2006-10-06_Kyushu_University_Ito_Campus_West_2_JP_WN0004.jpg"
+    },
+    {
+      "archivo": "assets/campus/kyushu-university/03.jpg",
+      "alt": "Campus de Kyushu University",
+      "autor": "WNakamura",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:2006-11-13_Kyushu_University_Ito_Campus_West_2_during_construction_JP_WN0006.jpg"
+    },
+    {
+      "archivo": "assets/campus/kyushu-university/04.jpg",
+      "alt": "Campus de Kyushu University",
+      "autor": "WNakamura",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:2007-02-13_Kyushu_University_Ito_Campus_West_2_during_construction_JP_WN0007.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyushu%20University%20Ito%20Campus%20Center%20Zone%20and%20East%20Zone%2020180808.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Plazo muy corto (5 dias en diciembre) y el puntaje SAT Matemática de 710 es alto. Clases en inglés, pero la vida cotidiana y las prácticas externas suelen requerir japonés."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación del programa internacional en las páginas consultadas.",
+    "costo_anual.vida": "No hallé una estimación de costo de vida de Kyushu en las páginas consultadas (kyushu-u.ac.jp, eng.kyushu-u.ac.jp)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 171,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 125,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Kyushu University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyushu%20University%20Ito%20Campus%20Center%20Zone%20and%20East%20Zone%2020180808.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

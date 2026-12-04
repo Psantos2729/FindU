@@ -1,95 +1,124 @@
 {
- "id": "the-university-of-osaka",
- "nombre": "The University of Osaka",
- "ciudad": "Osaka",
- "pais": "Japan",
- "sitio_web": "https://www.osaka-u.ac.jp",
- "carreras": [
-  {
-   "nombre": "International Undergraduate Program in Science (IUPS); no hay Computer Science en inglés",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "inglés primer año, luego japonés",
-   "duracion_anios": 4.5,
-   "url": "https://www.sci.osaka-u.ac.jp/en/iups/"
+  "id": "the-university-of-osaka",
+  "nombre": "The University of Osaka",
+  "ciudad": "Osaka",
+  "pais": "Japan",
+  "sitio_web": "https://www.osaka-u.ac.jp",
+  "carreras": [
+    {
+      "nombre": "International Undergraduate Program in Science (IUPS); no hay Computer Science en inglés",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés primer año, luego japonés",
+      "duracion_anios": 4.5,
+      "url": "https://www.sci.osaka-u.ac.jp/en/iups/"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.osaka-u.ac.jp"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.osaka-u.ac.jp"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 535800,
+      "fuente": "https://www.sci.osaka-u.ac.jp/en/iups/",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "JPY",
+    "anio_academico": "2027-28",
+    "nota": "Calculado de las cifras oficiales: 267.900 JPY por semestre en pregrado (más 282.000 JPY de inscripción única). Corresponde a IUPS, que no tiene informática."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.osaka-u.ac.jp"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.osaka-u.ac.jp"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 95,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Sin bachelor de Computer Science en inglés. IUPS ofrece solo Química, Matemáticas, Física y Biología; primer año mayormente en inglés y luego japonés, con 6 meses previos de japonés. Costo de vida estimado por la universidad: 100.000 a 120.000 JPY al mes. Cuota de postulación 26.800 JPY."
+  },
+  "becas": [],
+  "fotos_busqueda": "The University of Osaka campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/the-university-of-osaka/01.jpg",
+      "alt": "Campus de The University of Osaka",
+      "autor": "Soraie8288",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Osaka_university_toyonaka_campus_street.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-osaka/02.jpg",
+      "alt": "Campus de The University of Osaka",
+      "autor": "Soraie8288",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Osaka_university_toyonaka_campus_street3.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-osaka/03.jpg",
+      "alt": "Campus de The University of Osaka",
+      "autor": "Soraie8288",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Osaka_university_toyonaka_campus_street2.jpg"
+    },
+    {
+      "archivo": "assets/campus/the-university-of-osaka/04.jpg",
+      "alt": "Campus de The University of Osaka",
+      "autor": "Soraie8288",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Osaka_university_toyonaka_campus_ishibashi_entrance.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20University%20Faculty%20of%20Medicine.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "No existe programa de pregrado en inglés de Computer Science o informática en Osaka; las carreras de informática son en japonés."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "IUPS exige JLPT N3 y pasa a clases mayormente en japonés desde el segundo año."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No leí becas de pregrado para internacionales en las páginas consultadas.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación; IUPS usa examen de admisión propio."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 535800,
-   "fuente": "https://www.sci.osaka-u.ac.jp/en/iups/",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "JPY",
-  "anio_academico": "2027-28",
-  "nota": "Calculado de las cifras oficiales: 267.900 JPY por semestre en pregrado (más 282.000 JPY de inscripción única). Corresponde a IUPS, que no tiene informática."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 95,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Sin bachelor de Computer Science en inglés. IUPS ofrece solo Química, Matemáticas, Física y Biología; primer año mayormente en inglés y luego japonés, con 6 meses previos de japonés. Costo de vida estimado por la universidad: 100.000 a 120.000 JPY al mes. Cuota de postulación 26.800 JPY."
- },
- "becas": [],
- "fotos_busqueda": "The University of Osaka campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20University%20Faculty%20of%20Medicine.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "No existe programa de pregrado en inglés de Computer Science o informática en Osaka; las carreras de informática son en japonés."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "IUPS exige JLPT N3 y pasa a clases mayormente en japonés desde el segundo año."
-  }
- ],
- "sin_dato": {
-  "becas": "No leí becas de pregrado para internacionales en las páginas consultadas.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación; IUPS usa examen de admisión propio."
- }
 }

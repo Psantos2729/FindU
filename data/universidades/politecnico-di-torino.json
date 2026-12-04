@@ -1,114 +1,143 @@
 {
- "id": "politecnico-di-torino",
- "nombre": "Politecnico di Torino",
- "ciudad": "Turin",
- "pais": "Italy",
- "sitio_web": "https://www.polito.it",
- "carreras": [
-  {
-   "nombre": "Computer Engineering (Ingegneria Informatica, L-8)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Italiano e inglés",
-   "duracion_anios": 3,
-   "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering"
+  "id": "politecnico-di-torino",
+  "nombre": "Politecnico di Torino",
+  "ciudad": "Turin",
+  "pais": "Italy",
+  "sitio_web": "https://www.polito.it",
+  "carreras": [
+    {
+      "nombre": "Computer Engineering (Ingegneria Informatica, L-8)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Italiano e inglés",
+      "duracion_anios": 3,
+      "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.polito.it"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.polito.it"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 761,
+      "fuente": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+      "verificado_en": "2026-11-20"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Anexo 2 del reglamento 2026/27: contribución anual todo incluido para estudiantes no UE con ingresos fuera de Italia, calculada por país; Guatemala 761 EUR. Rango posible 600 a 3 600 EUR. 2027-28 no publicado."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.polito.it"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.polito.it"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 206,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Electrical & Electronic Engineering",
+      "anio": 2026,
+      "posicion": 46,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/students-with-a-foreign-qualification",
+      "verificado_en": "2026-11-20"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Diploma con al menos 12 años de escolaridad. Hay que aprobar el test TIL de Politecnico o presentar puntaje SAT. Plazos 2026/27 para no UE en el extranjero: certificado de idioma hasta 22 mayo 2026; preinscripción Universitaly 30 jun 2026 (indicativo); matrícula 30 sep 2026. Los de 2027 no se hallaron. Cupo limitado y ranking. Exige inglés B2; la tabla de puntajes TOEFL/IELTS solo apareció en un resumen de búsqueda antiguo."
+  },
+  "becas": [
+    {
+      "nombre": "TOPoliTO (beca para internacionales de bachelor)",
+      "cobertura": "Aprox. 8 000 EUR por año (convocatorias 2021 a 2023; vigencia actual sin verificar)",
+      "convocatoria": "Sin convocatoria 2027 confirmada",
+      "via_indesgua": false,
+      "url": "https://international.polito.it/financial_aid/topolito_scholarships/2022_2023/bachelor_of_science",
+      "verificado_en": "2026-11-20"
+    }
+  ],
+  "fotos_busqueda": "Politecnico di Torino campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/politecnico-di-torino/01.jpg",
+      "alt": "Campus de Politecnico di Torino",
+      "autor": "Boffin 2024",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pro-palestinian_protest_at_politencico_di_torino_in_italy.jpg"
+    },
+    {
+      "archivo": "assets/campus/politecnico-di-torino/02.jpg",
+      "alt": "Campus de Politecnico di Torino",
+      "autor": "Boffin 2024",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pro-palestinian_protest_at_politencico_di_torino_4.jpg"
+    },
+    {
+      "archivo": "assets/campus/politecnico-di-torino/03.jpg",
+      "alt": "Campus de Politecnico di Torino",
+      "autor": "Boffin 2024",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pro-palestinian_protest_at_politencico_di_torino_3.jpg"
+    },
+    {
+      "archivo": "assets/campus/politecnico-di-torino/04.jpg",
+      "alt": "Campus de Politecnico di Torino",
+      "autor": "Boffin 2024",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Pro-palestinian_protest_at_politencico_di_torino.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Politecnico%20Torino.JPG",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cupo limitado y ranking por test TIL o SAT; el TIL 2026/27 fue presencial."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Exige 12 años de escolaridad y B2 de inglés para la vía en inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El plazo para no UE en el extranjero cierra muy temprano (22 mayo en 2026); verificar el de 2027."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se publicó tasa de aceptación; el ingreso es por ranking del test TIL con cupo limitado.",
+    "costo_anual.vida": "Politecnico da solo rangos mensuales (resumen de búsqueda): alquiler 400 a 600 EUR, comida 200 a 300 EUR, servicios 70 a 100 EUR; sin cifra anual oficial."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 761,
-   "fuente": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
-   "verificado_en": "2026-11-20"
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Anexo 2 del reglamento 2026/27: contribución anual todo incluido para estudiantes no UE con ingresos fuera de Italia, calculada por país; Guatemala 761 EUR. Rango posible 600 a 3 600 EUR. 2027-28 no publicado."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 206,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Electrical & Electronic Engineering",
-   "anio": 2026,
-   "posicion": 46,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/students-with-a-foreign-qualification",
-   "verificado_en": "2026-11-20"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Diploma con al menos 12 años de escolaridad. Hay que aprobar el test TIL de Politecnico o presentar puntaje SAT. Plazos 2026/27 para no UE en el extranjero: certificado de idioma hasta 22 mayo 2026; preinscripción Universitaly 30 jun 2026 (indicativo); matrícula 30 sep 2026. Los de 2027 no se hallaron. Cupo limitado y ranking. Exige inglés B2; la tabla de puntajes TOEFL/IELTS solo apareció en un resumen de búsqueda antiguo."
- },
- "becas": [
-  {
-   "nombre": "TOPoliTO (beca para internacionales de bachelor)",
-   "cobertura": "Aprox. 8 000 EUR por año (convocatorias 2021 a 2023; vigencia actual sin verificar)",
-   "convocatoria": "Sin convocatoria 2027 confirmada",
-   "via_indesgua": false,
-   "url": "https://international.polito.it/financial_aid/topolito_scholarships/2022_2023/bachelor_of_science",
-   "verificado_en": "2026-11-20"
-  }
- ],
- "fotos_busqueda": "Politecnico di Torino campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Politecnico%20Torino.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cupo limitado y ranking por test TIL o SAT; el TIL 2026/27 fue presencial."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Exige 12 años de escolaridad y B2 de inglés para la vía en inglés."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "El plazo para no UE en el extranjero cierra muy temprano (22 mayo en 2026); verificar el de 2027."
-  }
- ],
- "sin_dato": {
-  "aceptacion.tasa_pct": "No se publicó tasa de aceptación; el ingreso es por ranking del test TIL con cupo limitado.",
-  "costo_anual.vida": "Politecnico da solo rangos mensuales (resumen de búsqueda): alquiler 400 a 600 EUR, comida 200 a 300 EUR, servicios 70 a 100 EUR; sin cifra anual oficial."
- }
 }

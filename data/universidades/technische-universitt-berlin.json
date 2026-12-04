@@ -1,94 +1,123 @@
 {
- "id": "technische-universitt-berlin",
- "nombre": "Technische Universität Berlin",
- "ciudad": "Berlin",
- "pais": "Germany",
- "sitio_web": "https://www.tu.berlin",
- "carreras": [
-  {
-   "nombre": "Computer Science B.Sc. (Informatik)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Alemán",
-   "duracion_anios": 3,
-   "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/computer-science-b-sc"
+  "id": "technische-universitt-berlin",
+  "nombre": "Technische Universität Berlin",
+  "ciudad": "Berlin",
+  "pais": "Germany",
+  "sitio_web": "https://www.tu.berlin",
+  "carreras": [
+    {
+      "nombre": "Computer Science B.Sc. (Informatik)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Alemán",
+      "duracion_anios": 3,
+      "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/computer-science-b-sc"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.tu.berlin"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://www.tu.berlin/en/studierendensekretariat/topics-a-z/semester-fees/semester-fees-of-previous-semesters",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Sin matrícula (tuition) para internacionales según la oficina internacional de TU Berlin (dato visto solo en resumen de búsqueda). Cuota semestral obligatoria: 360,49 EUR por semestre en WS2025/26 (tabla oficial vista en resumen de búsqueda; la de 2026-27 no se confirmó). No es colegiatura."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.tu.berlin"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 158,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 42,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión restringida (NC) con sorteo de plazas sobrantes. Extranjeros no UE: VPD de uni-assist (4 a 6 semanas), registro en hochschulstart.de y postulación en el portal de TU Berlin; máximo 3 postulaciones. Fechas NC 1 jun a 15 jul 2027 y cupo internacional (24 de 300) vienen solo de una fuente de terceros, sin confirmar. Reconocimiento del bachillerato guatemalteco: no confirmado. El programa se enseña en alemán. Se exige alemán: DSH-2/DSH-3, TestDaF con TDN 4 en todas las partes, DSD II, Goethe C2, ÖSD C2 o telc Deutsch C1 Hochschule. La página no fija requisito de inglés para el bachelor."
+  },
+  "becas": [],
+  "fotos_busqueda": "Technische Universität Berlin campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/technische-universitt-berlin/01.jpg",
+      "alt": "Campus de Technische Universität Berlin",
+      "autor": "Matti Blume",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Plaque_Georg_Schlesinger,_TU_Berlin,_Berlin_(20171216_102337).jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-berlin/02.jpg",
+      "alt": "Campus de Technische Universität Berlin",
+      "autor": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Technische_Universit%C3%A4t_Berlin_2020_07_18_(ubt).jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-berlin/03.jpg",
+      "alt": "Campus de Technische Universität Berlin",
+      "autor": "RobbieIanMorrison",
+      "licencia": "CC BY 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:TU_Berlin_chemistry_building_facade.jpg"
+    },
+    {
+      "archivo": "assets/campus/technische-universitt-berlin/04.jpg",
+      "alt": "Campus de Technische Universität Berlin",
+      "autor": "Lear 21",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:TUBerlin2021.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TU%20Berlin%20Hauptgebaeude070710%20UlrichDahl.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Se enseña en alemán: se exige nivel C1 (DSH-2 o TestDaF TDN 4) antes de postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Por confirmar si el bachillerato guatemalteco da admisión directa (anabin/uni-assist); si no, puede exigirse Studienkolleg."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cupo con NC y sorteo; plazo NC para ingreso 2027 reportado como 1 jun a 15 jul 2027 (fuente no oficial)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa en rediseño: nuevo reglamento StuPO 2025 desde el semestre de invierno 2026/27."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se leyó en páginas oficiales una beca de pregrado para internacionales de TU Berlin; DAAD no se verificó.",
+    "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial; el ingreso es por NC y sorteo, sin porcentaje publicado.",
+    "costo_anual.vida": "TU Berlin no publica una cifra oficial anual de costo de vida en las páginas leídas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 0,
-   "fuente": "https://www.tu.berlin/en/studierendensekretariat/topics-a-z/semester-fees/semester-fees-of-previous-semesters",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Sin matrícula (tuition) para internacionales según la oficina internacional de TU Berlin (dato visto solo en resumen de búsqueda). Cuota semestral obligatoria: 360,49 EUR por semestre en WS2025/26 (tabla oficial vista en resumen de búsqueda; la de 2026-27 no se confirmó). No es colegiatura."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 158,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 42,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Admisión restringida (NC) con sorteo de plazas sobrantes. Extranjeros no UE: VPD de uni-assist (4 a 6 semanas), registro en hochschulstart.de y postulación en el portal de TU Berlin; máximo 3 postulaciones. Fechas NC 1 jun a 15 jul 2027 y cupo internacional (24 de 300) vienen solo de una fuente de terceros, sin confirmar. Reconocimiento del bachillerato guatemalteco: no confirmado. El programa se enseña en alemán. Se exige alemán: DSH-2/DSH-3, TestDaF con TDN 4 en todas las partes, DSD II, Goethe C2, ÖSD C2 o telc Deutsch C1 Hochschule. La página no fija requisito de inglés para el bachelor."
- },
- "becas": [],
- "fotos_busqueda": "Technische Universität Berlin campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/TU%20Berlin%20Hauptgebaeude070710%20UlrichDahl.jpg",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Se enseña en alemán: se exige nivel C1 (DSH-2 o TestDaF TDN 4) antes de postular."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Por confirmar si el bachillerato guatemalteco da admisión directa (anabin/uni-assist); si no, puede exigirse Studienkolleg."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cupo con NC y sorteo; plazo NC para ingreso 2027 reportado como 1 jun a 15 jul 2027 (fuente no oficial)."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Programa en rediseño: nuevo reglamento StuPO 2025 desde el semestre de invierno 2026/27."
-  }
- ],
- "sin_dato": {
-  "becas": "No se leyó en páginas oficiales una beca de pregrado para internacionales de TU Berlin; DAAD no se verificó.",
-  "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial; el ingreso es por NC y sorteo, sin porcentaje publicado.",
-  "costo_anual.vida": "TU Berlin no publica una cifra oficial anual de costo de vida en las páginas leídas."
- }
 }

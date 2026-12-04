@@ -1,79 +1,123 @@
 {
- "id": "national-taiwan-university-of-science-an",
- "nombre": "National Taiwan University of Science and Technology",
- "ciudad": "Taipei",
- "pais": "Taiwan",
- "sitio_web": "http://www.ntust.edu.tw/home.php?Lang=en",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.ntust.edu.tw/home.php?Lang=en"
+  "id": "national-taiwan-university-of-science-an",
+  "nombre": "National Taiwan University of Science and Technology",
+  "ciudad": "Taipei",
+  "pais": "Taiwan",
+  "sitio_web": "http://www.ntust.edu.tw/home.php?Lang=en",
+  "carreras": [
+    {
+      "nombre": "Department of Computer Science and Information Engineering (資訊工程系), programa en chino; no hallé versión en inglés",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "chino (mandarín)",
+      "duracion_anios": 4,
+      "url": "https://www.admission.ntust.edu.tw/p/412-1052-8758.php?Lang=en"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://www.ntust.edu.tw/home.php?Lang=en"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 110360,
+      "fuente": "https://iatp.ntust.edu.tw/p/404-1041-68774.php",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "TWD",
+    "anio_academico": "2026-27",
+    "nota": "Calculado como 55.180 TWD por semestre x 2 (tarifa publicada para el programa IATP de ingeniería; el CSIE está en otra facultad y su tarifa exacta no la encontré). Incluye cuotas varias."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://www.ntust.edu.tw/home.php?Lang=en"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 379,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 194,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Solicitud del 1 enero al 11 marzo 2026 (el ciclo 2027 aún no estaba publicado en lo que vi). Exigen 12 años de educación completos, diploma y notas en inglés, 2 cartas de recomendación, plan de estudio de 2 páginas, declaración financiera y entrevista en línea corta (IATP). No hallé SAT. No pude verificar si aceptan el bachillerato guatemalteco. El CSIE se imparte en chino. En lugar de inglés se exige chino (guía de 2023: TOCFL B1 hacia el segundo año). No pude confirmar el requisito vigente."
+  },
+  "becas": [
+    {
+      "nombre": "Beca MOE Taiwan Scholarship",
+      "cobertura": "Tuition y algunas cuotas, más 15.000 TWD al mes por hasta 4 años (descrita para IATP)",
+      "convocatoria": "Se solicita junto con la admisión",
+      "via_indesgua": false,
+      "url": "https://iatp.ntust.edu.tw/p/404-1041-68774.php",
+      "verificado_en": "2026-12-04"
+    }
+  ],
+  "fotos_busqueda": "National Taiwan University of Science and Technology campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/national-taiwan-university-of-science-an/01.jpg",
+      "alt": "Campus de National Taiwan University of Science and Technology",
+      "autor": "S8321414",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:National_Kaohsiung_University_of_Science_and_Technology_Yanchao_Campus_20230527.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university-of-science-an/02.jpg",
+      "alt": "Campus de National Taiwan University of Science and Technology",
+      "autor": "S8321414",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:National_Kaohsiung_University_of_Science_and_Technology_First_Campus_20230527.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university-of-science-an/03.jpg",
+      "alt": "Campus de National Taiwan University of Science and Technology",
+      "autor": "Yu-Cian,Wu",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Yanchao_Campus_of_NKUST.jpg"
+    },
+    {
+      "archivo": "assets/campus/national-taiwan-university-of-science-an/04.jpg",
+      "alt": "Campus de National Taiwan University of Science and Technology",
+      "autor": "Meow",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:NKUST_Diyi_West_Campus_2020-01-16.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E7%A0%94%E6%8F%9A%E5%A4%A7%E6%A8%93.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "CS e Ingeniería Informática (CSIE) de NTUST es programa en chino para internacionales. El único programa de pregrado en inglés (IATP) es de ingeniería (mecánica, química, civil, materiales), sin CS. Exige dominar chino."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula y costo de vida son del IATP de ingeniería, no del CSIE; la matrícula del CSIE puede diferir."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hallé cifras de aceptación para extranjeros en admission.ntust.edu.tw.",
+    "costo_anual.vida": "NTUST (página IATP) estima 16.700 a 20.700 TWD al mes (comida, transporte, vivienda); no da cifra anual."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 379,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 194,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "National Taiwan University of Science and Technology campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E7%A0%94%E6%8F%9A%E5%A4%A7%E6%A8%93.JPG",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

@@ -1,102 +1,131 @@
 {
- "id": "university-of-vienna",
- "nombre": "University of Vienna",
- "ciudad": "Vienna",
- "pais": "Austria",
- "sitio_web": "https://www.univie.ac.at",
- "carreras": [
-  {
-   "nombre": "Informatik (Bachelorstudium) con procedimiento de admisión",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "alemán",
-   "duracion_anios": 3,
-   "url": "https://aufnahmeverfahren.univie.ac.at/informatik"
+  "id": "university-of-vienna",
+  "nombre": "University of Vienna",
+  "ciudad": "Vienna",
+  "pais": "Austria",
+  "sitio_web": "https://www.univie.ac.at",
+  "carreras": [
+    {
+      "nombre": "Informatik (Bachelorstudium) con procedimiento de admisión",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "alemán",
+      "duracion_anios": 3,
+      "url": "https://aufnahmeverfahren.univie.ac.at/informatik"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.univie.ac.at"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.univie.ac.at"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 1453.44,
+      "fuente": "https://oeh.univie.ac.at/seite/wie-hoch-ist-die-studiengebuehr",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Estudiantes de terceros países pagan EUR 726.72 por semestre (x2 al año), más cuota ÖH de unos EUR 26.20 por semestre. Cifra tomada de la página de la asociación estudiantil ÖH, no de una página de tarifas de la universidad; no vi la tarifa de 2027-28. Además hay un costo de solicitud/prueba de admisión aún no anunciado para 2027-28."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.univie.ac.at"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.univie.ac.at"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 140,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://aufnahmeverfahren.univie.ac.at/informatik",
+      "verificado_en": "2026-11-28"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Examen de ingreso presencial en Viena el 19 de julio de 2027 (sin fecha alternativa); solicitud del 1 de marzo al 4 de mayo de 2027. El examen no evalúa conocimientos previos y es en alemán, con partes en inglés. Alemán exigido para admisión; para no UE con certificado de bachillerato la universidad pide alemán C1 antes de la admisión (según la página general para no UE; no confirmé el nivel exacto para Informatik). No verifiqué si el bachillerato guatemalteco es aceptado directo o exige año de preparación (Studienkolleg/VWU)."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Vienna campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-vienna/01.jpg",
+      "alt": "Campus de University of Vienna",
+      "autor": "Funke",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Uni_Wien_Sonnenfelstor.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-vienna/02.jpg",
+      "alt": "Campus de University of Vienna",
+      "autor": "Funke",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Uni_Wien_Alser_Stra%C3%9Fe_Spitalgasse_01.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-vienna/03.jpg",
+      "alt": "Campus de University of Vienna",
+      "autor": "Funke",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Uni_Wien_Garnisongasse_Rotenhausgasse.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-vienna/04.jpg",
+      "alt": "Campus de University of Vienna",
+      "autor": "Funke",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Campus_Uni_Wien_Alser_Stra%C3%9Fe_Spitalgasse_02.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien%20-%20Universit%C3%A4t%20%282%29.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Programa solo en alemán y con examen de ingreso; se exige alemán (C1 según la página general para no UE), por lo que sin alemán avanzado no es viable."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Plazas limitadas (415 para Informatik y Wirtschaftsinformatik) y un único día de examen sin fecha sustituta."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No encontré becas de pregrado de la Universidad de Viena para estudiantes no UE; no se buscó a fondo el catálogo de becas austriaco.",
+    "aceptacion.tasa_pct": "La admisión se hace por examen de ingreso con 415 plazas compartidas con Wirtschaftsinformatik; no publica tasa de aceptación."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 1453.44,
-   "fuente": "https://oeh.univie.ac.at/seite/wie-hoch-ist-die-studiengebuehr",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "EUR",
-  "anio_academico": "2026-27",
-  "nota": "Estudiantes de terceros países pagan EUR 726.72 por semestre (x2 al año), más cuota ÖH de unos EUR 26.20 por semestre. Cifra tomada de la página de la asociación estudiantil ÖH, no de una página de tarifas de la universidad; no vi la tarifa de 2027-28. Además hay un costo de solicitud/prueba de admisión aún no anunciado para 2027-28."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 140,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {
-   "requerido": false,
-   "minimo": null,
-   "p25": null,
-   "p75": null,
-   "fuente": "https://aufnahmeverfahren.univie.ac.at/informatik",
-   "verificado_en": "2026-11-28"
-  },
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "prueba-propia",
-  "nota": "Examen de ingreso presencial en Viena el 19 de julio de 2027 (sin fecha alternativa); solicitud del 1 de marzo al 4 de mayo de 2027. El examen no evalúa conocimientos previos y es en alemán, con partes en inglés. Alemán exigido para admisión; para no UE con certificado de bachillerato la universidad pide alemán C1 antes de la admisión (según la página general para no UE; no confirmé el nivel exacto para Informatik). No verifiqué si el bachillerato guatemalteco es aceptado directo o exige año de preparación (Studienkolleg/VWU)."
- },
- "becas": [],
- "fotos_busqueda": "University of Vienna campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien%20-%20Universit%C3%A4t%20%282%29.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Programa solo en alemán y con examen de ingreso; se exige alemán (C1 según la página general para no UE), por lo que sin alemán avanzado no es viable."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "Plazas limitadas (415 para Informatik y Wirtschaftsinformatik) y un único día de examen sin fecha sustituta."
-  }
- ],
- "sin_dato": {
-  "becas": "No encontré becas de pregrado de la Universidad de Viena para estudiantes no UE; no se buscó a fondo el catálogo de becas austriaco.",
-  "aceptacion.tasa_pct": "La admisión se hace por examen de ingreso con 415 plazas compartidas con Wirtschaftsinformatik; no publica tasa de aceptación."
- }
 }

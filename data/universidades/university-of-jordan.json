@@ -1,95 +1,124 @@
 {
- "id": "university-of-jordan",
- "nombre": "University of Jordan",
- "ciudad": "Amman",
- "pais": "Jordan",
- "sitio_web": "http://ju.edu.jo/home.aspx",
- "carreras": [
-  {
-   "nombre": "B.Sc. in Computer Science (Programa Internacional, King Abdullah II School of IT)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": 4,
-   "url": "https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx"
+  "id": "university-of-jordan",
+  "nombre": "University of Jordan",
+  "ciudad": "Amman",
+  "pais": "Jordan",
+  "sitio_web": "http://ju.edu.jo/home.aspx",
+  "carreras": [
+    {
+      "nombre": "B.Sc. in Computer Science (Programa Internacional, King Abdullah II School of IT)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": null,
+      "duracion_anios": 4,
+      "url": "https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://ju.edu.jo/home.aspx"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://ju.edu.jo/home.aspx"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 6270,
+      "fuente": "https://registration.ju.edu.jo/en/english/Pages/MajorsAndFees_new.aspx",
+      "verificado_en": "2026-11-28",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "sin confirmar",
+    "nota": "Fuentes de la U. de Jordania listan Computer Science con 132 horas-crédito y 190 USD (se interpreta por hora-crédito); 190 x ~33 horas/año = ~6.270 USD/año, coincide con bachelorsportal. Otra página de la propia universidad (https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx) muestra 260 USD, sin reconciliar. Además hay cuotas de admisión y registro (~280 USD c/u) y servicios informáticos. Las páginas oficiales bloquearon la lectura directa; cifras leídas de extractos de búsqueda."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://ju.edu.jo/home.aspx"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://ju.edu.jo/home.aspx"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 326,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "51–100",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ingreso por promedio del certificado de secundaria; los certificados extranjeros deben ser equiparados por el Ministerio de Educación de Jordania (no se confirmó si acepta el bachillerato guatemalteco). Política nacional para extranjeros: promedio mínimo 50%. Presentan exámenes de suficiencia de árabe, inglés y computación. No se encontró plazo 2027."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Jordan campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/university-of-jordan/01.jpg",
+      "alt": "Campus de University of Jordan",
+      "autor": "University of Jordan International Program and Marketing Department Library",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:View_of_the_University_of_Jordan_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-jordan/02.jpg",
+      "alt": "Campus de University of Jordan",
+      "autor": "Malkawi99",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Jordan_Campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-jordan/03.jpg",
+      "alt": "Campus de University of Jordan",
+      "autor": "Malkawi99",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Jordan,_Aqaba_2.jpg"
+    },
+    {
+      "archivo": "assets/campus/university-of-jordan/04.jpg",
+      "alt": "Campus de University of Jordan",
+      "autor": "Malkawi99",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:University_of_Jordan,_Aqaba_1.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan%20University%20Hospital%201.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las páginas oficiales de tarifas se contradicen (190 vs 260 USD) y no se pudo confirmar el año académico; confirmar con el Departamento de Programa Internacional antes de decidir."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se necesita equiparación del certificado de secundaria por el Ministerio de Educación de Jordania; no se verificó el caso de Guatemala."
+    }
+  ],
+  "sin_dato": {
+    "becas": "Se buscó becas de pregrado para internacionales en ju.edu.jo y no se halló programa específico.",
+    "aceptacion.tasa_pct": "Se buscó tasa de aceptación; la U. de Jordania no publica una (admisión competitiva por promedio)."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 6270,
-   "fuente": "https://registration.ju.edu.jo/en/english/Pages/MajorsAndFees_new.aspx",
-   "verificado_en": "2026-11-28",
-   "aproximado": true
-  },
-  "moneda": "USD",
-  "anio_academico": "sin confirmar",
-  "nota": "Fuentes de la U. de Jordania listan Computer Science con 132 horas-crédito y 190 USD (se interpreta por hora-crédito); 190 x ~33 horas/año = ~6.270 USD/año, coincide con bachelorsportal. Otra página de la propia universidad (https://ipmd.ju.edu.jo/Lists/SchoolPrograms/AllProg.aspx) muestra 260 USD, sin reconciliar. Además hay cuotas de admisión y registro (~280 USD c/u) y servicios informáticos. Las páginas oficiales bloquearon la lectura directa; cifras leídas de extractos de búsqueda."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 326,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "51–100",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": "numerica",
-  "nota": "Ingreso por promedio del certificado de secundaria; los certificados extranjeros deben ser equiparados por el Ministerio de Educación de Jordania (no se confirmó si acepta el bachillerato guatemalteco). Política nacional para extranjeros: promedio mínimo 50%. Presentan exámenes de suficiencia de árabe, inglés y computación. No se encontró plazo 2027."
- },
- "becas": [],
- "fotos_busqueda": "University of Jordan campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan%20University%20Hospital%201.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Las páginas oficiales de tarifas se contradicen (190 vs 260 USD) y no se pudo confirmar el año académico; confirmar con el Departamento de Programa Internacional antes de decidir."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Se necesita equiparación del certificado de secundaria por el Ministerio de Educación de Jordania; no se verificó el caso de Guatemala."
-  }
- ],
- "sin_dato": {
-  "becas": "Se buscó becas de pregrado para internacionales en ju.edu.jo y no se halló programa específico.",
-  "aceptacion.tasa_pct": "Se buscó tasa de aceptación; la U. de Jordania no publica una (admisión competitiva por promedio)."
- }
 }

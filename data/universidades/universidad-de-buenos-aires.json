@@ -1,79 +1,126 @@
 {
- "id": "universidad-de-buenos-aires",
- "nombre": "Universidad de Buenos Aires",
- "ciudad": "Buenos Aires",
- "pais": "Argentina",
- "sitio_web": "https://www.uba.ar",
- "carreras": [
-  {
-   "nombre": "Computer Science (programa exacto por confirmar)",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uba.ar"
+  "id": "universidad-de-buenos-aires",
+  "nombre": "Universidad de Buenos Aires",
+  "ciudad": "Buenos Aires",
+  "pais": "Argentina",
+  "sitio_web": "https://www.uba.ar",
+  "carreras": [
+    {
+      "nombre": "Ingeniería en Informática (FIUBA, plan 2023), tras el Ciclo Básico Común (CBC)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "español",
+      "duracion_anios": null,
+      "url": "https://uba.ar/estudiantesextranjeros"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://www.uba.ar"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://www.lanacion.com.ar/sociedad/el-gobierno-simplifico-el-proceso-de-convalidacion-del-titulo-secundario-de-extranjeros-que-quieran-nid05082026/",
+      "verificado_en": "2026-12-04",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "2027",
+    "nota": "El grado en la UBA ha sido gratuito para argentinos y extranjeros. Desde la reforma migratoria de 2026 el Gobierno habilitó cobrar a residentes no permanentes, pero ninguna universidad nacional había aplicado un cobro y no se encontró resolución de la UBA con montos. Podría cambiar. Se anota en USD porque el monto es 0 en cualquier moneda."
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://www.uba.ar"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 84,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 143,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://uba.ar/estudiantesextranjeros",
+      "verificado_en": "2026-12-04"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "abierta",
+    "nota": "Los aspirantes extranjeros no rinden examen de admisión; se inscriben al Ciclo Básico Común (CBC) en cbc.uba.ar y luego cursan Ingeniería en Informática en FIUBA. El título secundario extranjero se convalida (Resolución 480/2026: trámite digital, apostilla de La Haya o certificación consular, traducción si hace falta; ya no hay que rendir Formación Nacional). La UBA indicó que para inscribirse hace falta DNI argentino, lo que implica tener residencia. La inscripción al CBC 2027 cerró el 26 de noviembre de 2026; la próxima ronda no está confirmada. Programa en español; no se exige inglés."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universidad de Buenos Aires campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/universidad-de-buenos-aires/01.jpg",
+      "alt": "Campus de Universidad de Buenos Aires",
+      "autor": "EzequielEsposito",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Sala_de_Lectura_de_la_Biblioteca_Central_San_Benito_Abad_de_la_Pontificia_Universidad_Cat%C3%B3lica_Argentina.jpg"
+    },
+    {
+      "archivo": "assets/campus/universidad-de-buenos-aires/02.jpg",
+      "alt": "Campus de Universidad de Buenos Aires",
+      "autor": "Banfield",
+      "licencia": "Public domain",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Estacionamiento_de_la_Universidad_Tecnol%C3%B3gica_Nacional_-_Facultad_Regional_Buenos_Aires.jpg"
+    },
+    {
+      "archivo": "assets/campus/universidad-de-buenos-aires/03.jpg",
+      "alt": "Campus de Universidad de Buenos Aires",
+      "autor": "Webutdt",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Universidad_Torcuato_Di_Tella_-_Campus_Alcorta.jpg"
+    },
+    {
+      "archivo": "assets/campus/universidad-de-buenos-aires/04.jpg",
+      "alt": "Campus de Universidad de Buenos Aires",
+      "autor": "Autor no indicado",
+      "licencia": "CC BY-SA 2.5",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Testa-2002-campus-en-pilarterraza.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada%20Facultad%20de%20Ciencias%20Econ%C3%B3micas%20UBA%20%282%29.jpg",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "La UBA exige DNI argentino para inscribirse; un estudiante guatemalteco necesita primero obtener residencia en Argentina antes de poder inscribirse."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "En 2026 el Gobierno habilitó cobrar estudios universitarios a residentes no permanentes; hoy el grado sigue gratuito en la UBA, pero la política puede cambiar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El plazo de inscripción al CBC 2027 ya venció (26 nov 2026). No se confirmó la duración exacta de la carrera (CBC más plan 2023)."
+    }
+  ],
+  "sin_dato": {
+    "becas": "No se encontraron becas de la UBA para extranjeros de grado; la gratuidad actúa como beneficio. No se buscó Beca Mercosur ni becas del gobierno argentino específicas.",
+    "aceptacion.tasa_pct": "Ingreso irrestricto por CBC (sin examen de admisión para extranjeros según uba.ar); no hay tasa de aceptación publicada.",
+    "costo_anual.vida": "La UBA no publica un estimado de costo de vida anual para estudiantes extranjeros; se buscó en uba.ar y en el sitio de FIUBA."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 84,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 143,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Requisitos pendientes de barrido."
- },
- "becas": [],
- "fotos_busqueda": "Universidad de Buenos Aires campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada%20Facultad%20de%20Ciencias%20Econ%C3%B3micas%20UBA%20%282%29.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Ficha base: ranking QS tomado del CSV; costos, aceptación y requisitos sin verificar."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "becas": "Sin dato: pendiente de barrido; no verificado en fuente oficial",
-  "aceptacion.tasa_pct": "Sin dato: pendiente de barrido; no verificado en fuente oficial"
- }
 }

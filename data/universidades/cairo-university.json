@@ -1,89 +1,118 @@
 {
- "id": "cairo-university",
- "nombre": "Cairo University",
- "ciudad": "Giza",
- "pais": "Egypt",
- "sitio_web": "http://cu.edu.eg/Home",
- "carreras": [
-  {
-   "nombre": "Faculty of Computers and Artificial Intelligence (bachelor), programa exacto sin confirmar",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "sin dato",
-   "duracion_anios": null,
-   "url": "http://fci.cu.edu.eg/Home"
+  "id": "cairo-university",
+  "nombre": "Cairo University",
+  "ciudad": "Giza",
+  "pais": "Egypt",
+  "sitio_web": "http://cu.edu.eg/Home",
+  "carreras": [
+    {
+      "nombre": "Faculty of Computers and Artificial Intelligence (bachelor), programa exacto sin confirmar",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "sin dato",
+      "duracion_anios": null,
+      "url": "http://fci.cu.edu.eg/Home"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://cu.edu.eg/Home"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "http://cu.edu.eg/Home"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null
+    },
+    "moneda": null,
+    "anio_academico": null,
+    "nota": null
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://cu.edu.eg/Home"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "http://cu.edu.eg/Home"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 363,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Data Science & AI",
+      "anio": 2026,
+      "posicion": "101–200",
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Sin datos verificados de admisión para estudiantes internacionales de pregrado en Computer Science. La página oficial remite a la oficina de relaciones internacionales (http://cu.edu.eg/IRO) y a la facultad (http://fci.cu.edu.eg/Home)."
+  },
+  "becas": [],
+  "fotos_busqueda": "Cairo University campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/cairo-university/01.jpg",
+      "alt": "Campus de Cairo University",
+      "autor": "Effeietsanders",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:American_University_in_Cairo.JPG"
+    },
+    {
+      "archivo": "assets/campus/cairo-university/02.jpg",
+      "alt": "Campus de Cairo University",
+      "autor": "Alchemist-hp (pse-mendelejew.de)",
+      "licencia": "CC BY-SA 3.0 de",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Cu-Scheibe.JPG"
+    },
+    {
+      "archivo": "assets/campus/cairo-university/03.jpg",
+      "alt": "Campus de Cairo University",
+      "autor": "Faris knight",
+      "licencia": "CC BY-SA 3.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Cairo_University-3.JPG"
+    },
+    {
+      "archivo": "assets/campus/cairo-university/04.jpg",
+      "alt": "Campus de Cairo University",
+      "autor": "German University in Cairo",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:German_University_in_Cairo_Logo.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No se pudo verificar programa en inglés, costos ni requisitos de admisión; hay que contactar directamente a la oficina internacional."
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "Se buscó tarifa para extranjeros en cu.edu.eg y en buscadores; no hay tabla oficial de la facultad y la página de la facultad dio error de certificado.",
+    "becas": "Las páginas consultadas no listan becas de pregrado específicas para internacionales.",
+    "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": null
-  },
-  "moneda": null,
-  "anio_academico": null,
-  "nota": null
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 363,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Data Science & AI",
-   "anio": 2026,
-   "posicion": "101–200",
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Sin datos verificados de admisión para estudiantes internacionales de pregrado en Computer Science. La página oficial remite a la oficina de relaciones internacionales (http://cu.edu.eg/IRO) y a la facultad (http://fci.cu.edu.eg/Home)."
- },
- "becas": [],
- "fotos_busqueda": "Cairo University campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
- "alertas": [
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "No se pudo verificar programa en inglés, costos ni requisitos de admisión; hay que contactar directamente a la oficina internacional."
-  }
- ],
- "sin_dato": {
-  "costo_anual": "Se buscó tarifa para extranjeros en cu.edu.eg y en buscadores; no hay tabla oficial de la facultad y la página de la facultad dio error de certificado.",
-  "becas": "Las páginas consultadas no listan becas de pregrado específicas para internacionales.",
-  "aceptacion.tasa_pct": "No publica tasa de aceptación en las páginas consultadas."
- }
 }

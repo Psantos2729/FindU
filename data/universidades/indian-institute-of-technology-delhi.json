@@ -1,100 +1,129 @@
 {
- "id": "indian-institute-of-technology-delhi",
- "nombre": "Indian Institute of Technology Delhi",
- "ciudad": "New Delhi",
- "pais": "India",
- "sitio_web": "https://home.iitd.ac.in",
- "carreras": [
-  {
-   "nombre": "B.Tech. Computer Science and Engineering",
-   "areas": [
-    "computer-science"
-   ],
-   "idioma": "Inglés",
-   "duracion_anios": 4,
-   "url": "https://home.iitd.ac.in/uploads/PROSPECTUS%202026-27%20English.pdf"
+  "id": "indian-institute-of-technology-delhi",
+  "nombre": "Indian Institute of Technology Delhi",
+  "ciudad": "New Delhi",
+  "pais": "India",
+  "sitio_web": "https://home.iitd.ac.in",
+  "carreras": [
+    {
+      "nombre": "B.Tech. Computer Science and Engineering",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://home.iitd.ac.in/uploads/PROSPECTUS%202026-27%20English.pdf"
+    },
+    {
+      "nombre": "Data Science e IA (programa exacto por confirmar)",
+      "areas": [
+        "data-science",
+        "inteligencia-artificial"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://home.iitd.ac.in"
+    },
+    {
+      "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": null,
+      "duracion_anios": null,
+      "url": "https://home.iitd.ac.in"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 4000,
+      "fuente": "https://home.iitd.ac.in/uploads/PROSPECTUS%202026-27%20English.pdf",
+      "verificado_en": "2026-11-20",
+      "aproximado": true
+    },
+    "moneda": "USD",
+    "anio_academico": "2026-27",
+    "nota": "Prospecto 2026-27, tabla de matrícula por semestre: estudiantes extranjeros de B.Tech/Dual Degree de países no SAARC pagan US$2,000 por semestre (US$1,000 SAARC). Valor anual = 2 semestres x 2,000; la tabla es ambigua y no incluye otros cargos ni hostal. El nombre CSE no se leyó en el prospecto."
   },
-  {
-   "nombre": "Data Science e IA (programa exacto por confirmar)",
-   "areas": [
-    "data-science",
-    "inteligencia-artificial"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://home.iitd.ac.in"
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
   },
-  {
-   "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
-   "areas": [
-    "computer-engineering"
-   ],
-   "idioma": null,
-   "duracion_anios": null,
-   "url": "https://home.iitd.ac.in"
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 118,
+      "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
+      "verificado_en": "2026-11-20"
+    },
+    "especialidad": {
+      "sistema": "QS 2026 Computer Science",
+      "anio": 2026,
+      "posicion": 36,
+      "fuente": "https://www.topuniversities.com/university-subject-rankings",
+      "verificado_en": "2026-11-16"
+    }
+  },
+  "requisitos": {
+    "sat": {},
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": null,
+    "nota": "Según el prospecto 2026-27, el ingreso a B.Tech es por JEE (Main y Advanced). La ruta específica para extranjeros (DASA u otra) no se pudo confirmar en página oficial. Docencia en inglés; no se leyó un examen de inglés exigido."
+  },
+  "becas": [],
+  "fotos_busqueda": "Indian Institute of Technology Delhi campus",
+  "fotos": [
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-delhi/01.jpg",
+      "alt": "Campus de Indian Institute of Technology Delhi",
+      "autor": "Iitduser",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Ariel_view_of_campus.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-delhi/02.jpg",
+      "alt": "Campus de Indian Institute of Technology Delhi",
+      "autor": "RealZed",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Aravali_Hostel_1.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-delhi/03.jpg",
+      "alt": "Campus de Indian Institute of Technology Delhi",
+      "autor": "012harsh",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:012harsh_016.jpg"
+    },
+    {
+      "archivo": "assets/campus/indian-institute-of-technology-delhi/04.jpg",
+      "alt": "Campus de Indian Institute of Technology Delhi",
+      "autor": "Central Library, Indian Institute of Technology Delhi",
+      "licencia": "CC BY-SA 4.0",
+      "url_origen": "https://commons.wikimedia.org/wiki/File:Central_Library,_IITD_Academic_visit_20_Nov_2025_31.jpg"
+    }
+  ],
+  "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IIT%20Delhi.JPG",
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Ingreso a B.Tech por JEE; ruta para extranjeros guatemaltecos sin confirmar (cupo, examen)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se hallaron becas de pregrado para internacionales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cifra de matrícula en USD derivada de la tabla del prospecto; confirmar con la oficina académica."
+    }
+  ],
+  "sin_dato": {
+    "becas": "El prospecto solo muestra exenciones por ingreso familiar, SC/ST/PwD y 10% por mérito para estudiantes de la India; no se encontró beca de pregrado para extranjeros.",
+    "aceptacion.tasa_pct": "IIT Delhi no publica tasa de aceptación para extranjeros.",
+    "costo_anual.vida": "No se encontró cifra anual oficial."
   }
- ],
- "costo_anual": {
-  "matricula": {
-   "valor": 4000,
-   "fuente": "https://home.iitd.ac.in/uploads/PROSPECTUS%202026-27%20English.pdf",
-   "verificado_en": "2026-11-20",
-   "aproximado": true
-  },
-  "moneda": "USD",
-  "anio_academico": "2026-27",
-  "nota": "Prospecto 2026-27, tabla de matrícula por semestre: estudiantes extranjeros de B.Tech/Dual Degree de países no SAARC pagan US$2,000 por semestre (US$1,000 SAARC). Valor anual = 2 semestres x 2,000; la tabla es ambigua y no incluye otros cargos ni hostal. El nombre CSE no se leyó en el prospecto."
- },
- "aceptacion": {
-  "tasa_pct": {
-   "valor": null
-  },
-  "ambito": null
- },
- "rankings": {
-  "mundial": {
-   "sistema": "QS WUR",
-   "anio": 2027,
-   "posicion": 118,
-   "fuente": "https://xuanxiao.org/en/rankings/qs/world-university-rankings",
-   "verificado_en": "2026-11-20"
-  },
-  "especialidad": {
-   "sistema": "QS 2026 Computer Science",
-   "anio": 2026,
-   "posicion": 36,
-   "fuente": "https://www.topuniversities.com/university-subject-rankings",
-   "verificado_en": "2026-11-16"
-  }
- },
- "requisitos": {
-  "sat": {},
-  "ingles": {},
-  "gpa_referencia": null,
-  "tipo_admision": null,
-  "nota": "Según el prospecto 2026-27, el ingreso a B.Tech es por JEE (Main y Advanced). La ruta específica para extranjeros (DASA u otra) no se pudo confirmar en página oficial. Docencia en inglés; no se leyó un examen de inglés exigido."
- },
- "becas": [],
- "fotos_busqueda": "Indian Institute of Technology Delhi campus",
- "fotos": [],
- "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/IIT%20Delhi.JPG",
- "alertas": [
-  {
-   "nivel": "riesgo",
-   "texto": "Ingreso a B.Tech por JEE; ruta para extranjeros guatemaltecos sin confirmar (cupo, examen)."
-  },
-  {
-   "nivel": "riesgo",
-   "texto": "No se hallaron becas de pregrado para internacionales."
-  },
-  {
-   "nivel": "tomar-en-cuenta",
-   "texto": "Cifra de matrícula en USD derivada de la tabla del prospecto; confirmar con la oficina académica."
-  }
- ],
- "sin_dato": {
-  "becas": "El prospecto solo muestra exenciones por ingreso familiar, SC/ST/PwD y 10% por mérito para estudiantes de la India; no se encontró beca de pregrado para extranjeros.",
-  "aceptacion.tasa_pct": "IIT Delhi no publica tasa de aceptación para extranjeros.",
-  "costo_anual.vida": "No se encontró cifra anual oficial."
- }
 }
