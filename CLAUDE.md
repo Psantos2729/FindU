@@ -20,6 +20,7 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 - `deck.js` (mazo) usa `card.js`, `card.detail.js`, `gallery.js` y `swipe.js`.
 - `admission.js` es una función pura; sus pesos viven en `config/admission.config.js`.
 - `results.js` y `export.js` hacen la lista final y los archivos JSON y CSV.
+- `enlace.js` pasa los datos a otro aparato con un enlace `#importar=<respaldo comprimido>`; `main.js` lo revisa antes de arrancar.
 - `compare.js` (vista) y `compare.rows.js` (filas declarativas) arman el comparador de 2 o 3 universidades.
 - `checklist.js` (vista) y `checklist.items.js` (función pura que saca los pasos de los datos) hacen el checklist de aplicación.
 - `calendar.js` (vista), `calendar.items.js` (agrupa plazos, función pura) y `calendar.ics.js` (archivo para el calendario) hacen el calendario de plazos.

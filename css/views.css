@@ -66,6 +66,8 @@
 .resultado h3 { font-size: var(--t-l); }
 .resultado__admision strong { font-family: var(--fuente-titulo); }
 .resultados__exportar { margin: var(--e-6) 0 var(--e-3); }
+.resultados__pasar { margin-top: var(--e-6); padding-top: var(--e-5); border-top: 1px solid var(--linea); }
+.resultados__pasar h2 { margin: 0 0 var(--e-2); font-size: var(--t-l); }
 
 @media (min-width: 900px) {
   .mazo { max-width: 62rem; }

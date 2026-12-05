@@ -6,6 +6,7 @@ import { estimarAdmision } from './admission.js';
 import { costoAnual, aUSD } from './datos.js';
 import { SELLOS } from './card.js';
 import { aFila, exportarJSON, exportarCSV, exportarRespaldo, importarRespaldo } from './export.js';
+import { compartirEnlace } from './enlace.js';
 
 const ORDEN_VOTO = SELLOS.map((s) => s.voto); // me gusta, neutral, no me gustó
 
@@ -130,7 +131,15 @@ export async function montarResultados(contenedor) {
       el('input', { type: 'file', accept: 'application/json', class: 'oculto-visual', id: 'respaldo',
         onChange: alImportar })),
     el('p', { class: 'nota',
-      text: 'El respaldo incluye tu perfil, tus votos, el comparador y el checklist. Guárdalo para pasar la app a otro dispositivo.' }));
+      text: 'El respaldo incluye tu perfil, tus votos, el comparador y el checklist. Guárdalo para pasar la app a otro dispositivo.' }),
+    el('section', { class: 'resultados__pasar' },
+      el('h2', { text: 'Pasar a otro aparato' }),
+      el('p', { class: 'nota', text: 'Crea un enlace con tus datos adentro y mándatelo (por WhatsApp o correo). Ábrelo en el navegador donde usas la app, '
+        + 'Chrome o Safari, no dentro de WhatsApp: cada navegador guarda sus datos aparte. Te preguntará antes de reemplazar '
+        + 'lo que haya allá. El enlace lleva tu perfil, así que compártelo solo contigo.' }),
+      el('button', { type: 'button', class: 'boton',
+        onClick: () => compartirEnlace().catch(() => aviso('No se pudo crear el enlace en este navegador.', 5000)) },
+      'Crear enlace')));
   pintar();
   return null;
 }

@@ -12,6 +12,7 @@ import { montarPresupuesto } from './budget.js';
 import { montarBecas } from './becas.js';
 import { montarBrechas } from './brechas.js';
 import { montarInicio } from './home.js';
+import { revisarEnlace } from './enlace.js';
 
 /** Las vistas que dependen del perfil mandan al formulario si aún no existe. */
 function conPerfil(montar) {
@@ -31,5 +32,9 @@ registrar('calendario', conPerfil(montarCalendario));
 registrar('presupuesto', conPerfil(montarPresupuesto));
 registrar('becas', conPerfil(montarBecas));
 registrar('brechas', conPerfil(montarBrechas));
+// Un enlace "#importar=…" trae datos de otro aparato: se revisa antes de mostrar nada.
+window.addEventListener('hashchange', () => {
+  if (location.hash.startsWith('#importar=')) revisarEnlace().then(() => irA('inicio'));
+});
 iniciarMenu();
-iniciar();
+revisarEnlace().finally(iniciar);
