@@ -1,0 +1,31 @@
+/* Vista Inicio: progreso del mazo y una tarjeta por herramienta. */
+.inicio__mazo {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3);
+  margin: var(--e-4) 0 var(--e-5); padding: var(--e-4) var(--e-5);
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta);
+}
+.inicio__conteo { flex: 1 1 100%; margin: 0; font-size: var(--t-l); }
+.inicio__conteo strong { font-family: var(--fuente-titulo); font-size: var(--t-2xl); }
+.inicio__barra { flex: 1 1 100%; height: 8px; border-radius: 4px; background: var(--sobre-oscuro); overflow: hidden; }
+.inicio__barra span { display: block; height: 100%; background: var(--quetzal); }
+
+.inicio__tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: var(--e-4); }
+.inicio__tarjeta {
+  display: grid; align-content: start; gap: var(--e-2); padding: var(--e-4) var(--e-5);
+  background: var(--papel); border-radius: var(--radio-carta); box-shadow: var(--sombra-carta);
+  border-top: 6px solid var(--linea); color: var(--tinta); text-decoration: none;
+  transition: transform var(--mov-rapido);
+}
+.inicio__tarjeta:hover { transform: translateY(-2px); }
+.inicio__tarjeta:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.inicio__tarjeta--bien { border-top-color: var(--quetzal); }
+.inicio__tarjeta--aviso { border-top-color: var(--ambar); }
+.inicio__tarjeta--urgente { border-top-color: var(--carmesi); }
+
+.inicio__titulo { font-size: var(--t-s); font-weight: 700; color: var(--tinta-suave); }
+.inicio__dato { font-family: var(--fuente-titulo); font-size: var(--t-xl); font-weight: 700; line-height: 1.2; }
+.inicio__tarjeta--urgente .inicio__dato { color: var(--carmesi); }
+.inicio__detalle { font-size: var(--t-s); }
+.inicio__ir { margin-top: var(--e-1); font-size: var(--t-s); font-weight: 700; text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) { .inicio__tarjeta { transition: none; } }

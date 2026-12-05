@@ -1,4 +1,4 @@
-// Enrutador por hash: #perfil, #mazo, #resultados, #comparar, #checklist, #calendario,
+// Enrutador por hash (sin hash abre #inicio): #inicio, #perfil, #mazo, #resultados, #comparar, #checklist, #calendario,
 // #presupuesto, #becas, #brechas.
 
 const vistas = new Map();
@@ -15,8 +15,8 @@ export function irA(ruta) {
 }
 
 async function mostrar() {
-  const ruta = location.hash.slice(1) || 'mazo';
-  const montar = vistas.get(ruta) ?? vistas.get('mazo');
+  const ruta = location.hash.slice(1) || 'inicio';
+  const montar = vistas.get(ruta) ?? vistas.get('inicio');
   const contenedor = document.getElementById('vista');
 
   if (limpiarAnterior) limpiarAnterior();

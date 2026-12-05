@@ -10,6 +10,12 @@ App personal para descubrir universidades una carta a la vez y quedarte con una 
 
 Para apagarla, cierra la ventana negra. Necesita Python instalado; nada más.
 
+## Inicio
+
+Al abrir la app (o al tocar "Universidades" arriba) ves la portada: cuántas votaste y te
+gustaron, tu próximo plazo, cuántas caben en tu presupuesto, qué mejorar primero, cuánto
+llevas del checklist y tus becas. Cada tarjeta lleva a su herramienta.
+
 ## Cómo votar
 
 | Voto | Arrastrar | Teclado |

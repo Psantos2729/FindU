@@ -13,7 +13,8 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 
 ## Mapa rápido
 
-- `js/main.js` registra vistas; `router.js` cambia entre `#perfil`, `#mazo`, `#resultados`, `#comparar`, `#checklist`, `#calendario`, `#presupuesto`, `#becas`, `#brechas`.
+- `js/main.js` registra vistas; `router.js` cambia entre `#inicio` (portada por defecto), `#perfil`, `#mazo`, `#resultados`, `#comparar`, `#checklist`, `#calendario`, `#presupuesto`, `#becas`, `#brechas`.
+- `home.js` (vista) y `home.items.js` (resumen que reúne calendario, presupuesto, brechas, checklist y becas; función pura) hacen la portada.
 - `nav.js` abre y cierra el menú "Planear" de la cabecera, que agrupa las herramientas (estilos en `css/nav.css`).
 - `store.js` es lo único que toca localStorage. `loader.js` lee `data/`.
 - `deck.js` (mazo) usa `card.js`, `card.detail.js`, `gallery.js` y `swipe.js`.
