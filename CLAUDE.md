@@ -30,7 +30,7 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 - `tools/aplicar_extra.py` aplica promedio de referencia y costo de vida propio investigados.
 - `tools/aplicar_plazos.py` aplica plazos investigados (`--sumar` en segundas pasadas); los del país viven en `data/paises/<pais>.json`.
 - `tools/aplicar_paises.py` copia `data/paises/<pais>.json` (vida de referencia y becas de gobierno) a cada universidad.
-- Diseño: tokens en `css/tokens.css` (dirección "Expediente sellado").
+- Diseño: tokens en `css/tokens.css` (dirección "Escenario": fondo casi negro, un solo naranja `--acento`, títulos en Barlow Condensed en mayúsculas). Texto sobre naranja usa `--sobre-acento`; sobre fotos, `--sobre-foto`.
 
 ## Procedimiento: "crea un pack de universidades sobre <tema>"
 

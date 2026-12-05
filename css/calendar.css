@@ -31,8 +31,8 @@
   font-family: var(--fuente-titulo); font-size: var(--t-xl); font-weight: 700; line-height: 1;
 }
 .plazo__mes { margin-top: 2px; font-family: var(--fuente-texto); font-size: var(--t-xs); font-weight: 400; color: var(--tinta-suave); }
-.plazo--urgente .plazo__dia { background: var(--carmesi); color: var(--papel); }
-.plazo--urgente .plazo__mes { color: var(--papel); }
+.plazo--urgente .plazo__dia { background: var(--carmesi); color: var(--sobre-acento); }
+.plazo--urgente .plazo__mes { color: var(--sobre-acento); }
 
 .plazo__uni { font-weight: 700; }
 .plazo__uni > span { display: inline-block; white-space: nowrap; }

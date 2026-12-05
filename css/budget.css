@@ -11,7 +11,7 @@
 
 .gasto-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); margin: 0 0 var(--e-4); font-size: var(--t-xs); color: var(--tinta-suave); }
 .gasto-leyenda span { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-left: var(--e-2); }
-.gasto-leyenda__matricula { background: var(--tinta); }
+.gasto-leyenda__matricula { background: var(--acento); }
 .gasto-leyenda__vida { background: var(--tinta-suave); opacity: 0.55; }
 .gasto-leyenda__tope { width: 3px !important; height: 14px !important; background: var(--carmesi); }
 
@@ -35,6 +35,6 @@
 .gasto--incompleto .gasto__estado { background: var(--ambar-fondo); color: var(--ambar); }
 
 .gasto__barra { position: relative; display: flex; height: 12px; border-radius: 6px; background: var(--sobre); }
-.gasto__matricula { background: var(--tinta); border-radius: 6px 0 0 6px; }
+.gasto__matricula { background: var(--acento); border-radius: 6px 0 0 6px; }
 .gasto__vida { background: var(--tinta-suave); opacity: 0.55; }
 .gasto__tope { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1px; background: var(--carmesi); border-radius: 2px; }

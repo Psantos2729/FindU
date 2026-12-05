@@ -3,7 +3,7 @@
 .mazo__progreso { display: grid; gap: var(--e-1); }
 .mazo__conteo { font-size: var(--t-s); color: var(--tinta-suave); }
 .mazo__barra { height: 8px; border-radius: 4px; background: var(--sobre-oscuro); overflow: hidden; }
-.mazo__barra span { display: block; height: 100%; background: var(--tinta); transition: width var(--mov-medio); }
+.mazo__barra span { display: block; height: 100%; background: var(--acento); transition: width var(--mov-medio); }
 .mazo__escena { min-height: 20rem; }
 /* En móvil los votos quedan siempre a la vista, aunque la carta sea larga. */
 .mazo__controles {
@@ -23,20 +23,24 @@
   display: grid; justify-items: center; gap: 2px;
   min-height: 64px;
   padding: var(--e-2);
-  border: 2px solid currentColor; border-radius: var(--radio-control);
-  background: var(--papel);
-  font: inherit; font-weight: 700; font-size: var(--t-s);
+  border: 1px solid #3a3a3f; border-radius: var(--radio-control);
+  background: var(--papel); color: var(--tinta);
+  font: inherit; font-weight: 700; font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.12em;
   cursor: pointer;
-  transition: transform var(--mov-rapido), background var(--mov-rapido);
+  transition: transform 160ms var(--curva-respuesta), border-color 160ms ease, color 160ms ease;
 }
 .voto__icono { font-size: var(--t-xl); line-height: 1; }
-.voto:active { transform: scale(0.96); }
-.voto--gusta { color: var(--quetzal); }
-.voto--neutral { color: var(--ambar); }
-.voto--no { color: var(--carmesi); }
-.voto--gusta:hover { background: var(--quetzal-fondo); }
-.voto--neutral:hover { background: var(--ambar-fondo); }
-.voto--no:hover { background: var(--carmesi-fondo); }
+.voto:active { transform: scale(0.97); }
+@media (max-width: 480px) {
+  .voto { letter-spacing: 0; font-size: 0.7rem; }
+  .mazo__controles .boton { padding-inline: var(--e-4); font-size: var(--t-l); }
+  .mazo__deshacer-texto { display: none; } /* en el celular basta la flecha; el botón tiene aria-label */
+}
+/* Un solo acento: "Me gusta" va lleno en naranja; los otros dos, en línea fina. */
+.voto--gusta { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+@media (hover: hover) and (pointer: fine) {
+  .voto--neutral:hover, .voto--no:hover { border-color: var(--acento); color: var(--acento); }
+}
 
 /* Lista final */
 .resultados__faltan { margin-top: var(--e-2); }

@@ -12,7 +12,7 @@
   width: 9rem; background: var(--sobre);
   font-size: var(--t-s); color: var(--tinta-suave);
 }
-.comparar thead th, .comparar thead td { background: var(--tinta); color: var(--papel); }
+.comparar thead th, .comparar thead td { background: var(--sobre-oscuro); color: var(--tinta); }
 .comparar thead td { position: sticky; left: 0; z-index: 1; width: 9rem; }
 @media (max-width: 600px) { .comparar thead td, .comparar tbody th { width: 6.5rem; } }
 
@@ -33,7 +33,7 @@
 .comparar__mejor { background: var(--quetzal-fondo); }
 .comparar__marca {
   display: inline-block; margin-top: var(--e-1); padding: 0 var(--e-2);
-  border-radius: 999px; background: var(--quetzal); color: var(--papel);
+  border-radius: 999px; background: var(--quetzal); color: var(--sobre-acento);
   font-size: var(--t-xs); font-weight: 700;
 }
 

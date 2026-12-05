@@ -3,7 +3,7 @@
 
 .brechas__prioridades {
   padding: var(--e-4) var(--e-5); border-radius: var(--radio-carta);
-  background: var(--tinta); color: var(--papel);
+  background: var(--papel); color: var(--tinta); border: 1px solid var(--acento);
 }
 .brechas__prioridades h2 { margin: 0 0 var(--e-2); font-size: var(--t-l); }
 .brechas__prioridades ol { margin: 0; padding-left: var(--e-5); display: grid; gap: var(--e-2); }

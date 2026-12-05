@@ -53,11 +53,11 @@
   background: var(--papel);
 }
 .opcion input:checked + span {
-  border-color: var(--tinta);
-  background: var(--tinta);
-  color: var(--papel);
+  border-color: var(--acento);
+  background: var(--acento);
+  color: var(--sobre-acento);
 }
-.opcion input:focus-visible + span { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.opcion input:focus-visible + span { outline: 2px solid var(--acento); outline-offset: 3px; }
 
 .perfil details { margin-bottom: var(--e-5); }
 .perfil summary {

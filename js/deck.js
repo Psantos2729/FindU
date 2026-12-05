@@ -58,7 +58,7 @@ export async function montarMazo(contenedor) {
   }
   const escena = el('div', { class: 'mazo__escena' });
   const botonDeshacer = el('button', { type: 'button', class: 'boton boton--secundario',
-    'aria-label': 'Deshacer el último voto', onClick: deshacer }, '↶ Deshacer');
+    'aria-label': 'Deshacer el último voto', onClick: deshacer }, '↶', el('span', { class: 'mazo__deshacer-texto', text: ' Deshacer' }));
   const botones = el('div', { class: 'mazo__acciones' },
     [...SELLOS].reverse().map((s) => el('button', { type: 'button', class: `voto voto--${s.voto}`,
       onClick: () => votar(s.voto) },

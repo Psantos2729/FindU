@@ -1,8 +1,20 @@
-/* Tokens de diseño: dirección visual "Expediente sellado". */
+/* Tokens de diseño: dirección visual "Escenario" (fondo casi negro, un solo naranja, títulos condensados). */
 @font-face {
   font-family: "Bricolage Grotesque";
   src: url("../assets/fonts/bricolage-grotesque.woff2") format("woff2");
   font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/barlow-condensed-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/barlow-condensed-700.woff2") format("woff2");
+  font-weight: 700 800;
   font-display: swap;
 }
 @font-face {
@@ -20,21 +32,25 @@
 
 :root {
   /* Color */
-  --tinta: #1b2350;
-  --tinta-suave: #4a5380;
-  --sobre: #e7eaf4;
-  --sobre-oscuro: #d5daea;
-  --papel: #ffffff;
-  --linea: #c3c9de;
-  --quetzal: #0b7f63;
-  --ambar: #8f5b00;
-  --carmesi: #b8283f;
-  --quetzal-fondo: #e2f3ee;
-  --ambar-fondo: #f8eed9;
-  --carmesi-fondo: #fae6e9;
+  /* Los nombres vienen del tema claro anterior: --tinta es el texto, --papel las superficies, --sobre el fondo. */
+  --tinta: #ececec;
+  --tinta-suave: #9c9ca3;
+  --sobre: #0d0d0e;
+  --sobre-oscuro: #242427;
+  --papel: #151517;
+  --linea: #2c2c30;
+  --acento: #ff6a2b;
+  --sobre-acento: #0d0d0e; /* texto sobre el naranja */
+  --sobre-foto: #ffffff;   /* texto sobre fotos */
+  --quetzal: #3ecf8e;
+  --ambar: #ffb020;
+  --carmesi: #ff5a5f;
+  --quetzal-fondo: #10241b;
+  --ambar-fondo: #2a1f0c;
+  --carmesi-fondo: #2b1214;
 
   /* Tipografía (escala 1.25) */
-  --fuente-titulo: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --fuente-titulo: "Barlow Condensed", "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
   --fuente-texto: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --t-xs: 0.8rem;
   --t-s: 0.9rem;
@@ -54,11 +70,12 @@
   --e-7: 3rem;
 
   /* Forma y movimiento */
-  --radio-carta: 18px;
-  --radio-control: 10px;
-  --sombra-carta: 0 1px 0 var(--linea), 0 18px 40px -18px rgba(27, 35, 80, 0.45);
+  --radio-carta: 8px;
+  --radio-control: 4px;
+  --sombra-carta: 0 0 0 1px var(--linea), 0 24px 48px -24px rgba(0, 0, 0, 0.8);
   --mov-rapido: 140ms;
   --mov-medio: 260ms;
   --curva-golpe: cubic-bezier(0.2, 1.4, 0.4, 1);
   --curva-salida: cubic-bezier(0.4, 0, 0.9, 0.4);
+  --curva-respuesta: cubic-bezier(0.23, 1, 0.32, 1); /* ease-out fuerte para tocar y aparecer */
 }
