@@ -96,6 +96,6 @@ export function prioridades({ ingles, sat, promedio, idiomas, presupuesto }, tot
   for (const { idioma, unis } of idiomas) {
     lista.push({ peso: unis.length, texto: `Certifica ${idioma}: lo necesitas en ${unis.length === 1 ? unis[0].nombre : `${unis.length} universidades`}.` });
   }
-  if (presupuesto.length) lista.push({ peso: presupuesto.length, texto: `Busca beca o más fondos: ${presupuesto.length} pasan tu presupuesto.` });
+  if (presupuesto.length) lista.push({ peso: presupuesto.length, texto: `Busca beca o más fondos: ${presupuesto.length} ${presupuesto.length === 1 ? 'pasa' : 'pasan'} tu presupuesto.` });
   return lista.sort((a, b) => b.peso - a.peso).map((p) => p.texto);
 }
