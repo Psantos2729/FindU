@@ -30,7 +30,10 @@ function tarjetas(r) {
     lista.push(tarjeta({ titulo: 'Próximo plazo', dato: 'Sin fechas confirmadas',
       detalle: 'Revisa las fechas por confirmar.', enlace: '#calendario', texto: 'Ver calendario' }));
   }
-  lista.push(r.presupuesto
+  if (r.presupuesto && !r.presupuesto.conCosto) {
+    lista.push(tarjeta({ titulo: 'Presupuesto', dato: 'Sin costo completo',
+      detalle: 'Ninguna de tus universidades publica matrícula y costo de vida a la vez.', enlace: '#presupuesto', texto: 'Ver presupuesto' }));
+  } else lista.push(r.presupuesto
     ? tarjeta({ titulo: 'Presupuesto', dato: `${r.presupuesto.alcanzan} de ${r.presupuesto.conCosto} alcanzan`,
       detalle: 'Entre las que tienen costo completo publicado.', enlace: '#presupuesto', texto: 'Ver presupuesto',
       tono: r.presupuesto.alcanzan ? 'bien' : 'aviso' })

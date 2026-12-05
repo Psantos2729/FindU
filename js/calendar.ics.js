@@ -10,6 +10,19 @@ function diaSiguiente(iso) {
   return fecha.toISOString().slice(0, 10);
 }
 
+// RFC 5545: una línea no pasa de 75 bytes; lo que sigue va en otra línea que empieza con espacio.
+function plegar(linea) {
+  const bytes = (s) => new TextEncoder().encode(s).length;
+  const partes = [];
+  let actual = '';
+  for (const c of linea) {
+    if (bytes(actual + c) > (partes.length ? 74 : 75)) { partes.push(actual); actual = ''; }
+    actual += c;
+  }
+  partes.push(actual);
+  return partes.join('\r\n ');
+}
+
 /** @param {object[]} plazos con `uni`, `nombre`, `fecha`, `fuente` */
 export function aICS(plazos) {
   const sello = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
@@ -25,5 +38,5 @@ export function aICS(plazos) {
     'END:VEVENT',
   ]);
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Universidades//Plazos//ES', 'CALSCALE:GREGORIAN',
-    ...eventos, 'END:VCALENDAR'].join('\r\n') + '\r\n';
+    ...eventos, 'END:VCALENDAR'].map(plegar).join('\r\n') + '\r\n';
 }
