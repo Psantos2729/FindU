@@ -20,9 +20,9 @@ llevas del checklist y tus becas. Cada tarjeta lleva a su herramienta.
 
 | Voto | Arrastrar | Teclado |
 |---|---|---|
-| 👍 Me gusta | derecha | → |
-| 😐 Neutral | abajo | ↓ |
-| 👎 No me gustó | izquierda | ← |
+| Me gusta | derecha | → |
+| Neutral | abajo | ↓ |
+| No me gustó | izquierda | ← |
 | Deshacer | botón | Z |
 
 Arriba del mazo eliges qué grupo de universidades ver. Las cartas pueden traer avisos de

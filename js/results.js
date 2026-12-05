@@ -88,7 +88,7 @@ export async function montarResultados(contenedor) {
     grupos.replaceChildren(...SELLOS.map((sello) => {
       const delGrupo = items.filter((item) => item.voto === sello.voto);
       return el('section', { class: `grupo grupo--${sello.voto}` },
-        el('h2', { text: `${sello.icono} ${sello.texto} (${delGrupo.length})` }),
+        el('h2', { text: `${sello.texto} (${delGrupo.length})` }),
         delGrupo.length
           ? el('ol', { class: 'grupo__lista' }, delGrupo.map((item) => fila(item, cambio)))
           : el('p', { class: 'nota', text: 'Ninguna aquí.' }));

@@ -5,10 +5,11 @@ import { estimarAdmision } from './admission.js';
 import { crearDetalle, crearAlertas } from './card.detail.js';
 import { valor, razonSinDato, costoAnual, aUSD, carrerasDeInteres, esAproximado, enlaceFotos } from './datos.js';
 
+// `icono` es la flecha del gesto y de la tecla que da ese voto.
 export const SELLOS = [
-  { voto: 'gusta', texto: 'Me gusta', icono: '👍' },
-  { voto: 'neutral', texto: 'Neutral', icono: '😐' },
-  { voto: 'no', texto: 'No me gustó', icono: '👎' },
+  { voto: 'gusta', texto: 'Me gusta', icono: '→' },
+  { voto: 'neutral', texto: 'Neutral', icono: '↓' },
+  { voto: 'no', texto: 'No me gustó', icono: '←' },
 ];
 
 /** Un dato de la ficha. Si no hay valor muestra "Sin dato" y su razón. */

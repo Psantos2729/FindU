@@ -55,9 +55,9 @@ function selectorAgregar(universidades, decisiones, elegidas, alAgregar) {
     return el('p', { class: 'nota' }, 'Vota universidades en el ', el('a', { href: '#mazo', text: 'mazo' }),
       ' para poder compararlas.');
   }
-  const icono = Object.fromEntries(SELLOS.map((s) => [s.voto, s.icono]));
+  const texto = Object.fromEntries(SELLOS.map((s) => [s.voto, s.texto]));
   const select = el('select', { id: 'comparar-agregar' },
-    opciones.map((u) => el('option', { value: u.id, text: `${icono[decisiones[u.id].voto]} ${u.nombre}` })));
+    opciones.map((u) => el('option', { value: u.id, text: `${u.nombre} (${texto[decisiones[u.id].voto]})` })));
   return el('div', { class: 'comparar__agregar filtro' },
     el('label', { for: 'comparar-agregar', text: 'Agregar universidad' }),
     el('div', { class: 'fila-botones' }, select,
