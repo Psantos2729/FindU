@@ -1,0 +1,31 @@
+/* Menú "Planear" de la cabecera: agrupa las herramientas para que la barra quepa en una línea. */
+.cabecera__nav { align-items: center; }
+.cabecera__menu { position: relative; }
+.cabecera__menu > summary {
+  display: flex; align-items: center; gap: var(--e-1);
+  padding: var(--e-2) var(--e-3); border-radius: var(--radio-control);
+  font-size: var(--t-s); cursor: pointer; list-style: none; white-space: nowrap;
+}
+.cabecera__menu > summary::-webkit-details-marker { display: none; }
+.cabecera__menu > summary::after { content: "▾"; font-size: var(--t-xs); transition: transform var(--mov-rapido); }
+.cabecera__menu[open] > summary::after { transform: rotate(180deg); }
+.cabecera__menu > summary:hover, .cabecera__menu[open] > summary { background: rgba(255, 255, 255, 0.12); }
+/* Si la vista actual es una herramienta, el menú se marca como la pestaña activa. */
+.cabecera__menu:has(a[aria-current="page"]) > summary { background: var(--papel); color: var(--tinta); }
+
+.cabecera__opciones {
+  position: absolute; right: 0; top: calc(100% + var(--e-1)); z-index: 20;
+  display: grid; min-width: 15rem; padding: var(--e-2);
+  background: var(--papel); color: var(--tinta);
+  border-radius: var(--radio-control); box-shadow: var(--sombra-carta);
+}
+.cabecera__nav .cabecera__opciones a {
+  display: grid; padding: var(--e-2) var(--e-3); font-weight: 700; white-space: normal;
+}
+.cabecera__opciones small { font-weight: 400; font-size: var(--t-xs); color: var(--tinta-suave); }
+.cabecera__nav .cabecera__opciones a:hover { background: var(--sobre); }
+.cabecera__nav .cabecera__opciones a[aria-current="page"] { background: var(--tinta); color: var(--papel); }
+.cabecera__opciones a[aria-current="page"] small { color: var(--sobre-oscuro); }
+.cabecera__opciones :focus-visible { outline-color: var(--tinta); }
+
+@media (prefers-reduced-motion: reduce) { .cabecera__menu > summary::after { transition: none; } }

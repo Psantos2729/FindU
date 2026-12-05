@@ -1,5 +1,6 @@
 // Arranque: registra las vistas y enciende el enrutador.
 import { registrar, iniciar, irA } from './router.js';
+import { iniciarMenu } from './nav.js';
 import { leerPerfil } from './store.js';
 import { montarPerfil } from './profile.js';
 import { montarMazo } from './deck.js';
@@ -28,4 +29,5 @@ registrar('calendario', conPerfil(montarCalendario));
 registrar('presupuesto', conPerfil(montarPresupuesto));
 registrar('becas', conPerfil(montarBecas));
 registrar('brechas', conPerfil(montarBrechas));
+iniciarMenu();
 iniciar();

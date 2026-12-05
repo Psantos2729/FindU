@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="css/budget.css">
   <link rel="stylesheet" href="css/becas.css">
   <link rel="stylesheet" href="css/brechas.css">
+  <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>
   <header class="cabecera">
@@ -23,12 +24,17 @@
     <nav class="cabecera__nav" aria-label="Secciones">
       <a href="#mazo" data-ruta="mazo">Mazo</a>
       <a href="#resultados" data-ruta="resultados">Lista final</a>
-      <a href="#comparar" data-ruta="comparar">Comparar</a>
-      <a href="#checklist" data-ruta="checklist">Checklist</a>
-      <a href="#calendario" data-ruta="calendario">Calendario</a>
-      <a href="#presupuesto" data-ruta="presupuesto">Presupuesto</a>
-      <a href="#becas" data-ruta="becas">Becas</a>
-      <a href="#brechas" data-ruta="brechas">Brechas</a>
+      <details class="cabecera__menu">
+        <summary>Planear</summary>
+        <div class="cabecera__opciones">
+          <a href="#comparar" data-ruta="comparar">Comparar<small>2 o 3 lado a lado</small></a>
+          <a href="#checklist" data-ruta="checklist">Checklist<small>Pasos para aplicar</small></a>
+          <a href="#calendario" data-ruta="calendario">Calendario<small>Plazos y cierres</small></a>
+          <a href="#presupuesto" data-ruta="presupuesto">Presupuesto<small>Costo frente a lo que tienes</small></a>
+          <a href="#becas" data-ruta="becas">Becas<small>Programas y dónde sirven</small></a>
+          <a href="#brechas" data-ruta="brechas">Brechas<small>Qué te falta mejorar</small></a>
+        </div>
+      </details>
       <a href="#perfil" data-ruta="perfil">Perfil</a>
     </nav>
   </header>

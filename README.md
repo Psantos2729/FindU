@@ -22,6 +22,11 @@ Para apagarla, cierra la ventana negra. Necesita Python instalado; nada más.
 Arriba del mazo eliges qué grupo de universidades ver. Las cartas pueden traer avisos de
 "Riesgo" o "Tomar en cuenta", y las cifras con "≈" vienen de fuentes no oficiales.
 
+## Planear
+
+Comparar, Checklist, Calendario, Presupuesto, Becas y Brechas están en el menú "Planear"
+de la barra de arriba.
+
 ## Comparar
 
 En "Lista final" toca "Comparar" en 2 o 3 universidades y abre la pestaña "Comparar". Las
