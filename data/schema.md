@@ -79,7 +79,8 @@ universidad con `"origen": "pais"` en `costo_anual.vida`, `becas[]` y `alertas[]
 propia de la universidad siempre gana. Se puede volver a correr sin duplicar.
 
 Claves usadas en `sin_dato`: `costo_anual`, `costo_anual.vida`, `aceptacion.tasa_pct`,
-`rankings.mundial`, `rankings.especialidad`, `becas`, `plazos`.
+`rankings.mundial`, `rankings.especialidad`, `becas`, `plazos`,
+`requisitos.gpa_referencia`.
 
 ## Validación
 

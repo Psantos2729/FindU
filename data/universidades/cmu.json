@@ -34,7 +34,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula universitaria de pregrado, igual para todos los estudiantes (no hay tarifa distinta para internacionales ni para School of Computer Science); 969 USD por unidad. No incluye cuotas, vivienda ni comida."
+    "nota": "Matrícula universitaria de pregrado, igual para todos los estudiantes (no hay tarifa distinta para internacionales ni para School of Computer Science); 969 USD por unidad. No incluye cuotas, vivienda ni comida.",
+    "vida": {
+      "valor": 21950,
+      "fuente": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: primer año residente: vivienda 11,700 + comida 7,950 + personales 1,300 + libros 1,000"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -77,7 +83,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.97,
+      "escala": 4,
+      "fuente": "https://www.cmu.edu/ira/CDS/pdf/cds_2026-27/cds_2026_c-first-year-first-time-admission.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "promedio de matriculados, CDS 2026-27 C12 (el CDS 2025-26 decía 3.89); no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": "El rango de SAT se armó sumando los rangos por sección, así que es aproximado."
   },
@@ -117,8 +129,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

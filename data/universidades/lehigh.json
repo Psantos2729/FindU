@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matricula de pregrado a tiempo completo (USD 34,710 por semestre); misma tarifa para todos los estudiantes. Cargo extra de ingenieria y ciencias de USD 910 al ano para algunas carreras. La estimacion de gastos para internacionales sube a USD 72,159 con cuotas."
+    "nota": "Matricula de pregrado a tiempo completo (USD 34,710 por semestre); misma tarifa para todos los estudiantes. Cargo extra de ingenieria y ciencias de USD 910 al ano para algunas carreras. La estimacion de gastos para internacionales sube a USD 72,159 con cuotas.",
+    "vida": {
+      "valor": 19230,
+      "fuente": "https://catalog.lehigh.edu/informationofgeneralinterest/costofattendance/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: solo vivienda 11,470 (categoría I) + comida 7,760 (plan 240/220 bloques); el costo oficial no desglosa libros ni personales (cuota opcional de materiales 780 y estimado internacional de incidentales 2,500 no incluidos)"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -101,7 +107,7 @@
   "sin_dato": {
     "rankings.especialidad": "No se pudo verificar su posición en QS Computer Science 2026",
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 de Lehigh reporta 0% en C11 y deja C12 vacío; no publica GPA"
   },
   "plazos": [
     {

@@ -147,6 +147,24 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "UdeM no publica tasa de aceptación para el bachillerato en informática; se buscó en la página del programa y en admission.umontreal.ca.",
-    "plazos": "No se halló fecha oficial de otoño 2027 para el Baccalauréat en informatique; la página del programa muestra 'Admission automne 2027 en cours' sin plazo accesible, y otra mención general da 1 feb 2026 para candidatos de fuera de Quebec (ciclo anterior). La beca de exención no publica fecha propia."
-  }
+    "requisitos.gpa_referencia": "Solo hay mínimo de admisibilidad: cote R mínima 25 (escala cote R, no porcentaje) en la página oficial; no se halló cote R promedio admitida de informatique ni equivalente en %."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud, baccalauréat en informatique (candidatos de fuera de Quebec)",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "fuente": "http://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Prueba de francés requerida",
+      "fecha": "2027-02-15",
+      "ingreso": "otoño 2027",
+      "fuente": "http://admission.umontreal.ca/programmes/baccalaureat-en-informatique/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

@@ -135,5 +135,25 @@
   "sin_dato": {
     "becas": "NTNU indica que no ofrece becas ni apoyo financiero para estudiantes de pregrado.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; el ingreso es por notas vía Samordna Opptak."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud vía Samordna opptak (sin año publicado)",
+      "fecha": "2027-02-01",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://www.ntnu.no/studier/opptak/grunnstudier",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud de bachelor, incluye educación extranjera (sin año publicado)",
+      "fecha": "2027-04-15",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://www.ntnu.no/studier/opptak/grunnstudier",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

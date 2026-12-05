@@ -154,8 +154,7 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn.",
-    "plazos": "No se encontró una fecha de cierre publicada."
+    "aceptacion.tasa_pct": "USTC no publica tasa de aceptación para estudiantes internacionales; se buscó en la guía de admisión y el FAQ de ic.ustc.edu.cn."
   },
   "plazos": [
     {
@@ -174,6 +173,22 @@
       "ingreso": "septiembre 2026",
       "referencia": true,
       "fuente": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura solicitud en línea de pregrado internacional",
+      "fecha": "2026-10-25",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud en línea de pregrado internacional",
+      "fecha": "2027-03-31",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://ic.ustc.edu.cn/?abroad=4801",
       "verificado_en": "2026-12-04"
     }
   ]

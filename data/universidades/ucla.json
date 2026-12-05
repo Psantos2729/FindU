@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Suma de matrícula sistémica UC USD 14,202 (cohorte que ingresa en 2026-27) más matrícula suplementaria para no residentes USD 39,270. No incluye Student Services Fee (USD 1,386) ni cuotas del campus. Los montos pueden cambiar."
+    "nota": "Suma de matrícula sistémica UC USD 14,202 (cohorte que ingresa en 2026-27) más matrícula suplementaria para no residentes USD 39,270. No incluye Student Services Fee (USD 1,386) ni cuotas del campus. Los montos pueden cambiar.",
+    "vida": {
+      "valor": 24216,
+      "fuente": "https://financialaid.ucla.edu/go/coa",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: en campus, nuevos: vivienda 12,299 + comida 7,568 + personales 2,761 + libros 1,588"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -66,7 +72,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.94,
+      "escala": 4,
+      "fuente": "https://apb.ucla.edu/file/d1ab04b3-ee89-4cf2-9124-8dc0471b5e5a",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -98,8 +110,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

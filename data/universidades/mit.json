@@ -34,7 +34,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula anual de pregrado; la misma para todos los estudiantes. Costo total de asistencia reportado: USD 92,760."
+    "nota": "Matrícula anual de pregrado; la misma para todos los estudiantes. Costo total de asistencia reportado: USD 92,760.",
+    "vida": {
+      "valor": 25620,
+      "fuente": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/annual-student-budget/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda 14,090 (doble más cara) + comida 8,104 (plan más caro) + personales 2,496 + libros 930"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -121,7 +127,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 de MIT reporta el promedio de GPA como N/Av; MIT no publica GPA"
   },
   "plazos": [
     {

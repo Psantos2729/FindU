@@ -24,7 +24,14 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Columbia College; $36,400 por semestre. Cargo adicional para internacionales de USD 170 por semestre (International Services Charge, ciclo 2025-26). Mismo monto para todos los estudiantes, sin tarifa distinta por nacionalidad."
+    "nota": "Columbia College; $36,400 por semestre. Cargo adicional para internacionales de USD 170 por semestre (International Services Charge, ciclo 2025-26). Mismo monto para todos los estudiantes, sin tarifa distinta por nacionalidad.",
+    "vida": {
+      "valor": 22814,
+      "fuente": "https://undergrad.admissions.columbia.edu/affordability/cost",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda 12,522 + comida 7,128 + personales 1,844 + libros 1,320 (presupuesto de admisiones de pregrado)",
+      "aproximado": true
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -107,7 +114,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 C12 reporta 4.25, que excede la escala 4.0 (mezcla escalas y ponderados; solo 72.2% con escala 4.0); no hay promedio no ponderado en escala 4.0"
   },
   "plazos": [
     {

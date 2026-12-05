@@ -140,5 +140,25 @@
   "sin_dato": {
     "becas": "No se encontraron becas de pregrado para estudiantes no UE/EEE en las páginas revisadas; el Quota Scheme no se verificó.",
     "aceptacion.tasa_pct": "UiO no publica tasa de aceptación para este programa; se buscó en uio.no y en hkdir/samordna opptak sin cifra."
-  }
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura del portal de solicitud (sin año en la página)",
+      "fecha": "2026-10-15",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud sin noruego, Technology Systems (sin año en la página)",
+      "fecha": "2026-12-01",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

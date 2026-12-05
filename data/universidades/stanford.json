@@ -34,7 +34,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula completa de pregrado, congelada para 2026-27 (misma para internacionales). Room and board estándar sube a 22.944 USD (no incluido)."
+    "nota": "Matrícula completa de pregrado, congelada para 2026-27 (misma para internacionales). Room and board estándar sube a 22.944 USD (no incluido).",
+    "vida": {
+      "valor": 27204,
+      "fuente": "https://financialaid.stanford.edu/undergrad/budget/index.html",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda y comida 22,944 + personales 3,405 + libros 855"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -77,7 +83,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.94,
+      "escala": 4,
+      "fuente": "https://drive.google.com/file/d/1GIPKgVj1d86dkmLkHI_mZVCk_iY6kiCp/view?usp=sharing",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; solo 69.6% reportó GPA; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -121,8 +133,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

@@ -162,7 +162,26 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa.",
-    "plazos": "Sin plazo oficial 2027 para UIPDB. Un sitio de terceros (wentchina.com) da 2026-12-01 a 2027-02-26 para pregrado en chino, que no aplica con certeza a UIPDB. Folleto oficial UIPDB 2027 no hallado en iso.fudan.edu.cn."
-  }
+    "aceptacion.tasa_pct": "Fudan no publica tasa de aceptación para este programa."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud de pregrado (fase 1)",
+      "fecha": "2026-12-01",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/fudan-university-international-admission-2027/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud de pregrado (fase 1)",
+      "fecha": "2027-02-26",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/fudan-university-international-admission-2027/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

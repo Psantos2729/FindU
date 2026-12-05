@@ -133,5 +133,25 @@
     "tipo_admision": "holistica",
     "nota": "Las solicitudes no-UE abren el 1 nov. 2026 con admisión continua (rolling). El prospecto internacional menciona SAT/ACT, IB, A-levels y AP, pero no el Bachillerato latinoamericano."
   },
-  "fotos_busqueda": "Trinity College Dublin Campanile"
+  "fotos_busqueda": "Trinity College Dublin Campanile",
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Plazo prioritario no UE (sin año publicado)",
+      "fecha": "2027-02-01",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://www.tcd.ie/study/international/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre final no UE (sin año publicado)",
+      "fecha": "2027-06-30",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://www.tcd.ie/study/international/how-to-apply/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

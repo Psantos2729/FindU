@@ -144,6 +144,6 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "no publicada",
-    "plazos": "No se encontró fecha oficial 2027. Solo aparecen datos de terceros (applyforchina: 15 mayo 2026; admitchina: '20 de abril' sin año), no verificables."
+    "plazos": "Sin fecha oficial 2027; el sitio oficial bloqueó la lectura (HTTP 412). Solo datos de terceros."
   }
 }

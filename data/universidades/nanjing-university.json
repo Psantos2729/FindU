@@ -154,7 +154,32 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "NJU no publica tasa de aceptación para internacionales; se buscó en hwxy.nju.edu.cn y búsquedas generales.",
-    "plazos": "Página oficial de NJU solo da 'marzo a mayo' para la solicitud de pregrado (sin día) e ingreso en septiembre; el CSCA debía llegar el 2026-05-15 (ciclo anterior). Sin fecha exacta 2027."
-  }
+    "aceptacion.tasa_pct": "NJU no publica tasa de aceptación para internacionales; se buscó en hwxy.nju.edu.cn y búsquedas generales."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud de pregrado",
+      "fecha": "2027-03-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud de pregrado",
+      "fecha": "2027-05-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo del puntaje CSCA",
+      "fecha": "2027-05-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

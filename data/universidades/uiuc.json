@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Tarifa internacional garantizada de Grainger Engineering (incluye Computer Science) para quien entra de verano 2026 a primavera 2027. Es solo matrícula; las cuotas obligatorias son aparte (una página de otro programa Grainger muestra unos US$5.182)."
+    "nota": "Tarifa internacional garantizada de Grainger Engineering (incluye Computer Science) para quien entra de verano 2026 a primavera 2027. Es solo matrícula; las cuotas obligatorias son aparte (una página de otro programa Grainger muestra unos US$5.182).",
+    "vida": {
+      "valor": 19898,
+      "fuente": "https://www.admissions.illinois.edu/invest/tuition",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda y comida 15,858 + otros gastos 2,840 (no residente) + libros 1,200; residente: otros 2,500 (total 19,558)"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -112,7 +118,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 de UIUC deja C12 sin llenar; no publica GPA"
   },
   "plazos": [
     {

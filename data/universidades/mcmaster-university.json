@@ -76,7 +76,14 @@
       "fuente": "https://collegedunia.com/canada/university/40-mcmaster-university-hamilton/bachelor-of-science-bs-computer-science-3562",
       "verificado_en": "2026-12-04"
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 92,
+      "escala": 100,
+      "fuente": "https://uniscope.ca/mcmaster-university/computer-science-i/chances",
+      "verificado_en": "2026-12-04",
+      "nota": "Sin cifra oficial hallada (OUInfo bloqueó la consulta). Uniscope (datos autorreportados) da ~92% competitivo, admitidos 92-94.3%. No oficial.",
+      "aproximado": true
+    },
     "tipo_admision": "numerica",
     "nota": "Promedio de admisión por programa. Plazo de solicitud 15 enero 2027, suplemento 28 enero 2027 y documentos 1 abril 2027 (fuente no oficial: uni2study). Reconocimiento del bachillerato guatemalteco no verificado. Cifras de un agregador; confirmar en el sitio de McMaster."
   },

@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Tuition no residente: USD 21,133 por semestre x 2. Cuotas obligatorias aparte: USD 910 por semestre (1,820 al año). Juniors y seniors en Computer Science pagan un diferencial de USD 1,687.50 por semestre. Seguro de salud obligatorio (USD 2,939) si no se presenta otro."
+    "nota": "Tuition no residente: USD 21,133 por semestre x 2. Cuotas obligatorias aparte: USD 910 por semestre (1,820 al año). Juniors y seniors en Computer Science pagan un diferencial de USD 1,687.50 por semestre. Seguro de salud obligatorio (USD 2,939) si no se presenta otro.",
+    "vida": {
+      "valor": 19920,
+      "fuente": "https://financialaid.umd.edu/resources-policies/cost-attendance",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda en campus 10,290 + plan de comidas promedio 7,180 + personales 1,200 + libros 1,250"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -108,7 +114,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "UMD publica GPA ponderado (alrededor de 4.4, fuente no clara), no el no ponderado en escala 4.0; no se halló el CDS 2025-26"
   },
   "plazos": [
     {

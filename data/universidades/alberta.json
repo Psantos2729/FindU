@@ -77,7 +77,13 @@
       "fuente": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf",
       "verificado_en": "2026-11-14"
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 85,
+      "escala": 100,
+      "fuente": "https://www.ualberta.ca/en/admissions/how-to-apply/admission-requirements/competitive-requirements",
+      "verificado_en": "2026-12-04",
+      "nota": "Facultad de Ciencias (contiene Computing Science): la universidad publica solo tendencia de 3 ciclos, 'mid 80s to low 90s'; se usa el límite inferior (mid 80s = 85). No hay cifra específica de Computing Science."
+    },
     "tipo_admision": null,
     "nota": "Inglés: TOEFL iBT 4.5 (escala nueva, sin sección menor a 4.5), IELTS 6.5 o Duolingo 120."
   },

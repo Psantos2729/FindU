@@ -164,7 +164,8 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No solicitada en este lote."
+    "costo_anual": "No solicitada en este lote.",
+    "requisitos.gpa_referencia": "UBC no publica promedio de admisión para Business and Computer Science (BUCS); solo dice que el promedio requerido es mayor que el mínimo universitario (2.50/4.0) y que se decide por promedio más Personal Profile. Uniscope (no oficial) da ~93% para BCom general."
   },
   "plazos": [
     {

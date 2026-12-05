@@ -75,7 +75,13 @@
       "fuente": "https://www.ucalgary.ca/future-students/undergraduate/admissions/how-to-apply/english-language-requirements",
       "verificado_en": "2026-12-04"
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 79.6,
+      "escala": 100,
+      "fuente": "https://discover.ucalgary.ca/ug_admissions/admission_averages.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "Promedio de admisión Fall 2026 para Computer Science (Ciencias) en el documento oficial 'admission averages'; el promedio final no baja más de 3-5% de ese valor."
+    },
     "tipo_admision": "numerica",
     "nota": "Admisión por notas de secundaria; la lista de requisitos por país (incluye Guatemala) está en un selector interactivo que no se pudo leer. El inglés se puede probar con examen o con 3 años de secundaria en un colegio acreditado en inglés."
   },

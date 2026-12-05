@@ -146,6 +146,6 @@
     "becas": "No se encontró convocatoria de becas de pregrado para internacionales en dos intentos; las becas listadas son para estudiantes de intercambio.",
     "aceptacion.tasa_pct": "No publica tasa de aceptación; el Technion usa un puntaje Sekem (umbral estimado de CS: 91 en otoño 2026).",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en el portal del gobierno y en las universidades. Tel Aviv University estima unos 1.400 USD/mes en Tel Aviv (no oficial, en dólares, sin pasar a ILS) y Ben-Gurion da solo partidas sueltas en ILS. No se halló monto de visa ni estimación del Consejo de Educación Superior.",
-    "plazos": "El Technion International School publica registro 2027/28 en dos periodos: regular de septiembre a diciembre y tardío de enero a mayo (sujeto a cupo), sin días exactos en la página oficial (int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/registration-process/)."
+    "plazos": "La página oficial int.technion.ac.il (registration-process) solo da periodos por mes para 2027/28 (regular septiembre a diciembre, tardío enero a mayo) sin día ni año; no hay fecha exacta publicada."
   }
 }

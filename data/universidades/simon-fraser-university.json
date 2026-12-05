@@ -128,7 +128,8 @@
   ],
   "sin_dato": {
     "becas": "No encontré becas de pregrado para internacionales en las páginas consultadas; conviene revisar sfu.ca/admission/undergraduate/fees-scholarships.html.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por SFU en las páginas oficiales consultadas."
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por SFU en las páginas oficiales consultadas.",
+    "requisitos.gpa_referencia": "SFU no publica promedio de admisión de ingreso directo para Computing Science; solo mínimos de transferencia interna (CRGPA 2.67, CGPA 2.4 en escala 4.33) y dice que los competitivos son mayores."
   },
   "plazos": [
     {

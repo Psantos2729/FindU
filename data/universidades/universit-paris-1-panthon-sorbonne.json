@@ -92,7 +92,24 @@
   ],
   "sin_dato": {
     "becas": "Parcoursup indica que la formación da derecho a becas, pero no encontré becas específicas para internacionales de pregrado en Paris 1.",
-    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa.",
-    "plazos": "No hay calendario 2027-28 publicado; solo Parcoursup 2026 (19 ene-12 mar 2026, bachillerato francés) y DAP/Études en France sin fechas propias de Paris 1."
-  }
+    "aceptacion.tasa_pct": "No encontré tasa de aceptación; Parcoursup indica 182 plazas en 2026 para MIASHS L1, sin tasa."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura nacional de la DAP para Licence 1 (no UE)",
+      "fecha": "2026-10-01",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.enseignementsup-recherche.gouv.fr/cid24144/-dossier-blanc-demande-d-admission-prealable-inscription-en-premiere-annee-de-licence.html/?menu=2",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Fecha nacional límite de dossier DAP a los establecimientos, Licence 1",
+      "fecha": "2026-12-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.enseignementsup-recherche.gouv.fr/cid24144/-dossier-blanc-demande-d-admission-prealable-inscription-en-premiere-annee-de-licence.html/?menu=2",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

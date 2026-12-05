@@ -88,7 +88,13 @@
       "fuente": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
       "verificado_en": "2026-11-20"
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 90,
+      "escala": 100,
+      "fuente": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/Ontario",
+      "verificado_en": "2026-12-04",
+      "nota": "Guía oficial para solicitantes de Ontario, grupo Physical, Earth, Math and Computer Sciences: Top 6 'low 90s' (cursos de mates/ciencias 'high 80s to low 90s'); se usa low 90s = 90. Solo orientativo, no garantiza admisión. Cegep usa cote R."
+    },
     "tipo_admision": null,
     "nota": "Solicitud hasta 15 ene; documentos hasta 1 mar (página de otros colegios internacionales). Aceptan el Bachillerato de Ciencias y Letras de Guatemala. Matrícula de ingreso 2027 por publicar. Fila que incluye Science. En escala 1-6: lectura, comprensión y escritura 4.5; habla 4.0. Código institucional 0935-00."
   },

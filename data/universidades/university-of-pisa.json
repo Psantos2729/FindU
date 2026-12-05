@@ -142,15 +142,14 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 430–3040 EUR.",
     "becas": "El llamado oficial de programas internacionales de Pisa indica que la universidad no ofrece becas propias a internacionales; existen becas externas (MAECI, DSU Toscana, Invest Your Talent in Italy) pero no se verificó su aplicabilidad a pregrado desde Guatemala.",
-    "aceptacion.tasa_pct": "Acceso libre ('Admission: Free'); no hay tasa de aceptación.",
-    "plazos": "No se encontró una fecha de cierre publicada."
+    "aceptacion.tasa_pct": "Acceso libre ('Admission: Free'); no hay tasa de aceptación."
   },
   "plazos": [
     {
-      "tipo": "documentos",
-      "nombre": "Preinscripción en Universitaly (no UE)",
+      "tipo": "solicitud",
+      "nombre": "Preinscripción en Universitaly, no UE (curso 2026/27)",
       "fecha": "2026-09-30",
-      "ingreso": "2026/27",
+      "ingreso": "septiembre 2026",
       "referencia": true,
       "fuente": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/pre-registration-on-universitaly/",
       "verificado_en": "2026-12-04"

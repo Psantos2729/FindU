@@ -128,6 +128,6 @@
   "sin_dato": {
     "costo_anual": "Se buscó en kf.bmstu.ru y isot.bmstu.ru (tablas de pago 2026/27, p. ej. 529.000 RUB para 09.03.01 en una tabla) y en do.bmstu.ru/foreign-students; las tablas están rotuladas para ciudadanos de la Federación Rusa y no se pudo confirmar tarifa para extranjeros. Solo la preparatoria cuesta 340.000 RUB/año según do.bmstu.ru/foreign-students.",
     "aceptacion.tasa_pct": "No encontré tasa de aceptación publicada por la universidad ni en fuentes oficiales.",
-    "plazos": "No se halló calendario oficial para extranjeros; fechas de fuentes secundarias sin año claro."
+    "plazos": "Sin calendario oficial para extranjeros accesible; solo fuentes secundarias sin año claro."
   }
 }

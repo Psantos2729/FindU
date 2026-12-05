@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "US$35.525 por término x 2 términos (otoño y primavera). No incluye cuotas, alojamiento ni comida; con cuotas ronda US$72.700 según terceros. Los internacionales pagan la misma tarifa."
+    "nota": "US$35.525 por término x 2 términos (otoño y primavera). No incluye cuotas, alojamiento ni comida; con cuotas ronda US$72.700 según terceros. Los internacionales pagan la misma tarifa.",
+    "vida": {
+      "valor": 24722,
+      "fuente": "https://admissions.northeastern.edu/cost-financial-aid/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: primer año Boston/NYC/Oakland: vivienda 13,612 + comida 9,210 + personales 900 + libros 1,000"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -108,7 +114,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2024-25 de Northeastern deja C12 vacío (no se halló el 2025-26); no publica GPA"
   },
   "plazos": [
     {

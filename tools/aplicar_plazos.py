@@ -1,10 +1,11 @@
 """Aplica plazos investigados a data/universidades/<id>.json.
 
-Uso:  python tools/aplicar_plazos.py <resultado.json> [...] [--fecha AAAA-MM-DD]
+Uso:  python tools/aplicar_plazos.py <resultado.json> [...] [--fecha AAAA-MM-DD] [--sumar]
 
 <resultado.json> es { "<id>": { "plazos": [...], "razon": "..." } }. Cada plazo necesita
 `tipo`, `nombre`, `fecha` (AAAA-MM-DD) y `fuente`; el que no los trae se descarta.
 Reemplaza los plazos propios de la universidad y deja intactos los del país ("origen": "pais").
+Con --sumar (segunda pasada) conserva los propios que ya tenía, salvo los de la misma fecha.
 Sin cierre de solicitud válido, la razón queda en sin_dato.plazos.
 """
 import json
@@ -30,11 +31,14 @@ def limpiar(p, hoy):
     return limpio
 
 
-def aplicar(uid, r, hoy):
+def aplicar(uid, r, hoy, sumar=False):
     uni, sangria = leer(uid)
     if uni is None:
         return "falta"
     validos = [x for x in (limpiar(p, hoy) for p in r.get("plazos") or []) if x]
+    if sumar:
+        fechas = {p["fecha"] for p in validos}
+        validos += [p for p in uni.get("plazos", []) if p.get("origen") != "pais" and p["fecha"] not in fechas]
     validos.sort(key=lambda p: p["fecha"])
     del_pais = [p for p in uni.get("plazos", []) if p.get("origen") == "pais"]
     uni["plazos"] = validos + del_pais
@@ -56,10 +60,12 @@ def main():
         i = args.index("--fecha")
         hoy = args[i + 1]
         del args[i:i + 2]
+    sumar = "--sumar" in args
+    args = [a for a in args if a != "--sumar"]
     cuenta = {"con": 0, "sin": 0, "falta": 0}
     for ruta in args:
         for uid, r in json.loads(Path(ruta).read_text(encoding="utf-8")).items():
-            resultado = aplicar(uid, r, hoy)
+            resultado = aplicar(uid, r, hoy, sumar)
             cuenta[resultado] += 1
             if resultado == "falta":
                 print(f"AVISO  {uid}: no existe data/universidades/{uid}.json")

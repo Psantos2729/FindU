@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula de pregrado aprobada por los trustees; las cuotas suman USD 8,308 aparte. La fuente no detalla por escuela, y M&T cursa Wharton y Engineering con la tarifa de pregrado (no confirmada por escuela)."
+    "nota": "Matrícula de pregrado aprobada por los trustees; las cuotas suman USD 8,308 aparte. La fuente no detalla por escuela, y M&T cursa Wharton y Engineering con la tarifa de pregrado (no confirmada por escuela).",
+    "vida": {
+      "valor": 24024,
+      "fuente": "https://srfs.upenn.edu/costs-budgeting/undergraduate-cost-attendance",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: en campus: vivienda 13,644 + comida 6,960 + personales 2,008 + libros 1,412; transporte 1,080 no incluido"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -67,7 +73,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.9,
+      "escala": 4,
+      "fuente": "https://upenn.box.com/s/woo7d85yxpol6j9e2o121aucjc6dc1k5",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; 98% reportó GPA; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -95,8 +107,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

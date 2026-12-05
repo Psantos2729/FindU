@@ -34,7 +34,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Total de cargos UC para no residentes, cohorte que ingresa en 2026-27, pregrado, sin seguro de salud (matrícula + Nonresident Supplemental Tuition + cuota de servicios estudiantiles). Con seguro de salud: 62.268 USD. Las cifras son 'aprobadas o propuestas' y pueden cambiar. No incluye vivienda ni comida."
+    "nota": "Total de cargos UC para no residentes, cohorte que ingresa en 2026-27, pregrado, sin seguro de salud (matrícula + Nonresident Supplemental Tuition + cuota de servicios estudiantiles). Con seguro de salud: 62.268 USD. Las cifras son 'aprobadas o propuestas' y pueden cambiar. No incluye vivienda ni comida.",
+    "vida": {
+      "valor": 28252,
+      "fuente": "https://financialaid.berkeley.edu/cost-of-attendance/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda y comida 23,640 (16,640 + 7,000 plan de comidas) + personales 3,270 + libros 1,342; el sitio lista aparte 2,388 de comida adicional, no incluido"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -76,7 +82,14 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.93,
+      "escala": 4,
+      "fuente": "https://inspire.berkeley.edu/get-inspired/calfacts/",
+      "verificado_en": "2026-12-04",
+      "nota": "promedio no ponderado de primer año otoño 2025, ficha Cal Facts de Berkeley (no es el CDS); percentil 25-75 admitidos 2026: 3.90-4.00",
+      "aproximado": true
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -128,8 +141,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

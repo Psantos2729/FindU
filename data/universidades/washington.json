@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula no residente para pregrado en Seattle (la página indica que los internacionales pagan esa tarifa). Otras fuentes la desglosan como USD 44,580 de matrícula más cuota U-PASS; no se confirmó el desglose ni diferenciales de CS. Sin ayuda financiera para internacionales de pregrado."
+    "nota": "Matrícula no residente para pregrado en Seattle (la página indica que los internacionales pagan esa tarifa). Otras fuentes la desglosan como USD 44,580 de matrícula más cuota U-PASS; no se confirmó el desglose ni diferenciales de CS. Sin ayuda financiera para internacionales de pregrado.",
+    "vida": {
+      "valor": 22266,
+      "fuente": "https://www.washington.edu/financialaid/cost-of-attendance/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: Seattle: vivienda y comida 18,858 + personales 2,508 + libros 900; transporte 1,074 no incluido"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -66,7 +72,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.84,
+      "escala": 4,
+      "fuente": "https://finance.uw.edu/iads/files/docs/ipeds/common_data_set/cds_2025-2026_seattle.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12 Seattle; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -102,8 +114,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

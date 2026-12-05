@@ -77,7 +77,14 @@
       "fuente": "https://future.utoronto.ca/apply/english-language-requirements/",
       "verificado_en": "2026-11-14"
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 90,
+      "escala": 100,
+      "fuente": "https://www.ouinfo.ca/programs/toronto-st-george/tad",
+      "verificado_en": "2026-12-04",
+      "nota": "OUInfo (OUAC) lista rango 'Low 90s' para Computer Science en St. George; se usa el límite inferior (90). Visto en resultado de búsqueda, la página dio 403 al abrirla. Uniscope (no oficial) estima ~93%. Leído en el resultado de búsqueda de OUInfo; la página no abrió.",
+      "aproximado": true
+    },
     "tipo_admision": null,
     "nota": "Inglés: TOEFL iBT 4.5 en la escala nueva (89 en la anterior) o IELTS 6.5 sin banda menor a 6.0."
   },

@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matrícula de pregrado (antes de ayuda financiera); la misma para estudiantes nacionales e internacionales."
+    "nota": "Matrícula de pregrado (antes de ayuda financiera); la misma para estudiantes nacionales e internacionales.",
+    "vida": {
+      "valor": 26692,
+      "fuente": "https://college.harvard.edu/financial-aid/how-aid-works/cost-attendance",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda 14,250 + comida 8,942 + personales 2,500 + libros 1,000"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -108,7 +114,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 C12 reporta 4.22, que excede la escala 4.0 (ponderado); no publica promedio no ponderado"
   },
   "plazos": [
     {

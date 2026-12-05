@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2027-28",
-    "nota": "La página de costos de Princeton publica la matrícula solo para 2027-28 (USD 71.200); para 2026-27 muestra únicamente un total combinado de USD 90.574 (matrícula y cuotas, vivienda y comida), no la matrícula sola. La página no distingue por nacionalidad."
+    "nota": "La página de costos de Princeton publica la matrícula solo para 2027-28 (USD 71.200); para 2026-27 muestra únicamente un total combinado de USD 90.574 (matrícula y cuotas, vivienda y comida), no la matrícula sola. La página no distingue por nacionalidad.",
+    "vida": {
+      "valor": 26170,
+      "fuente": "https://finaid.princeton.edu/how-aid-works/student-budget",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: primer año: vivienda 13,010 + comida 9,110 + personales 3,000 + libros 1,050"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -67,7 +73,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.96,
+      "escala": 4,
+      "fuente": "https://ir.princeton.edu/sites/g/files/toruqf2041/files/documents/CDS_2526_Princeton_v2.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; 99% reportó GPA; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -115,8 +127,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

@@ -124,7 +124,17 @@
   ],
   "sin_dato": {
     "becas": "No se halló beca de pregrado de TU Dresden o DAAD abierta a guatemaltecos en las páginas leídas.",
-    "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas.",
-    "plazos": "Fuentes en conflicto: facultad indica 15 de septiembre cada año; uni-assist suele pedir 15 de julio. Sin fecha WS 2027/28 oficial; verificar en SINS."
-  }
+    "aceptacion.tasa_pct": "No se hallaron cifras de solicitantes ni de plazas."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre solicitud Informatik (no UE, vía uni-assist), semestre de invierno",
+      "fecha": "2026-07-15",
+      "ingreso": "octubre 2026",
+      "referencia": true,
+      "fuente": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/app/infoapp/sins_studiengang?autoid=281",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

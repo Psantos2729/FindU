@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Cálculo: tarifa 'Out of Country' (internacionales) del campus de Atlanta, 12 o más horas: 17.805 USD por semestre en otoño 2026 (el boletín oficial lo lista por separado de residentes y no residentes de Georgia) x 2 semestres = 35.610 USD, más cuotas obligatorias de 758 USD por semestre x 2 = 1.516 USD. Total 37.126 USD. Se asumió que primavera 2027 repite la tarifa de otoño; más 100 USD por semestre de International Student Fee. No incluye vivienda, comida ni seguro obligatorio."
+    "nota": "Cálculo: tarifa 'Out of Country' (internacionales) del campus de Atlanta, 12 o más horas: 17.805 USD por semestre en otoño 2026 (el boletín oficial lo lista por separado de residentes y no residentes de Georgia) x 2 semestres = 35.610 USD, más cuotas obligatorias de 758 USD por semestre x 2 = 1.516 USD. Total 37.126 USD. Se asumió que primavera 2027 repite la tarifa de otoño; más 100 USD por semestre de International Student Fee. No incluye vivienda, comida ni seguro obligatorio.",
+    "vida": {
+      "valor": 18228,
+      "fuente": "https://finaid.gatech.edu/costs/undergraduate-costs",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: primer año: vivienda 8,318 + comida 6,310 + personales 2,800 + libros 800 (montos iguales para no residentes)"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -107,7 +113,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 C12 reporta 4.17, que excede la escala 4.0 (ponderado); no publica promedio no ponderado"
   },
   "plazos": [
     {

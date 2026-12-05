@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Matricula de pregrado de 12-18 unidades, dos semestres (USD 37,692 por semestre). Aparte van cuotas por USD 1,952 y una cuota de USD 450 al nuevo estudiante. Misma tarifa para internacionales."
+    "nota": "Matricula de pregrado de 12-18 unidades, dos semestres (USD 37,692 por semestre). Aparte van cuotas por USD 1,952 y una cuota de USD 450 al nuevo estudiante. Misma tarifa para internacionales.",
+    "vida": {
+      "valor": 24638,
+      "fuente": "https://financialaid.usc.edu/undergraduate-financial-aid/cost-of-attendance/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: en campus: vivienda 13,510 + comida 8,442 + personales 2,016 + libros 670; transporte 1,188 no incluido"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -67,7 +73,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.85,
+      "escala": 4,
+      "fuente": "https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": null
   },
@@ -107,8 +119,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {

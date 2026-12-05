@@ -172,10 +172,19 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "NTHU no publica tasa de aceptación para el programa internacional; no aparece en el sitio oficial ni en la búsqueda.",
-    "plazos": "Fuentes en conflicto: el IBP dice que acepta solicitudes de octubre a abril en tres rondas (fechas solo en imagen); una página general de NTHU habla de 2026-11-12 a 2027-01-25. No se confirmó el calendario fall 2027 del IBP en fuente oficial."
+    "aceptacion.tasa_pct": "NTHU no publica tasa de aceptación para el programa internacional; no aparece en el sitio oficial ni en la búsqueda."
   },
   "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la última ronda IBP otoño 2026 (ciclo anterior)",
+      "fecha": "2026-04-22",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://scholarshipsforafricans.com/scholarships/nthu-international-student-scholarship",
+      "verificado_en": "2026-12-04"
+    },
     {
       "tipo": "beca",
       "nombre": "Beca TaiwanICDF (ciclo 2026)",

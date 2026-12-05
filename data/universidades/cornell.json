@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Colleges dotados de Ithaca (Engineering, Arts and Sciences, Computing and Information Science, etc.); estudiantes de fuera de Nueva York pagan esta tarifa en cualquier college. Alza de 3.76%."
+    "nota": "Colleges dotados de Ithaca (Engineering, Arts and Sciences, Computing and Information Science, etc.); estudiantes de fuera de Nueva York pagan esta tarifa en cualquier college. Alza de 3.76%.",
+    "vida": {
+      "valor": 24764,
+      "fuente": "https://finaid.cornell.edu/cost-to-attend",
+      "verificado_en": "2026-12-04",
+      "nota": "2025-26: vivienda 13,744 + comida 7,604 + personales 2,182 + libros 1,234; la página aún no trae montos 2026-27"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -108,7 +114,7 @@
   ],
   "sin_dato": {
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 de Cornell deja C12 (promedio de GPA) en blanco; no publica GPA"
   },
   "plazos": [
     {

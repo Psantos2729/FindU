@@ -117,7 +117,8 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No publicada."
+    "aceptacion.tasa_pct": "No publicada.",
+    "requisitos.gpa_referencia": "UTSC no publica promedio de admisión para Management and Information Technology; el programa se pide después del primer año con CGPA mínimo 'usually more than 3.0' (escala 4.0, varía por ciclo), no un promedio de secundaria."
   },
   "plazos": [
     {

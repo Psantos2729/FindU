@@ -142,7 +142,24 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales.",
-    "plazos": "No se halló fecha oficial de cierre para internacionales ingreso 2027; Trailblazers se solicita junto con la admisión."
-  }
+    "aceptacion.tasa_pct": "SUTD no publica tasa de aceptación; se buscó en sutd.edu.sg y búsquedas generales."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud (otras calificaciones)",
+      "fecha": "2027-01-04",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.sutd.edu.sg/admissions/undergraduate/",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud (otras calificaciones)",
+      "fecha": "2027-03-05",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.sutd.edu.sg/admissions/undergraduate/",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

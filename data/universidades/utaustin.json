@@ -29,6 +29,12 @@
       "min": 44970,
       "max": 58194,
       "nota": "Rango calculado: las tablas de UT son por semestre (12+ horas) para no residentes. Texas CSB es conjunto entre Computer Science (Natural Sciences) y Canfield Business Honors (McCombs), y la tabla no lista el programa. Mínimo: tarifa plana tradicional de Natural Sciences USD 22,485 x 2. Máximo: Longhorn Fixed Tuition de Business USD 29,097 x 2. Intermedios: tradicional Business 25,553 x 2 = 51,106; Longhorn Fixed Natural Sciences 25,676 x 2 = 51,352."
+    },
+    "vida": {
+      "valor": 19970,
+      "fuente": "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: vivienda y comida 15,580 (rango publicado 15,420-15,580) + personales 3,666 + libros 724; igual para no residentes"
     }
   },
   "aceptacion": {
@@ -118,7 +124,7 @@
   "sin_dato": {
     "costo_anual": "No hay cifra única; rango oficial 44970–58194 USD.",
     "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "requisitos.gpa_referencia": "El CDS 2025-26 de UT Austin deja C12 en blanco; no publica GPA"
   },
   "plazos": [
     {

@@ -129,7 +129,26 @@
   ],
   "sin_dato": {
     "becas": "Se buscó becas de pregrado en rwth-aachen.de; solo aparece el Deutschlandstipendium, sin condiciones verificadas para internacionales.",
-    "aceptacion.tasa_pct": "Se buscó tasa de aceptación; RWTH no la publica (Informatik es de admisión abierta, sin NC).",
-    "plazos": "Fecha WS 2027/28 no publicada; fuentes no oficiales/antiguas indican 15 de julio (no confirmado para internacionales de Informatik)."
-  }
+    "aceptacion.tasa_pct": "Se buscó tasa de aceptación; RWTH no la publica (Informatik es de admisión abierta, sin NC)."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud para carreras sin NC, semestre de invierno (sin año publicado)",
+      "fecha": "2027-05-01",
+      "ingreso": "octubre 2027",
+      "referencia": true,
+      "fuente": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1",
+      "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitud para carreras sin NC, semestre de invierno (sin año publicado)",
+      "fecha": "2027-10-20",
+      "ingreso": "octubre 2027",
+      "referencia": true,
+      "fuente": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1",
+      "verificado_en": "2026-12-04"
+    }
+  ]
 }

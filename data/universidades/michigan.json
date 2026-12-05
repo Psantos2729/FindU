@@ -24,7 +24,13 @@
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Cálculo: Engineering, no residente, lower division: 33.744 USD por semestre (matrícula más cuotas obligatorias, tarifa propuesta otoño 2026) x 2 semestres = 67.488 USD. En upper division sube a 37.859 USD por semestre. Hay además 500 USD por semestre de International Fee para visa F/J. En LSA (lower division) la tarifa es 33.548 USD por semestre. Tarifas marcadas 'proposed' en el documento del Provost."
+    "nota": "Cálculo: Engineering, no residente, lower division: 33.744 USD por semestre (matrícula más cuotas obligatorias, tarifa propuesta otoño 2026) x 2 semestres = 67.488 USD. En upper division sube a 37.859 USD por semestre. Hay además 500 USD por semestre de International Fee para visa F/J. En LSA (lower division) la tarifa es 33.548 USD por semestre. Tarifas marcadas 'proposed' en el documento del Provost.",
+    "vida": {
+      "valor": 20898,
+      "fuente": "https://finaid.umich.edu/getting-started/estimating-costs",
+      "verificado_en": "2026-12-04",
+      "nota": "2026-27: 'gastos de vida' (antes room and board, vivienda y comida) 17,220 + personales/misceláneos 2,458 + libros 1,220; transporte 400 no incluido; la etiqueta pudo incluir otros gastos"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -67,7 +73,13 @@
       "fuente": null,
       "verificado_en": null
     },
-    "gpa_referencia": null,
+    "gpa_referencia": {
+      "valor": 3.9,
+      "escala": 4,
+      "fuente": "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf",
+      "verificado_en": "2026-12-04",
+      "nota": "CDS 2025-26 C12; 97.8% reportó GPA; no aclara si es ponderado"
+    },
     "tipo_admision": "holistica",
     "nota": "SAT opcional: recomendado pero no obligatorio."
   },
@@ -107,8 +119,7 @@
     }
   ],
   "sin_dato": {
-    "becas": "Pendiente de investigar",
-    "costo_anual.vida": "Sin cifra del país: No existe monto nacional de visa: el formulario I-20 usa el costo de cada universidad. Busqué en educationusa.state.gov (finanzas, pregrado) y studyinthestates.dhs.gov una estimación oficial nacional de manutención y solo hallé que el costo varía por institución y que cada universidad publica su desglose."
+    "becas": "Pendiente de investigar"
   },
   "plazos": [
     {
