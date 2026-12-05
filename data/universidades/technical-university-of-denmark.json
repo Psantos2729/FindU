@@ -148,14 +148,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre cuota 2 (no UE), 12:00 CET",
+      "nombre": "Cierre de la solicitud BSc General Engineering (otoño 2027)",
       "fecha": "2027-03-15",
-      "ingreso": "septiembre 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/deadlines-and-important-dates",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

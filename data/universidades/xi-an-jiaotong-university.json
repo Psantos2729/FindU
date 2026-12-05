@@ -159,12 +159,12 @@
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (ciclo 2026)",
+      "nombre": "Cierre de la solicitud (ciclo 2026, referencia)",
       "fecha": "2026-06-30",
       "ingreso": "septiembre 2026",
       "referencia": true,
-      "fuente": "https://sie.xjtu.edu.cn/en/info/1119/2943.htm",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://sie.xjtu.edu.cn/en/bke.pdf",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

@@ -119,21 +119,21 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre ronda regular",
+      "nombre": "Cierre ronda regular (solicitud y ayuda internacional)",
       "fecha": "2027-01-02",
-      "ingreso": "otoño 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://admissions.cornell.edu/how-to-apply/first-year-international-applicants",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "documentos",
       "nombre": "Resto de documentos (ronda regular)",
       "fecha": "2027-01-19",
-      "ingreso": "otoño 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://admissions.cornell.edu/how-to-apply/first-year-international-applicants",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

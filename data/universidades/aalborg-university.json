@@ -131,14 +131,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre cuota 2 (no UE), 12:00 CET",
+      "nombre": "Cierre de la solicitud de licenciatura internacional (septiembre 2027)",
       "fecha": "2027-03-15",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://www.en.aau.dk/education/apply/bachelor/how-and-when-to-apply",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

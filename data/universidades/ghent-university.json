@@ -138,12 +138,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de solicitud de bachelor con diploma extranjero que requiere visa (sin año publicado)",
+      "nombre": "Cierre de solicitud de bachelor para quien necesita visa (la página no confirma el año)",
       "fecha": "2027-04-01",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "fuente": "https://www.ugent.be/prospect/en/administration/application/application-degree/deadlines.htm",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.ugent.be/plone_portal/prospect/en/administration/application/application-degree/deadlines.htm",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

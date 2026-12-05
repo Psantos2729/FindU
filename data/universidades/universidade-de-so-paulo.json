@@ -151,7 +151,24 @@
       "texto": "Competencia alta: unos 13 inscritos por vaga en Computação (FUVEST 2027, todos los candidatos)."
     }
   ],
-  "sin_dato": {
-    "plazos": "El vestibular Fuvest 2027 cerró inscripciones el 9 oct 2026; no se encontró edital con plazo específico para extranjeros en Ciencia de la Computación (IME-USP) ni ciclo 2028 publicado."
-  }
+  "sin_dato": {},
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de inscripciones Fuvest 2027 (vestibular general)",
+      "fecha": "2026-08-17",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.fuvest.br/fuvest-2027-inscricoes-para-o-vestibular-da-usp-terminam-nesta-sexta-09-10/",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripciones Fuvest 2027 (vestibular general; cerrado)",
+      "fecha": "2026-10-09",
+      "ingreso": "marzo 2027",
+      "fuente": "https://www.fuvest.br/fuvest-2027-inscricoes-para-o-vestibular-da-usp-terminam-nesta-sexta-09-10/",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

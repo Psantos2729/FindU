@@ -124,21 +124,21 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre para crear solicitud (todas las facultades salvo Arquitectura)",
+      "nombre": "Cierre para crear solicitud (ciclo anterior, octubre 2026)",
       "fecha": "2026-07-21",
       "ingreso": "octubre 2026",
       "referencia": true,
-      "fuente": "https://eng.pw.edu.pl/News/Admission-for-October-2026-is-open",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://eng.pw.edu.pl/layout/set/print/News/Admission-for-October-2026-is-open",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "documentos",
-      "nombre": "Subida de documentos de admisión (candidatos calificados)",
+      "nombre": "Subida de documentos de admisión (ciclo anterior, octubre 2026)",
       "fecha": "2026-08-19",
       "ingreso": "octubre 2026",
       "referencia": true,
-      "fuente": "https://eng.pw.edu.pl/News/Admission-for-October-2026-is-open",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://eng.pw.edu.pl/layout/set/print/News/Admission-for-October-2026-is-open",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

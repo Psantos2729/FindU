@@ -89,7 +89,56 @@
  "sin_dato": {
   "becas": "Solo se vio exoneración parcial de derechos (comisión social, jurados específicos); becas externas no buscadas.",
   "aceptacion.tasa_pct": "No se halló.",
-  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)",
-  "plazos": "No se halló fecha de cierre de GlobalINSA/Groupe INSA 2027 en una segunda ruta."
- }
+  "rankings.mundial": "No aparece en QS WUR 2027 (tabla completa de 1504 instituciones revisada)"
+ },
+ "plazos": [
+  {
+   "tipo": "apertura",
+   "nombre": "Apertura de solicitudes (todos los grupos)",
+   "fecha": "2026-11-02",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  },
+  {
+   "tipo": "solicitud",
+   "nombre": "Cierre de inscripción y pago, grupo Latinoamérica (graduados hasta dic 2026; ya cerrado)",
+   "fecha": "2026-11-19",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  },
+  {
+   "tipo": "documentos",
+   "nombre": "Cierre de expediente y notas, grupo Latinoamérica (graduados hasta dic 2026; ya cerrado)",
+   "fecha": "2026-11-24",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  },
+  {
+   "tipo": "solicitud",
+   "nombre": "Cierre de inscripción y pago, grupo Latinoamérica (graduados ene-ago 2027)",
+   "fecha": "2027-02-08",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  },
+  {
+   "tipo": "documentos",
+   "nombre": "Cierre de expediente y notas, grupo Latinoamérica (graduados ene-ago 2027)",
+   "fecha": "2027-02-10",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  },
+  {
+   "tipo": "documentos",
+   "nombre": "Cierre para subir el diploma (todos los grupos)",
+   "fecha": "2027-07-23",
+   "ingreso": "septiembre 2027",
+   "fuente": "https://www.groupe-insa.fr/en/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-1re-annee/secondary-school-diploma-not-issued-france-specific-application-international-tracks",
+   "verificado_en": "2026-12-05"
+  }
+ ]
 }

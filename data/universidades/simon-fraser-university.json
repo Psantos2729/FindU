@@ -137,17 +137,32 @@
       "nombre": "Apertura de la solicitud (egresados de secundaria, otoño 2027)",
       "fecha": "2026-10-01",
       "ingreso": "septiembre 2027",
-      "fuente": "https://www.sfu.ca/students/admission/apply.html",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Cierre de la Undergraduate Scholars Entrance Scholarship (otoño 2027)",
+      "fecha": "2026-12-15",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (egresados de secundaria; la página no separa internacionales)",
+      "nombre": "Cierre de la solicitud (egresados de secundaria, otoño 2027)",
       "fecha": "2027-01-31",
       "ingreso": "septiembre 2027",
-      "referencia": true,
-      "fuente": "https://www.sfu.ca/students/admission/apply.html",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de documentos de admisión (otoño 2027)",
+      "fecha": "2027-02-28",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

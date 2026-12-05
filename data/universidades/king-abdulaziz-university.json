@@ -126,19 +126,19 @@
    "tipo": "apertura",
    "nombre": "Apertura solicitud no saudíes (ciclo 2026)",
    "fecha": "2026-09-16",
-   "ingreso": "2026-27",
+   "ingreso": "2026-2027",
    "referencia": true,
    "fuente": "https://kau.edu.sa/en/announcement/the-date-for-opening-admission-applications-for-non-saudi-students-residing-both-inside-and-outside-the-kingdom-for-undergraduate-and-postgraduate-programs",
-   "verificado_en": "2026-12-04"
+   "verificado_en": "2026-12-05"
   },
   {
    "tipo": "solicitud",
    "nombre": "Cierre solicitud no saudíes (ciclo 2026)",
    "fecha": "2026-10-06",
-   "ingreso": "2026-27",
+   "ingreso": "2026-2027",
    "referencia": true,
    "fuente": "https://kau.edu.sa/en/announcement/the-date-for-opening-admission-applications-for-non-saudi-students-residing-both-inside-and-outside-the-kingdom-for-undergraduate-and-postgraduate-programs",
-   "verificado_en": "2026-12-04"
+   "verificado_en": "2026-12-05"
   }
  ]
 }

@@ -124,7 +124,25 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno).",
-    "plazos": "Las inscripciones del Vestibular Unicamp 2027 cerraron el 8 sep 2026 (prorrogadas); no hay fecha separada para extranjeros y el ciclo siguiente aún no está publicado."
-  }
+    "aceptacion.tasa_pct": "UNICAMP no publica tasa de aceptación; solo cupos (50 plazas en CC nocturno)."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de inscripciones Vestibular Unicamp 2027",
+      "fecha": "2026-08-03",
+      "ingreso": "marzo 2027",
+      "fuente": "https://www.unicamp.br/en/noticias/2026/08/03/unicamp-abre-as-inscricoes-para-o-vestibular-2027-com-dois-novos-cursos-e-duas-novas-cidades-de-prova/",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripciones Vestibular Unicamp 2027 (prorrogado; cerrado)",
+      "fecha": "2026-09-08",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://vestibulares.estrategia.com/portal/noticias/vestibular-unicamp-2027-inscricoes-prorrogadas/",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

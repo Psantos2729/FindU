@@ -173,13 +173,22 @@
       "verificado_en": "2026-12-04"
     },
     {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud (ciclo 2027)",
+      "fecha": "2026-11-01",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/scu-international-admission-2027/",
+      "verificado_en": "2026-12-05"
+    },
+    {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud de pregrado (ciclo 2026)",
-      "fecha": "2026-05-30",
-      "ingreso": "septiembre 2026",
-      "referencia": true,
-      "fuente": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
-      "verificado_en": "2026-12-04"
+      "nombre": "Cierre de la solicitud de pregrado (ciclo 2027, última tanda)",
+      "fecha": "2027-05-30",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/scu-international-admission-2027/",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

@@ -134,12 +134,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre ronda regular",
+      "nombre": "Cierre ronda regular (otoño 2027)",
       "fecha": "2027-01-04",
-      "ingreso": "otoño 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
-      "fuente": "https://admission-pantheon.cmu.edu/admission/application-plans-deadlines",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.cmu.edu/admission/application-plans-deadlines",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

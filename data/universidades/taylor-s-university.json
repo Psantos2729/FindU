@@ -150,6 +150,6 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No publica tasa de aceptación en su sitio oficial ni en las guías de admisión consultadas.",
-    "plazos": "Las páginas oficiales de intakes 2027 no publican fecha de cierre ni de becas."
+    "plazos": "Las páginas oficiales solo listan meses de ingreso (feb, abr, sep) sin fecha de cierre; la beca solo dice 'antes del cierre del intake'."
   }
 }

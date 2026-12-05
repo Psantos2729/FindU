@@ -129,12 +129,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre solicitud Informatik (no UE, vía uni-assist), semestre de invierno",
-      "fecha": "2026-07-15",
-      "ingreso": "octubre 2026",
+      "nombre": "Cierre vía uni-assist, semestre de invierno (15 jul, sin año publicado)",
+      "fecha": "2027-07-15",
+      "ingreso": "octubre 2027",
       "referencia": true,
-      "fuente": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/app/infoapp/sins_studiengang?autoid=281",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://tu-dresden.de/studium/vor-dem-studium/ressourcen/dateien/internationales/information-for-international-applicants",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

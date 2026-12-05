@@ -188,6 +188,24 @@
       "referencia": true,
       "fuente": "https://isd.pku.edu.cn/en/detail.php?id=818",
       "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea (ciclo 2027, ruta con examen)",
+      "fecha": "2026-12-18",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/peking-university-international-admission-2027/",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud en línea (ciclo 2027, ruta con examen)",
+      "fecha": "2027-02-19",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://wentchina.com/peking-university-international-admission-2027/",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

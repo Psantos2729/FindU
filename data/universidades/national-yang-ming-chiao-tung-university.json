@@ -166,23 +166,21 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura (ciclo otoño; año no indicado en la página)",
+      "nombre": "Apertura (ciclo otoño; la página no indica año)",
       "fecha": "2026-12-20",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "aproximado": true,
       "fuente": "https://dcat.nycu.edu.tw/en/undergraduate/undergraduate-admission/international-applicants/",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre (ciclo otoño; año no indicado en la página)",
+      "nombre": "Cierre (ciclo otoño; la página no indica año)",
       "fecha": "2027-03-05",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "aproximado": true,
       "fuente": "https://dcat.nycu.edu.tw/en/undergraduate/undergraduate-admission/international-applicants/",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "beca",

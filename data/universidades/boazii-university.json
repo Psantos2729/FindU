@@ -153,13 +153,22 @@
   },
   "plazos": [
     {
+      "tipo": "beca",
+      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
+      "verificado_en": "2026-12-05"
+    },
+    {
       "tipo": "apertura",
       "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
       "fecha": "2026-04-06",
       "ingreso": "septiembre 2026",
       "referencia": true,
-      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/StudentsFromAbroad/All",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -167,8 +176,8 @@
       "fecha": "2026-06-05",
       "ingreso": "septiembre 2026",
       "referencia": true,
-      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/StudentsFromAbroad/All",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

@@ -121,7 +121,17 @@
   "sin_dato": {
     "becas": "No se encontraron becas de la UBA para extranjeros de grado; la gratuidad actúa como beneficio. No se buscó Beca Mercosur ni becas del gobierno argentino específicas.",
     "aceptacion.tasa_pct": "Ingreso irrestricto por CBC (sin examen de admisión para extranjeros según uba.ar); no hay tasa de aceptación publicada.",
-    "costo_anual.vida": "Sin cifra del país: Busqué en argentina.gob.ar (residencia temporaria de estudiante). Piden acreditar medios económicos suficientes y seguro médico, pero la Cancillería y Migraciones no fijan un monto.",
-    "plazos": "El cierre del CBC 2027 fue el 26 de noviembre de 2026 (aviso UBA, ya pasado) y la etapa de febrero 2027 no tiene fechas publicadas; no hay fecha específica para extranjeros."
-  }
+    "costo_anual.vida": "Sin cifra del país: Busqué en argentina.gob.ar (residencia temporaria de estudiante). Piden acreditar medios económicos suficientes y seguro médico, pero la Cancillería y Migraciones no fijan un monto."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripción al CBC 2027 (alumnos que nunca se inscribieron; cerrado)",
+      "fecha": "2026-11-26",
+      "ingreso": "primer cuatrimestre 2027",
+      "aproximado": true,
+      "fuente": "https://www.perfil.com/sociedad/la-uba-abre-la-inscripcion-para-el-ingreso-de-estudiantes-en-2027-a91d59Q22q7c",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

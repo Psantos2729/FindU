@@ -139,21 +139,21 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre solicitud internacional Fall 2026",
+      "nombre": "Cierre solicitud internacional Fall 2026 (ciclo anterior)",
       "fecha": "2026-03-25",
-      "ingreso": "Fall 2026",
+      "ingreso": "agosto 2026",
       "referencia": true,
       "fuente": "https://www.qu.edu.qa/students/international-students/important-dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "beca",
-      "nombre": "QU International Students Scholarship Fall 2026",
+      "nombre": "QU International Students Scholarship Fall 2026 (ciclo anterior)",
       "fecha": "2026-03-25",
-      "ingreso": "Fall 2026",
+      "ingreso": "agosto 2026",
       "referencia": true,
       "fuente": "https://www.qu.edu.qa/students/international-students/important-dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

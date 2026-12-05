@@ -63,7 +63,10 @@ def aplicar_vida(uni, pais, tasas, hoy):
     if moneda_uni != moneda_pais:
         nota += f" Convertido de {moneda_pais} {valor:,} con data/tipos_cambio.json."
     ca["moneda"] = moneda_uni
-    ca["vida"] = {"valor": convertido, "fuente": v["fuente"], "verificado_en": hoy,
+    # Si la cifra y la fuente no cambiaron, se conserva cuándo se verificó: correr el script no la verifica.
+    igual = actual.get("origen") == "pais" and actual.get("valor") == convertido and actual.get("fuente") == v["fuente"]
+    verificado = actual.get("verificado_en") if igual else (v.get("verificado_en") or hoy)
+    ca["vida"] = {"valor": convertido, "fuente": v["fuente"], "verificado_en": verificado,
                   "origen": "pais", "nota": nota}
     if v.get("aproximado"):
         ca["vida"]["aproximado"] = True
@@ -73,6 +76,7 @@ def aplicar_vida(uni, pais, tasas, hoy):
 
 def aplicar_becas(uni, pais, hoy):
     propias = [b for b in uni["becas"] if b.get("origen") != "pais"]
+    previas = {(b["nombre"], b.get("url")): b.get("verificado_en") for b in uni["becas"] if b.get("origen") == "pais"}
     nuevas = []
     for b in pais.get("becas") or []:
         if b.get("elegible_guatemala") is False:
@@ -89,7 +93,8 @@ def aplicar_becas(uni, pais, hoy):
             convocatoria = f"{convocatoria} (no se confirmó que Guatemala sea elegible)".strip()
         nuevas.append({"nombre": b["nombre"], "cobertura": b.get("cobertura"),
                        "convocatoria": convocatoria, "via_indesgua": bool(b.get("via_indesgua")),
-                       "url": b["url"], "verificado_en": hoy, "origen": "pais"})
+                       "url": b["url"], "verificado_en": previas.get((b["nombre"], b["url"])) or hoy,
+                       "origen": "pais"})
     uni["becas"] = propias + nuevas
     if uni["becas"]:
         uni["sin_dato"].pop("becas", None)

@@ -128,7 +128,17 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "UOW no publica tasa de aceptación; la página muestra solo el perfil de ingreso (45 % de la cohorte son internacionales).",
-    "plazos": "La ficha del curso (Autumn 2027, inicio 1 marzo 2027) remite a la página de estudiantes internacionales para fechas de corte y no las muestra; solo hay fechas domésticas."
-  }
+    "aceptacion.tasa_pct": "UOW no publica tasa de aceptación; la página muestra solo el perfil de ingreso (45 % de la cohorte son internacionales)."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud internacional fuera de Australia, otros países (otoño 2027)",
+      "fecha": "2027-01-04",
+      "ingreso": "marzo 2027",
+      "aproximado": true,
+      "fuente": "https://www.oneuedu.com/en-US/news/13882",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

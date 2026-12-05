@@ -149,21 +149,21 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura de la solicitud (semestre de invierno)",
+      "nombre": "Apertura de la solicitud (semestre de invierno; la fuente no da el año)",
       "fecha": "2027-05-15",
-      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "ingreso": "octubre 2027",
       "referencia": true,
       "fuente": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (semestre de invierno; la página no indica el año, ventana anual 15.05-15.07)",
+      "nombre": "Cierre de la solicitud (semestre de invierno; la fuente no da el año)",
       "fecha": "2027-07-15",
-      "ingreso": "octubre 2027 (semestre de invierno 2027/28)",
+      "ingreso": "octubre 2027",
       "referencia": true,
       "fuente": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

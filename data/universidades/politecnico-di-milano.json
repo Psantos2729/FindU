@@ -187,6 +187,14 @@
       "ingreso": "2027/28",
       "fuente": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar",
       "verificado_en": "2026-12-04"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la inscripción, fase 1 (ingeniería, ingreso 2027/28; no específico para no UE)",
+      "fecha": "2027-06-10",
+      "ingreso": "septiembre 2027",
+      "fuente": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/when-to-enrol",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

@@ -137,21 +137,21 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Plazo prioritario no UE (sin año publicado)",
+      "nombre": "Plazo prioritario no UE (pregrado, sin año publicado)",
       "fecha": "2027-02-01",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "fuente": "https://www.tcd.ie/study/international/how-to-apply/",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.tcd.ie/study/international/how-to-apply/index.php",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre final no UE (sin año publicado)",
+      "nombre": "Cierre final no UE (pregrado, sin año publicado)",
       "fecha": "2027-06-30",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "fuente": "https://www.tcd.ie/study/international/how-to-apply/",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.tcd.ie/study/international/how-to-apply/index.php",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

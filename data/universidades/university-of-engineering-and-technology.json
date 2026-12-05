@@ -126,7 +126,17 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No hallé cifras de aceptación para estudiantes extranjeros.",
-    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR.",
-    "plazos": "admission.uet.edu.pk/foreign-students muestra 'Applications Closed' para Fall 2026 sin fechas; Fall 2027 no publicado."
-  }
+    "costo_anual.vida": "Sin cifra del país: Se buscó monto oficial de manutención (HEC, Ministerio del Interior) y solo aparecieron guías no oficiales en USD (200 a 500 USD/mes) sin monto en PKR."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Ventana de solicitud de extranjeros (pregrado, otoño 2025; ciclo anterior)",
+      "fecha": "2025-09-01",
+      "ingreso": "otoño 2025",
+      "referencia": true,
+      "fuente": "https://apply.uet.edu.pk/foreign-students",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

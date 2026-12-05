@@ -125,10 +125,10 @@
       "tipo": "apertura",
       "nombre": "Apertura de la solicitud",
       "fecha": "2026-09-01",
-      "ingreso": "otoño 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -141,12 +141,21 @@
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre ronda regular (documentos hasta 11 ene)",
+      "nombre": "Cierre ronda regular",
       "fecha": "2027-01-05",
-      "ingreso": "otoño 2027",
+      "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de documentos ronda regular",
+      "fecha": "2027-01-11",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://admissions.illinois.edu/apply/freshman/dates",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

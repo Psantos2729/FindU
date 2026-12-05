@@ -130,6 +130,6 @@
   "sin_dato": {
     "costo_anual": "Las páginas oficiales de pregrado y de estudiantes internacionales de UCAS no publican tarifas.",
     "aceptacion.tasa_pct": "No se halló.",
-    "plazos": "La página oficial de plazos solo lista becas de posgrado (2027-02-28); no se halló oferta ni plazo de pregrado para internacionales."
+    "plazos": "La página oficial solo lista becas de posgrado; no se halló oferta ni plazo de pregrado para internacionales."
   }
 }

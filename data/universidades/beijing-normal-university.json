@@ -141,6 +141,6 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "Buscado en el sitio de admisión internacional de BNU: no publica tasa de aceptación.",
-    "plazos": "El aviso del 2026-11-18 del folleto 2027 existe en admission-is.bnu.edu.cn pero su texto no se pudo leer (la página del folleto dio error). Referencia más cercana: el ciclo 2025 abrió 2024-11-15 y cerró 2025-03-15, dos ciclos atrás, no se usa."
+    "plazos": "Existe el folleto 2027 (aviso del 2026-11-18) pero su texto no se pudo leer; las páginas dan 404 o no muestran fechas. El ciclo 2025 (15 mar 2025) es muy antiguo para usarlo."
   }
 }

@@ -154,13 +154,22 @@
   },
   "plazos": [
     {
+      "tipo": "beca",
+      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
+      "verificado_en": "2026-12-05"
+    },
+    {
       "tipo": "apertura",
       "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
       "fecha": "2026-06-01",
       "ingreso": "septiembre 2026",
       "referencia": true,
       "fuente": "https://iso.metu.edu.tr/en/node/46",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -169,7 +178,7 @@
       "ingreso": "septiembre 2026",
       "referencia": true,
       "fuente": "https://iso.metu.edu.tr/en/node/46",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

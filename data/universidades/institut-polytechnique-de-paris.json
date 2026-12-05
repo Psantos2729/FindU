@@ -166,9 +166,18 @@
       "nombre": "Cierre ronda 1 (ya cerrado)",
       "fecha": "2026-10-20",
       "ingreso": "septiembre 2027",
-      "referencia": true,
-      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
-      "verificado_en": "2026-12-04"
+      "aproximado": true,
+      "fuente": "https://college-council.com/en/universities/ecole-polytechnique",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 2",
+      "fecha": "2027-01-06",
+      "ingreso": "septiembre 2027",
+      "aproximado": true,
+      "fuente": "https://college-council.com/en/universities/ecole-polytechnique",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -184,9 +193,9 @@
       "nombre": "Cierre ronda 3",
       "fecha": "2027-02-08",
       "ingreso": "septiembre 2027",
-      "referencia": true,
-      "fuente": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
-      "verificado_en": "2026-12-04"
+      "aproximado": true,
+      "fuente": "https://college-council.com/en/universities/ecole-polytechnique",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

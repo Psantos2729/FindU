@@ -132,12 +132,30 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre Regular Action",
-      "fecha": "2027-01-04",
-      "ingreso": "otoño 2027",
+      "nombre": "Cierre Early Action (ya cerrado)",
+      "fecha": "2026-11-01",
+      "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre Regular Action",
+      "fecha": "2027-01-04",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Cierre de ayuda financiera Regular Action",
+      "fecha": "2027-02-15",
+      "ingreso": "agosto 2027",
+      "referencia": true,
+      "fuente": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

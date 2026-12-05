@@ -148,22 +148,21 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura de la solicitud internacional (estudiantes que necesitan permiso de estudios; la página no indica el año)",
+      "nombre": "Apertura de la solicitud internacional (la página no indica el año)",
       "fecha": "2026-08-15",
       "ingreso": "septiembre 2027",
       "referencia": true,
       "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "beca",
-      "nombre": "Prestige Award (plazo general de becas de entrada; la International Entrance Scholarship no publica fecha propia, confirmar)",
+      "nombre": "Prestige Award, plazo de solicitud (sin año; ya pasó)",
       "fecha": "2026-12-01",
       "ingreso": "septiembre 2027",
       "referencia": true,
-      "aproximado": true,
       "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -172,7 +171,7 @@
       "ingreso": "septiembre 2027",
       "referencia": true,
       "fuente": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

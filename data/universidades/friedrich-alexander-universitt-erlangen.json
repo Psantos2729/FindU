@@ -110,12 +110,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre internacional semestre de invierno (ventana 15 abr-15 jul; Informatik exige alemán DSH-2)",
-      "fecha": "2026-07-15",
-      "ingreso": "octubre 2027 (WS 2027/28)",
+      "nombre": "Cierre internacional semestre de invierno (15 jul, sin año publicado; Informatik exige alemán DSH-2)",
+      "fecha": "2027-07-15",
+      "ingreso": "octubre 2027",
       "referencia": true,
-      "fuente": "https://www.fau.eu/degree-program/informatik-b-sc/",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.fau.eu/education/application-and-enrolment/application-deadlines/",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

@@ -145,7 +145,18 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por BITS ni para la vía ISA (buscado en admissions.bits-pilani.ac.in y buscadores).",
-    "plazos": "Plazo ISA 2027 no publicado (ciclo 2026 cerró ~5-6 abr 2026 según fuente no oficial; apertura estimada diciembre 2026). Ver admissions.bits-pilani.ac.in/ISA/ISA.html."
-  }
+    "aceptacion.tasa_pct": "No hallé tasa de aceptación publicada por BITS ni para la vía ISA (buscado en admissions.bits-pilani.ac.in y buscadores)."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ISA ciclo 2026 (ampliado; referencia)",
+      "fecha": "2026-04-08",
+      "ingreso": "agosto 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://news.kollegeapply.com/news/bits-isa-2026-registration-deadline-extended-to-april-8",
+      "verificado_en": "2026-12-05"
+    }
+  ]
 }

@@ -116,12 +116,12 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre semestre de invierno internacionales (15 de julio, plazo de exclusión; año no indicado)",
-      "fecha": "2026-07-15",
-      "ingreso": "octubre 2027 (WS 2027/28)",
+      "nombre": "Cierre semestre de invierno, carreras con límite de cupo (15 jul, sin año publicado)",
+      "fecha": "2027-07-15",
+      "ingreso": "octubre 2027",
       "referencia": true,
-      "fuente": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/fristen-und-termine/",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.lmu.de/de/newsroom/newsuebersicht/news/bewerbung-fuer-das-wintersemester-das-traumstudium-wartet-abea076f.html",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

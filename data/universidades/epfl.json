@@ -128,12 +128,21 @@
   "plazos": [
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (formulario, pago y documentos paso 1)",
+      "nombre": "Cierre de la solicitud (formulario y pago, paso 1)",
       "fecha": "2027-04-30",
       "ingreso": "septiembre 2027",
       "referencia": true,
       "fuente": "https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/how-to-apply",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Cierre de subida de documentos restantes (paso 2)",
+      "fecha": "2027-07-10",
+      "ingreso": "septiembre 2027",
+      "referencia": true,
+      "fuente": "https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/how-to-apply",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

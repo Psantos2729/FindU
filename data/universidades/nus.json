@@ -149,13 +149,22 @@
   "fotos_busqueda": "National University of Singapore University Town",
   "plazos": [
     {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitud AY2026/27 (calificaciones internacionales)",
+      "fecha": "2025-12-03",
+      "ingreso": "agosto 2026",
+      "referencia": true,
+      "fuente": "https://nus.edu.sg/oam/announcements",
+      "verificado_en": "2026-12-05"
+    },
+    {
       "tipo": "solicitud",
-      "nombre": "Cierre de solicitud AY2026/27 (calificaciones internacionales; abrió 3 dic 2025)",
+      "nombre": "Cierre de solicitud AY2026/27 (calificaciones internacionales)",
       "fecha": "2026-02-23",
       "ingreso": "agosto 2026",
       "referencia": true,
-      "fuente": "https://www.nus.edu.sg/oam/admissions/international-qualifications-for-foreigners",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://nus.edu.sg/oam/announcements",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

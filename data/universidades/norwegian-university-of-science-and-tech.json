@@ -148,12 +148,12 @@
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de solicitud de bachelor, incluye educación extranjera (sin año publicado)",
+      "nombre": "Cierre de solicitud de bachelor vía Samordna opptak (sin año publicado)",
       "fecha": "2027-04-15",
       "ingreso": "agosto 2027",
       "referencia": true,
-      "fuente": "https://www.ntnu.no/studier/opptak/grunnstudier",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.ntnu.edu/studies/bit",
+      "verificado_en": "2026-12-05"
     }
   ]
 }

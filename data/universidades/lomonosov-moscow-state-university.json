@@ -124,12 +124,12 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Inicio de entrega de documentos de extranjeros (ciclo 2026)",
+      "nombre": "Inicio de recepción de documentos MSU (ciclo 2026)",
       "fecha": "2026-06-20",
       "ingreso": "septiembre 2026",
       "referencia": true,
-      "fuente": "https://spa.msu.ru/en/admission/",
-      "verificado_en": "2026-12-04"
+      "fuente": "https://www.cpk.msu.ru/files/2026/schedule.pdf",
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
@@ -138,7 +138,7 @@
       "ingreso": "septiembre 2026",
       "referencia": true,
       "fuente": "https://cs.msu.ru/node/1026",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

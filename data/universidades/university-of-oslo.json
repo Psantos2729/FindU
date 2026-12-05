@@ -144,21 +144,21 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura del portal de solicitud (sin año en la página)",
+      "nombre": "Apertura del portal de solicitud (ingreso otoño 2027)",
       "fecha": "2026-10-15",
       "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre solicitud sin noruego, Technology Systems (sin año en la página)",
+      "nombre": "Cierre de la solicitud sin noruego (ingreso otoño 2027)",
       "fecha": "2026-12-01",
       "ingreso": "agosto 2027",
       "referencia": true,
       "fuente": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

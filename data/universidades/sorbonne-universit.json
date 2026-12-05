@@ -133,21 +133,19 @@
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura Études en France para Licence 1 (ciclo 2025-26)",
-      "fecha": "2025-10-01",
-      "ingreso": "septiembre 2026",
-      "referencia": true,
+      "nombre": "Apertura de la solicitud previa (DAP / Études en France), Licence 1 (campaña 2027-28)",
+      "fecha": "2026-10-01",
+      "ingreso": "septiembre 2027",
       "fuente": "https://sciences.sorbonne-universite.fr/international-1/venir-la-faculte/etudiantes-et-etudiants-internationaux/venir-titre-individuel-0",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre Études en France para Licence 1 (ciclo 2025-26)",
-      "fecha": "2026-01-15",
-      "ingreso": "septiembre 2026",
-      "referencia": true,
+      "nombre": "Cierre de la solicitud previa (DAP / Études en France), Licence 1 (campaña 2027-28)",
+      "fecha": "2027-01-15",
+      "ingreso": "septiembre 2027",
       "fuente": "https://sciences.sorbonne-universite.fr/international-1/venir-la-faculte/etudiantes-et-etudiants-internationaux/venir-titre-individuel-0",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-05"
     }
   ]
 }

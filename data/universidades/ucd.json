@@ -125,7 +125,7 @@
   "sin_dato": {
     "aceptacion.tasa_pct": "La universidad no publica una tasa oficial",
     "rankings.especialidad": "No se pudo verificar la posición",
-    "plazos": "Páginas oficiales de UCD (admisión no UE) indican evaluación continua sin cierre fijo; la beca Global Excellence cierra el 1 de febrero (día y mes sin año confirmado en fuente accesible) y las páginas principales dieron HTTP 403. Sin fecha de solicitud verificable."
+    "plazos": "UCD evalúa solicitudes no UE de forma continua (portal abre el 1 de octubre para septiembre siguiente) sin cierre fijo publicado; la fecha de la beca Global Excellence no se pudo verificar (páginas oficiales dieron 403)."
   },
   "alertas": [
     {
