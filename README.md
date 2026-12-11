@@ -6,7 +6,7 @@ App personal para descubrir universidades una carta a la vez y quedarte con una 
 
 1. Doble clic en `iniciar.bat`.
 2. Con internet, guarda en disco las fotos de campus que falten y luego abre el navegador.
-3. Llena "Lo básico" de tu perfil y guarda. Ya estás viendo la primera carta.
+3. Llena "Lo básico" de tu perfil y guarda, o toca "Ver sin perfil" para mirar sin estimación de admisión.
 
 Para apagarla, cierra la ventana negra. Necesita Python instalado; nada más.
 
@@ -25,7 +25,8 @@ llevas del checklist y tus becas. Cada tarjeta lleva a su herramienta.
 | No me gustó | izquierda | ← |
 | Deshacer | botón | Z |
 
-Arriba del mazo eliges qué grupo de universidades ver. Las cartas pueden traer avisos de
+Arriba del mazo eliges qué grupo de universidades ver y puedes filtrar por país y costo al año.
+En "Todos" salen primero las fichas más completas. Las cartas pueden traer avisos de
 "Riesgo" o "Tomar en cuenta", y las cifras con "≈" vienen de fuentes no oficiales.
 
 ## Planear
@@ -87,7 +88,8 @@ El esquema está en `data/schema.md` y el procedimiento completo en `CLAUDE.md`.
 ## Ajustar la estimación de admisión
 
 Los pesos y umbrales están en `config/admission.config.js`. La estimación es orientativa:
-compara tu perfil con datos públicos y siempre muestra un rango, nunca un número exacto.
+compara tu perfil con datos públicos y muestra un rango, nunca un número exacto. Si la universidad no
+publica su tasa de aceptación, no muestra porcentaje.
 
 ## Revisiones
 

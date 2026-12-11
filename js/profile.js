@@ -2,7 +2,7 @@
 import { el, aviso } from './ui.js';
 import { leerPerfil, guardarPerfil } from './store.js';
 import { irA } from './router.js';
-import { SECCIONES } from './profile.fields.js';
+import { SECCIONES, AREAS } from './profile.fields.js';
 
 const CAMPOS = SECCIONES.flatMap((s) => s.campos);
 
@@ -36,7 +36,7 @@ function control(campo, valor) {
 }
 
 function dibujarCampo(campo, perfil) {
-  const valor = perfil ? perfil[campo.id] : campo.inicial;
+  const valor = perfil?.[campo.id] ?? campo.inicial;
   const esGrupo = campo.tipo === 'casillas' || campo.tipo === 'sino';
   return el('div', { class: 'campo', 'data-campo': campo.id },
     el(esGrupo ? 'span' : 'label', { class: 'campo__etiqueta', id: `${campo.id}-etiqueta`,
@@ -86,21 +86,28 @@ function mostrarErrores(form, errores) {
   if (primero) form.querySelector(`[data-campo="${primero.id}"] :is(input, select, textarea)`).focus();
 }
 
+/** Perfil vacío para mirar el mazo sin llenar nada: sin notas no se estima la admisión. */
+const INVITADO = { invitado: true, areas: AREAS.map((a) => a.valor) };
+
 export function montarPerfil(contenedor) {
   const perfil = leerPerfil();
+  const nuevoPerfil = !perfil || perfil.invitado;
   const form = el('form', { class: 'perfil', novalidate: true },
-    el('h1', { text: perfil ? 'Tu perfil' : 'Empecemos por tu perfil' }),
+    el('h1', { text: nuevoPerfil ? 'Empecemos por tu perfil' : 'Tu perfil' }),
     el('p', { class: 'perfil__intro',
       text: 'Solo "Lo básico" es obligatorio. Lo demás afina la estimación de admisión y puedes completarlo después.' }),
+    !perfil && el('div', { class: 'fila-botones', style: 'margin-bottom: var(--e-5)' },
+      el('button', { class: 'boton boton--secundario', type: 'button', text: 'Ver sin perfil',
+        onClick: () => { guardarPerfil(INVITADO); irA('mazo'); } })),
     SECCIONES.map((seccion) => {
       const campos = seccion.campos.map((c) => dibujarCampo(c, perfil));
       if (!seccion.opcional) return el('fieldset', {}, el('legend', { text: seccion.titulo }), campos);
-      return el('details', { open: Boolean(perfil) },
+      return el('details', { open: !nuevoPerfil },
         el('summary', { text: `${seccion.titulo} (opcional)` }),
         el('fieldset', {}, el('legend', { class: 'oculto-visual', text: seccion.titulo }), campos));
     }),
     el('div', { class: 'fila-botones' },
-      el('button', { class: 'boton', type: 'submit', text: perfil ? 'Guardar perfil' : 'Guardar y ver universidades' })));
+      el('button', { class: 'boton', type: 'submit', text: nuevoPerfil ? 'Guardar y ver universidades' : 'Guardar perfil' })));
 
   form.addEventListener('submit', (evento) => {
     evento.preventDefault();

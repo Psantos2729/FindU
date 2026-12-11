@@ -42,6 +42,13 @@ function datoRanking(titulo, r, razon) {
 }
 
 function resumenAdmision(est) {
+  if (est.sinEstimacion === 'tasa') {
+    return el('p', { class: 'admision', text: 'Sin estimación de admisión: no publica su tasa de aceptación.' });
+  }
+  if (est.sinEstimacion) {
+    return el('p', { class: 'admision' }, el('a', { href: '#perfil', text: 'Pon tu promedio' }),
+      ' para estimar tu admisión.');
+  }
   const [bajo, alto] = est.rango;
   return el('div', { class: 'admision' },
     el('p', { class: 'admision__titulo' },

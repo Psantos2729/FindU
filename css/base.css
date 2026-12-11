@@ -127,6 +127,10 @@ img { display: block; max-width: 100%; }
   z-index: 20;
 }
 .aviso:empty { display: none; }
+/* En pantallas angostas los votos van pegados abajo: el aviso sale arriba para no taparlos. */
+@media (max-width: 899px) {
+  .aviso { top: var(--e-3); bottom: auto; width: max-content; pointer-events: none; }
+}
 
 .nota { color: var(--tinta-suave); font-size: var(--t-s); }
 

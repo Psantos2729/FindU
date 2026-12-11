@@ -10,7 +10,9 @@ const valor = (dato) => (dato && dato.valor !== undefined ? dato.valor : null);
 
 /**
  * @returns {{etiqueta:string, rango:[number,number], centro:number,
- *            confianza:'alta'|'media'|'baja', motivos:{signo:string,texto:string}[]}}
+ *            confianza:'alta'|'media'|'baja', motivos:{signo:string,texto:string}[],
+ *            sinEstimacion?:'tasa'|'promedio'}}
+ * Sin tasa publicada o sin promedio no hay porcentaje: `rango` es [null, null].
  */
 export function estimarAdmision(perfil, uni, config = CONFIG) {
   const motivos = [];
@@ -21,11 +23,9 @@ export function estimarAdmision(perfil, uni, config = CONFIG) {
 
   // 1. Línea base: tasa de aceptación
   const tasa = valor(uni.aceptacion?.tasa_pct);
-  let puntos;
+  let puntos = 0;
   if (tasa === null) {
-    puntos = logit(config.base_sin_dato);
-    bajadas += 1;
-    nota('±', 'Sin tasa de aceptación publicada: se parte de una base neutra.');
+    nota('±', 'Sin tasa de aceptación publicada: no se calcula un porcentaje.');
   } else {
     puntos = logit(acotar(tasa / 100, config.limites_base));
     const aprox = uni.aceptacion.tasa_pct.aproximado ? ' (cifra no oficial)' : '';
@@ -117,6 +117,11 @@ export function estimarAdmision(perfil, uni, config = CONFIG) {
   if (avisos[req.tipo_admision]) {
     if (req.tipo_admision !== 'abierta') bajadas += 1;
     nota('±', avisos[req.tipo_admision]);
+  }
+
+  const sinEstimacion = tasa === null ? 'tasa' : gpa === null ? 'promedio' : null;
+  if (sinEstimacion) {
+    return { etiqueta: 'Sin estimación', rango: [null, null], centro: 0, confianza: 'baja', motivos, sinEstimacion };
   }
 
   const centro = sigmoide(puntos);

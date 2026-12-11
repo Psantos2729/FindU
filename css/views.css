@@ -87,3 +87,7 @@
 .mazo__cabecera { display: grid; gap: var(--e-2); }
 .mazo__cabecera select { width: 100%; }
 .resultado__riesgo { color: var(--carmesi); font-size: var(--t-s); font-weight: 700; }
+
+/* Filtros del mazo en dos columnas para que la carta no quede muy abajo. */
+.mazo__cabecera .filtros { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-3); margin: var(--e-3) 0 0; max-width: 30rem; }
+.mazo__cabecera .filtros select { width: 100%; }

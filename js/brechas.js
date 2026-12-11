@@ -39,7 +39,10 @@ function seccionSAT(b, perfil) {
     b.bajo.length ? lista(b.bajo.map((s) => `${s.uni.nombre}: ${s.tipo} ${s.meta} (te faltan ${s.meta - perfil.sat})`)) : null);
 }
 
-function seccionPromedio(b) {
+function seccionPromedio(b, perfil) {
+  if (typeof perfil.promedio !== 'number') {
+    return bloque('Promedio', 'vacio', el('p', {}, el('a', { href: '#perfil', text: 'Agrega tu promedio' }), ' para compararlo.'));
+  }
   const comparadas = b.ok.length + b.bajo.length;
   if (!comparadas) return bloque('Promedio', 'vacio', el('p', { text: 'Ninguna de tus universidades publica un promedio de referencia.' }));
   return bloque('Promedio', b.bajo.length ? 'falta' : 'ok',
@@ -86,7 +89,7 @@ export async function montarBrechas(contenedor) {
         el('h2', { text: pasos.length ? 'Por dónde empezar' : 'Vas al día' }),
         pasos.length ? el('ol', {}, pasos.map((t) => el('li', { text: t })))
           : el('p', { text: 'Con los datos publicados, tu perfil cumple lo que piden tus universidades.' })),
-      ...[seccionIngles(b.ingles), seccionSAT(b.sat, perfil), seccionPromedio(b.promedio),
+      ...[seccionIngles(b.ingles), seccionSAT(b.sat, perfil), seccionPromedio(b.promedio, perfil),
         seccionIdioma(b.idiomas), seccionPresupuesto(b.presupuesto, perfil)].filter(Boolean));
   }
 

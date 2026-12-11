@@ -17,7 +17,7 @@ HTML, CSS y JavaScript vanilla con módulos ES. Sin frameworks, sin build, sin d
 - `home.js` (vista) y `home.items.js` (resumen que reúne calendario, presupuesto, brechas, checklist y becas; función pura) hacen la portada.
 - `nav.js` abre y cierra el menú "Planear" de la cabecera, que agrupa las herramientas (estilos en `css/nav.css`).
 - `store.js` es lo único que toca localStorage. `loader.js` lee `data/`.
-- `deck.js` (mazo) usa `card.js`, `card.detail.js`, `gallery.js` y `swipe.js`.
+- `deck.js` (mazo) usa `card.js`, `card.detail.js`, `gallery.js`, `swipe.js` y `deck.filtros.js` (orden y filtros).
 - `admission.js` es una función pura; sus pesos viven en `config/admission.config.js`.
 - `results.js` y `export.js` hacen la lista final y los archivos JSON y CSV.
 - `enlace.js` pasa los datos a otro aparato con un enlace `#importar=<respaldo comprimido>`; `main.js` lo revisa antes de arrancar.

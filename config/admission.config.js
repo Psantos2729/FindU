@@ -2,8 +2,6 @@
 // Los pesos se suman en "log-odds": +0.4 sube una base de 50 % a ~60 %.
 
 export default {
-  // Tasa base cuando la universidad no publica su tasa de aceptación.
-  base_sin_dato: 0.5,
   // La tasa base nunca se toma por debajo ni por encima de estos valores.
   limites_base: [0.03, 0.92],
 

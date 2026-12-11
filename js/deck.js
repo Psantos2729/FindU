@@ -4,6 +4,7 @@ import { cargarDatos } from './loader.js';
 import { leerPerfil, leerDecisiones, guardarDecision, borrarDecision, leerMazo, guardarMazo } from './store.js';
 import { crearCarta, SELLOS } from './card.js';
 import { activarArrastre, lanzar } from './swipe.js';
+import { porCompletitud, filtrar, crearFiltros } from './deck.filtros.js';
 
 const TECLAS = { ArrowRight: 'gusta', ArrowDown: 'neutral', ArrowLeft: 'no' };
 const ESCRIBIENDO = 'input, textarea, select';
@@ -47,9 +48,11 @@ export async function montarMazo(contenedor) {
     mazo = id;
     const pack = packs.find((p) => p.id === id);
     // Con un pack elegido se respeta el orden del pack (por ejemplo, el del ranking).
-    universidades = pack
+    // En "Todos" van primero las fichas más completas.
+    const delMazo = pack
       ? pack.ids.map((uid) => datos.universidades.find((u) => u.id === uid))
-      : datos.universidades;
+      : porCompletitud(datos.universidades);
+    universidades = filtrar(delMazo, cambio);
     total = universidades.length;
     foco = pack?.foco ?? null;
     descripcion.textContent = pack?.descripcion ?? '';
@@ -86,10 +89,10 @@ export async function montarMazo(contenedor) {
     } else {
       cartaActual = null;
       escena.replaceChildren(el('div', { class: 'mazo__fin' },
-        el('h1', { text: total ? 'Ya votaste todas las de este mazo' : 'Aún no hay universidades' }),
+        el('h1', { text: total ? 'Ya votaste todas las de este mazo' : 'Ninguna cumple esos filtros' }),
         el('p', { text: total
           ? 'Tu lista final está lista, ordenada por lo que te gustó y tu probabilidad de admisión.'
-          : 'Agrega un pack en data/packs/ y regístralo en index.json.' }),
+          : 'Cambia el país o el costo. Con tope de costo solo salen las que publican matrícula y vida.' }),
         total > 0 && el('a', { class: 'boton', href: '#resultados', text: 'Ver lista final' })));
     }
   }
@@ -129,6 +132,7 @@ export async function montarMazo(contenedor) {
     el('div', { class: 'mazo' },
       el('div', { class: 'mazo__cabecera' },
         el('label', { class: 'filtro', for: 'mazo-activo' }, el('span', { text: 'Mazo' }), selector),
+        crearFiltros(datos.universidades, () => elegirMazo(mazo)),
         descripcion),
       el('div', { class: 'mazo__progreso' }, textoProgreso, barra),
       escena,

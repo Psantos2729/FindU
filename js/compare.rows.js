@@ -46,8 +46,10 @@ export const FILAS = [
   {
     titulo: 'Tu admisión',
     mejor: 'max',
-    celda: (uni, { est }) => ({ texto: `${est.etiqueta}, ${est.rango[0]}–${est.rango[1]} %`,
-      pie: `Confianza ${est.confianza}`, numero: est.centro }),
+    celda: (uni, { est }) => (est.sinEstimacion ? { texto: est.etiqueta, numero: null,
+        pie: est.sinEstimacion === 'tasa' ? 'No publica tasa de aceptación' : 'Falta tu promedio' }
+      : { texto: `${est.etiqueta}, ${est.rango[0]}–${est.rango[1]} %`,
+        pie: `Confianza ${est.confianza}`, numero: est.centro }),
   },
   {
     titulo: 'Costo anual total',

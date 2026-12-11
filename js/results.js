@@ -42,7 +42,7 @@ function fila(item, cambio) {
       (uni.alertas ?? []).some((a) => a.nivel === 'riesgo')
         && el('p', { class: 'resultado__riesgo', text: 'Tiene un riesgo marcado' })),
     el('p', { class: 'resultado__admision' },
-      el('strong', { text: est.etiqueta }), ` ${est.rango[0]}–${est.rango[1]} %`),
+      el('strong', { text: est.etiqueta }), est.sinEstimacion ? null : ` ${est.rango[0]}–${est.rango[1]} %`),
     el('p', { text: base === null ? 'Costo: sin dato' : `${costo.moneda} ${fmtNumero(base)}${enUSD} al año` }),
     el('p', { text: mundial?.posicion ? `#${mundial.posicion} ${mundial.sistema} ${mundial.anio}` : 'Ranking: sin dato' }),
     botonComparar(uni.id));
@@ -113,7 +113,7 @@ export async function montarResultados(contenedor) {
     el('div', { class: 'filtros' },
       selector('Mazo', packs.map((p) => [p.id, p.nombre]), cambiar('mazo')),
       selector('País', [...new Set(lista.map((i) => i.uni.pais))].sort(), cambiar('pais')),
-      selector('Admisión', ['Seguro', 'Probable', 'Alcance'], cambiar('admision')),
+      selector('Admisión', ['Seguro', 'Probable', 'Alcance', 'Sin estimación'], cambiar('admision')),
       el('label', { class: 'filtro filtro--casilla' },
         el('input', { type: 'checkbox', onChange: (e) => cambiar('beca')(e.target.checked) }),
         el('span', { text: 'Solo con beca' }))),
