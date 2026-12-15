@@ -1,0 +1,153 @@
+{
+  "id": "universidade-federal-de-uberlandia",
+  "nombre": "Universidade Federal de Uberlândia (UFU)",
+  "ciudad": "Uberlândia (Minas Gerais)",
+  "pais": "Brazil",
+  "sitio_web": "https://ufu.br",
+  "carreras": [
+    {
+      "nombre": "Bacharelado em Cibersegurança (Graduação em Cibersegurança), noturno, Campus Santa Mônica, Faculdade de Engenharia Elétrica (FEELT)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": 4,
+      "url": "https://www.feelt.ufu.br/system/files/conteudo/ppc_curso_ciberseguranca_noturno_bacharelado_feelt_v01.pdf"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://www.gov.br/pt-br/servicos/estudar-o-ensino-superior-no-brasil",
+      "verificado_en": "2026-12-15"
+    },
+    "moneda": "BRL",
+    "anio_academico": "2027",
+    "nota": "Las universidades federales no cobran matrícula ni mensualidad. El PEC-G es gratuito para el estudiante y exime de tasas durante todo el curso; no incluye estipendio: alojamiento, comida y transporte corren por cuenta del estudiante y su patrocinador.",
+    "vida": {
+      "valor": 15600,
+      "fuente": "https://dri.ufu.br/sites/drii.ufu.br/files/media/documento/guia_para_estudiantes_internacionales_espanol.pdf",
+      "verificado_en": "2026-12-15"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2026,
+      "posicion": "1401+",
+      "fuente": "https://www.topuniversities.com/universities/universidade-federal-de-uberlandia",
+      "verificado_en": "2026-12-15"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ruta PEC-G (edital SESu nº 22 de 25/03/2026, ciclo 2027): ser ciudadano de un país participante (Guatemala está en la lista), vivir fuera de Brasil, no tener visa de residencia brasileña, tener 18 años al 1 de enero del año de ingreso; secundaria completa fuera de Brasil (o terminándola ese año, con certificado en la matrícula); promedio global de secundaria de al menos 60% y al menos 60% en la asignatura de lengua materna; Celpe-Bras o certificado IGR; patrocinador financiero que garantice al menos US$ 300 al mes durante todo el curso y demuestre ingresos de al menos 3 veces esa cifra. Se postula en línea y luego se entregan documentos en la Embajada de Brasil. Se puede elegir solo el curso (compite por todas las plazas del país) o una universidad y campus concretos. Restricciones del programa: no se puede trabajar con vínculo laboral, solo se puede cambiar de curso una vez al final del primer año y hay que volver al país de origen al graduarse. Fuentes: https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf y https://dri.ufu.br/sites/drii.ufu.br/files/media/documento/manual_do_estudante-convenio_pt.pdf El curso se imparte en portugués. Por PEC-G hace falta el Celpe-Bras (o el certificado intermedio IGR) entregado en el plazo del edital; quien no lo tenga puede postular a PEC-PLE + PEC-G (curso de portugués de un año en Brasil y Celpe-Bras allí, con un solo intento). La UFU (ILEEL) es centro aplicador del Celpe-Bras."
+  },
+  "becas": [
+    {
+      "nombre": "PEC-G (Programa de Estudantes-Convênio de Graduação)",
+      "cobertura": "Plaza gratuita en universidad pública durante todo el curso (sin matrícula ni tasas). No incluye estipendio, pasaje de ida, vivienda ni comida; exige patrocinador con al menos US$ 300/mes.",
+      "convocatoria": "Anual. Ciclo 2027: preinscripción en línea del 31/03/2026 al 09/05/2026; documentos en la Embajada del 02/06 al 30/06/2026; resultados desde el 14/09/2026; clases desde enero de 2027.",
+      "via_indesgua": false,
+      "url": "https://dri.ufu.br/servicos/estudantes-estrangeiros-pec-g",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "nombre": "Auxílio PROMISAES (Projeto Milton Santos de Acesso ao Ensino Superior), UFU",
+      "cobertura": "Ayuda económica mensual para estudiantes PEC-G de la UFU en vulnerabilidad socioeconómica (regulada por la Resolução CONSEX nº 9/2020). Monto mensual no confirmado en fuente oficial de la UFU. No se puede combinar con la Bolsa Mérito.",
+      "convocatoria": "Por edital de la Pró-Reitoria de Assistência Estudantil (PROAE); el último encontrado es el Edital 08/2022 (inscripciones hasta el 24/06/2022, renta per cápita hasta 1,5 salarios mínimos). Los estudiantes PEC-G no pueden usar los editales generales de asistencia estudiantil de la UFU.",
+      "via_indesgua": false,
+      "url": "https://dri.ufu.br/legislacoes/resolucao-no-92020-do-conselho-de-extensao-cultura-e-assuntos-estudantis-bolsas",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "nombre": "Bolsa Mérito PEC-G (Ministério das Relações Exteriores)",
+      "cobertura": "R$ 1.400 al mes por hasta 6 meses, renovable, más ayuda para el pasaje de regreso al terminar. Solo tras completar al menos 2 semestres con rendimiento académico destacado; no se combina con PROMISAES.",
+      "convocatoria": "Cada semestre; la UFU tramita las solicitudes (convocatoria de 2025: entrega hasta el 21/02/2025).",
+      "via_indesgua": false,
+      "url": "https://dri.ufu.br/acontece/2025/02/inscricoes-abertas-para-bolsa-merito-pec-g",
+      "verificado_en": "2026-12-15"
+    }
+  ],
+  "fotos_busqueda": "Universidade Federal de Uberlândia (UFU) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Bachillerato de 11 años: sin confirmar. El PEC-G pide secundaria (ensino médio) completa cursada fuera de Brasil, con certificado de conclusión y certificado de notas de todas las materias (promedio global de al menos 60%); quien la termine en el año de la convocatoria puede presentar el certificado al matricularse. Ni el manual del Estudiante-Convênio ni la guía del ciclo 2027 indican un número mínimo de años de escolaridad ni piden una equivalencia previa, y Guatemala es país participante, así que el bachillerato guatemalteco de 11 años parece suficiente para postular. Pero en Brasil la escolaridad básica es de 12 años y no se encontró ninguna regla oficial que confirme que la UFU acepte la matrícula con 11 años sin un trámite de equivalencia. Conviene confirmarlo con la Embajada de Brasil en Guatemala o con la DRII de la UFU (international@ufu.br)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se pudo confirmar si la UFU y el curso de Cibersegurança aparecen en la lista de plazas del PEC-G: el portal del MRE (gov.br/mre, processo seletivo) y el edital del MEC muestran una verificación humana a herramientas automáticas. La UFU sí participa en el PEC-G (tiene página de la DRII y estudiantes PEC-G), pero el curso es nuevo (primera entrada 2026/1) y puede no ofrecerse en el PEC-G. Hay que revisar la lista de plazas en el portal del MRE al abrir la convocatoria."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El curso se imparte solo en portugués y es nocturno. El PEC-G exige Celpe-Bras (o el certificado intermedio IGR); si no se tiene, la ruta PEC-PLE añade un año de portugués en Brasil, con un solo intento del examen, y en ese caso la universidad y la ciudad del PEC-G se asignan después y pueden no ser la UFU."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El PEC-G no da estipendio: hace falta un patrocinador que garantice al menos US$ 300 al mes durante todo el curso y demuestre ingresos de al menos 3 veces esa cifra. No se puede trabajar con vínculo laboral; las únicas ayudas son PROMISAES (por vulnerabilidad, de monto no confirmado) y la Bolsa Mérito (R$ 1.400/mes, desde el tercer semestre)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Al postular por PEC-G se puede elegir una universidad concreta o solo el curso; elegir una universidad concreta reduce las opciones. El programa exige volver al país de origen al graduarse y solo permite un cambio de curso, al final del primer año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las fechas son del ciclo 2027 (convocatoria del 25/03/2026); para entrar en 2028 la convocatoria debería salir hacia marzo de 2027. Requisito de edad: 18 años al 1 de enero del año de ingreso."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No hay tasa de aceptación publicada para el curso ni para el PEC-G por universidad; el curso es nuevo (primera entrada 2026/1) y en el PEC-G la selección la hace una comisión nacional (MEC/MRE), no la UFU.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "PEC-G: apertura de la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-03-31",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "PEC-G: cierre de la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-05-09",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "PEC-G: fin de la entrega de documentos en la Embajada de Brasil (preseleccionados, ciclo 2027)",
+      "fecha": "2026-06-30",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-15"
+    }
+  ]
+}

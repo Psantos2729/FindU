@@ -6,6 +6,16 @@
   "sitio_web": "https://www.itu.edu.tr",
   "carreras": [
     {
+      "nombre": "Cyber Security Engineering (Siber Güvenlik Mühendisliği), BSc, Facultad de Computación e Informática, campus Ayazağa (Estambul)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "Inglés (el plan de estudios lo marca \"%100 İngilizce\"; incluye 5 asignaturas obligatorias en turco: Turco I-II, Principios de Atatürk I-II y Emprendimiento y Orientación Profesional)",
+      "duracion_anios": 4,
+      "url": "https://siberguvenlik.itu.edu.tr/en"
+    },
+    {
       "nombre": "Computer Engineering (Bilgisayar Mühendisliği), modelo 2+2 con ITU North Cyprus",
       "areas": [
         "computer-science"
@@ -36,11 +46,14 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": null
+      "valor": 94500,
+      "fuente": "https://www.sis.itu.edu.tr/EN/student/tuition-fee/fees/20271020/tutionfees.php",
+      "verificado_en": "2026-12-15",
+      "aproximado": true
     },
-    "moneda": null,
-    "anio_academico": null,
-    "nota": null
+    "moneda": "TRY",
+    "anio_academico": "2026-27",
+    "nota": "Tarifa anual de la cuota de estudiantes internacionales para la Facultad de Computación e Informática (ingresados de 2023-24 a 2026-27), pagada en 2 cuotas iguales. La página oficial no imprime la moneda; se asume TRY (liras turcas) porque todas las tarifas de la tabla son de la misma universidad estatal turca. Si se obtiene la beca Türkiye Bursları, la matrícula queda cubierta."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -65,20 +78,44 @@
     }
   },
   "requisitos": {
-    "sat": {},
-    "ingles": {},
+    "sat": {
+      "requerido": true,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://sis.itu.edu.tr/EN/regulations/valid-exam-results.php",
+      "verificado_en": "2026-12-15"
+    },
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "ITU Proficiency 60/100; TOEFL iBT 72/120 (escala anterior al 21-ene-2026) o banda 4 en la escala nueva; PTE Academic 59/90 (desde otoño 2026-27); OTE Advanced 111/170; e-Tep 74/118. Vigencia 2 años. IELTS no aparece en la lista de pregrado.",
+      "fuente": "https://www.sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php",
+      "verificado_en": "2026-12-15"
+    },
     "gpa_referencia": null,
-    "tipo_admision": null,
-    "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS. No hay minimo de ingreso: la prueba define si se cursa o se exime la preparatoria de ingles. TOEFL iBT 72-90 (antes del 21 ene 2026) o 91-120 son las dos bandas de nivel; ITU Proficiency 60-74 o 75-100. TOEFL iBT debe rendirse en centros de universidades estatales."
+    "tipo_admision": "holistica",
+    "nota": "Las páginas oficiales de condiciones 2026-27 (sis.itu.edu.tr) no se pudieron abrir por error de certificado. Según resumen de búsqueda: solicitud en línea normalmente en agosto, resultados con 2 rondas, puntajes estandarizados (SAT, ACT, AP) vigentes 2 años con mínimo por programa y evaluación sobre 100 puntos con notas y carta de motivos. Mínimos y cupos de Computer Engineering no confirmados. Reconocimiento del bachillerato guatemalteco no verificado. La página menciona un programa de preparatoria de inglés en el campus de Famagusta; no se leyó mínimo de TOEFL ni IELTS. No hay minimo de ingreso: la prueba define si se cursa o se exime la preparatoria de ingles. TOEFL iBT 72-90 (antes del 21 ene 2026) o 91-120 son las dos bandas de nivel; ITU Proficiency 60-74 o 75-100. TOEFL iBT debe rendirse en centros de universidades estatales. Hay dos vías. (1) Admisión directa de ITU para internacionales: numérica, por puntaje mínimo de examen (SAT 1200 / Math 650 o equivalente), estar en el último año o graduado de secundaria equivalente a la turca, y certificado de equivalencia del Ministerio de Educación turco o de una embajada turca para matricularse; ciclo 2026-27: postulación del 18-may al 17-jul-2026 y resultados el 27-jul-2026, con una segunda ronda. (2) Beca Türkiye Bursları (ruta del estudiante): evaluación holística de expediente más entrevista; pregrado: menor de 21 años y promedio mínimo de 70 %; pueden postular graduados o quienes se gradúen antes de agosto; YTB asigna universidad y programa según las preferencias. Los programas con al menos 30 % en inglés exigen certificado de turco C1 en el primer año; según la convocatoria, los programas 100 % en inglés no lo exigen. Fuentes: https://www.sis.itu.edu.tr/duyuru_ekler/yabanci/202710/EN/index.php , https://www.sis.itu.edu.tr/EN/student/intenational-students/application.php , https://turkiyeburslari.gov.tr/scholarshipsprograms Son mínimos para eximir la preparatoria de inglés (sin ellos se cursa 1 año de inglés en la Escuela de Idiomas de ITU). TOEFL iBT y PTE solo valen si se rinden en centros de universidades estatales (de Turquía). El inglés se presenta en la matrícula, no para postular."
   },
   "becas": [
     {
-      "nombre": "Türkiye Scholarships (Türkiye Bursları)",
-      "cobertura": "Según resumen de búsqueda: exención de matrícula, estipendio, alojamiento, seguro médico y pasaje",
-      "convocatoria": "Ciclo habitual 10 de enero a 20 de febrero; menores de 21 años y 70% de promedio para pregrado; 2027 no confirmado",
+      "nombre": "Türkiye Scholarships (Türkiye Bursları), Bachelor's Scholarship Program",
+      "cobertura": "Matrícula, estipendio mensual de 6.500 TRY en pregrado, alojamiento, seguro médico, pasaje al inicio y al final de los estudios, curso de turco de 1 año y colocación en universidad y departamento.",
+      "convocatoria": "Anual, del 10 de enero al 20 de febrero (ciclo 2026 confirmado); evaluación de marzo a abril, entrevistas de abril a junio y resultados a inicios de agosto. Pregrado: menor de 21 años y promedio mínimo de 70 %. El ciclo 2027 no estaba publicado al 2026-12-15.",
       "via_indesgua": false,
-      "url": "https://www.turkiyeburslari.gov.tr/calendar",
-      "verificado_en": "2026-11-20"
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "nombre": "Türkiye Scholarships, Merit Scholarship Program (Başarı Bursu)",
+      "cobertura": "Misma beca completa, por vía de excelencia.",
+      "convocatoria": "Postulación de octubre a noviembre. Pregrado: promedio 90 % + SAT 1400 (Math 680/800) para ingenierías o IB 33 + TOEFL iBT 80 o IELTS 6.5 + al menos una de estas: top 10 en el examen nacional de su país o medalla en una olimpiada científica internacional reconocida por TÜBİTAK.",
+      "via_indesgua": false,
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-15"
     }
   ],
   "fotos_busqueda": "Istanbul Technical University campus",
@@ -115,6 +152,10 @@
   "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20asv2020-02%20img69%20Ma%C3%A7ka%20Armory.jpg",
   "alertas": [
     {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Ni Türkiye Bursları (pide ser graduado o graduarse antes de agosto) ni ITU (pide secundaria equivalente a la turca y el certificado de equivalencia del Ministerio de Educación) exigen 12 años de forma expresa. El Reglamento de Equivalencias del Ministerio de Educación turco (art. 6.1) contempla los países donde primaria y secundaria suman menos de 12 años: quien está en el último año de su secundaria se evalúa igual que un alumno del último año del liceo turco. Así, un bachillerato guatemalteco completo de 11 años debería recibir la equivalencia. Este reglamento es el texto de 2023, que se mantiene en el de 2024 (Resmî Gazete 32597). No se leyó la ficha de Guatemala de la Guía de Equivalencias del Ministerio porque no abrió. Conviene confirmar con la embajada turca al tramitar la equivalencia."
+    },
+    {
       "nivel": "riesgo",
       "texto": "Desde 2026-27 los dos primeros años de Computer Engineering se cursan en el campus ITU-TRNC (Famagusta) y los dos últimos en Estambul."
     },
@@ -127,26 +168,75 @@
       "texto": "La ronda de agosto de 2026 ya pasó; la de 2027 no está publicada."
     },
     {
+      "nivel": "riesgo",
+      "texto": "Con Türkiye Bursları la universidad y el programa los asigna la YTB según las preferencias del candidato: ITU Cyber Security puede ponerse como preferencia, pero no está garantizada. La beca es muy competitiva y exige ser menor de 21 años al postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Pueden sumarse hasta 2 años antes de la carrera: la beca incluye 1 año de turco (no se confirmó si es obligatorio para programas 100 % en inglés) y ITU exige 1 año de inglés preparatorio si no se acredita el nivel. El TOEFL iBT solo vale si se rinde en centros de universidades estatales, así que probablemente haya que rendir el ITU Proficiency (60/100) al llegar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa nuevo: la primera cohorte entró en 2024-2025, así que aún no hay egresados ni historial de empleabilidad. A diferencia de Computer Engineering (modelo 2+2 con Chipre del Norte), se dicta en el campus Ayazağa de Estambul."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para entrar en 2028: graduarse en Guatemala a fines de 2027 y postular a Türkiye Bursları en su ventana habitual (10 de enero a 20 de febrero de 2028). El ciclo 2027 aún no está publicado; las fechas cargadas son del ciclo 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Por la vía directa sin beca, el diploma guatemalteco no figura entre los exámenes válidos de ITU: haría falta SAT (1200, con Matemáticas 650) o ACT 26, además de pagar la matrícula de internacional (94.500 por año en 2026-27, moneda no indicada; presumiblemente TRY)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Aunque es 100 % en inglés, el plan incluye 5 asignaturas obligatorias en turco (Turco I-II, Principios de Atatürk I-II y Emprendimiento)."
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "costo_anual": "Solo se halló 16000 USD y es del campus ITU-TRNC (Chipre del Norte, años 1-2), no del campus de Estambul. Fuente: https://kktc.itu.edu.tr/index.php/en/prospective-students/fees-and-scholarships",
-    "aceptacion.tasa_pct": "No se halló dato oficial de aceptación.",
-    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco.",
-    "plazos": "El campus ITU Norte de Chipre no publica calendario de solicitud 2027 para internacionales; las fechas de Estambul no aplican al campus."
+    "aceptacion.tasa_pct": "ITU no publica una tasa de aceptación para internacionales ni para Cyber Security Engineering; tampoco se pudo leer la tabla de cupos (sección C) de la convocatoria 2026-27.",
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   },
   "plazos": [
     {
-      "tipo": "beca",
-      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
-      "fecha": "2026-02-20",
-      "ingreso": "septiembre 2026",
+      "tipo": "apertura",
+      "nombre": "Türkiye Bursları: apertura de solicitudes (fecha del ciclo 2026)",
+      "fecha": "2026-01-10",
+      "ingreso": "2028",
       "referencia": true,
       "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
-      "verificado_en": "2026-12-05"
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Türkiye Bursları: cierre de solicitudes (fecha del ciclo 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "ITU admisión directa de internacionales: apertura (fecha del ciclo 2026-27)",
+      "fecha": "2026-05-18",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.sis.itu.edu.tr/duyuru_ekler/yabanci/202710/EN/index.php",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "ITU admisión directa de internacionales: cierre de la 1.ª ronda (fecha del ciclo 2026-27)",
+      "fecha": "2026-07-17",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.sis.itu.edu.tr/duyuru_ekler/yabanci/202710/EN/index.php",
+      "verificado_en": "2026-12-15"
     }
   ]
 }

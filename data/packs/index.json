@@ -1,6 +1,10 @@
 {
  "packs": [
   {
+   "id": "ciber-11-anios",
+   "archivo": "ciber-11-anios.json"
+  },
+  {
    "id": "computacion-ia",
    "archivo": "computacion-ia.json"
   },

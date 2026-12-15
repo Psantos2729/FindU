@@ -1,0 +1,182 @@
+{
+  "id": "jamk-university-of-applied-sciences",
+  "nombre": "JAMK University of Applied Sciences",
+  "ciudad": "Jyväskylä",
+  "pais": "Finland",
+  "sitio_web": "https://www.jamk.fi/en",
+  "carreras": [
+    {
+      "nombre": "Bachelor's Degree Programme in Information and Communication Technology: Cyber Security (Bachelor of Engineering, 240 ECTS)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://jamk.fi/en/apply-to-Jamk/bachelors-degree/become-an-ict-engineer-for-international-tasks"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 10000,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/tuition-fees-and-scholarships",
+      "verificado_en": "2026-12-15"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "Para estudiantes no UE/EEE con derecho de estudio iniciado después del 1 de agosto de 2025. El primer año se paga antes del plazo de aceptación del cupo; luego antes del 31 de julio (o por semestre: otoño 31 jul, primavera 30 nov). Cuota de solicitud de 100 EUR para solicitantes de fuera de la UE/EEE.",
+    "vida": {
+      "valor": 9600,
+      "fuente": "https://migri.fi/en/income-requirement-for-students",
+      "verificado_en": "2026-12-15",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 800 EUR/mes × 12 = 9.600 EUR en cuenta al solicitar para estudios de un año o más. Baja a 400 EUR/mes con alojamiento gratis y 270 EUR/mes si también hay comida. La página de Migri dio error 403 al abrirla; la cifra se leyó en el resumen del buscador de esa misma página. La página oficial dio 403; cifra leída en el resumen del buscador.",
+      "aproximado": true
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/frequently-asked-questions",
+      "verificado_en": "2026-12-15"
+    },
+    "ingles": {
+      "minimo": 60,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic 6.0; TOEFL iBT 60 (pruebas antes del 21-01-2026) o 3.5 en la nueva escala (pruebas desde el 21-01-2026); PTE Academic 55; Cambridge English Scale 169 (B2 First, C1, C2); TELC B2; Oxford ELLT Global 6.0; YKI nivel 4; o estudios previos íntegramente en inglés en países listados.",
+      "fuente": "https://www.uasinfo.fi/language-requirements/",
+      "verificado_en": "2026-12-15"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "En la solicitud conjunta de enero, el 80% de los 25 cupos se asigna por un curso en línea de JAMK (parte del plan de estudios; mínimo 50/100 puntos) seguido de entrevista individual o grupal (se invita al menos a los 100 mejores; mínimo 30/60). El otro 20% es por certificado, solo para el examen de matriculación finlandés o la formación profesional finlandesa. JAMK no usa el SAT. No aplica el International UAS Exam a ICT. Hay además una vía de admisión continua (rolling) en otoño con entrevista en línea, por orden de llegada. Para la vía del curso en línea + entrevista de ICT no se exige certificado de inglés; sí para la selección por certificado. Plazo para entregar la prueba de inglés: 28-01-2027 (ciclo 2027)."
+  },
+  "becas": [
+    {
+      "nombre": "Beca por idioma finlandés (1.ª)",
+      "cobertura": "4.000 EUR (equivale a 40% de la matrícula anual de 10.000 EUR), tras el primer año académico (dos semestres como estudiante presente) con finlandés nivel A2 acreditado por YKI",
+      "convocatoria": "Decisiones en octubre, febrero, marzo y abril; debe solicitarse antes de graduarse. No es descuento: se paga la matrícula completa y la beca se tramita aparte.",
+      "via_indesgua": false,
+      "url": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/tuition-fees-and-scholarships",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "nombre": "Beca por idioma finlandés (2.ª)",
+      "cobertura": "6.000 EUR (equivale a 60% de la matrícula anual), tras el segundo año académico (cuatro semestres presentes) con finlandés nivel B1 acreditado por YKI",
+      "convocatoria": "Decisiones en octubre, febrero, marzo y abril; debe solicitarse antes de graduarse.",
+      "via_indesgua": false,
+      "url": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/tuition-fees-and-scholarships",
+      "verificado_en": "2026-12-15"
+    }
+  ],
+  "fotos_busqueda": "JAMK University of Applied Sciences campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Bachillerato de 11 años: sin confirmar. La regla de JAMK, Studyinfo/UASinfo y la Agencia Nacional de Educación de Finlandia es que el título extranjero debe dar acceso general a la educación superior en el país que lo otorga; ninguna de esas fuentes menciona un mínimo de 11 o 12 años ni trae a Guatemala en su lista por país. La agencia nacional indica que cada institución decide el reconocimiento. En principio, si el bachillerato guatemalteco de 11 años permite entrar a la universidad en Guatemala, sería elegible, pero no está confirmado: hay que preguntarle a JAMK Admission Services (admissions@jamk.fi) antes de postular."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Cupos muy limitados: 25 plazas al año para todo el programa de ICT, y la especialización en ciberseguridad se elige dentro de él."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Selección por prueba propia: un curso en línea de unas 5 semanas (febrero-marzo) más entrevista; hay que dedicarle tiempo mientras se cursa el colegio."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Sin beca en el primer año: se pagan 10.000 EUR completos. Las becas posteriores (4.000 y 6.000 EUR) exigen aprobar exámenes oficiales de finlandés (YKI A2 y B1)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Asistencia mínima del 80% en primer y segundo año; no se permite estudiar en línea desde enero de 2027. El permiso de residencia puede tardar más de 3 meses."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con permiso de estudios se puede trabajar en cualquier área un promedio de 30 horas por semana.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "JAMK solo publica en su página de puntajes mínimos archivos de 2022 (no legibles sin descarga) y no hay tasa de aceptación oficial del programa. Dato conocido: 25 cupos anuales en el programa de ICT (todas las especializaciones).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Admisión continua (rolling) de otoño, entrevista en línea, ingreso agosto 2027",
+      "fecha": "2026-11-19",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://jamk.fi/en/apply-to-Jamk/bachelors-degree/become-an-ict-engineer-for-international-tasks",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud conjunta en Studyinfo (opintopolku.fi)",
+      "fecha": "2027-01-07",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/joint-application-for-bachelors-degrees",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud conjunta (15:00 hora de Finlandia)",
+      "fecha": "2027-01-21",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/joint-application-for-bachelors-degrees",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Entrega de certificados, traducciones y prueba de inglés",
+      "fecha": "2027-01-28",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/joint-application-for-bachelors-degrees",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Último día para iniciar el curso en línea de ICT (curso del 8 feb al 14 mar)",
+      "fecha": "2027-02-21",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/how-to-apply-for-bachelors-degrees",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Aceptar cupo, inscribirse y pagar la matrícula (no UE/EEE)",
+      "fecha": "2027-07-13",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/how-to-apply-for-bachelors-degrees",
+      "verificado_en": "2026-12-15"
+    }
+  ]
+}

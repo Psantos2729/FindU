@@ -59,7 +59,7 @@ Prioridades sugeridas:
 6. **Alertas** de riesgo reales: hoy 221 fichas tienen una alerta genérica de "ficha base"; sustituirla al completar cada una.
 7. Revisión de usabilidad con 200+ cartas (filtros por país/costo/beca, orden por afinidad).
 
-Trabajar por lotes pequeños (un pack o un país) y reportar a Paolo qué quedó verificado y qué quedó "Sin dato". Paolo tiene uso limitado de tokens: delegar a un agente Opus las tareas de investigación que no exijan mucho razonamiento.
+El catálogo QS quedó barrido completo en el lote 8 (4 dic 2026); desde ahí se trabaja por huecos (`tools/faltantes.py`), no por lotes. Trabajar por lotes pequeños (un pack o un país) y reportar a Paolo qué quedó verificado y qué quedó "Sin dato". Paolo tiene uso limitado de tokens: delegar a un agente Opus las tareas de investigación que no exijan mucho razonamiento.
 
 ## 5. Becas INDESGUA ya investigadas (punto de partida, verificar antes de usar)
 

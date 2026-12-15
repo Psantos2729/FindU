@@ -1,0 +1,138 @@
+{
+  "id": "university-of-skovde",
+  "nombre": "University of Skövde (Högskolan i Skövde)",
+  "ciudad": "Skövde",
+  "pais": "Sweden",
+  "sitio_web": "https://www.his.se/en",
+  "carreras": [
+    {
+      "nombre": "Cybersecurity and Network Administration (Bachelor of Science, 180 créditos, código CNAPG)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.his.se/en/education/informatics/cybersecurity-and-network-administration-cnapg/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 155000,
+      "fuente": "https://www.his.se/en/education/informatics/cybersecurity-and-network-administration-cnapg/",
+      "verificado_en": "2026-12-15"
+    },
+    "moneda": "SEK",
+    "anio_academico": "2027-28",
+    "nota": "La página oficial da el total del programa: SEK 465.000 por los 3 años (primera cuota SEK 77.500 por semestre). 155.000 SEK/año es el total dividido entre 3 años (6 semestres x 77.500). Ciudadanos UE/EEE no pagan. Tasa de solicitud aparte: SEK 900 por semestre de solicitud (universityadmissions.se, https://universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/).",
+    "vida": {
+      "valor": 127872,
+      "fuente": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "verificado_en": "2026-12-15",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 10.656 SEK/mes (solicitudes de 2026) × 12. Baja a 7.920 SEK/mes si la institución da comida gratis, o más si da alojamiento gratis (descuentos de 2.960 y 4.736 SEK/mes)."
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.his.se/en/education/informatics/cybersecurity-and-network-administration-cnapg/",
+      "verificado_en": "2026-12-15"
+    },
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic (incl. Online, UKVI Academic, One Skill Retake), TOEFL iBT (incl. Home Edition y Paper Edition), PTE Academic (62, writing 61), Cambridge C1 Advanced (180), Michigan ECPE",
+      "fuente": "https://universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "verificado_en": "2026-12-15"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Requisitos generales (sin exigencia de sueco) + English 6. La página del programa no lista requisitos específicos de matemáticas. Selección: 67% por notas y 33% por el Swedish Scholastic Aptitude Test (högskoleprovet, opcional, solo se rinde en sueco). Se solicita por universityadmissions.se (código HS-71236 para otoño 2027). Requisito del programa: English 6 / English level 2. IELTS 6.5 global sin sección menor de 5.5. TOEFL iBT: 90 total con 20 en writing para resultados hasta el 20-01-2026; para resultados desde el 21-01-2026 (nueva escala 1-6): 4.5 total sin sección menor de 4. Los estudios de secundaria de Guatemala NO cumplen el requisito de inglés, hay que presentar un examen."
+  },
+  "becas": [],
+  "fotos_busqueda": "University of Skövde (Högskolan i Skövde) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. universityadmissions.se (página de Guatemala): \"Diploma de Bachiller/Perito meets the general requirement.\" Se presenta el diploma y las notas de los últimos tres años de secundaria. No exige años adicionales ni estudios universitarios; la secundaria guatemalteca no cumple el requisito de inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "\"Privacy, Information and Cyber Security\" es un programa de MÁSTER en Skövde; el bachelor de ciberseguridad en inglés es \"Cybersecurity and Network Administration\" (3 años, BSc)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay becas ni rebajas de matrícula para bachelor no UE: el costo total es SEK 465.000 de matrícula más ~SEK 10.656/mes de manutención exigida por Migrationsverket."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se requiere examen de inglés (IELTS 6.5 / TOEFL equivalente); la secundaria de Guatemala no lo cubre."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las fechas son del ciclo otoño 2027; para ingreso 2028 la ronda debería abrir ~mediados de octubre de 2027 y cerrar ~15 de enero de 2028 (por confirmar)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se encontró tasa de admisión publicada del programa ni de la universidad en fuentes oficiales (his.se / universityadmissions.se) en 2 búsquedas.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "becas": "La University of Skövde no ofrece becas ni exenciones parciales de matrícula para estudiantes de bachelor; su única beca para no UE (University of Skövde Master's Scholarships, 50% de la matrícula) es solo para máster. Fuente: https://www.his.se/en/scholarships",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la ronda internacional (otoño 2027) en universityadmissions.se",
+      "fecha": "2026-10-16",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitudes, ronda internacional (otoño 2027)",
+      "fecha": "2027-01-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.his.se/en/education/informatics/cybersecurity-and-network-administration-cnapg/",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos y pago de la tasa de solicitud (SEK 900), otoño 2027",
+      "fecha": "2027-02-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "verificado_en": "2026-12-15"
+    }
+  ]
+}

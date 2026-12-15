@@ -9,7 +9,8 @@ Uso:  python tools/aplicar_paises.py [AAAA-MM-DD]
   universidad ya tiene una con alguna de sus `claves` en el nombre.
 - Plazos del país (sistema nacional de solicitud, becas de gobierno) se agregan con
   "origen": "pais". Un cierre de solicitud del país no se pone si la universidad tiene el suyo;
-  el de una beca, solo si la universidad tiene esa beca (por sus `claves`).
+  el de una beca, solo si la universidad tiene esa beca (por sus `claves`) y no publicó
+  su propio plazo para ella. Ninguno se pone si la universidad ya tiene uno del mismo tipo y fecha.
 Se puede correr varias veces: primero quita lo que puso antes y luego lo vuelve a poner.
 """
 import json
@@ -113,6 +114,7 @@ def aplicar_plazos(uni, pais, hoy):
     propios = [p for p in uni.get("plazos", []) if p.get("origen") != "pais"]
     tiene_cierre = any(p["tipo"] == "solicitud" for p in propios)
     becas = " ".join(b["nombre"] for b in uni["becas"]).casefold()
+    plazos_beca = " ".join(p["nombre"] for p in propios if p["tipo"] == "beca").casefold()
     nuevos = []
     for p in pais.get("plazos") or []:
         if p.get("aplica_a") and uni["id"] not in p["aplica_a"]:
@@ -121,7 +123,10 @@ def aplicar_plazos(uni, pais, hoy):
             continue
         if p["tipo"] == "solicitud" and tiene_cierre:
             continue
-        if p["tipo"] == "beca" and not any(c.casefold() in becas for c in p.get("claves") or []):
+        if any(q["tipo"] == p["tipo"] and q["fecha"] == p["fecha"] for q in propios):
+            continue  # la universidad ya publicó ese mismo plazo
+        claves = [c.casefold() for c in p.get("claves") or []]
+        if p["tipo"] == "beca" and (not any(c in becas for c in claves) or any(c in plazos_beca for c in claves)):
             continue
         nuevo = {k: v for k, v in p.items() if k not in ("aplica_a", "excepto", "claves")}
         nuevos.append({**nuevo, "verificado_en": p.get("verificado_en") or hoy, "origen": "pais"})

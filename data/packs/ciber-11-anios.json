@@ -1,0 +1,14 @@
+{
+ "id": "ciber-11-anios",
+ "nombre": "Mis opciones de ciberseguridad (11 años de colegio)",
+ "descripcion": "Tus 6 opciones de ciberseguridad que aceptan, o podrían aceptar, un bachillerato guatemalteco de 11 años, en el orden de tu ranking: España (URJC), Taiwán (NTHU), Turquía (ITU), Finlandia (JAMK, 11 años sin confirmar), Brasil (UFU por PEC-G) y Suecia (Skövde, sin beca). Investigadas el 15 de diciembre de 2026.",
+ "area_foco": "ciberseguridad",
+ "universidades": [
+  "universidades/universidad-rey-juan-carlos.json",
+  "universidades/national-tsing-hua-university.json",
+  "universidades/istanbul-technical-university.json",
+  "universidades/jamk-university-of-applied-sciences.json",
+  "universidades/universidade-federal-de-uberlandia.json",
+  "universidades/university-of-skovde.json"
+ ]
+}

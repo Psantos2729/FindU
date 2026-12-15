@@ -1,0 +1,137 @@
+{
+  "id": "universidad-rey-juan-carlos",
+  "nombre": "Universidad Rey Juan Carlos (URJC)",
+  "ciudad": "Móstoles (Comunidad de Madrid)",
+  "pais": "Spain",
+  "sitio_web": "https://www.urjc.es",
+  "carreras": [
+    {
+      "nombre": "Grado en Ingeniería de la Ciberseguridad (Escuela Técnica Superior de Ingeniería Informática, Campus de Móstoles)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "Español",
+      "duracion_anios": 4,
+      "url": "https://www.urjc.es/estudios/grado/3100-ingenieria-de-la-ciberseguridad"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 7714.2,
+      "fuente": "https://www.urjc.es/estudiar-en-la-urjc/precios-publicos",
+      "verificado_en": "2026-12-15"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "La URJC cobra a los extranjeros mayores de 18 años sin condición de residente (la autorización de estancia por estudios no cuenta como residencia) el precio de cuarta matrícula: 128,57 EUR por crédito en grados de experimentalidad 2. Ingeniería de la Ciberseguridad está en el nivel 2 según el Anexo II del Decreto 43/2022 de la Comunidad de Madrid. 128,57 × 60 créditos = 7.714,20 EUR por curso. La página de precios se titula curso 2026/2027 pero sigue aplicando el Decreto 43/2022 (precios congelados desde 2022-23 'hasta la derogación o actualización'); podría cambiar para 2028. No incluye apertura de expediente (27,54 EUR), gastos de secretaría (6,11 EUR) ni seguro escolar (1,12 EUR). Un residente paga 19,43 EUR/crédito (1.165,80 EUR por 60 créditos).",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-15",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "1001-1200",
+      "fuente": "https://www.topuniversities.com/node/296404",
+      "verificado_en": "2026-12-15"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.urjc.es/i-d-i/441-bachillerato-homologado-con-acreditacion-de-modalidad-de-bachillerato",
+      "verificado_en": "2026-12-15"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión por nota (escala 5-14) mediante la preinscripción del Distrito Único de Madrid. Nota de corte 2026-27 del grado (código 0921, Móstoles), Grupo 1 (Pruebas de acceso y equivalentes) en convocatoria ordinaria: 10,459. La URJC indica que quienes entran con bachillerato homologado y Acreditación UNEDasiss con modalidad compiten en el grupo 1. Fuente: https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/notas_corte_2026_2027.pdf. Sin acreditación UNEDasiss con la modalidad de Bachillerato solo se puede pedir plaza en la fase extraordinaria (plazas sobrantes). Grado en español: no se pide inglés. A quienes vienen de países no hispanohablantes se les pide español B2; un estudiante guatemalteco educado en español no debería necesitarlo."
+  },
+  "becas": [],
+  "fotos_busqueda": "Universidad Rey Juan Carlos (URJC) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, mediante homologación. La tabla oficial de equivalencias del Ministerio de Educación de España (Guatemala) hace equivaler 4º y 5º de secundaria guatemalteca (ciclo diversificado) a 1º y 2º de Bachillerato, y el título de 'Bachiller en [especialización]' es homologable al título de Bachiller español, con tasa y legalización. Así, los 11 años guatemaltecos bastan; la tabla es informativa y sin valor jurídico, y en la fila del título pone '5º/6º' de secundaria según la especialidad. Pasos: (1) pedir la homologación al Ministerio de Educación (da un volante de inscripción condicional); (2) pedir a UNEDasiss la Acreditación con la nota media y la modalidad de Bachillerato, y presentarse a las PCE (Pruebas de Competencias Específicas) para subir la nota de acceso (máximo 10) y la de admisión (hasta 14) con las ponderaciones de la URJC; (3) preinscribirse en la URJC por la vía 'Bachillerato homologado con Acreditación de Modalidad de Bachillerato' (grupo 1). La URJC solo acepta acreditaciones emitidas después del 6 de junio de 2023 y cuenta solo las PCE aprobadas en las convocatorias recientes. Fuentes: Ministerio https://educacionfpydeportes.gob.es/dam/jcr:ff03cc10-3084-4578-9742-7bc10a2f0b79/guatemala.pdf; UNEDasiss https://unedasiss.uned.es/archivos_publicos/qweb_paginas/16498/admisionuniversitariaatravesdelahomologaciondeestudios.pdf (guía de octubre de 2021); URJC https://www.urjc.es/i-d-i/441-bachillerato-homologado-con-acreditacion-de-modalidad-de-bachillerato"
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Nota de corte alta: 10,459 sobre 14 (grupo 1, ordinaria, 2026-27) y solo 55 plazas. Con la nota del bachillerato sola no se llega; hacen falta buenas PCE de UNEDasiss en materias que la URJC pondere para este grado."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Hay que encadenar la homologación del Ministerio y la Acreditación UNEDasiss con modalidad antes del 6 de julio. Sin la modalidad en la acreditación, solo se puede entrar por la fase extraordinaria, si sobran plazas. Conviene empezar el trámite el año anterior."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Como no residente se paga el precio de cuarta matrícula: 7.714,20 EUR por 60 créditos, frente a 1.165,80 EUR de un residente. No hay becas de grado para estudiantes con estancia por estudios."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se imparte en español, en el campus de Móstoles (fuera de la ciudad de Madrid). Los plazos citados son del ciclo 2026-27: hay que confirmar el calendario de 2028-29."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "La URJC no publica tasa de admisión; solo nota de corte (10,459 sobre 14 en 2026-27) y 55 plazas.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "becas": "No se halló beca de la URJC ni de España para un extranjero que llega con autorización de estancia por estudios para un grado completo. Las Ayudas socioeconómicas de matrícula de la URJC 2025-26 exigen a los no comunitarios residencia legal en España y excluyen expresamente a quienes están 'en situación de estancia por estudios' (BOCM 7-4-2026, https://www.bocm.es/boletin/CM_Orden_BOCM/2026/04/07/BOCM-20260407-35.PDF). La beca general del Ministerio aplica a los no comunitarios la normativa de extranjería con requisitos a 31 de diciembre previo (https://www.urjc.es/images/becas_ayudas_premios/Convocatoria%20General%202025_2026.pdf). Las becas Santander y de colaboración son para alumnos ya matriculados y su elegibilidad para extranjeros no está detallada."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la preinscripción, fase ordinaria (bachillerato homologado con Acreditación UNEDasiss con modalidad)",
+      "fecha": "2026-06-05",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/calendario_preinscripcion.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la preinscripción, fase ordinaria, para bachillerato homologado / sistemas extranjeros (14:00 h)",
+      "fecha": "2026-07-06",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/calendario_preinscripcion.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Listas de admitidos de la fase ordinaria; matrícula de nuevo ingreso del 10 al 14 de julio",
+      "fecha": "2026-07-10",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/calendario_preinscripcion.pdf",
+      "verificado_en": "2026-12-15"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la preinscripción, fase extraordinaria (del 20 al 24 de julio, solo grados con plazas sobrantes)",
+      "fecha": "2026-07-24",
+      "ingreso": "2028",
+      "referencia": true,
+      "fuente": "https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/calendario_preinscripcion.pdf",
+      "verificado_en": "2026-12-15"
+    }
+  ]
+}
