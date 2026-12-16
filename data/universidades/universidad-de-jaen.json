@@ -1,0 +1,189 @@
+{
+  "id": "universidad-de-jaen",
+  "nombre": "Universidad de Jaén (UJA)",
+  "ciudad": "Jaén (Andalucía)",
+  "pais": "Spain",
+  "sitio_web": "https://www.ujaen.es",
+  "carreras": [
+    {
+      "nombre": "Grado en Inteligencia Artificial y Ciberseguridad (interuniversitario Universidad de Jaén - Universidad de Almería; en la UJA: Escuela Politécnica Superior de Jaén, Campus Las Lagunillas)",
+      "areas": [
+        "ciberseguridad",
+        "inteligencia-artificial",
+        "computer-science"
+      ],
+      "idioma": "Español",
+      "duracion_anios": 4,
+      "url": "https://www.ujaen.es/estudios/oferta-academica/grados/grado-en-inteligencia-artificial-y-ciberseguridad-eps-jaen-interuniversitario-ual"
+    },
+    {
+      "nombre": "Grado en Administración y Dirección de Empresas (INGLÉS) / Bachelor's degree in Business Administration and Management (Facultad de Ciencias Sociales y Jurídicas, Campus Las Lagunillas)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 4,
+      "url": "https://www.ujaen.es/estudios/oferta-academica/grados/grado-en-administracion-y-direccion-de-empresas-ingles-bachelors-degree-business"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 757.2,
+      "fuente": "https://www.juntadeandalucia.es/organismos/universidadinvestigacioneinnovacion/areas/universidad/talento/paginas/guia-99.html",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Precio público andaluz de grado: 12,62 EUR por crédito en primera matrícula x 60 créditos = 757,20 EUR por curso (ejemplo de la Junta de Andalucía; el mismo 12,62 EUR/crédito sigue vigente en la Orden de 8-9-2026, BOJA 177: https://www.juntadeandalucia.es/boja/2026/177/BOJA26-177-00009-11758-01_00342988.pdf). La UJA dice expresamente que el estudiante extranjero paga 'los mismos precios públicos que los estudiantes de nacionalidad española', aunque no tenga residencia en España (https://www.ujaen.es/estudios/acceso-y-matricula/preguntas-frecuentes/si-soy-estudiante-extranjero-o-extranjera-que-precio-tengo-que-pagar-por-la); a diferencia de la UMA, no aparece recargo para extracomunitarios. No incluye la apertura de expediente y otras tasas de secretaría (las fija cada año el decreto de precios; cifra no hallada). Pago único o fraccionado hasta en 8 plazos (https://www.ujaen.es/estudios/acceso-y-matricula/en/node/354). Desde el segundo curso, la bonificación del 99 % de la Junta sobre los créditos aprobados puede dejar la matrícula en pocos euros. Precios congelados desde hace años, pero pueden cambiar para 2028-29.",
+    "vida": {
+      "valor": 9120,
+      "fuente": "https://www.ujaen.es/internacional/sites/segundonivel_internacional/files/uploads/documentacion/pdf/GUIA_DEL_ESTUDIANTE_INTERNACIONAL_ES.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.juntadeandalucia.es/eboja/2025/244/BOJA25-244-00009-16938-01_00330536.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión por nota a través del Distrito Único Andaluz (la misma vía para la UJA y la UAL; se elige sede al preinscribirse). Vía recomendada para Paolo: la 'fase de estudiantes extranjeros' (marzo), para quien acredite nacionalidad extranjera y un bachillerato extranjero homologado al Bachiller español o con la homologación solicitada, obtenido después del 1 de enero de 2023 (regla 2026-27). Ordena solo por la calificación de acceso (la nota de la credencial de homologación), sin PCE, y exige que esa nota sea igual o superior a la menor nota de expediente de Bachiller de los andaluces matriculados en el grado, o a la nota de corte del curso anterior; hay un cupo general y único, con plazas añadidas solo para esta fase (Resolución de 15-12-2025, BOJA 244: https://www.juntadeandalucia.es/eboja/2025/244/BOJA25-244-00009-16938-01_00330536.pdf). Alternativa: fase ordinaria (junio-julio) con acreditación UNEDasiss y PCE, compitiendo con la nota de corte general: 11,166 sobre 14 en la 1.ª adjudicación de 2026-27 (dato de la Junta recogido por la prensa). 30 plazas de nuevo ingreso en Jaén. Grado en español: no se pide inglés para entrar (el perfil de ingreso solo recomienda inglés a nivel de usuario). Para obtener el título hay que acreditar un nivel B1 (MCER) de una lengua extranjera, según el plan publicado en el BOE; en la UJA se acredita a través del CEALM (https://eps.ujaen.es/grados/grado-en-inteligencia-artificial-y-ciberseguridad/plan-de-estudios)."
+  },
+  "becas": [
+    {
+      "nombre": "Bonificación del 99 % de la matrícula (Junta de Andalucía)",
+      "cobertura": "99 % del precio de los créditos aprobados en primera matrícula el curso anterior; se aplica desde el segundo curso (60 créditos aprobados dejan la matrícula siguiente en unos 7,57 EUR más tasas). Sin requisitos económicos ni de nacionalidad en la guía de la Junta; solo pide no ser becario del Ministerio y una declaración responsable. Confirmar con la UJA que se aplica a un estudiante con estancia por estudios.",
+      "convocatoria": "Automática en la matrícula de cada curso desde el segundo; el primer curso (757,20 EUR) se paga completo.",
+      "via_indesgua": false,
+      "url": "https://www.juntadeandalucia.es/organismos/universidadinvestigacioneinnovacion/areas/universidad/talento/paginas/guia-99.html",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Universidad de Jaén (UJA) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, mediante homologación. La tabla oficial de equivalencias del Ministerio de Educación de España para Guatemala hace equivaler 4.º de secundaria guatemalteca (1.º de diversificado) a 1.º de Bachillerato y 5.º de secundaria (2.º de diversificado) a 2.º de Bachillerato, y el título final 'Bachiller en [especialización]' es el homologable al Bachiller español. Así, los 11 años de Paolo (6+3+2) bastan sin año extra. Matiz: la tabla dice que 'es de carácter informativo y no tiene valor jurídico'; la decisión final es la resolución de homologación del Ministerio. La UJA lo confirma para extranjeros: con Bachiller u otros equivalentes hay que solicitar la homologación ante el Ministerio y cumplir los requisitos de acceso (Anexo III de la convocatoria de Atracción del Talento 2026-27). Ruta para septiembre de 2028: (1) al terminar el bachillerato (oct-nov 2027), pedir la homologación al Ministerio con título y certificados apostillados; la solicitud da el volante de inscripción condicional, suficiente para preinscribirse. (2) Preinscribirse en la fase de extranjeros del Distrito Único Andaluz (en 2026 fue del 6 al 19 de marzo), donde la nota es la de la credencial de homologación, sin PCE. (3) Adjudicaciones en abril; luego, visado de estudiante. Plan B: UNEDasiss + PCE para la fase ordinaria de junio-julio. Fuentes: Ministerio https://educacionfpydeportes.gob.es/dam/jcr:ff03cc10-3084-4578-9742-7bc10a2f0b79/guatemala.pdf; BOJA fase de extranjeros https://www.juntadeandalucia.es/eboja/2025/244/BOJA25-244-00009-16938-01_00330536.pdf; UJA https://www.ujaen.es/internacional/sites/segundonivel_internacional/files/uploads/convocatoria_internacional/2025-11/Convocatoria%20Talento%20grado%2026-27_tablon%20(1).pdf_firmado%20(1).pdf"
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La beca grande de la UJA (Atracción del Talento: matrícula gratis + 2.390 EUR/año) NO cubre el Grado en IA y Ciberseguridad ni Ingeniería Informática. Para este grado solo queda pagar el precio público (757,20 EUR el primer año) y la vida (unos 7.700-9.100 EUR/año) por cuenta propia; desde el segundo curso, la bonificación del 99 % abarata la matrícula. Si la beca es imprescindible, en la UJA sirven ADE en inglés o Ingeniería Telemática (Linares, redes, cerca de la ciberseguridad), ambos en la lista de la beca."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Grado nuevo (implantado en 2025-26) con solo 30 plazas en Jaén y nota de corte en subida: 11,166 sobre 14 en la 1.ª adjudicación ordinaria 2026-27 (10,190 en 2025-26). En la fase de extranjeros basta la nota de la homologación (máx. 10), pero debe igualar al menos la menor nota de Bachiller de los andaluces matriculados o la nota de corte anterior. La otra sede (Universidad de Almería, 30 plazas) es el mismo título por la misma vía."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La homologación debe estar solicitada antes de la preinscripción de la fase de extranjeros (marzo de 2028). Tener apostillados el título y los certificados de diversificado en cuanto termine el bachillerato (oct-nov 2027). En 2027-28 la convocatoria de Atracción del Talento pasó a ser solo por embajadas: comprobar en noviembre de 2027 si la de 2028-29 admite candidatos de Guatemala."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se imparte solo en español; para titularse hay que acreditar un B1 de una lengua extranjera. No habilita para la colegiación como Ingeniero/a Técnico/a en Informática (profesión no regulada). Los primeros egresados saldrán en 2029, así que aún no hay datos de empleo propios del grado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las becas generales del Ministerio y de la UJA exigen a los extracomunitarios residencia; con autorización de estancia por estudios no se puede pedir ninguna. Los plazos citados son del curso 2026-27 (los de 2028-29 se publican hacia diciembre de 2027). El costo de vida viene de una guía de la UJA de 2020-21: actualizarlo."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "La UJA no publica tasa de admisión; solo plazas (30 de nuevo ingreso en Jaén) y nota de corte. Nota de corte de la 1.ª adjudicación de la fase ordinaria 2026-27: 11,166 sobre 14 (10,190 en 2025-26), cifras de la Consejería de Universidad de la Junta recogidas por la prensa (https://www.horajaen.com/2026/07/04/medicina-enfermeria-e-ingenieria-biomedica-las-carreras-con-mayor-nota-de-corte-en-la-universidad-de-jaen-en-la-primera-adjudicacion-de-plazas-de-grado/ y https://novaciencia.es/notas-de-corte-de-la-universidad-de-jaen-medicina-reina-y-hay-subidas-espectaculares/); el buscador oficial de notas de corte del Distrito Único Andaluz es un formulario que no se pudo leer (https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_not_cor_anteriores_top.php).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Programa de Atracción del Talento UJA (grado 2026-27), cierre de solicitudes; solo para los grados del Anexo II (ADE en inglés sí; IA y Ciberseguridad no)",
+      "fecha": "2026-03-01",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.ujaen.es/internacional/sites/segundonivel_internacional/files/uploads/convocatoria_internacional/2025-11/Convocatoria%20Talento%20grado%2026-27_tablon%20(1).pdf_firmado%20(1).pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la preinscripción, fase de extranjeros del Distrito Único Andaluz (curso 2026-27)",
+      "fecha": "2026-03-06",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la preinscripción, fase de extranjeros (curso 2026-27)",
+      "fecha": "2026-03-19",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "1.ª adjudicación de la fase de extranjeros; alegaciones y matrícula del 8 al 14 de abril",
+      "fecha": "2026-04-08",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "2.ª adjudicación de la fase de extranjeros; matrícula del 30 de abril al 6 de mayo",
+      "fecha": "2026-04-30",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Fase ordinaria (vía UNEDasiss + PCE): cierre de solicitudes (abre el 11 de junio)",
+      "fecha": "2026-06-22",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Límite para acreditar notas y solicitud de homologación si los estudios extranjeros no estaban terminados (solo plazas sobrantes)",
+      "fecha": "2026-07-17",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Programa de Atracción del Talento UJA (grado 2027-28, vía embajadas/consejerías): límite para que los organismos nominadores envíen sus listas",
+      "fecha": "2027-04-02",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.ujaen.es/internacional/en/international-calls/talent-attraction-scholarship-programme-undergraduate-studies-20272028",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

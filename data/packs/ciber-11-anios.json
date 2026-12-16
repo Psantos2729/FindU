@@ -1,7 +1,7 @@
 {
  "id": "ciber-11-anios",
  "nombre": "Ciberseguridad y computación con 11 años de colegio",
- "descripcion": "Primero tus 6 opciones: España (URJC), Taiwán (NTHU), Turquía (ITU), Finlandia (JAMK, 11 años sin confirmar), Brasil (UFU por PEC-G) y Suecia (Skövde, sin beca). Después, 8 más revisadas el 16 de diciembre de 2026: Taiwán (NDHU con TaiwanICDF, NYCU y NTUST en chino con beca MOFA), Brasil (UFG por PEC-G), Turquía (IZTECH con Türkiye Bursları), España (Málaga, casi gratis), Suecia (Linnaeus, sin beca) y Hungría (Óbuda, sin beca y 11 años sin confirmar).",
+ "descripcion": "Primero tus 6 opciones: España (URJC), Taiwán (NTHU), Turquía (ITU), Finlandia (JAMK, 11 años sin confirmar), Brasil (UFU por PEC-G) y Suecia (Skövde, sin beca). Después, 8 más revisadas el 16 de diciembre de 2026: Taiwán (NDHU con TaiwanICDF, NYCU y NTUST en chino con beca MOFA), Brasil (UFG por PEC-G), Turquía (IZTECH con Türkiye Bursları), España (Málaga, casi gratis), Suecia (Linnaeus, sin beca) y Hungría (Óbuda, sin beca y 11 años sin confirmar). Y 7 más del mismo día: España (Jaén, grado en IA y Ciberseguridad por unos 757 EUR al año, sin beca), Turquía (METU, Computer Engineering en inglés con Türkiye Bursları), Brasil (UnB, Ciência da Computação gratis por PEC-G), Taiwán (Sun Yat-sen, Ingeniería Eléctrica con TaiwanICDF, y Ming Chuan con beca MOFA), Argentina (UBA, gratis pero sin beca) y México (Tec de Monterrey con Líderes del Mañana, 11 años sin confirmar).",
  "area_foco": "ciberseguridad",
  "universidades": [
   "universidades/universidad-rey-juan-carlos.json",
@@ -17,6 +17,13 @@
   "universidades/national-yang-ming-chiao-tung-university.json",
   "universidades/national-taiwan-university-of-science-an.json",
   "universidades/linnaeus-university.json",
-  "universidades/obuda-university.json"
+  "universidades/obuda-university.json",
+  "universidades/universidad-de-jaen.json",
+  "universidades/middle-east-technical-university.json",
+  "universidades/universidade-de-brasilia.json",
+  "universidades/national-sun-yat-sen-university.json",
+  "universidades/universidad-de-buenos-aires.json",
+  "universidades/ming-chuan-university.json",
+  "universidades/tecnolgico-de-monterrey.json"
  ]
 }

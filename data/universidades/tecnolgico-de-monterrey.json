@@ -11,8 +11,17 @@
         "computer-science"
       ],
       "idioma": "Español",
-      "duracion_anios": null,
-      "url": "https://tec.mx/en/undergraduate"
+      "duracion_anios": 4,
+      "url": "https://tec.mx/sites/default/files/repositorio/Admisiones/One%20Pages/EIC/OnePage%20ITC_digital.pdf"
+    },
+    {
+      "nombre": "Licenciatura en Negocios Internacionales (LIN)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "Español (también en inglés como B.A. in Global Business)",
+      "duracion_anios": 4,
+      "url": "https://tec.mx/lin-op"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -82,12 +91,12 @@
       "p25": null,
       "p75": null,
       "fuente": "https://tec.mx/en/undergraduate",
-      "verificado_en": "2026-11-20"
+      "verificado_en": "2026-12-16"
     },
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "prueba-propia",
-    "nota": "Prueba de Aptitud Académica (PAA) propia; SAT o ACT solo si la lengua materna es inglés. Se piden certificado con promedio, pasaporte, ensayo y currículum; ingreso en olas hasta julio (2026); fechas 2027 por publicar. Reserva de lugar de 5 000 a 8 000 MXN. Becas con ingreso agosto 2027. Sin mínimo de ingreso: A1 o A2 exige cursos de nivelación y todos deben llegar a B2 para graduarse. Programa en español."
+    "nota": "Prueba de Aptitud Académica (PAA) propia; SAT o ACT solo si la lengua materna es inglés. Se piden certificado con promedio, pasaporte, ensayo y currículum; ingreso en olas hasta julio (2026); fechas 2027 por publicar. Reserva de lugar de 5 000 a 8 000 MXN. Becas con ingreso agosto 2027. Sin mínimo de ingreso: A1 o A2 exige cursos de nivelación y todos deben llegar a B2 para graduarse. Programa en español. Para extranjeros: acta de nacimiento, certificado de bachillerato con promedio (o constancia de 10.º, 11.º o 12.º grado o su equivalente en su país, con sello y firma), pasaporte o identificación del país de origen, PAA (SAT/ACT solo si la lengua materna es inglés). Los documentos que acreditan estudios completos del nivel anterior se entregan a más tardar 30 días naturales después del primer día de clases, o el Tec da de baja al estudiante (Reglamento Académico de Profesional, art. 1.3). Fechas de admisión 2027 aún no publicadas en tec.mx/en/undergraduate. No hay mínimo para entrar: con A1 o A2 se cursan nivelaciones y todos deben acreditar B2 para graduarse."
   },
   "becas": [
     {
@@ -105,6 +114,22 @@
       "via_indesgua": false,
       "url": "https://tec.mx/es/profesional/becas",
       "verificado_en": "2026-11-20"
+    },
+    {
+      "nombre": "Beca Socioeconómica",
+      "cobertura": "Porcentaje según necesidad económica familiar (sin cifra fija); el préstamo que la acompaña exige nacionalidad mexicana",
+      "convocatoria": "Ciclo agosto 2027: varias ventanas; la última, solicitud hasta 18 feb 2027, resultado 18 mar 2027, aceptación 29 mar 2027. Promedio 85 y PAA 1 220. Para extranjeros existía una versión LATAM (2023) con los mismos mínimos.",
+      "via_indesgua": false,
+      "url": "https://tec.mx/es/becas-y-creditos-educativos-para-alumnos-internacionales",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Beca al Talento Emprendedor",
+      "cobertura": "50% o 70% de la colegiatura (los extranjeros solo reciben la beca, no el préstamo complementario)",
+      "convocatoria": "Ciclo agosto 2027: postulación desde 24 ago 2026; admisión hasta 11 feb 2027; cierre 16 feb 2027; bootcamp 23-24 abr 2027; resultados 4 may 2027. Prototipo o proyecto con evidencias, video, entrevista, menos de 21 años.",
+      "via_indesgua": false,
+      "url": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "Tecnológico de Monterrey campus",
@@ -141,12 +166,20 @@
   "fotos_enlace": "https://tec.mx/",
   "alertas": [
     {
+      "nivel": "riesgo",
+      "texto": "Bachillerato de 11 años: sin confirmar. El Tec exige que los estudios previos hechos en el extranjero cumplan los requisitos legales de reconocimiento en México y que los documentos de estudios completos del nivel anterior se entreguen a más tardar 30 días naturales después del inicio de clases, o da de baja (Reglamento Académico de Profesional, arts. 1.2 y 1.3); el dictamen de estudios completos lo emite solo la SEP. La SEP revalida el bachillerato extranjero con el Acuerdo 286 (reformado por el Acuerdo 02/04/17): la revalidación total no es automática; se da por nivel completo si los criterios del lineamiento 25 (certificado, tablas de correspondencia, carga horaria y duración, antecedentes) muestran correspondencia, y si no, es parcial y se puede pedir un examen global (lineamientos 32.1 y 33.2). La tabla de correspondencia SEP para Guatemala equipara los 3 años del bachillerato mexicano con el Ciclo Diversificado; en la lectura del PDF el Bachillerato en Ciencias y Letras (2 años) parece llegar solo al 2.º grado y el 3.º solo a carreras de 3 años (perito, magisterio), aunque la alineación de columnas no es segura. A favor: la convocatoria Líderes del Mañana LATAM acepta expresamente a quienes concluyeron el bachillerato en Guatemala. Preguntar antes de postular a Admisiones Internacionales del Tec y a la DGAIR de la SEP (o a la Secretaría de Educación del estado del campus) si el bachillerato guatemalteco de 2 años obtiene revalidación total. Fuentes SEP: https://dgair.sep.gob.mx/storage/recursos/acuerdo_286/acuerdo_020417.pdf y https://dgair.sep.gob.mx/storage/recursos/DIR/tablas_correspondencia.pdf"
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "Colegiatura aprox. 180 000 MXN por semestre según prensa, sin confirmar en tec.mx."
     },
     {
       "nivel": "tomar-en-cuenta",
-      "texto": "Las mejores becas cierran pronto: Talento Académico con admisión antes del 20 ene 2027."
+      "texto": "No existe licenciatura en Ciberseguridad en el Tec: la opción es Ingeniería en Tecnologías Computacionales, en español."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El Préstamo Educativo y el préstamo de la Beca Socioeconómica exigen nacionalidad mexicana; un guatemalteco solo puede usar becas."
     },
     {
       "nivel": "tomar-en-cuenta",
@@ -156,6 +189,62 @@
   ],
   "sin_dato": {
     "aceptacion.tasa_pct": "No se halló tasa de aceptación oficial.",
-    "plazos": "tec.mx indica que las fechas 2027 se publicarán pronto; no hay calendario ni cierre de becas 2027."
-  }
+    "plazos": "No se encontró una fecha de cierre publicada."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Líderes del Mañana: apertura de registro",
+      "fecha": "2026-08-17",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca al Talento Académico: límite de admisión",
+      "fecha": "2027-01-20",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca al Talento Académico: cierre de postulación",
+      "fecha": "2027-01-22",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Socioeconómica: última ventana de solicitud",
+      "fecha": "2027-02-18",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Líderes del Mañana: cierre de registro",
+      "fecha": "2027-02-26",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Líderes del Mañana: solicitud socioeconómica",
+      "fecha": "2027-04-22",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://tec.mx/es/profesional/becas",
+      "verificado_en": "2026-12-16"
+    }
+  ]
 }

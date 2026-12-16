@@ -11,8 +11,17 @@
         "computer-science"
       ],
       "idioma": "español",
-      "duracion_anios": null,
-      "url": "https://uba.ar/estudiantesextranjeros"
+      "duracion_anios": 5,
+      "url": "https://cms.fi.uba.ar/uploads/RESCS_2023_1215_INGENIERIA_INFORMATICA_2_beadb53b70.pdf"
+    },
+    {
+      "nombre": "Licenciatura en Administración (Facultad de Ciencias Económicas, FCE), tras el CBC",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "español",
+      "duracion_anios": 4.5,
+      "url": "https://economicas.uba.ar/alumnos/administracion/"
     },
     {
       "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -27,13 +36,12 @@
   "costo_anual": {
     "matricula": {
       "valor": 0,
-      "fuente": "https://www.lanacion.com.ar/sociedad/el-gobierno-simplifico-el-proceso-de-convalidacion-del-titulo-secundario-de-extranjeros-que-quieran-nid05082026/",
-      "verificado_en": "2026-12-04",
-      "aproximado": true
+      "fuente": "https://uba.ar/preguntasfrecuentes",
+      "verificado_en": "2026-12-16"
     },
     "moneda": "USD",
     "anio_academico": "2027",
-    "nota": "El grado en la UBA ha sido gratuito para argentinos y extranjeros. Desde la reforma migratoria de 2026 el Gobierno habilitó cobrar a residentes no permanentes, pero ninguna universidad nacional había aplicado un cobro y no se encontró resolución de la UBA con montos. Podría cambiar. Se anota en USD porque el monto es 0 en cualquier moneda."
+    "nota": "La UBA dice que las carreras de grado no tienen arancel: no se paga para inscribirse, cursar ni rendir. La noticia oficial de la inscripción 2027 repite que 'los estudios de grado son gratuitos' y que el ingreso es irrestricto (https://www.uba.ar/index.php/ubanoticias/noticias/1421). No distingue entre argentinos y extranjeros. Riesgo: desde la reforma migratoria de 2026 el Gobierno sostiene que las universidades nacionales pueden cobrar a extranjeros sin residencia permanente (residentes temporarios, que es la categoría de un estudiante guatemalteco); no se encontró ninguna resolución de la UBA que cobre aranceles de grado. Costos aparte del estudio: visa o residencia de estudiante (visa en consulado: tasa consular US$250 + tasa migratoria US$600 para extra-Mercosur, https://cancilleria.gob.ar/es/servicios/visas/estudiante-de-carrera-completa-del-sistema-de-ensenanza-oficial). Se anota en USD porque el monto es 0 en cualquier moneda."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -64,12 +72,12 @@
       "p25": null,
       "p75": null,
       "fuente": "https://uba.ar/estudiantesextranjeros",
-      "verificado_en": "2026-12-04"
+      "verificado_en": "2026-12-16"
     },
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "abierta",
-    "nota": "Los aspirantes extranjeros no rinden examen de admisión; se inscriben al Ciclo Básico Común (CBC) en cbc.uba.ar y luego cursan Ingeniería en Informática en FIUBA. El título secundario extranjero se convalida (Resolución 480/2026: trámite digital, apostilla de La Haya o certificación consular, traducción si hace falta; ya no hay que rendir Formación Nacional). La UBA indicó que para inscribirse hace falta DNI argentino, lo que implica tener residencia. La inscripción al CBC 2027 cerró el 26 de noviembre de 2026; la próxima ronda no está confirmada. Programa en español; no se exige inglés. Guatemala es hispanohablante, por lo que no aplicaria la exigencia de certificado. Resolucion RESCS-2023-1924: https://www.cbc.uba.ar/resoluciones/RESCS-2023-1924-UBA.pdf"
+    "nota": "Los aspirantes extranjeros no rinden examen de admisión; se inscriben al Ciclo Básico Común (CBC) en cbc.uba.ar y luego cursan Ingeniería en Informática en FIUBA. El título secundario extranjero se convalida (Resolución 480/2026: trámite digital, apostilla de La Haya o certificación consular, traducción si hace falta; ya no hay que rendir Formación Nacional). La UBA indicó que para inscribirse hace falta DNI argentino, lo que implica tener residencia. La inscripción al CBC 2027 cerró el 26 de noviembre de 2026; la próxima ronda no está confirmada. Programa en español; no se exige inglés. Guatemala es hispanohablante, por lo que no aplicaria la exigencia de certificado. Resolucion RESCS-2023-1924: https://www.cbc.uba.ar/resoluciones/RESCS-2023-1924-UBA.pdf Pasos: 1) Reconocimiento del título secundario guatemalteco ante la Dirección de Validez Nacional de Títulos y Estudios (Guatemala NO está entre los países con convenio, así que el trámite es 'Reconocer título secundario de países sin convenio'): en línea, gratuito, con documento de identidad, analítico y título legalizados (apostilla de La Haya; Guatemala es parte del convenio desde 2017) y declaración jurada; desde la Resolución 480/2026 (Boletín Oficial 5 ago 2026) ya no se rinden materias de Formación Nacional. 2) Residencia temporaria de estudiante (RADEX, estando en Argentina, con constancia de inscripción como alumno regular) o visa de estudiante en el consulado, para obtener DNI. 3) Inscripción al CBC en cbc.uba.ar con DNI argentino vigente y el certificado de secundaria legalizado por la UBA (TAD); si el título no está, se acepta constancia en trámite. El CBC son 6 materias cuatrimestrales (hasta 3 por cuatrimestre), presencial o a distancia con UBA XXI (https://uba.ar/ingresouba). Solo se pide certificado de español (SIELE C1 o el de la Facultad de Filosofía y Letras) si el título secundario es de un país no hispanohablante; Guatemala es hispanohablante, así que no aplica."
   },
   "becas": [],
   "fotos_busqueda": "Universidad de Buenos Aires campus",
@@ -106,6 +114,10 @@
   "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada%20Facultad%20de%20Ciencias%20Econ%C3%B3micas%20UBA%20%282%29.jpg",
   "alertas": [
     {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Ni la UBA ni el Ministerio exigen un número mínimo de años de escolaridad. La UBA pide el 'certificado de estudios secundarios completos' (https://uba.ar/ingresouba). La Resolución 480/2026 de la Secretaría de Educación (Boletín Oficial, 5 de agosto de 2026) unificó el reconocimiento de 'certificados de nivel secundario completos' emitidos en otros países para seguir estudios superiores. Pide documento de identidad, el título de la autoridad educativa del país, traducción si hace falta y apostilla o certificación consular. Ya no hay que rendir Formación Nacional. Ni la página del trámite 'sin convenio' (Guatemala no tiene convenio de convalidación con Argentina) ni la Resolución 3356/2019 a la que reemplaza mencionan duración ni piden materias extra. Dato de apoyo: Colombia, con bachillerato de 11 grados, figura entre los países cuyo título se convalida directamente. Así, el bachillerato o diversificado guatemalteco completo debería dar acceso directo al CBC. Guatemala no pertenece al Convenio Andrés Bello. No se pudo leer el texto completo de la 480/2026 porque el Boletín Oficial no cargó: conviene confirmarlo con la Dirección de Validez Nacional de Títulos y Estudios (Ministerio de Capital Humano) antes de pedir turno."
+    },
+    {
       "nivel": "riesgo",
       "texto": "La UBA exige DNI argentino para inscribirse; un estudiante guatemalteco necesita primero obtener residencia en Argentina antes de poder inscribirse."
     },
@@ -116,22 +128,58 @@
     {
       "nivel": "tomar-en-cuenta",
       "texto": "El plazo de inscripción al CBC 2027 ya venció (26 nov 2026). No se confirmó la duración exacta de la carrera (CBC más plan 2023)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Para inscribirse al CBC la UBA pide DNI argentino vigente. Paolo necesitaría primero la residencia temporaria de estudiante (RADEX, en Argentina) o una visa de estudiante (US$250 de tasa consular + US$600 de tasa migratoria para extra-Mercosur). Es un trámite con costo y plazos que hay que planear meses antes."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El grado es gratuito hoy, pero el Gobierno argentino sostiene desde 2026 que las universidades nacionales pueden cobrar a extranjeros sin residencia permanente. La UBA no ha fijado ningún arancel, pero podría cambiar antes de 2028."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No hay becas para extranjeros recién llegados: Sarmiento (UBA) pide residencia permanente y Progresar pide 5 años de residencia. Hay que financiar la vida en Buenos Aires (unos 776.000 ARS/mes sin alquiler según el IDECBA, sept 2026)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala no tiene convenio de convalidación con Argentina: el título se 'reconoce' (trámite en línea y gratuito) con apostilla de La Haya. Para ingresar en marzo de 2028, la inscripción al CBC sería hacia octubre-noviembre de 2027."
     }
   ],
   "sin_dato": {
-    "becas": "No se encontraron becas de la UBA para extranjeros de grado; la gratuidad actúa como beneficio. No se buscó Beca Mercosur ni becas del gobierno argentino específicas.",
-    "aceptacion.tasa_pct": "Ingreso irrestricto por CBC (sin examen de admisión para extranjeros según uba.ar); no hay tasa de aceptación publicada.",
-    "costo_anual.vida": "Sin cifra del país: Busqué en argentina.gob.ar (residencia temporaria de estudiante). Piden acreditar medios económicos suficientes y seguro médico, pero la Cancillería y Migraciones no fijan un monto."
+    "becas": "No hay becas de grado que pueda pedir un guatemalteco recién llegado. La Beca Sarmiento de la UBA (70.000 ARS/mes por 24 meses) exige ser argentino o extranjero con residencia PERMANENTE, ser alumno regular de una facultad y tener el CBC hecho (https://www.derecho.uba.ar/extension/becas/beca-sarmiento.php); un estudiante tiene residencia temporaria. La beca nacional Progresar / Fomento de la Educación Superior exige extranjeros con residencia legal de al menos 5 años (https://unrn.edu.ar/archivos/noticia/4449/FOMENTO%20DE%20LA%20EDUCACION%20SUPERIOR%20Y%20ENFERMERIA%20anexo_7332935_2.pdf). La matrícula es 0, así que lo único que hay que financiar es la vida en Buenos Aires.",
+    "aceptacion.tasa_pct": "Ingreso irrestricto: no hay examen de admisión ni cupo (los extranjeros tampoco rinden examen, https://uba.ar/estudiantesextranjeros); no existe tasa de aceptación.",
+    "costo_anual.vida": "FindU no tiene todavía tipo de cambio oficial del peso argentino. Referencia del IDECBA (estadística de la Ciudad): 775.948 ARS al mes para un hogar unipersonal sin alquiler en septiembre de 2026, unos 9.311.376 ARS al año, más unos 324.779 ARS al mes de alquiler (https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/10/ir_2026_2065.pdf)."
   },
   "plazos": [
     {
-      "tipo": "solicitud",
-      "nombre": "Cierre de inscripción al CBC 2027 (alumnos que nunca se inscribieron; cerrado)",
-      "fecha": "2026-11-26",
-      "ingreso": "primer cuatrimestre 2027",
+      "tipo": "apertura",
+      "nombre": "Apertura de preinscripción al CBC para el segundo cuatrimestre (agosto) 2026",
+      "fecha": "2026-06-26",
+      "ingreso": "2026",
+      "referencia": true,
       "aproximado": true,
-      "fuente": "https://www.perfil.com/sociedad/la-uba-abre-la-inscripcion-para-el-ingreso-de-estudiantes-en-2027-a91d59Q22q7c",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://www.perfil.com/noticias/sociedad/calendario-uba-2026-cuando-inscribirse-al-cbc-y-a-uba-xxi-para-el-segundo-cuatrimestre.phtml",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de preinscripción al CBC para el segundo cuatrimestre (agosto) 2026",
+      "fecha": "2026-07-13",
+      "ingreso": "2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.perfil.com/noticias/sociedad/calendario-uba-2026-cuando-inscribirse-al-cbc-y-a-uba-xxi-para-el-segundo-cuatrimestre.phtml",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de inscripción al CBC 2027 para quienes nunca se inscribieron en la UBA (primer cuatrimestre; trámites presenciales en febrero 2027)",
+      "fecha": "2026-11-26",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.uba.ar/index.php/ubanoticias/noticias/1421",
+      "verificado_en": "2026-12-16"
     }
   ]
 }

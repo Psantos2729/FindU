@@ -1,0 +1,163 @@
+{
+  "id": "universidade-de-brasilia",
+  "nombre": "Universidade de Brasília (UnB)",
+  "ciudad": "Brasília (Distrito Federal)",
+  "pais": "Brazil",
+  "sitio_web": "https://www.unb.br",
+  "carreras": [
+    {
+      "nombre": "Bacharelado em Ciência da Computação (diurno, Campus Darcy Ribeiro)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": 4,
+      "url": "https://cic.unb.br/images/uploads/2019/12/ppc_bcc.pdf"
+    },
+    {
+      "nombre": "Bacharelado em Administração (diurno, Campus Darcy Ribeiro)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": 4,
+      "url": "https://adm.unb.br/wp-content/uploads/2024/02/Projeto_PPC_diurno_alterado_compressed.pdf"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "BRL",
+    "anio_academico": "2027",
+    "nota": "Universidad federal pública: sin matrícula ni mensualidad. El PEC-G ofrece plazas gratuitas en cursos presenciales de graduación (Edital SESu nº 22/2026, ciclo 2027); el estudiante paga pasaje, documentos, alojamiento y manutención (ítem 14.1 d). Texto leído en la copia del edital publicada por ABMES; el original en gov.br (https://www.gov.br/mec/pt-br/pec/EDITALN22.pdf) devolvió una verificación anti-bots y no se pudo leer.",
+    "vida": {
+      "valor": 20389,
+      "fuente": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+      "verificado_en": "2026-12-16",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-gobierno): El PEC-G (edital SESU n.º 22 de 2026) exige un responsable financiero que garantice al menos 300 USD por mes para alojamiento y manutención: 300 × 12 = 3.600 USD (en USD, no en BRL). Es el mínimo del programa para estudiantes PEC-G, no un requisito de la visa VITEM IV, cuyo monto no aparece en fuente oficial accesible (páginas del Itamaraty bloqueadas por CAPTCHA). Convertido de USD 3,600 con data/tipos_cambio.json."
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "851-900",
+      "fuente": "https://topuniversities.com/universities/universidade-de-brasilia/undergrad",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ruta PEC-G (Edital SESu nº 22 de 25/03/2026, ciclo 2027): no tener nacionalidad brasileña; ser nacional de un país participante (Guatemala está en el ítem 16.1 b) y vivir fuera de Brasil sin visa brasileña salvo la de turista; tener 18 años al 1 de enero del año de ingreso; haber terminado fuera de Brasil el nivel equivalente al ensino médio (ítem 4.2 f); promedio global de secundaria de al menos 60% (ítem 12.3 b); Celpe-Bras o certificado intermedio IGR (o la vía PEC-PLE, un año de portugués en Brasil); patrocinadores que sumen al menos US$ 300 al mes, cada uno con ingresos netos de al menos 3 veces lo prometido (ítem 12.3 c y d). Se postula en línea y se entregan documentos en la Embajada de Brasil; la lista de universidades y cursos la publica la DCE/MRE (ítem 3.4). Que la UnB recibe estudiantes PEC-G está confirmado en fuente oficial de la UnB: el Edital Conjunto DEG/DAC/SDH nº 48/2025 (auxilio PROMISAES 2026) es 'exclusivo para estudantes do Programa Estudante-Convênio de Graduação (PEC-G) na UnB', y su International Student Guide nombra el PEC-G como vía de ingreso a grado. No se pudo ver qué cursos de la UnB tienen plazas PEC-G: la lista está en gov.br/mre (no accesible desde aquí) y la resolución de vagas de la UnB (CEPE nº 0130/2026) no menciona el PEC-G. Materias de seguridad por curso: Ciência da Computação (8 semestres, 3.210 h) tiene Segurança Computacional obligatoria en el 7.º semestre y las optativas Gerência e Segurança em Redes y Estudos em Criptografia (https://cic.unb.br/images/uploads/2019/12/ppc_bcc.pdf); Engenharia de Redes de Comunicação (diurno, 3.600 h, 10 semestres según la tabla del PPC 2022) tiene Segurança de Redes obligatoria y declara la competencia 'segurança da informação e de redes' (https://redes.unb.br/wp-content/uploads/2024/08/ppc_erc_2022_231024_APROVADO_CEG.pdf); Engenharia de Computação (8 semestres, 3.210 h) solo tiene Segurança Computacional como optativa (https://ene.unb.br/wp-content/uploads/2025/08/ppc_eng_comp.pdf). Ninguno tiene énfasis formal en ciberseguridad. Contacto PEC-G en la UnB: pecg@unb.br (edital PROMISAES 24/2025) y e-daia@unb.br (edital 48/2025); oficina internacional INT: intweb@unb.br. Clases en portugués; no se pide inglés. Se exige Celpe-Bras o certificado intermedio del Instituto Guimarães Rosa (ítem 4.2 g del Edital SESu nº 22/2026)."
+  },
+  "becas": [
+    {
+      "nombre": "PEC-G (Programa de Estudantes-Convênio de Graduação)",
+      "cobertura": "Plaza gratuita en la UnB durante todo el curso (sin matrícula ni mensualidad). No incluye estipendio, pasaje, vivienda ni comida; exige patrocinador con al menos US$ 300 al mes.",
+      "convocatoria": "Anual. Ciclo 2027: preinscripción del 31/03/2026 al 09/05/2026; documentos en la Embajada del 02/06 al 30/06/2026; seleccionados desde el 14/09/2026. Para entrar en 2028 habría que postular al ciclo 2028 (se espera hacia marzo-mayo de 2027).",
+      "via_indesgua": false,
+      "url": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Auxílio PROMISAES (MEC), UnB",
+      "cobertura": "R$ 622 al mes (sujeto a presupuesto del MEC); en 2026, 12 pagos de enero a diciembre. Exclusivo para estudiantes PEC-G de la UnB con CRNM vigente, sin reprobación por faltas en el semestre anterior y sin trabajo remunerado (salvo prácticas o iniciación científica).",
+      "convocatoria": "Edital anual de la UnB (DEG/DAC/SDH); el último hallado es el nº 48/2025, inscripción del 29/12/2025 al 09/01/2026 por formulario en línea y PDF a e-daia@unb.br.",
+      "via_indesgua": false,
+      "url": "https://sdh.unb.br/wp-content/uploads/2025/12/SEI_13478688_Edital_DEG_DAC_SDH_n__48_2025.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Bolsa Mérito (Ministério das Relações Exteriores)",
+      "cobertura": "R$ 622 al mes por 6 meses, pagada por el MRE; la UnB preselecciona y nomina. Requiere ser PEC-G en la UnB, haber cursado al menos 2 semestres, índice de rendimiento (IRA) de al menos 3,3 y no haber reprobado materias el semestre anterior.",
+      "convocatoria": "Edital de preselección de la UnB por semestre; el último de la UnB hallado es el DEG/DAIA nº 44/2022 (inscripción del 26/12/2022 al 09/01/2023, para 2023/1). La beca sigue vigente en otras federales en 2026 (UFMG, Bolsa Mérito 2026/2), pero no se halló un edital de la UnB de 2025 o 2026.",
+      "via_indesgua": false,
+      "url": "https://deg.unb.br/wp-content/uploads/edital_deg_daia_44_2022_pre_selecao_estudantes_pec_g.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Universidade de Brasília (UnB) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. El PEC-G no cuenta años de escolaridad: pide 'conclusão do nível equivalente ao ensino médio, em país que não seja o Brasil' (ítem 4.2 f del Edital SESu nº 22/2026), con promedio global mínimo de 60% (ítem 12.3 b), y Guatemala es país participante (ítem 16.1 b). El bachillerato guatemalteco cierra ese nivel, así que cumple la regla tal como está escrita; el edital no exige año extra ni examen. En las fuentes de la UnB revisadas (editales PROMISAES y Bolsa Mérito, guía internacional, resolución de vagas CEPE 0130/2026) no aparece ningún requisito adicional para estudiantes PEC-G. Conviene confirmarlo con el sector educativo de la Embajada de Brasil en Guatemala y con la UnB (pecg@unb.br)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se pudo confirmar qué cursos de la UnB ofrecen plazas PEC-G: la lista oficial la publica la DCE/MRE en gov.br, que no fue accesible. Sí está confirmado en fuente oficial de la UnB que recibe estudiantes PEC-G (edital PROMISAES 48/2025). Antes de postular, revisar en la lista del ciclo 2028 si Ciência da Computação, Engenharia de Redes de Comunicação o Administração tienen plazas en la UnB."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Clases en portugués. Para empezar la carrera en 2028 hace falta el Celpe-Bras (o certificado IGR) dentro del plazo del ciclo PEC-G 2028 (hacia mediados de 2027); con la vía PEC-PLE el primer año es de portugués en Brasil y la carrera empezaría en 2029."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Edad mínima: 18 años cumplidos al 1 de enero del año de ingreso (para ingresar en 2028, al 01/01/2028)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El PEC-G no paga estipendio: se exige patrocinador con al menos US$ 300 al mes durante todo el curso. Los auxilios de la UnB (PROMISAES y Bolsa Mérito, R$ 622 al mes cada uno) solo se piden ya matriculado y dependen de presupuesto y rendimiento. El programa prevé el regreso al país de origen al graduarse."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Ninguna carrera de la UnB tiene énfasis formal en ciberseguridad: Ciência da Computação trae una materia obligatoria de seguridad y dos optativas; Engenharia de Redes de Comunicação dura unos 5 años (10 semestres según la tabla de su PPC)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Ni la UnB ni el MEC/MRE publican una tasa de admisión del PEC-G por universidad o curso; el MEC solo da totales nacionales.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "PEC-G: abre la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-03-31",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "PEC-G: cierra la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-05-09",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "PEC-G: fin de la entrega de documentos en la Embajada de Brasil (ciclo 2027)",
+      "fecha": "2026-06-30",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

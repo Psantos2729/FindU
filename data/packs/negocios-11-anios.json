@@ -1,12 +1,19 @@
 {
  "id": "negocios-11-anios",
  "nombre": "Negocios con 11 años de colegio",
- "descripcion": "Carreras de negocios que aceptan, o podrían aceptar, el bachillerato guatemalteco de 11 años, revisadas el 16 de diciembre de 2026: Suecia (Jönköping, beca de 10 a 30 %), Taiwán (NCCU en chino, beca propia o MOFA), Turquía (Boğaziçi con Türkiye Bursları) y Hungría (Corvinus, sin beca grande).",
+ "descripcion": "Carreras de negocios que aceptan, o podrían aceptar, el bachillerato guatemalteco de 11 años, revisadas el 16 de diciembre de 2026: Suecia (Jönköping, beca de 10 a 30 %), Taiwán (NCCU en chino, beca propia o MOFA), Turquía (Boğaziçi con Türkiye Bursları) y Hungría (Corvinus, sin beca grande). Más 7 del mismo día: España (Jaén, ADE en inglés con beca de talento si reabren la convocatoria directa), Taiwán (Sun Yat-sen y Ming Chuan, en inglés), Turquía (METU), Brasil (UnB por PEC-G), Argentina (UBA, gratis) y México (Tec de Monterrey).",
  "area_foco": "negocios",
  "universidades": [
   "universidades/jonkoping-university.json",
   "universidades/national-chengchi-university.json",
   "universidades/boazii-university.json",
-  "universidades/corvinus-university-of-budapest.json"
+  "universidades/corvinus-university-of-budapest.json",
+  "universidades/universidad-de-jaen.json",
+  "universidades/national-sun-yat-sen-university.json",
+  "universidades/middle-east-technical-university.json",
+  "universidades/ming-chuan-university.json",
+  "universidades/universidade-de-brasilia.json",
+  "universidades/universidad-de-buenos-aires.json",
+  "universidades/tecnolgico-de-monterrey.json"
  ]
 }

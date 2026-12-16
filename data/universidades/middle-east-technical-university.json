@@ -6,13 +6,22 @@
   "sitio_web": "https://www.metu.edu.tr",
   "carreras": [
     {
-      "nombre": "BS in Computer Engineering (campus Ankara)",
+      "nombre": "BS in Computer Engineering (Department of Computer Engineering, Faculty of Engineering, campus Ankara)",
       "areas": [
         "computer-science"
       ],
-      "idioma": "inglés",
-      "duracion_anios": null,
-      "url": "https://iso.metu.edu.tr/en/computer-engineering"
+      "idioma": "Inglés (\"The medium of instruction at METU is English\")",
+      "duracion_anios": 4,
+      "url": "https://ceng.metu.edu.tr/node/3280"
+    },
+    {
+      "nombre": "BSc in Business Administration (Department of Business Administration, Faculty of Economic and Administrative Sciences, campus Ankara)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "Inglés (toda la enseñanza de METU es en inglés)",
+      "duracion_anios": 4,
+      "url": "https://ba.metu.edu.tr/en"
     },
     {
       "nombre": "Data Science e IA (programa exacto por confirmar)",
@@ -38,12 +47,16 @@
     "matricula": {
       "valor": 2400,
       "fuente": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
-      "verificado_en": "2026-11-28",
-      "aproximado": true
+      "verificado_en": "2026-12-16"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Equivale a USD 1.200 por semestre en ingeniería para cuota internacional, según un extracto de búsqueda del PDF oficial; no pude leer el PDF directamente. Verificar. Cifra de 2027-28 aún no publicada."
+    "nota": "Computer Engineering: 1.200 USD por semestre (2.400 USD al año) para internacionales que entran por cupo, según el PDF oficial de cuotas 2026-27. Business Administration (Facultad de Ciencias Económicas y Administrativas): 800 USD por semestre (1.600 USD al año). Se paga en liras turcas, al tipo de venta del Banco Central de Türkiye una semana antes de cada período de pago. El año preparatorio de inglés cuesta lo mismo que la carrera. Pasada la duración normal más dos semestres, se paga 1,5 veces la cuota. Con Türkiye Bursları la matrícula queda cubierta. La cifra de 2027-28 no está publicada.",
+    "vida": {
+      "valor": 216000,
+      "fuente": "https://iso.metu.edu.tr/en/cost-living",
+      "verificado_en": "2026-12-16"
+    }
   },
   "aceptacion": {
     "tasa_pct": {
@@ -69,12 +82,12 @@
   },
   "requisitos": {
     "sat": {
-      "requerido": true,
+      "requerido": false,
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://iso.metu.edu.tr/en/application-requirements",
-      "verificado_en": "2026-11-28"
+      "fuente": "https://iso.metu.edu.tr/en/system/files/odtu_iso_requirements.pdf",
+      "verificado_en": "2026-12-16"
     },
     "ingles": {
       "minimo": 75,
@@ -82,23 +95,46 @@
       "minimo_escala_anterior": null,
       "ielts": null,
       "examen": "TOEFL iBT",
-      "aceptados": "TOEFL, IELTS, PTE Academic, examen de inglés de ODTÜ",
+      "aceptados": "TOEFL iBT 75, PTE Academic 65 (55 si se rindió antes del 12-11-2024) o el examen de inglés de METU (METU EPE) con 60. Validez de 2 años. Un IELTS rendido desde el 24-12-2022 ya no se acepta.",
       "fuente": "https://oidb.metu.edu.tr/en/equivalence-table-english-language-exams-recognized-metu-undergraduate-and-graduate-students",
-      "verificado_en": "2026-11-28"
+      "verificado_en": "2026-12-16"
     },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Cumplir el mínimo no garantiza ingreso: hay cupo y revisión holística de documentos. Sin examen de inglés válido se rinde el examen de ODTÜ y, si no se aprueba, se cursa un año de preparatoria. Plazo 2026-27: 1 jun a 12 jul 2026; fechas 2027-28 no publicadas. No se exige puntaje para postular; TOEFL iBT 75 exime del año de preparatoria de inglés. IELTS rendido desde el 24 dic 2022 ya no se acepta según la página, y no apareció el mínimo IELTS."
+    "nota": "Cumplir el mínimo no garantiza ingreso: hay cupo y revisión holística de documentos. Sin examen de inglés válido se rinde el examen de ODTÜ y, si no se aprueba, se cursa un año de preparatoria. Plazo 2026-27: 1 jun a 12 jul 2026; fechas 2027-28 no publicadas. No se exige puntaje para postular; TOEFL iBT 75 exime del año de preparatoria de inglés. IELTS rendido desde el 24 dic 2022 ya no se acepta según la página, y no apareció el mínimo IELTS. Vía directa de METU para internacionales: solicitud en línea (se suben copias escaneadas y luego se 'congela' la solicitud) con diploma o constancia de último año, notas y examen o promedio que cumpla un mínimo. METU decide por cupo de cada programa y revisión holística de los documentos. En 2026-27 la solicitud fue del 1 de junio (16:00) al 12 de julio (23:59, hora de Türkiye) y las decisiones debían cerrarse antes del 15 de agosto de 2026 (https://iso.metu.edu.tr/en/node/46 , https://iso.metu.edu.tr/en/node/382). Hubo un período adicional del 26 al 28 de agosto de 2026, solo para programas con cupos libres; no incluyó Computer Engineering ni Business Administration (sí el Business Administration METU-SUNY) (https://iso.metu.edu.tr/en/node/388). Solo puede postular quien cumple los Esaslar de YÖK para admitir estudiantes del extranjero: extranjeros que cursan el último año de secundaria o ya se graduaron fuera de Türkiye (https://iso.metu.edu.tr/en/who-can-apply). Vía Türkiye Bursları: la YTB coloca al becario en universidad y carrera; METU se puede pedir, pero no está garantizado. No hace falta examen de inglés para postular: se presenta al matricularse (https://iso.metu.edu.tr/en/node/47). Sin TOEFL, PTE o METU EPE aprobado, el admitido cursa un año preparatorio en el Department of Basic English, que cuesta lo mismo que la carrera. Por eso ielts queda en null: METU ya no acepta IELTS nuevos."
   },
   "becas": [
     {
-      "nombre": "Becas Türkiye Burslari (pregrado, pregrado asociado, máster y doctorado)",
-      "cobertura": "Beca del gobierno turco (YTB). El detalle de cobertura (matrícula, alojamiento, estipendio) no se verificó en esta búsqueda.",
-      "convocatoria": "Convocatoria anual de enero a febrero (la de 2026 fue del 10 de enero al 20 de febrero); no se confirmó la fecha de 2027",
+      "nombre": "Türkiye Scholarships (Türkiye Bursları), programa de pregrado",
+      "cobertura": "Matrícula, estipendio mensual de 6.500 TRY en pregrado, alojamiento, seguro médico, pasaje al inicio y al final de los estudios, 1 año de curso de turco y colocación en universidad y carrera. Requisitos de pregrado: menor de 21 años, promedio mínimo de 70 %, graduado o graduándose antes de agosto; no pueden postular quienes ya estudian ese nivel en una universidad turca. Dentro del programa hay una vía Merit con estipendio doble (13.000 TRY al mes) que pide promedio de 90 %, SAT 1400 con Matemáticas 680 para ingeniería (1350 para otras carreras) o IB 33, TOEFL iBT 80 o IELTS 6.5, y además estar en el top 10 del examen nacional o tener medalla de olimpiada científica internacional.",
+      "convocatoria": "Anual, del 10 de enero al 20 de febrero (ciclo 2026). Evaluación de marzo a abril, entrevistas de abril a junio, resultados a inicios de agosto y llegada a Türkiye en septiembre. La convocatoria 2027 no estaba publicada al 2026-12-16. Para entrar en 2028, Paolo postularía del 10 de enero al 20 de febrero de 2028.",
       "via_indesgua": false,
-      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "METU, descuento o exención de matrícula por rendimiento académico (internacionales de pregrado)",
+      "cobertura": "Descuento del 50 % o exención del 100 % de la matrícula del semestre, por un año académico y renovable. Llega como máximo al 10 % de los internacionales de pregrado (no incluye a quienes tienen la matrícula pagada por otra institución, como los becarios de Türkiye Bursları). Los nuevos admitidos se evalúan con los documentos de la solicitud (exámenes y diploma). Para renovar, al final de la primavera hace falta un promedio acumulado de 3,00 (descuento) o 3,50 (exención) dentro de la duración normal.",
+      "convocatoria": "No hay que postular: METU evalúa cada año y avisa por correo a quien lo obtiene. Es la única beca propia de METU para internacionales; su FAQ dice que no puede dar otra beca a internacionales.",
+      "via_indesgua": false,
+      "url": "https://oidb.metu.edu.tr/en/middle-east-technical-university-implementation-principles-regarding-ankara-campus-tuition",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "METU, ayuda de comida, residencia y dinero (METU Development Foundation) por necesidad",
+      "cobertura": "Beca de comida, de residencia o ayuda en efectivo para estudiantes que documenten un problema económico. La página no da montos.",
+      "convocatoria": "Petición firmada, con documentos, entregada en persona en la oficina de becas de METU: septiembre a octubre (otoño) y febrero a marzo (primavera). No se aceptan solicitudes en línea.",
+      "via_indesgua": false,
+      "url": "https://iso.metu.edu.tr/en/node/88",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Türkiye Scholarships, Achievement Scholarship Program (para internacionales que ya estudian en Türkiye pagando por su cuenta)",
+      "cobertura": "Apoyo mensual de hasta nueve meses para estudiantes internacionales que se financian solos y tienen buen rendimiento. No se halló el monto en una página oficial.",
+      "convocatoria": "La convocatoria 2026-27 se abrió en noviembre de 2026 (anuncio de METU del 12-11-2026). Solo sirve una vez matriculado en METU, no para entrar.",
+      "via_indesgua": false,
+      "url": "https://iso.metu.edu.tr/en/tum-duyurular",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "Middle East Technical University campus",
@@ -136,11 +172,31 @@
   "alertas": [
     {
       "nivel": "tomar-en-cuenta",
-      "texto": "Sin TOEFL iBT 75 válido hay riesgo de un año de preparatoria de inglés."
+      "texto": "Bachillerato de 11 años: se acepta. Ni METU ni YÖK exigen 12 años. Los Esaslar de YÖK de 2026 para admitir estudiantes del extranjero solo piden estar en el último año de secundaria o ya graduado (\"Lise son sınıfta olmaları ya da mezun durumda bulunmaları\"), sin contar años (https://egitim.yok.gov.tr/documentFiles/1785504758945.2026%20YURTDI%C5%9EINDAN%20%C3%96%C4%9ERENC%C4%B0%20KABUL%C3%9CNE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20ESASLAR-31.07.2026%20YK.pdf). La tabla de mínimos de METU pide, para Guatemala ('Other Countries', categoría C), un promedio de 90 % en un diploma de secundaria que dé acceso a una carrera universitaria de 4 años. El bachillerato guatemalteco cumple eso, porque da acceso directo a la universidad en Guatemala. Además, el Reglamento de Equivalencias del Ministerio de Educación turco (MEB Denklik Yönetmeliği, Resmî Gazete 32597 del 09-07-2024), art. 6.1, dice que en los países donde primaria y secundaria suman menos o más de 12 años (\"12 yıldan az veya fazla olan ülkelerde\"), quien cursa el último año de su secundaria se evalúa igual que un alumno del último año del liceo turco. Así que no hay año extra. Si el promedio no llega a 90, no hace falta un año más sino un examen: SAT 1200 con Matemáticas 700 para ingeniería, ACT 27, IB 33, etc. No se halló la ficha de Guatemala en la Guía de Equivalencias del MEB. Conviene confirmarlo con la International Students Office de METU (iso.metu.edu.tr) antes de postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Para Guatemala, METU pide un promedio de 90/100 en el diploma o, si no, SAT 1200 con Matemáticas 700 para ingeniería (ACT 27, IB 33, etc.). El cupo internacional es chico: 22 plazas en Computer Engineering y 12 en Business Administration (2026-27). Cumplir el mínimo no garantiza la admisión."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La beca grande es Türkiye Bursları, pero la YTB decide la universidad y la carrera: METU se puede pedir, pero no está garantizada. Hay que ser menor de 21 años, y la beca incluye un año de curso de turco antes de la carrera."
     },
     {
       "nivel": "tomar-en-cuenta",
-      "texto": "Mínimos de SAT/IB/A-level no verificados; el cupo internacional de Ingeniería Informática es solo 22."
+      "texto": "En Ankara no hay pregrado de ciberseguridad (solo maestría y la electiva CENG489). El BSc Cybersecurity Engineering de METU está en el campus de Chipre del Norte, con admisión aparte y 9.450 USD al año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Sin TOEFL iBT 75, PTE 65 o el examen de inglés de METU al matricularse, se suma un año preparatorio de inglés que cuesta lo mismo que la carrera. METU ya no acepta IELTS rendidos desde el 24-12-2022."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula es barata (2.400 USD al año en ingeniería, 1.600 en Business Administration), pero se paga en liras turcas al tipo del Banco Central. Pasada la duración normal más dos semestres, sube a 1,5 veces."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Calendario para entrar en septiembre de 2028: Türkiye Bursları del 10 de enero al 20 de febrero de 2028 y METU directo en junio y julio de 2028 (en 2026 fue del 1 de junio al 12 de julio). Las fechas cargadas son del ciclo 2026."
     },
     {
       "nivel": "tomar-en-cuenta",
@@ -149,36 +205,44 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "METU no publica tasa de aceptación; solo cupo de 22 plazas internacionales en Ingeniería Informática (2026-27).",
-    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
+    "aceptacion.tasa_pct": "METU no publica tasa de aceptación para internacionales. Solo publica cupos por programa: 22 plazas en Computer Engineering y 12 en Business Administration para 2026-27 (https://iso.metu.edu.tr/en/node/38). Si un cupo no se llena, los mínimos no bajan (https://iso.metu.edu.tr/en/node/33)."
   },
   "plazos": [
     {
-      "tipo": "beca",
-      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
-      "fecha": "2026-02-20",
-      "ingreso": "septiembre 2026",
+      "tipo": "apertura",
+      "nombre": "Türkiye Bursları: apertura de solicitudes (ciclo 2026)",
+      "fecha": "2026-01-10",
+      "ingreso": "2026",
       "referencia": true,
-      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Türkiye Bursları: cierre de solicitudes (ciclo 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "apertura",
-      "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
+      "nombre": "METU, admisión de internacionales: apertura de la solicitud en línea, 16:00 hora de Türkiye (ciclo 2026-27)",
       "fecha": "2026-06-01",
-      "ingreso": "septiembre 2026",
+      "ingreso": "2026",
       "referencia": true,
       "fuente": "https://iso.metu.edu.tr/en/node/46",
-      "verificado_en": "2026-12-05"
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (ciclo 2026-2027)",
+      "nombre": "METU, admisión de internacionales: cierre de la solicitud, 23:59 hora de Türkiye (ciclo 2026-27)",
       "fecha": "2026-07-12",
-      "ingreso": "septiembre 2026",
+      "ingreso": "2026",
       "referencia": true,
       "fuente": "https://iso.metu.edu.tr/en/node/46",
-      "verificado_en": "2026-12-05"
+      "verificado_en": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,193 @@
+{
+  "id": "ming-chuan-university",
+  "nombre": "Ming Chuan University (MCU)",
+  "ciudad": "Taipei y Taoyuan",
+  "pais": "Taiwan",
+  "sitio_web": "https://web2.mcu.edu.tw/en/",
+  "carreras": [
+    {
+      "nombre": "B.S. in Information Technology Management (ITM), International College (campus de Taoyuan)",
+      "areas": [
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://iee.mcu.edu.tw/en/programs-available-at-mcu/"
+    },
+    {
+      "nombre": "B.S. in International Business and Trade (IBT), International College (campus de Taipéi)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://iee.mcu.edu.tw/en/programs-available-at-mcu/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 111066,
+      "fuente": "https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/外籍生招生簡章114學年度-EC完整版1140212.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "TWD",
+    "anio_academico": "2024-25",
+    "nota": "ITM está en el grupo de cuota de ingeniería, información y comunicación del International College: NT$53.383 de matrícula por semestre en la versión en chino del folleto, que con unos NT$2.150 de cuotas varias (internet NT$1.000, laboratorio de idiomas NT$750, seguro estudiantil NT$319 y otras) coincide con los NT$55.533 por semestre de la tabla en inglés (https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/%E5%A4%96%E7%B1%8D%E7%94%9F%E7%94%B3%E8%AB%8B%E6%89%8B%E5%86%8A-EN-1140212.pdf). Valor anual = 2 x 55.533. Cifras del año 113 (2024-25) en el folleto del ciclo 2025-26; el folleto 2026-27 está en Google Drive y no se pudo leer. Pueden cambiar cada año.",
+    "vida": {
+      "valor": 163200,
+      "fuente": "https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/%E5%A4%96%E7%B1%8D%E7%94%9F%E7%94%B3%E8%AB%8B%E6%89%8B%E5%86%8A-EN-1140212.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/%E5%A4%96%E7%B1%8D%E7%94%9F%E7%94%B3%E8%AB%8B%E6%89%8B%E5%86%8A-EN-1140212.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 61,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 61, TOEFL CBT 173, IELTS 5.0 o TOEIC 550",
+      "fuente": "https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/%E5%A4%96%E7%B1%8D%E7%94%9F%E7%94%B3%E8%AB%8B%E6%89%8B%E5%86%8A-EN-1140212.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Revisión de expediente en el sistema en línea de MCU (https://apply.mcu.edu.tw/): título y notas de secundaria verificados por la Embajada de Taiwán, pasaporte, certificado de inglés, autobiografía y plan de estudios, y estado de cuenta de al menos USD 6.500 (o NT$195.000) a nombre del alumno o de sus padres, o carta de beca. Cuota de solicitud NT$1.800 o USD 60, no reembolsable (la página ICDF de MCU dice que los postulantes ICDF no la pagan). La decisión tarda unas 10 semanas; para tener carta antes del 30 de junio hay que postular antes de fin de abril. Hay 5 rondas de resultados (abril a agosto). Para programas en inglés; exentos los nativos de inglés. Los programas en chino piden TOCFL B1."
+  },
+  "becas": [
+    {
+      "nombre": "Beca Taiwán del Ministerio de Relaciones Exteriores (MOFA)",
+      "cobertura": "Para Guatemala, según INDESGUA: beca completa para licenciatura con año opcional de mandarín, estipendio de NT$28.000 a NT$33.000 al mes y boleto aéreo (https://indesgua.org.gt/taiwan-programa-de-becas-de-mofa-de-la-republica-de-china-taiwan/). MCU indica que el becario MOFA de pregrado debe mantener promedio de 60 y que no puede tener otras becas de MCU.",
+      "convocatoria": "Ciclo 2026 en Guatemala: expedientes por Segeplan con cierre el 1 abr 2026; el de 2027 aún no se publicó. Hay que postular aparte a MCU (1 feb a 31 may).",
+      "via_indesgua": true,
+      "url": "https://iee.mcu.edu.tw/en/scholarship/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Living and Learning Assistantship for International Students (MCU)",
+      "cobertura": "NT$8.000 por semestre. Desde el 2.º semestre exige promedio y conducta de 80 o más. No se da a quien tenga beca del gobierno u otra que cubra toda la matrícula.",
+      "convocatoria": "En línea en el sistema estudiantil, del 1 al 15 de octubre (1.er semestre) y del 1 al 15 de marzo (2.º semestre); se renueva cada semestre.",
+      "via_indesgua": false,
+      "url": "https://iee.mcu.edu.tw/en/scholarship/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Taiwan Scholarship del Ministerio de Educación (MOE) de pregrado",
+      "cobertura": "Estipendio de 15.000 TWD/mes para pregrado, matrícula y cuotas hasta 40.000 TWD por semestre; hasta 4 años de pregrado. No cubre alojamiento, seguro ni internet.",
+      "convocatoria": "Solicitudes del 1 de febrero al 30 de abril de cada año, vía la misión de Taiwán en el país del solicitante (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.roc-taiwan.org/uploads/sites/16/2022/01/2025-updated-Taiwan-Scholarship-Guidelines.pdf",
+      "verificado_en": "2026-12-16",
+      "origen": "pais"
+    }
+  ],
+  "fotos_busqueda": "Ming Chuan University (MCU) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con 12 créditos extra. El folleto de admisión de MCU dice que los aspirantes a pregrado deben tener al menos 11 años de escuela ('Form 5') y que quienes terminaron en el año 11 deben aprobar 12 créditos adicionales para graduarse; la versión en chino lo formula como egresados cuyo último año equivale al 2.º año de la secundaria superior de Taiwán. Aplica el art. 9, párr. 2, de los 'Standards for Recognition of Equivalent Educational Levels for University Admission' del Ministerio de Educación de Taiwán, que obliga a aumentar los créditos o alargar los estudios (https://edu.law.moe.gov.tw/EngLawContent.aspx?id=248&lan=E). Los 11 años de Guatemala (6+3+2) entran en este caso."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Sin beca ICDF confirmada para pregrado, la única vía de financiación completa es la beca MOFA; la ayuda propia de MCU es pequeña (NT$8.000 por semestre)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay computación ni ciberseguridad en inglés: ITM es gestión de tecnologías de la información, no ciencias de la computación. Los programas de ingeniería de MCU son en chino (piden TOCFL B1)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No está en el QS World University Rankings 2027; QS la pone en el puesto =411 de Asia Oriental (2027). Es universidad privada, con acreditación estadounidense MSCHE y AACSB en administración."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los dos programas están en campus distintos: IBT en Taipéi e ITM en Taoyuan."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con 11 años de escuela hay que aprobar 12 créditos más para graduarse."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Matrícula y costos son del año 2024-25 (folleto 2025-26); el folleto 2026-27 está solo en Google Drive y no se pudo leer. Ventana de solicitud: 1 feb a 31 may de cada año; para septiembre de 2028 sería 1 feb a 31 may 2028."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala mantiene relaciones diplomáticas con Taiwán, por eso las becas se tramitan en la Embajada de Taiwán en Guatemala.",
+      "origen": "pais"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes extranjeros pueden trabajar hasta 20 horas por semana en el semestre (sin límite en vacaciones) solo con permiso de trabajo del Ministerio de Trabajo; trabajar sin permiso se multa con 30.000 a 150.000 TWD. Dato de páginas universitarias, no del ministerio.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "MCU no publica la tasa de admisión de internacionales en las páginas oficiales consultadas (folleto de admisión 2025-26 y páginas de la oficina internacional).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea, ingreso de septiembre (ventana anual 1 feb a 31 may)",
+      "fecha": "2027-02-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://dae.mcu.edu.tw/en/%E5%9C%8B%E9%9A%9B%E7%94%9F%E8%88%87%E4%BA%A4%E6%8F%9B%E7%94%9F/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Recomendado: postular antes de fin de abril para tener carta antes del 30 jun",
+      "fecha": "2027-04-30",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://iee.mcu.edu.tw/wp-content/uploads/sites/101/2025/02/%E5%A4%96%E7%B1%8D%E7%94%9F%E7%94%B3%E8%AB%8B%E6%89%8B%E5%86%8A-EN-1140212.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud en línea, ingreso de septiembre",
+      "fecha": "2027-05-31",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://dae.mcu.edu.tw/en/%E5%9C%8B%E9%9A%9B%E7%94%9F%E8%88%87%E4%BA%A4%E6%8F%9B%E7%94%9F/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
+}

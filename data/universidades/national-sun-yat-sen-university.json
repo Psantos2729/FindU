@@ -1,0 +1,222 @@
+{
+  "id": "national-sun-yat-sen-university",
+  "nombre": "National Sun Yat-sen University (NSYSU)",
+  "ciudad": "Kaohsiung",
+  "pais": "Taiwan",
+  "sitio_web": "https://www.nsysu.edu.tw/",
+  "carreras": [
+    {
+      "nombre": "Bachelor, Department of Electrical Engineering (programa EMI para internacionales; es el pregrado de NSYSU en la lista oficial TaiwanICDF 2026)",
+      "areas": [
+        "computer-engineering"
+      ],
+      "idioma": "inglés (programa EMI: el departamento ofrece suficientes cursos en inglés para graduarse)",
+      "duracion_anios": 4,
+      "url": "https://oia.nsysu.edu.tw/p/404-1308-301024.php?Lang=en"
+    },
+    {
+      "nombre": "International Business Bachelor Program (IBBA, 國際經營管理全英語學士學位學程), College of Management",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "inglés (programa totalmente en inglés; hasta 30 créditos optativos pueden ser en chino)",
+      "duracion_anios": 4,
+      "url": "https://oia.nsysu.edu.tw/p/404-1308-301073.php?Lang=en"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 115760,
+      "fuente": "https://oia.nsysu.edu.tw/p/412-1308-20666.php?Lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "TWD",
+    "anio_academico": "2025-26",
+    "nota": "College of Engineering: NT$57.880 por semestre (matrícula y cuotas, con 10 créditos o más) x 2 semestres. La página del departamento lo confirma para el pregrado (https://web.ee.nsysu.edu.tw/p/412-1203-15218.php?Lang=zh-tw). La guía 2027-28 dice que las cuotas de Fall 2027/Spring 2028 aún no se publican y remite a las de 2026-27; la tabla vigente no indica año. El 5.º año cuenta como estudio prolongado y se paga por crédito (NT$3.530 por crédito más NT$22.580 de cuotas varias por semestre con 9 créditos o menos). Con la beca TaiwanICDF la matrícula queda cubierta.",
+    "vida": {
+      "valor": 182600,
+      "fuente": "https://oia.nsysu.edu.tw/static/file/308/1308/img/296659084.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "=438",
+      "fuente": "https://www.topuniversities.com/universities/national-sun-yat-sen-university-nsysu",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oia.nsysu.edu.tw/p/404-1308-301024.php?Lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 61,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 61, IELTS 5.0, Duolingo 95 o TOEFL ITP 543 con Speaking 48",
+      "fuente": "https://oia.nsysu.edu.tw/p/404-1308-301024.php?Lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Revisión de expediente en el sistema en línea de NSYSU: pasaporte, título y notas de secundaria (verificados por la Embajada de Taiwán), estado de cuenta bancario de al menos USD 4.000 o NT$120.000 emitido en los 3 meses previos, certificado de inglés, plan de estudios en inglés y autobiografía. Desde 2027-28 se cobra una cuota de solicitud de NT$1.350, no reembolsable (https://oia.nsysu.edu.tw/p/406-1308-387530,r4490.php?Lang=en). El pregrado solo admite en otoño (septiembre) para este departamento según la página de la OIA. Por la vía ICDF hay dos trámites: el sistema en línea de TaiwanICDF y la admisión en NSYSU dentro de su plazo. Contacto del programa: ywchen@mail.ee.nsysu.edu.tw (+886-7-5252000 ext. 4102); OIA: katiechen@mail.nsysu.edu.tw. Alternativa para ciberseguridad: el bachelor de Computer Science and Engineering también admite internacionales (TOEFL 61), pero la página no dice que sea en inglés y no tiene plaza ICDF; seguridad de la información solo aparece en su maestría. Requisito del bachelor de Electrical Engineering. Exentos los nativos de países angloparlantes de la lista de la guía. Por la vía ICDF rige este mismo requisito de la universidad; ICDF no tiene examen propio."
+  },
+  "becas": [
+    {
+      "nombre": "TaiwanICDF International Higher Education Scholarship (plaza de pregrado: Department of Electrical Engineering de NSYSU)",
+      "cobertura": "Beca completa: boleto aéreo de ida y vuelta en clase económica, residencia estudiantil, matrícula y créditos, seguro, libros y estipendio mensual de NT$15.000 para pregrado (guía TaiwanICDF 2026, anexada por un ministerio de Indonesia: https://sibangkoman.pu.go.id/view/web/uploads/beasiswa-dokumen/20251223103128_Penawaran%20Program%20Beasiswa%20Taiwan%20ICDF%20Scholarship%20+%20lampiran.pdf). El pregrado ICDF es solo para países con relaciones diplomáticas con Taiwán; Guatemala figura entre ellos. Para mantenerla hay que no bajar de 70/100 de promedio y hacer cursos de mandarín en línea antes de viajar. No se combina con otra beca del gobierno de Taiwán. Una página antigua de NSYSU da para pregrado en inglés un máximo de 4 años.",
+      "convocatoria": "Ciclo 2027: solicitud en el sistema TaiwanICDF del 1 dic 2026 al 15 mar 2027 (página oficial de TaiwanICDF), más la admisión en NSYSU (15 ene a 15 mar 2027). Resultados a más tardar el 10 de junio. El título de secundaria debe entregarse antes del 31 de julio del año de ingreso. Solo se puede pedir un programa del catálogo.",
+      "via_indesgua": true,
+      "url": "https://www.roc-taiwan.org/uploads/sites/178/2026/01/Lista-de-Universidades-ICDF.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Beca Taiwán del Ministerio de Relaciones Exteriores (MOFA)",
+      "cobertura": "NSYSU la describe como NT$30.000 al mes, con matrícula cobrada a la tarifa de estudiante local. Para Guatemala, INDESGUA indica beca completa con año opcional de mandarín, estipendio de NT$28.000 a NT$33.000 al mes y boleto aéreo (https://indesgua.org.gt/taiwan-programa-de-becas-de-mofa-de-la-republica-de-china-taiwan/). Sirve para el EE o para el IBBA.",
+      "convocatoria": "Ciclo 2026 en Guatemala: expedientes por Segeplan con cierre el 1 abr 2026; el de 2027 aún no se publicó. Hay que postular por separado a NSYSU.",
+      "via_indesgua": true,
+      "url": "https://oia.nsysu.edu.tw/p/412-1308-20573.php?Lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "NSYSU Scholarship for Outstanding International Students (pregrado)",
+      "cobertura": "Estipendio de NT$6.000 al mes, sin exención de matrícula. Se da por 1 año y se renueva hasta 4 años con promedio semestral de 2,44 o más (o percentil 70). No se da en el 5.º año. La página no dice si se combina con becas del gobierno.",
+      "convocatoria": "Se considera con la solicitud de admisión (Fall 2027: 15 ene a 15 mar 2027); según la página, en pregrado no hay que enviar documentos extra. Reglamento vigente desde Fall 2026: https://oia.nsysu.edu.tw/static/file/308/1308/img/3665/737926656.pdf",
+      "via_indesgua": false,
+      "url": "https://oia.nsysu.edu.tw/p/412-1308-20573.php?Lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Taiwan Scholarship del Ministerio de Educación (MOE) de pregrado",
+      "cobertura": "Estipendio de 15.000 TWD/mes para pregrado, matrícula y cuotas hasta 40.000 TWD por semestre; hasta 4 años de pregrado. No cubre alojamiento, seguro ni internet.",
+      "convocatoria": "Solicitudes del 1 de febrero al 30 de abril de cada año, vía la misión de Taiwán en el país del solicitante (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.roc-taiwan.org/uploads/sites/16/2022/01/2025-updated-Taiwan-Scholarship-Guidelines.pdf",
+      "verificado_en": "2026-12-16",
+      "origen": "pais"
+    }
+  ],
+  "fotos_busqueda": "National Sun Yat-sen University (NSYSU) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con 12 créditos extra. El art. 9, párr. 2, de los 'Standards for Recognition of Equivalent Educational Levels for University Admission' del Ministerio de Educación de Taiwán (enmienda 2015) permite postular al primer año de pregrado a quien se graduó en el extranjero de una secundaria cuyo último año equivale al 2.º año de la secundaria superior de Taiwán, y obliga a la universidad a aumentar los créditos de graduación o alargar los estudios (https://edu.law.moe.gov.tw/EngLawContent.aspx?id=248&lan=E). Los 11 años de Guatemala (6+3+2) caen en ese caso. La guía de admisión 2027-28 de NSYSU recoge esa regla, y el reglamento académico de NSYSU (學則, art. 46, párr. 2, versión de enero 2026) fija que los egresados de secundaria extranjera de cinco años (como básico + diversificado) deben aprobar 12 créditos de graduación adicionales, definidos por cada departamento; el plazo normal puede extenderse hasta 3 años en ese caso. Confirmar con la OIA (katiechen@mail.nsysu.edu.tw) cómo clasifican el diploma guatemalteco."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La plaza TaiwanICDF de pregrado en NSYSU (Department of Electrical Engineering) sale en la lista oficial ICDF 2026, pero la página de becas de NSYSU todavía dice que ICDF solo aplica a la maestría IMEPE, y el catálogo ICDF 2027 no se pudo leer. Antes de postular hay que confirmar que el EE de NSYSU sigue en el catálogo del ciclo (para ingreso 2028, el catálogo que salga en dic 2027)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Es ingeniería eléctrica, no computación ni ciberseguridad: las líneas del departamento son semiconductores, control, IA y redes, potencia, ondas, comunicaciones, SoC y señales biomédicas. Es el único pregrado de NSYSU con plaza ICDF."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con 11 años de escuela hay que aprobar 12 créditos más. La beca ICDF de pregrado en inglés no se puede alargar y una página de NSYSU la limita a 4 años, así que los créditos extra tienen que caber en 4 años; el 5.º año se paga por crédito."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Programa EMI: hay suficientes cursos en inglés para graduarse, pero no todo el departamento enseña en inglés. ICDF exige cursos de mandarín en línea antes de viajar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para ingreso en septiembre de 2028 la ventana sería aprox. dic 2027 a mar 2028 (ICDF) y 15 ene a 15 mar 2028 (NSYSU). Paolo se gradúa antes del 31 de julio de 2028, como exige ICDF."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula es la tabla de 2025-26 (NT$57.880 por semestre en ingeniería); la de 2027-28 aún no se publica."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala mantiene relaciones diplomáticas con Taiwán, por eso las becas se tramitan en la Embajada de Taiwán en Guatemala.",
+      "origen": "pais"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes extranjeros pueden trabajar hasta 20 horas por semana en el semestre (sin límite en vacaciones) solo con permiso de trabajo del Ministerio de Trabajo; trabajar sin permiso se multa con 30.000 a 150.000 TWD. Dato de páginas universitarias, no del ministerio.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "NSYSU no publica la tasa de admisión de internacionales por programa en las páginas oficiales consultadas (guía de admisión 2027-28, páginas del departamento y de la OIA). La guía solo da un cupo total de 108 plazas de pregrado para internacionales.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Apertura de la solicitud TaiwanICDF (ciclo 2027)",
+      "fecha": "2026-12-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la admisión internacional de NSYSU, Fall 2027",
+      "fecha": "2027-01-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://oia.nsysu.edu.tw/static/file/308/1308/img/296659084.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la admisión internacional de NSYSU, Fall 2027 (con pago de la cuota de NT$1.350)",
+      "fecha": "2027-03-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://oia.nsysu.edu.tw/static/file/308/1308/img/296659084.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Cierre de la solicitud TaiwanICDF (ciclo 2027)",
+      "fecha": "2027-03-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Resultados de admisión de NSYSU (antes de esta fecha); respuesta y carta de aceptación antes del 20 jun 2027",
+      "fecha": "2027-06-05",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://oia.nsysu.edu.tw/static/file/308/1308/img/296659084.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
+}
