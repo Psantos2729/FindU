@@ -1,0 +1,194 @@
+{
+  "id": "izmir-institute-of-technology",
+  "nombre": "Izmir Institute of Technology (İzmir Yüksek Teknoloji Enstitüsü, IZTECH)",
+  "ciudad": "Izmir",
+  "pais": "Türkiye",
+  "sitio_web": "https://en.iyte.edu.tr",
+  "carreras": [
+    {
+      "nombre": "Computer Engineering (Bilgisayar Mühendisliği), BSc, Facultad de Ingeniería",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "Inglés (la universidad indica que todos los cursos de todas las facultades son 100 % en inglés; el plan incluye Turco para Internacionales I-II, obligatorio para extranjeros)",
+      "duracion_anios": 4,
+      "url": "https://ceng.iyte.edu.tr/education/undergraduate-program/undergraduate-curriculum/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 120000,
+      "fuente": "https://uio.iyte.edu.tr/en/2026-2027-academic-year-international-student-admission-to-undergraduate-programs/",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "TRY",
+    "anio_academico": "2025-26",
+    "nota": "Tarifa anual de estudiantes internacionales de la Facultad de Ingeniería (60.000 TRY por semestre), publicada en la convocatoria 2026-27 como cifra de 2025-26. Para 2026-27 la universidad solo publicó un anticipo de 600 USD del semestre de otoño (el resto se paga en liras tras matricularse), sin el total anual. Con Türkiye Bursları la matrícula la cubre la beca."
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "1201-1400",
+      "fuente": "https://topuniversities.com/universities/izmir-institute-technology-iztech",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://ogrenciisleri.iyte.edu.tr/wp-content/uploads/sites/99/2025/06/%C4%B0YTE-Lisans-Programlar%C4%B1-Yurtd%C4%B1%C5%9F%C4%B1ndan-%C3%96%C4%9Frenci-Kabul%C3%BC-ve-E%C4%9Fitim-Y%C3%B6nergesi-26.06.2025-ENG.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 84,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": null,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 84 (escala de 120); PTE Academic 71; YDS/e-YDS/YÖKDİL 70; E-TEP 74; Cambridge CPE C o CAE B; Linguaskill 160-166; Oxford Test of English 121-125; examen propio de la Escuela de Idiomas de IZTECH 60/100. IELTS no aparece en la lista. También exime haber cursado la secundaria (últimos 3 años) en un país de habla inglesa.",
+      "fuente": "https://ydyo.iyte.edu.tr/wp-content/uploads/sites/91/2026/08/PREPARATION-CLASS-EXEMPTION-CONDITIONS.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Hay dos vías. (1) Admisión directa de IZTECH para internacionales: estar en el último año de secundaria o graduado (art. 7) y tener al menos 300 puntos en el TR-YÖS (examen de ÖSYM, vigente 2 años; art. 8). La universidad no acepta SAT, ACT, IB ni exámenes nacionales para esta vía: solo TR-YÖS (y A-Level de Matemáticas para nacionales de Chipre del Norte). Se eligen hasta 3 programas, se ordena por puntaje y el empate se decide por orden de preferencia, promedio de secundaria (escala de 100) y edad. Para matricularse se exige el certificado de equivalencia del diploma emitido por el Ministerio de Educación turco o una representación turca, traducción aprobada, constancia de fondos (80.000 TRY en USD o constancia de beca) y matrícula presencial en septiembre. (2) Beca Türkiye Bursları: evaluación del expediente y entrevista; pregrado: menor de 21 años, promedio mínimo de 70 %, graduado o por graduarse antes de agosto; la YTB asigna universidad y programa según las preferencias del candidato y no se necesita TR-YÖS. Fuentes: https://uio.iyte.edu.tr/en/2026-2027-academic-year-international-student-admission-to-undergraduate-programs/ , https://ogrenciisleri.iyte.edu.tr/wp-content/uploads/sites/99/2025/06/%C4%B0YTE-Lisans-Programlar%C4%B1-Yurtd%C4%B1%C5%9F%C4%B1ndan-%C3%96%C4%9Frenci-Kabul%C3%BC-ve-E%C4%9Fitim-Y%C3%B6nergesi-26.06.2025-ENG.pdf , https://ogrenciisleri.iyte.edu.tr/?p=92997 , https://turkiyeburslari.gov.tr/scholarshipsprograms Son mínimos para eximir el año preparatorio de inglés, no para postular. Si un examen internacional se rinde en Turquía, solo vale si se toma en edificios de universidades estatales. Puntajes sin vigencia impresa valen 5 años."
+  },
+  "becas": [
+    {
+      "nombre": "Türkiye Scholarships (Türkiye Bursları), Bachelor's Scholarship Program",
+      "cobertura": "Colocación en universidad y programa, matrícula, estipendio mensual de 6.500 TRY en pregrado, alojamiento, seguro médico, curso de turco de 1 año y pasaje al inicio y al final de los estudios.",
+      "convocatoria": "Anual, del 10 de enero al 20 de febrero (ciclo 2026). Pregrado: menor de 21 años, promedio mínimo de 70 %, graduado o por graduarse antes de agosto. El ciclo 2027 no estaba publicado al 2026-12-16.",
+      "via_indesgua": false,
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Türkiye Scholarships, Merit Scholarship Program (Başarı Bursu)",
+      "cobertura": "La misma beca completa con el doble del estipendio regular.",
+      "convocatoria": "Pregrado: promedio de 90 % más al menos una condición adicional: puntaje de SAT o IB, TOEFL iBT 80 o IELTS 6.5, o estar en el top 10 del examen nacional o tener una medalla de olimpiada internacional.",
+      "via_indesgua": false,
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Izmir Institute of Technology (İzmir Yüksek Teknoloji Enstitüsü, IZTECH) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Ni IZTECH (art. 7 de su directiva: estar en el último año de secundaria o graduado) ni Türkiye Bursları (graduado o por graduarse antes de agosto) exigen 12 años de forma expresa. Para matricularse, IZTECH pide el certificado de equivalencia del Ministerio de Educación turco. El Reglamento de Equivalencias de ese ministerio (art. 6.1) prevé el caso de los países donde primaria y secundaria suman menos de 12 años: quien está en el último año de su secundaria se evalúa como un alumno del último año del liceo turco. En la versión de 2024 (Resmî Gazete del 09-07-2024, n.º 32597) el mismo artículo toma en cuenta las condiciones de acceso a la educación superior del país de origen, y si no coinciden manda la Guía de Equivalencias (Denklik Kılavuzu). Así, un bachillerato guatemalteco completo de 11 años, que da acceso a la universidad en Guatemala, debería recibir la equivalencia. La ficha de Guatemala de la Guía de Equivalencias no se pudo leer (el sitio del ministerio no abrió): conviene confirmarlo con la embajada turca o con io-student@iyte.edu.tr. En la vía directa también hay que sacar 300 en el TR-YÖS."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Con Türkiye Bursları la universidad y el programa los asigna la YTB según las preferencias: IZTECH puede ponerse como preferencia, pero no está garantizada, y no se verificó que Computer Engineering de IZTECH figure en el buscador de programas de la beca. La beca es muy competitiva y exige ser menor de 21 años al postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Sin beca, la vía directa solo acepta TR-YÖS (mínimo 300): no sirve el SAT. Hay solo 5 plazas para internacionales por programa. No se pudo verificar si ÖSYM ofrece sedes del TR-YÖS cerca de Guatemala (el sitio de ÖSYM no abrió)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Pueden sumarse hasta 2 años antes de la carrera: la beca incluye 1 año de turco e IZTECH exige 1 año preparatorio de inglés si no se acredita el nivel (TOEFL iBT 84, PTE 71 o examen propio 60/100). IELTS no está en la lista y los exámenes rendidos en Turquía solo valen si se toman en universidades estatales."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No hay licenciatura de ciberseguridad: la seguridad se cursa con optativas de Computer Engineering (CENG 418 Seguridad de la Información, CENG 471 Criptografía, CENG 472 Seguridad de Redes, CENG 473 Seguridad de las TIC)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "IZTECH es un instituto tecnológico: sus tarifas solo listan las facultades de Ciencias, Ingeniería y Arquitectura, así que no ofrece carreras de negocios."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "En QS 2027 está en el rango 1201-1400, muy por debajo de ITU (279), METU y Boğaziçi, aunque el programa tiene buen plan de estudios (250 ECTS, práctica profesional y opción de educación cooperativa)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula cargada (120.000 TRY/año) es la de 2025-26; para 2026-27 solo se publicó un anticipo de 600 USD por el semestre de otoño, sin el total anual."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para entrar en 2028: graduarse en Guatemala a fines de 2027 y postular a Türkiye Bursları en su ventana habitual (10 de enero a 20 de febrero de 2028), o rendir el TR-YÖS y postular a IZTECH en junio-julio de 2028. Las fechas cargadas son del ciclo 2026."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se publica tasa de aceptación. En la vía directa 2026-27 hay solo 5 plazas para internacionales por programa (Computer Engineering: 5), asignadas por orden de puntaje TR-YÖS.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Türkiye Bursları: apertura de solicitudes (ciclo 2026)",
+      "fecha": "2026-01-10",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.ytb.gov.tr/en/news/turkiye-scholarships-2026-applications-are-now-open",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Türkiye Bursları: cierre de solicitudes (ciclo 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://www.ytb.gov.tr/en/news/turkiye-scholarships-2026-applications-are-now-open",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "IZTECH admisión directa de internacionales: apertura (ciclo 2026-27)",
+      "fecha": "2026-06-15",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://uio.iyte.edu.tr/en/2026-2027-academic-year-international-student-admission-to-undergraduate-programs/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "IZTECH admisión directa de internacionales: cierre (ciclo 2026-27)",
+      "fecha": "2026-07-10",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://uio.iyte.edu.tr/en/2026-2027-academic-year-international-student-admission-to-undergraduate-programs/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "IZTECH: entrega de documentos y pago de los admitidos en lista principal (ciclo 2026-27; lista publicada el 31-jul-2026)",
+      "fecha": "2026-08-03",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://uio.iyte.edu.tr/en/2026-2027-academic-year-international-student-admission-to-undergraduate-programs/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "IZTECH: matrícula presencial con documentos originales (ciclo 2026-27)",
+      "fecha": "2026-09-07",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://ogrenciisleri.iyte.edu.tr/?p=92997",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

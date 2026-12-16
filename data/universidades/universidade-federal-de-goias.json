@@ -1,0 +1,145 @@
+{
+  "id": "universidade-federal-de-goias",
+  "nombre": "Universidade Federal de Goiás (UFG)",
+  "ciudad": "Goiânia (Goiás)",
+  "pais": "Brazil",
+  "sitio_web": "https://ufg.br",
+  "carreras": [
+    {
+      "nombre": "Bacharelado em Engenharia de Segurança Cibernética, Câmpus Cidade Ocidental (Goiás, a unos 40 km de Brasília)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "portugués",
+      "duracion_anios": null,
+      "url": "https://sistemas.institutoverbena.ufg.br/2026/vestibular-ufg/sistema/arquivos/editais/VESTIBULAR_UFG_2027_ANEXO_II_QUADRO_DE_CURSOS_E_VAGAS.pdf"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 0,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "BRL",
+    "anio_academico": "2027",
+    "nota": "Universidad federal pública: sin matrícula ni mensualidad. El PEC-G ofrece 'vagas gratuitas em cursos presenciais de graduação' (ítem 1.1 del Edital SESu nº 22/2026, DOU 27/03/2026); el estudiante paga pasaje, alojamiento, documentos y manutención (ítem 14.1 d). Texto leído en la copia del edital publicada por ABMES; el original está en https://www.gov.br/mec/pt-br/pec/EDITALN22.pdf (no accesible desde aquí). El costo de vida es el promedio mensual de la Guía del Estudiante Internacional UFG 2025 (alojamiento R$ 766,67; comida R$ 624,91; transporte R$ 258; ocio R$ 87; otros R$ 95 = R$ 1.831,58/mes, x12), pensado para Goiânia; Cidade Ocidental está en el entorno de Brasília y puede costar distinto.",
+    "vida": {
+      "valor": 21979,
+      "fuente": "https://files.cercomp.ufg.br/weby/up/92/o/Guia_do_Estudante_ebk_ES.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2025,
+      "posicion": "1401+",
+      "fuente": "https://www.topuniversities.com/universities/universidade-federal-de-goias",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Ruta PEC-G (Edital SESu nº 22 de 25/03/2026, ciclo 2027): no tener nacionalidad brasileña ni derecho a ella; ser nacional de un país participante (Guatemala está en el ítem 16.1 b) y vivir fuera de Brasil, sin visa brasileña salvo la de turista; tener 18 años al 1 de enero del año de ingreso; haber terminado fuera de Brasil el nivel equivalente al ensino médio (o terminarlo ese año y presentar el certificado en la matrícula); promedio global de secundaria de al menos 60% y al menos 60% en la asignatura de lengua oficial (español); Celpe-Bras o certificado intermedio IGR (o la vía PEC-PLE: un año de portugués en Brasil y Celpe-Bras allí); uno o más patrocinadores que sumen al menos US$ 300 al mes, cada uno con ingresos de al menos 3 veces lo prometido. Se postula en línea y luego se entregan documentos en la Embajada de Brasil. Se puede pedir solo el curso (compite por todas sus plazas en Brasil) o una plaza concreta por universidad, campus y semestre. La lista de universidades y cursos del PEC-G la publica la DCE/MRE (ítem 3.4; el 30/04/2026 para el ciclo 2027). Clases en portugués; no se pide inglés ni SAT. Alternativa dentro de la UFG: Bacharelado em Ciência da Computação (Instituto de Informática, Goiânia, turno integral, mínimo 8 semestres, 3.140 h, con optativas de Segurança e Auditoria de Sistemas y Gestão de Segurança da Informação): https://files.cercomp.ufg.br/weby/up/1218/o/PPC_BCC_2024_Grade_Curricular.pdf Fuente del edital: https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf"
+  },
+  "becas": [
+    {
+      "nombre": "PEC-G (Programa de Estudantes-Convênio de Graduação)",
+      "cobertura": "Plaza gratuita en universidad federal durante todo el curso (sin matrícula ni mensualidad). No incluye estipendio, pasaje, vivienda ni comida; exige patrocinador con al menos US$ 300 al mes.",
+      "convocatoria": "Anual. Ciclo 2027: preinscripción del 31/03/2026 al 09/05/2026; lista de plazas el 30/04/2026; documentos en la Embajada del 02/06 al 30/06/2026; resultados desde el 14/09/2026; matrícula desde enero de 2027 según la universidad. Para entrar en 2028 habría que postular al ciclo 2028 (se espera hacia marzo-mayo de 2027).",
+      "via_indesgua": false,
+      "url": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Auxílio PROMISAES (Projeto Milton Santos de Acesso ao Ensino Superior), UFG",
+      "cobertura": "R$ 622 al mes por 6 meses (julio a diciembre de 2026) para 40 estudiantes PEC-G de la UFG, de cualquier curso o campus; requiere haber terminado el primer semestre y no tener reprobaciones por faltas.",
+      "convocatoria": "Por edital de la PROGRAD de la UFG cada semestre; el último encontrado es el Edital nº 413 de 07/07/2026 (inscripción por correo del 08 al 10/07/2026, resultado final el 17/07/2026).",
+      "via_indesgua": false,
+      "url": "https://files.cercomp.ufg.br/weby/up/90/o/SEI_6310063_Edital_413_promisaes_julho_2026.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Universidade Federal de Goiás (UFG) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. El PEC-G no cuenta años de escolaridad: pide 'conclusão do nível equivalente ao ensino médio, em país que não seja o Brasil' (ítem 4.2 f del Edital SESu nº 22/2026), con certificado de conclusión e historial de notas (promedio global mínimo de 60%), y Guatemala es país participante (ítem 16.1 b). El título de bachiller guatemalteco cierra ese nivel, así que cumple la regla tal como está escrita; el edital no exige año extra, examen ni que el título dé acceso a la universidad en el país de origen. Conviene confirmarlo con el sector educativo de la Embajada de Brasil en Guatemala, que recibe los documentos."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No se pudo confirmar que Engenharia de Segurança Cibernética (Câmpus Cidade Ocidental) tenga plazas PEC-G: la lista oficial de cursos la publica la DCE/MRE en gov.br, que no fue accesible. Sí está confirmado que la UFG recibe estudiantes PEC-G (edital PROMISAES de julio de 2026). Antes de postular, revisar la lista de plazas del ciclo 2028 en el sitio del MRE; si este curso no aparece, la alternativa es Ciência da Computação en Goiânia."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Campus nuevo: Cidade Ocidental funciona en una sede provisional desde 2025 (136 estudiantes en 6 cursos, 29 en Segurança Cibernética) y la sede definitiva se espera entre 2027 y 2028. Los comedores universitarios y casas de estudiante de la guía de la UFG están en Goiânia."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Clases en portugués. Para empezar la carrera en 2028 hace falta el Celpe-Bras (o certificado IGR) dentro del plazo del ciclo PEC-G 2028 (hacia mediados de 2027); con la vía PEC-PLE el primer año es de portugués en Brasil y la carrera empezaría en 2029."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Edad mínima: 18 años cumplidos al 1 de enero del año de ingreso (para ingresar en 2028, al 01/01/2028)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El PEC-G no paga estipendio: se exige patrocinador con al menos US$ 300 al mes durante todo el curso, el estudiante no puede tener nacionalidad ni visa brasileña distinta de la de turista, y el programa prevé el regreso al país de origen al graduarse."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Ni la UFG ni el MRE publican una tasa de admisión del PEC-G por curso; el Vestibular UFG 2027 ofrece solo 10 plazas por turno (matutino y nocturno) en este curso, pero esas son para la vía nacional, no para el PEC-G.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "PEC-G: abre la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-03-31",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "PEC-G: cierra la preinscripción en línea (ciclo 2027)",
+      "fecha": "2026-05-09",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "PEC-G: fin de la entrega de documentos en la Embajada de Brasil (ciclo 2027)",
+      "fecha": "2026-06-30",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://abmes.org.br/arquivos/legislacoes/Edital-sesu-022-2026-03-25.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

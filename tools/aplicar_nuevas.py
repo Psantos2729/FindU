@@ -1,9 +1,10 @@
 """Vuelca a data/universidades/ lo que devolvieron los ayudantes (formato de tools/BRIEF_INVESTIGACION.md).
 
-Uso:  python tools/aplicar_nuevas.py <resultado.json> [...] [--fecha AAAA-MM-DD] [--area ciberseguridad]
+Uso:  python tools/aplicar_nuevas.py <resultado.json> [...] [--fecha AAAA-MM-DD] [--area ciberseguridad,computer-science]
 
 - Si la universidad no existe, crea su ficha desde `base` y la deja lista para el barrido.
-- Agrega el programa investigado como carrera (con el área de --area además de computer-science),
+- Agrega el programa investigado como carrera, con las áreas de --area separadas por coma
+  (sin --area: computer-science),
   salvo que ya exista una carrera con la misma URL.
 - Reutiliza aplicar_lote.py (costos, inglés, becas, alertas) y aplicar_plazos.py (plazos, --sumar).
 - `once_anios` se vuelve una alerta: "tomar-en-cuenta" si se acepta, "riesgo" si no o sin confirmar.
@@ -43,7 +44,7 @@ def ficha_nueva(uid, base, hoy):
 def carrera(uni, p, area):
     if not p or not p.get("nombre") or any(c.get("url") == p.get("url") for c in uni["carreras"]):
         return
-    areas = [area, "computer-science"] if area else ["computer-science"]
+    areas = area.split(",") if area else ["computer-science"]
     nueva = {"nombre": p["nombre"], "areas": areas, "idioma": p.get("idioma"),
              "duracion_anios": p.get("duracion_anios"), "url": p.get("url")}
     uni["carreras"].insert(0, nueva)

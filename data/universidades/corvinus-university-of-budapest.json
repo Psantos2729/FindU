@@ -1,0 +1,162 @@
+{
+  "id": "corvinus-university-of-budapest",
+  "nombre": "Corvinus University of Budapest (Budapesti Corvinus Egyetem)",
+  "ciudad": "Budapest",
+  "pais": "Hungary",
+  "sitio_web": "https://www.uni-corvinus.hu",
+  "carreras": [
+    {
+      "nombre": "BSc in Business and Management (en inglés)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "Inglés",
+      "duracion_anios": 3.5,
+      "url": "https://www.uni-corvinus.hu/post/landing-page/business-and-management/?lang=en"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 7000,
+      "fuente": "https://www.uni-corvinus.hu/main-page/hello-corvinus/fees-and-payments/tutition-fees/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2027-28",
+    "nota": "Tarifa para estudiantes de fuera del EEE: 3.500 EUR por semestre (7.000 EUR/año), igual en Business and Management e International Business; Corvinus dice que la matrícula se mantiene igual toda la carrera. Cuota de solicitud no reembolsable: 100 EUR (la página de requisitos dice 95 EUR) más una cuota administrativa de 295 EUR según la página de tarifas. Descuento 'early bird' del 10 % en el primer año si se postula antes del 20-01-2027, se aprueban los exámenes y se paga el primer semestre antes del 31 de marzo.",
+    "vida": {
+      "valor": 13200,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2025,
+      "posicion": "1001-1200",
+      "fuente": "https://www.topuniversities.com/universities/corvinus-university-budapest",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/bsc-in-business-and-management-admissions-requirements/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "Nivel B2: IELTS 6.0, TOEFL iBT 72 (también Home Edition), TOEFL papel 65, Cambridge First (FCE), Duolingo 100, TOEIC 785, SkillCert EGP 96, IB English SL5/HL4, entre otros.",
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/bsc-in-business-and-management-admissions-requirements/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Sin promedio mínimo. Requisito de matemáticas: AP Math 3, ACT Math 27, IB Math SL5/HL4, A-level B, etc.; con un título guatemalteco hay que hacer el examen escrito de matemáticas en línea de Corvinus (gratis, 26 preguntas en 60 minutos: aritmética, álgebra y geometría). Después hay un examen oral (entrevista). Puntuación sobre 100; se admite a quien supera el umbral del programa. Se puede postular con calificaciones parciales (al menos dos años, incluido el último completado) y entregar el título final antes del 1 de agosto. Rondas mensuales para quienes pagan. La prueba de inglés se entrega a más tardar el 1 de agosto. Haber estudiado en inglés no basta: hay que demostrar que todos los exámenes, incluidos los finales de bachillerato, fueron en inglés."
+  },
+  "becas": [
+    {
+      "nombre": "Descuento early bird de Corvinus (10 %)",
+      "cobertura": "10 % de la matrícula del primer año (unos 700 EUR sobre 7.000 EUR). Hay que postular antes del 20-01-2027, aprobar los exámenes de admisión de las primeras rondas y pagar el primer semestre antes del 31 de marzo. Sin restricción de nacionalidad.",
+      "convocatoria": "Ciclo 2027: postular entre el 05-10-2026 y el 20-01-2027.",
+      "via_indesgua": false,
+      "url": "https://www.uni-corvinus.hu/post/landing-page/application/scholarships-and-discounts/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Study Grant de Corvinus (beca por rendimiento)",
+      "cobertura": "Ayuda mensual por rendimiento académico para estudiantes que pagan, de hasta unos 200 EUR al mes en el año en curso. No cubre matrícula. Solo para estudiantes ya inscritos y según sus notas del semestre; Corvinus no publica los criterios exactos.",
+      "convocatoria": "Se pide cada semestre, una vez inscrito; sin fecha publicada para 2027-28.",
+      "via_indesgua": false,
+      "url": "https://www.uni-corvinus.hu/post/hir/discounted-tuition-fees-and-scholarships-at-corvinus/?lang=en",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Corvinus University of Budapest (Budapesti Corvinus Egyetem) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. La regla de Corvinus para reconocer títulos de secundaria extranjeros (Provisions 4/2025, §10) pide en general 12 años de escuela, pero su §10(3) permite reconocer un título con 11 años 'si la educación pública del país extranjero comprende once años', siempre que dé acceso a la universidad en ese país y permita suponer que el estudiante está preparado. El bachillerato guatemalteco (6+3+2) cumple esas condiciones, pero el reconocimiento no es automático: Guatemala no está en la Convención de Lisboa (no figura en la lista de firmantes del Tratado 165 del Consejo de Europa), así que lo decide por resolución, caso por caso, el jefe de Servicios Jurídicos y de Compras de Corvinus. Si se rechaza, hay 15 días para apelar. La página del programa pide un título 'equivalente al nivel de la Matura húngara (érettségi)'. Conviene preguntar antes a international.study@uni-corvinus.hu. Corvinus tiene un programa preparatorio para internacionales como plan B. Stipendium Hungaricum solo pide tener el título de secundaria antes del 01-08-2027, pero no aplica porque Guatemala no es país socio."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Guatemala NO es país socio de Stipendium Hungaricum: no figura en stipendiumhungaricum.hu/partners ni en la convocatoria BA/MA 2027-28 (cierre 15-01-2027). Para un guatemalteco no hay beca completa: solo el 10 % de descuento del primer año y una Study Grant por notas de hasta unos 200 EUR al mes. El costo real sería unos 7.000 EUR de matrícula más 6.000–13.200 EUR de vida al año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Examen propio: con un título guatemalteco hay que hacer el examen de matemáticas en línea de Corvinus (gratis) y luego un examen oral; la admisión depende de un puntaje sobre 100 y de un umbral que cambia cada año."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Business and Management dura 3,5 años (7 semestres, 210 ECTS). International Business dura 4 años (240 ECTS). Los dos son de negocios: Corvinus no ofrece ciberseguridad ni computación en inglés en el pregrado."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para la prueba de inglés no basta un colegio bilingüe: se necesita IELTS 6.0, TOEFL iBT 72, Duolingo 100 o equivalente, entregado antes del 1 de agosto."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Corvinus no aparece en el ranking mundial QS 2027 (última posición publicada: 1001–1200 en QS 2025), aunque destaca en rankings de negocios y tiene la triple acreditación AACSB/AMBA/EQUIS."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Corvinus no publica tasa de admisión del programa. Cada aspirante recibe una puntuación sobre 100 y el decano fija un umbral por programa que cambia cada año. Solo publica que en 2025 hubo unos 8.000 aspirantes a Stipendium Hungaricum para 200–300 becas en Corvinus (eso es la beca, no la admisión).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Abre la primera ventana de solicitud para quienes pagan (early bird), ingreso septiembre 2027",
+      "fecha": "2026-10-05",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Último día para postular con descuento early bird (exámenes escritos hasta el 24-01-2027, orales del 10 al 12-02-2027)",
+      "fecha": "2027-01-20",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre final para nacionalidades que necesitan visado (para países sin visado el cierre es el 12-08-2027; confirmar en qué grupo cuenta Guatemala)",
+      "fecha": "2027-05-24",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Entrega del título final de secundaria y de la prueba de inglés",
+      "fecha": "2027-08-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/bsc-in-business-and-management-admissions-requirements/?lang=en",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

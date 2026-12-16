@@ -6,6 +6,16 @@
   "sitio_web": "https://www.korea.ac.kr",
   "carreras": [
     {
+      "nombre": "Smart Security (School of Smart Security, BS)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "Coreano (la guía no marca la carrera como impartida en inglés; solo International Studies English Track es 100% en inglés. Los cursos en inglés se marcan '(English)' en el catálogo)",
+      "duracion_anios": 4,
+      "url": "https://gss.korea.edu/sis_en/SMRT.do"
+    },
+    {
       "nombre": "Computer Science & Engineering",
       "areas": [
         "computer-science"
@@ -36,20 +46,23 @@
   ],
   "costo_anual": {
     "matricula": {
-      "valor": 15400000,
+      "valor": null,
       "fuente": "https://oia.korea.ac.kr/oia2026/Tuition.do",
-      "verificado_en": "2026-11-20",
+      "verificado_en": "2026-12-16",
       "aproximado": true
     },
     "moneda": "KRW",
     "anio_academico": "2026-27",
-    "nota": "La página oficial indica ingeniería aprox. KRW 7,700,000 por semestre (año 2026, sujeto a cambio); el anual es 2 x 7,700,000 (aproximado). No se confirmó si Computer Science & Engineering se cobra en la categoría de ingeniería. Cuotas varias de unos KRW 30,000 aparte. No hay tarifas 2027 publicadas.",
+    "nota": "Tarifas oficiales 2026 por semestre: Natural Sciences aprox. 6.700.000 KRW; Engineering aprox. 7.700.000 KRW ('subject to change'). La página no dice en qué categoría cae Smart Security; rango = 2 semestres de ciencias a 2 de ingeniería. Cuota opcional aprox. 30.000 KRW. Cuota de solicitud 150.000 KRW. No hay tarifas 2027 publicadas.",
     "vida": {
       "valor": 12000000,
       "fuente": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do",
-      "verificado_en": "2026-12-04",
-      "origen": "pais",
-      "nota": "Referencia del país (estimacion-gobierno): Study in Korea (gobierno): 750.000 a 1.000.000 KRW/mes sin matrícula (vivienda 500.000-700.000, comida 200.000-300.000, transporte 50.000-100.000). Valor = límite alto 1.000.000 × 12; el límite bajo da 9.000.000 al año."
+      "verificado_en": "2026-12-16"
+    },
+    "matricula_rango": {
+      "min": 13400000,
+      "max": 15400000,
+      "nota": "Tarifas oficiales 2026 por semestre: Natural Sciences aprox. 6.700.000 KRW; Engineering aprox. 7.700.000 KRW ('subject to change'). La página no dice en qué categoría cae Smart Security; rango = 2 semestres de ciencias a 2 de ingeniería. Cuota opcional aprox. 30.000 KRW. Cuota de solicitud 150.000 KRW. No hay tarifas 2027 publicadas."
     }
   },
   "aceptacion": {
@@ -80,39 +93,62 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://oia.korea.ac.kr/_attach/file/2026/08/hixZlTOCQFKYytqlJHEd.pdf",
-      "verificado_en": "2026-11-20"
+      "fuente": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
     },
     "ingles": {},
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Evaluación 100% por revisión documental integral, sin cupo por carrera. Los admitidos pueden tener 1 o 2 semestres obligatorios de coreano intensivo y límite de cursos de la carrera según su nivel de TOPIK (hay exención según el departamento para quien tenga buen inglés). Primaria y secundaria regulares completas (GED o educación en casa no valen). Ingreso de primavera 2027: plazo 3-31 ago 2026 (cerrado); ingreso de otoño 2027: solicitud en marzo 2027 (por confirmar) y resultados en junio 2027. La guía exige acreditar coreano o inglés pero no fija un puntaje mínimo de TOEFL/IELTS. Un resumen de búsqueda menciona TOEFL 100 / IELTS 7.0 para evitar cursos intensivos de coreano; no se confirmó en el texto leído. La guía de admisión de pregrado pide presentar una prueba de idioma coreano (TOPIK u otras) o de inglés, pero no fija puntaje mínimo de TOEFL ni IELTS (el inglés es obligatorio solo para International Studies English track). Quien tenga TOPIK 3 o menos o no acredite coreano debe tomar 1-2 semestres de coreano intensivo; con TOPIK 5 o más no hay restricciones."
+    "nota": "Evaluación 100% por revisión documental integral, sin cupo por carrera. Los admitidos pueden tener 1 o 2 semestres obligatorios de coreano intensivo y límite de cursos de la carrera según su nivel de TOPIK (hay exención según el departamento para quien tenga buen inglés). Primaria y secundaria regulares completas (GED o educación en casa no valen). Ingreso de primavera 2027: plazo 3-31 ago 2026 (cerrado); ingreso de otoño 2027: solicitud en marzo 2027 (por confirmar) y resultados en junio 2027. La guía exige acreditar coreano o inglés pero no fija un puntaje mínimo de TOEFL/IELTS. Un resumen de búsqueda menciona TOEFL 100 / IELTS 7.0 para evitar cursos intensivos de coreano; no se confirmó en el texto leído. La guía de admisión de pregrado pide presentar una prueba de idioma coreano (TOPIK u otras) o de inglés, pero no fija puntaje mínimo de TOEFL ni IELTS (el inglés es obligatorio solo para International Studies English track). Quien tenga TOPIK 3 o menos o no acredite coreano debe tomar 1-2 semestres de coreano intensivo; con TOPIK 5 o más no hay restricciones. Revisión documental (expediente, carta de propósito, idioma). El alumno y ambos padres deben ser extranjeros. Requiere educación primaria y secundaria regular equivalente a los grados 1 a 12 de Corea; GED, educación en casa, cursos en línea y academias de idiomas no cuentan. Solicitud en línea por Uwayapply. La guía de referencia correcta de primer ingreso es lpZzpFXiuEfpfIZPBrYB.pdf (la hixZ... que tenía FindU parece ser la de transferencia). La guía de primer ingreso no fija puntaje mínimo; el inglés solo es obligatorio para International Studies (English Track). Lo que importa es el coreano: TOPIK 5+ sin restricciones; TOPIK 4 = 1 semestre de coreano obligatorio y máx. 6 créditos de carrera por semestre; TOPIK 3 o menos (o sin acreditar) = 2 semestres de coreano y ningún curso de la carrera. 'High English proficiency may exempt students from training, depending on the department.' Para Global Open Major se pide TOPIK 5, IELTS 7.0 o TOEFL iBT 100 para asignar carrera (https://oia.korea.ac.kr/_res/oia2026/etc/2027_GKS-U_Overview_of_University(Korea_Univ).pdf)."
   },
   "becas": [
     {
-      "nombre": "KU Bright Futures B",
-      "cobertura": "Matrícula completa por 2 semestres, renovable con 12 créditos por semestre y promedio 3.0; para estudiantes destacados de África, Sudamérica u otros países en desarrollo",
-      "convocatoria": "Automática al evaluar la admisión, sin solicitud aparte",
-      "via_indesgua": false,
-      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/hixZlTOCQFKYytqlJHEd.pdf",
-      "verificado_en": "2026-11-20"
-    },
-    {
-      "nombre": "KU STEM Global Leader A",
-      "cobertura": "Matrícula completa por 2 semestres, renovable con 12 créditos y promedio 3.5, para los mejores en carreras STEM",
-      "convocatoria": "Automática al evaluar la admisión, sin solicitud aparte",
-      "via_indesgua": false,
-      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/hixZlTOCQFKYytqlJHEd.pdf",
-      "verificado_en": "2026-11-20"
-    },
-    {
-      "nombre": "Global Korea Scholarship para pregrado (GKS-U)",
-      "cobertura": "Un año de coreano, matrícula de pregrado, pasaje de ida y vuelta, seguro médico y estipendio (13,56 millones KRW/año en el idioma y 14,4 millones en el pregrado, según prensa).",
-      "convocatoria": "Vía embajada: 15 al 30 de septiembre de 2026 (cerrada); resultado final 7 de enero de 2027; la próxima abre hacia septiembre de 2027. Vía universidad: septiembre a noviembre según cada una INDESGUA: Boletín 12-2026: beca completa más estipendio; solicitud 10 nov 2026 a 14 ene 2027 (otoño). Universidad, no gobierno. URL propia no vista; listado en el catálogo. (https://indesgua.org.gt/catalogo-de-becas-de-licenciatura-para-latinoamericanos/)",
+      "nombre": "Global Korea Scholarship de pregrado (GKS-U), vía embajada",
+      "cobertura": "Un año de coreano + 4 años de carrera. Matrícula: el NIIED paga hasta 5 millones KRW por semestre y la universidad cubre el excedente y la cuota de ingreso (guía 2026); estipendio todo incluido de 13,56 millones KRW/año en el año de idioma y 14,4 millones KRW/año en la carrera (ciclo 2027, según prensa); curso de coreano y pasaje de avión.",
+      "convocatoria": "Ciclo 2027: solicitud vía embajada del 15 al 30 de septiembre de 2026 (fechas generales del NIIED; cada embajada fija su recepción), selección en 3 rondas (embajada, NIIED, universidad) y resultado final el 7 de enero de 2027. Korea University es universidad Tipo A y en su ficha GKS solo describe la vía embajada. Cupo de Guatemala en el ciclo 2026: 2 becas por embajada (fila 'Guatemala 1 1 2' de la guía); el cupo 2027 no se pudo confirmar. Requisitos: menor de 25 años, promedio de 80/100 o top 20% de la clase, haber terminado o terminar el bachillerato antes del 1 de marzo del año de ingreso. Para entrar en 2028, la próxima convocatoria debería abrir hacia septiembre de 2027.",
       "via_indesgua": true,
-      "url": "https://www.mofa.go.kr/mx-es/brd/m_5839/view.do?seq=761450",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://marine.inu.ac.kr/sites/isc/files/학부정부초청장학생모집요강.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "KU Global Friends",
+      "cobertura": "Matrícula completa por 4 semestres, para estudiantes destacados de África, Sudamérica u otros países en desarrollo con excelente resultado de admisión.",
+      "convocatoria": "Automática según la evaluación de admisión, sin solicitud aparte; se anuncia con los resultados.",
+      "via_indesgua": false,
+      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "KU STEM",
+      "cobertura": "Matrícula completa por 4 semestres, para los mejores admitidos en carreras STEM.",
+      "convocatoria": "Automática según la evaluación de admisión.",
+      "via_indesgua": false,
+      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Anam Global Scholarship",
+      "cobertura": "Matrícula completa por 8 semestres para el admitido con mejor puntaje de cada área; renovable con 12 créditos y promedio 3.5 por semestre.",
+      "convocatoria": "Automática según la evaluación de admisión.",
+      "via_indesgua": false,
+      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Global Leader B",
+      "cobertura": "50% de la matrícula por 4 semestres; renovable con 12 créditos y promedio 3.0.",
+      "convocatoria": "Automática según la evaluación de admisión.",
+      "via_indesgua": false,
+      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Bright Futures B",
+      "cobertura": "1.000.000 KRW por semestre durante 8 semestres, para admitidos seleccionados por su gobierno.",
+      "convocatoria": "Automática según la evaluación de admisión.",
+      "via_indesgua": false,
+      "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "Korea University campus",
@@ -150,11 +186,19 @@
   "alertas": [
     {
       "nivel": "riesgo",
-      "texto": "La enseñanza es principalmente en coreano; los admitidos pueden necesitar uno o dos semestres de coreano intensivo antes de cursar la carrera completa."
+      "texto": "Bachillerato de 11 años: no se acepta. La guía de admisión internacional 2027 de Korea University dice: \"The applicant must complete regular primary and secondary education, equivalent to Grades 1 to 12\" (en coreano: \"대한민국 초·중등교육(12년)에 상응하는 정규 교육과정을 전부 이수한 자\"). No trae excepción para países con menos años, así que un bachillerato guatemalteco de 11 años no cumple a la letra; haría falta un año 12 (por ejemplo un año extra de secundaria). La guía GKS de pregrado es más laxa: \"Bachelor's degree program is for applicants who graduated (or are expected to graduate) from a high school\" (\"학사과정: 고등학교 또는 전문대학을 졸업(예정)한 사람\"), sin mencionar 12 años; pero la 3.ª ronda la decide la universidad con su propia regla. Confirmar con admission@korea.ac.kr si aceptan 11 años + un año de universidad."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Smart Security se imparte en coreano: sin TOPIK 5 hay 1 o 2 semestres de coreano obligatorio y límites en los cursos de la carrera."
     },
     {
       "nivel": "tomar-en-cuenta",
-      "texto": "La convocatoria de primavera 2027 ya cerró; la de otoño 2027 abre en marzo 2027 (por confirmar)."
+      "texto": "Con la beca GKS el primer año es de idioma coreano: si se postula en septiembre de 2027, llegaría en 2028 y empezaría la carrera en marzo de 2029."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las becas propias (KU Global Friends, KU STEM) cubren la matrícula de 4 semestres, no los 4 años, y no incluyen vivienda ni manutención."
     },
     {
       "nivel": "tomar-en-cuenta",
@@ -163,36 +207,37 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "La universidad no publica tasa de aceptación; no hay cupo por carrera."
+    "aceptacion.tasa_pct": "La universidad no publica tasa de aceptación; la guía dice que no hay cupo fijo por carrera.",
+    "costo_anual": "No hay cifra única; rango oficial 13400000–15400000 KRW."
   },
   "plazos": [
     {
-      "tipo": "apertura",
-      "nombre": "Apertura solicitud en línea (primavera 2027)",
-      "fecha": "2026-08-03",
-      "ingreso": "marzo 2027",
-      "aproximado": true,
-      "fuente": "https://oia.korea.ac.kr/_attach/file/2026/08/hixZlTOCQFKYytqlJHEd.pdf",
-      "verificado_en": "2026-12-05"
-    },
-    {
       "tipo": "solicitud",
-      "nombre": "Cierre solicitud en línea (primavera 2027, ya cerrado)",
+      "nombre": "Cierre de solicitud en línea (ingreso primavera, marzo 2027)",
       "fecha": "2026-08-31",
-      "ingreso": "marzo 2027",
-      "aproximado": true,
-      "fuente": "https://oia.korea.ac.kr/_attach/file/2026/08/hixZlTOCQFKYytqlJHEd.pdf",
-      "verificado_en": "2026-12-05"
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "beca",
-      "nombre": "Beca GKS-U (via embajada)",
+      "nombre": "GKS-U vía embajada: cierre (abrió 2026-09-15; resultado final 2027-01-07; ciclo 2027; la embajada en Guatemala puede fijar otra fecha)",
       "fecha": "2026-09-30",
       "ingreso": "2027",
-      "aproximado": true,
+      "referencia": true,
       "fuente": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Solicitud ingreso otoño (septiembre 2027): marzo 2027, fecha exacta por anunciar",
+      "fecha": "2027-03-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+      "verificado_en": "2026-12-16"
     }
   ]
 }

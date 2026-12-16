@@ -6,6 +6,16 @@
   "sitio_web": "https://www.nycu.edu.tw/",
   "carreras": [
     {
+      "nombre": "Bachelor's Program, Department of Computer Science (資訊工程學系學士班), College of Computer Science, con programa temático de Seguridad de la Información (資訊安全)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "chino (la mayoría de los cursos); hay algunos cursos en inglés, pero no es un programa completo en inglés. NYCU recomienda TOCFL A2 o más para pregrados impartidos sobre todo en chino",
+      "duracion_anios": 4,
+      "url": "https://www.cs.nycu.edu.tw/education/undergraduate"
+    },
+    {
       "nombre": "Bachelor, Department of Computer Science (College of Computer Science)",
       "areas": [
         "computer-science"
@@ -38,24 +48,21 @@
     "matricula": {
       "valor": null,
       "fuente": "https://oia.nycu.edu.tw/oia/en/app/artwebsite/view?module=artwebsite&id=793&serno=956748ed-280d-465c-a69e-c9ce53c2561e",
-      "verificado_en": "2026-11-28",
+      "verificado_en": "2026-12-16",
       "aproximado": true
     },
     "moneda": "TWD",
     "anio_academico": "2026-27",
-    "nota": "Estimado oficial 'solo referencia': NT$49,540-60,220 por semestre (campus Yangming, otras facultades) y NT$49,540-57,890 (campus Chiaotung, todos los departamentos); multiplicado por 2 semestres. No lista Ciencias de la Computación por separado.",
+    "nota": "Estimado oficial para internacionales de pregrado en el campus Chiaotung (Hsinchu, donde está Computer Science): NT$49,540-57,890 por semestre × 2 semestres. Aparte: cuota de instalaciones NT$1,500/semestre, libros NT$6,000-11,000/semestre, dormitorio NT$8,000-20,500/semestre y seguro nacional de salud NT$10,000/año. La página dice que son estimados y que manda el anuncio vigente de Registro.",
     "matricula_rango": {
       "min": 99080,
-      "max": 120440,
-      "nota": "Estimado oficial 'solo referencia': NT$49,540-60,220 por semestre (campus Yangming, otras facultades) y NT$49,540-57,890 (campus Chiaotung, todos los departamentos); multiplicado por 2 semestres. No lista Ciencias de la Computación por separado."
+      "max": 115780,
+      "nota": "Estimado oficial para internacionales de pregrado en el campus Chiaotung (Hsinchu, donde está Computer Science): NT$49,540-57,890 por semestre × 2 semestres. Aparte: cuota de instalaciones NT$1,500/semestre, libros NT$6,000-11,000/semestre, dormitorio NT$8,000-20,500/semestre y seguro nacional de salud NT$10,000/año. La página dice que son estimados y que manda el anuncio vigente de Registro."
     },
     "vida": {
-      "valor": 100000,
-      "fuente": "https://oia.ntu.edu.tw/en/internationalstudents/allyouneedtoknow/fees/costofliving",
-      "verificado_en": "2026-12-04",
-      "origen": "pais",
-      "nota": "Referencia del país (estimacion-no-oficial): La Universidad Nacional de Taiwán (Taipei) estima 50.000 TWD de gastos de vida por semestre × 2 semestres. No hay cifra nacional oficial de Study in Taiwan. Fuera de Taipei es menor (universidades de Taichung y Kaohsiung reportan 7.000 a 15.000 TWD/mes). El estipendio de la beca MOE es 15.000 TWD/mes (180.000/año).",
-      "aproximado": true
+      "valor": 150000,
+      "fuente": "https://oia.nycu.edu.tw/oia/en/app/artwebsite/view?module=artwebsite&id=793&serno=956748ed-280d-465c-a69e-c9ce53c2561e",
+      "verificado_en": "2026-12-16"
     }
   },
   "aceptacion": {
@@ -81,30 +88,35 @@
     }
   },
   "requisitos": {
-    "sat": {},
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oia.nycu.edu.tw/oia/en/app/data/list?module=nycu0013&id=789",
+      "verificado_en": "2026-12-16"
+    },
     "ingles": {},
     "gpa_referencia": null,
-    "tipo_admision": "numerica",
-    "nota": "Postulación internacional por la Oficina de Asuntos Internacionales: ingreso otoño 2027 con sistema en línea del 20-dic-2026 al 15-mar-2027, resultados a mediados de mayo; tasa NT$2,000 por departamento, máximo 3 departamentos. Departamentos en chino piden TOCFL A2; diploma y notas deben autenticarse en una oficina de Taiwán. No se verificó si se aceptan bachilleratos guatemaltecos ni el programa de CS en inglés."
+    "tipo_admision": "holistica",
+    "nota": "Postulación internacional por la Oficina de Asuntos Internacionales: ingreso otoño 2027 con sistema en línea del 20-dic-2026 al 15-mar-2027, resultados a mediados de mayo; tasa NT$2,000 por departamento, máximo 3 departamentos. Departamentos en chino piden TOCFL A2; diploma y notas deben autenticarse en una oficina de Taiwán. No se verificó si se aceptan bachilleratos guatemaltecos ni el programa de CS en inglés. Postulación por la Oficina de Asuntos Internacionales (OIA) con revisión de expediente por el departamento: formulario en línea, título y notas de todos los estudios (autenticados por la Embajada/oficina de Taiwán en el país de estudio), plan de estudios en chino o inglés, al menos 2 cartas de recomendación, pasaporte y prueba de fondos (beca de gobierno o estado de cuenta de US$5,000 / NT$150,000 de los últimos 3 meses). SAT, A Level o IB solo cuentan como documentos de apoyo. Tasa de NT$2,000 por departamento, máximo 3 departamentos. Quien está en último año presenta constancia de graduación esperada y debe tener el título antes del inicio de clases. La OIA no publica el puntaje TOEFL/IELTS exacto que pide Computer Science; remite a la guía de admisión del año y a una tabla de equivalencias en Google Drive."
   },
   "becas": [
     {
-      "nombre": "Taiwan Scholarship del Ministerio de Educación (MOE) de pregrado",
-      "cobertura": "Estipendio de 15.000 TWD/mes para pregrado, matrícula y cuotas hasta 40.000 TWD por semestre; hasta 4 años de pregrado. No cubre alojamiento, seguro ni internet.",
-      "convocatoria": "Solicitudes del 1 de febrero al 30 de abril de cada año, vía la misión de Taiwán en el país del solicitante (no se confirmó que Guatemala sea elegible)",
+      "nombre": "NYCU International Student Scholarship (nuevo estudiante de pregrado)",
+      "cobertura": "Exención total de matrícula y créditos, o cobro a tarifa de estudiante local, y/o estipendio mensual (monto según presupuesto; NYCU no publica cifra para pregrado). Se aprueba por 1 año y se renueva hasta 4 años con promedio semestral de 3.0 o más. Exige cursar al menos 4 cursos de mandarín. No se da a quien ya tenga beca del gobierno de Taiwán (MOFA, MOE, ICDF).",
+      "convocatoria": "Los estudiantes nuevos la solicitan junto con la admisión: 20 de diciembre de 2026 al 15 de marzo de 2027 (11:59, hora de Taiwán); el resultado de la beca sale con el de admisión a mediados de mayo de 2027.",
       "via_indesgua": false,
-      "url": "https://www.roc-taiwan.org/uploads/sites/16/2022/01/2025-updated-Taiwan-Scholarship-Guidelines.pdf",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://oia.nycu.edu.tw/oia/en/app/data/view?module=nycu0012&id=792&serno=0f046f83-4147-4ec7-8921-bbaccd8c678f",
+      "verificado_en": "2026-12-16"
     },
     {
-      "nombre": "Becas MOFA Taiwan Fellowship e ICDF de pregrado",
-      "cobertura": "Beca completa: estipendio mensual, colegiatura, alojamiento y boleto aéreo. MOFA incluye un año de mandarín y cuatro de pregrado. ICDF ofrece programas de pregrado en universidades socias (la lista de carreras es del 2021).",
-      "convocatoria": "Segeplan recibe los expedientes junto con la Embajada de Taiwán en Guatemala; ICDF 2026 se cerró el 15 de marzo de 2026, la de 2027 aún no se halló INDESGUA: Convocatoria abierta del 1 dic 2026 al 15 mar 2027 (catálogo 2027). Licenciatura solo para países con relaciones diplomáticas con Taiwán; Guatemala figura elegible. Principalmente ingeniería y ciencias, en inglés. Beca completa. (https://indesgua.org.gt/taiwan-programa-de-becas-icdf/)",
+      "nombre": "MOFA Taiwan Scholarship (Ministerio de Relaciones Exteriores de Taiwán)",
+      "cobertura": "Estipendio de NT$30,000 al mes para estudios de grado y boleto aéreo de ida y vuelta en clase económica; hasta 4 años de pregrado (las directrices de MOFA permiten además hasta 1 año previo de mandarín, con un total máximo de 5 años). Las directrices no indican que MOFA pague la matrícula.",
+      "convocatoria": "En principio del 1 de febrero al 31 de marzo de cada año, ante la misión de Taiwán del país (en Guatemala, la Embajada de Taiwán junto con Segeplan); resultados antes del 30 de junio. Es para países con relaciones diplomáticas con Taiwán, como Guatemala. Hay que postular aparte a NYCU.",
       "via_indesgua": true,
-      "url": "https://agn.gt/abren-convocatoria-para-estudiar-en-la-republica-de-china-taiwan",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://ciae2.kmu.edu.tw/index.php/en-GB/international-students1/scholarships/2323-guideline-for-mofa-taiwan-scholarship-program",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "National Yang Ming Chiao Tung University campus",
@@ -141,12 +153,44 @@
   "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Yin%20Shui%20Si%20Yuan%20in%20NCTU.JPG",
   "alertas": [
     {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con condición. La norma del Ministerio de Educación de Taiwán ('Standards for Recognition of Equivalent Educational Levels for University Admission', 大學入學考試同等學力認定標準, art. 9, párrafo 2) permite que quien terminó la secundaria en el extranjero en un año equivalente al 2.º año de la secundaria superior de Taiwán postule a una licenciatura, y la universidad debe aumentar los créditos para graduarse o alargar la duración de los estudios. Taiwán tiene 12 años (6+3+3), así que el bachillerato guatemalteco de 11 años equivale a ese 2.º año. NYCU lo aplica así en sus requisitos de admisión internacional: 'Applicants who graduated from a foreign high school at a level equivalent to the second year of Taiwan's senior high school ... must complete an additional 12 credits, as stipulated by the University's academic regulations, in order to graduate.' No exige año preparatorio ni examen, pero sí 12 créditos extra durante la carrera. Norma del ministerio: https://edu.law.moe.gov.tw/EngLawContent.aspx?id=248&lan=E"
+    },
+    {
       "nivel": "riesgo",
       "texto": "No está confirmado que el pregrado de CS se imparta completo en inglés; solo se indica que hay cursos en inglés. Los departamentos en chino exigen al menos TOCFL A2."
     },
     {
       "nivel": "tomar-en-cuenta",
       "texto": "La cifra de matrícula es un estimado oficial 'solo para referencia'; el anuncio vigente de la oficina de registro manda."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El pregrado de Computer Science se imparte sobre todo en chino; en inglés solo hay algunos cursos. NYCU recomienda TOCFL A2 o más para pregrados impartidos en chino, y para ser competitivo conviene un nivel mayor. La única pista de pregrado completamente en inglés hallada en sitios oficiales de NYCU es el 'Full English Undergraduate Program' de Ingeniería Civil, no de computación."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay licenciatura en ciberseguridad: la seguridad de la información aparece como programa temático (資訊安全) dentro del pregrado de CS y como Instituto de Seguridad de la Información solo para maestría."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "TaiwanICDF no sirve para el pregrado en NYCU (en la lista 2026 solo tiene maestrías y doctorados). La beca ICDF que ya figura en la ficha no aplica a esta universidad para licenciatura."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con 11 años de escuela se entra directo, pero NYCU exige 12 créditos adicionales para graduarse."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La beca de NYCU y las becas del gobierno de Taiwán (MOFA, MOE, ICDF) no se combinan; la beca de NYCU no publica monto de estipendio para pregrado y puede ser solo exención de matrícula."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La fecha de cierre general de la OIA para otoño 2027 es el 15 de marzo de 2027; el plazo del 5 de marzo que ya figura en la ficha viene de la página de otro departamento (dcat), no de Computer Science."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Pregrado solo admite ingreso en otoño (septiembre); no hay ingreso de primavera para licenciatura. Para empezar en 2028 hay que postular entre diciembre de 2027 y marzo de 2028 (si se repite el calendario)."
     },
     {
       "nivel": "tomar-en-cuenta",
@@ -160,18 +204,18 @@
     }
   ],
   "sin_dato": {
-    "costo_anual": "No hay cifra única; rango oficial 99080–120440 TWD.",
-    "aceptacion.tasa_pct": "Se buscó tasa de aceptación en el sitio de NYCU y su departamento de CS; no publican tasa para pregrado internacional."
+    "costo_anual": "No hay cifra única; rango oficial 99080–115780 TWD.",
+    "aceptacion.tasa_pct": "NYCU publica la lista de admitidos de otoño 2026 (PDF), pero no publica tasa de aceptación de pregrado internacional ni por departamento; se buscó en la OIA y en el departamento de CS."
   },
   "plazos": [
     {
       "tipo": "apertura",
-      "nombre": "Apertura (ciclo otoño; la página no indica año)",
+      "nombre": "Apertura de la solicitud en línea de la OIA (otoño 2027)",
       "fecha": "2026-12-20",
-      "ingreso": "septiembre 2027",
+      "ingreso": "2027",
       "referencia": true,
-      "fuente": "https://dcat.nycu.edu.tw/en/undergraduate/undergraduate-admission/international-applicants/",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://oia.nycu.edu.tw/oia/en/app/artwebsite/view?module=artwebsite&id=785&serno=07d9ede2-e896-4efe-a671-2b86dbc2a0d8",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "solicitud",
@@ -183,26 +227,22 @@
       "verificado_en": "2026-12-05"
     },
     {
-      "tipo": "beca",
-      "nombre": "Beca TaiwanICDF (ciclo 2026)",
-      "fecha": "2026-03-15",
-      "ingreso": "septiembre 2026",
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de la OIA, 11:59 hora de Taiwán (otoño 2027); incluye la beca NYCU para nuevos",
+      "fecha": "2027-03-15",
+      "ingreso": "2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://oia.nycu.edu.tw/oia/en/app/artwebsite/view?module=artwebsite&id=785&serno=07d9ede2-e896-4efe-a671-2b86dbc2a0d8",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "beca",
-      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
-      "fecha": "2026-03-31",
-      "ingreso": "septiembre 2026",
+      "nombre": "Cierre de la beca MOFA Taiwan Scholarship (regla general 1 feb – 31 mar de cada año; la Embajada en Guatemala fija la fecha exacta)",
+      "fecha": "2027-03-31",
+      "ingreso": "2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://ciae2.kmu.edu.tw/index.php/en-GB/international-students1/scholarships/2323-guideline-for-mofa-taiwan-scholarship-program",
+      "verificado_en": "2026-12-16"
     }
   ]
 }

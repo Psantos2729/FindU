@@ -1,7 +1,7 @@
 {
  "id": "ciber-11-anios",
- "nombre": "Mis opciones de ciberseguridad (11 años de colegio)",
- "descripcion": "Tus 6 opciones de ciberseguridad que aceptan, o podrían aceptar, un bachillerato guatemalteco de 11 años, en el orden de tu ranking: España (URJC), Taiwán (NTHU), Turquía (ITU), Finlandia (JAMK, 11 años sin confirmar), Brasil (UFU por PEC-G) y Suecia (Skövde, sin beca). Investigadas el 15 de diciembre de 2026.",
+ "nombre": "Ciberseguridad y computación con 11 años de colegio",
+ "descripcion": "Primero tus 6 opciones: España (URJC), Taiwán (NTHU), Turquía (ITU), Finlandia (JAMK, 11 años sin confirmar), Brasil (UFU por PEC-G) y Suecia (Skövde, sin beca). Después, 8 más revisadas el 16 de diciembre de 2026: Taiwán (NDHU con TaiwanICDF, NYCU y NTUST en chino con beca MOFA), Brasil (UFG por PEC-G), Turquía (IZTECH con Türkiye Bursları), España (Málaga, casi gratis), Suecia (Linnaeus, sin beca) y Hungría (Óbuda, sin beca y 11 años sin confirmar).",
  "area_foco": "ciberseguridad",
  "universidades": [
   "universidades/universidad-rey-juan-carlos.json",
@@ -9,6 +9,14 @@
   "universidades/istanbul-technical-university.json",
   "universidades/jamk-university-of-applied-sciences.json",
   "universidades/universidade-federal-de-uberlandia.json",
-  "universidades/university-of-skovde.json"
+  "universidades/university-of-skovde.json",
+  "universidades/national-dong-hwa-university.json",
+  "universidades/universidade-federal-de-goias.json",
+  "universidades/izmir-institute-of-technology.json",
+  "universidades/universidad-de-malaga.json",
+  "universidades/national-yang-ming-chiao-tung-university.json",
+  "universidades/national-taiwan-university-of-science-an.json",
+  "universidades/linnaeus-university.json",
+  "universidades/obuda-university.json"
  ]
 }

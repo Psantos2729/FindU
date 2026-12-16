@@ -1,0 +1,133 @@
+{
+  "id": "obuda-university",
+  "nombre": "Óbuda University (Óbudai Egyetem)",
+  "ciudad": "Budapest",
+  "pais": "Hungary",
+  "sitio_web": "https://uni-obuda.hu",
+  "carreras": [
+    {
+      "nombre": "Computer Science Engineering (BSc, 210 ECTS), especialización Cloud Service Technologies and IT Security - Facultad de Informática John von Neumann",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3.5,
+      "url": "https://nik.uni-obuda.hu/en/computer-science-engineering-bsc/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 6400,
+      "fuente": "https://uni-obuda.hu/?p=28568",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Tabla oficial: Computer Science Engineering (Cloud Service Technologies; IT Security) 3.200 EUR por semestre para no EEE (2.000 EUR para UE/EEE); 6.400 EUR/año = 2 semestres. La página no dice el año académico, solo 'Updated: 10.12.2026'. Programa de 7 semestres: unos 22.400 EUR en total. Tasa de solicitud aparte: 150 EUR, no reembolsable. Si se pide devolución antes de matricularse se retiene el 15% de la matrícula pagada."
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "1001-1200",
+      "fuente": "https://uni-obuda.hu/?p=77669",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://uni-obuda.hu/?p=71478",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 72,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 5.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "TOEFL iBT 72 (CBT 173, PBT 543), IELTS 5.5, Cambridge FCE, ECL B2, Euroexam B2, Oxford 111, PTE General B2, telc B2. NO acepta Duolingo English Test.",
+      "fuente": "https://uni-obuda.hu/?p=71478",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "prueba-propia",
+    "nota": "Documentos BSc: pasaporte, carta de motivación, CV, certificado de inglés, boletas de secundaria con Matemáticas, Física e Inglés, y 'General certificate of education - G.C.E. or any equivalent secondary high school diploma', todo con traducción notariada al inglés (se exige notarización incluso si el original está en inglés). Edad mínima 18 años al inicio del semestre de otoño. Examen de ingreso propio: escrito de Matemáticas más Física o Informática, y entrevista oral en línea en inglés sobre motivación (fuente del examen: https://apply.stipendiumhungaricum.hu/courses/course/723); los exámenes se hacen de marzo a junio (https://uni-obuda.hu/faq/). Si aún se está en el último año, el diploma se sube antes del 1 de agosto. Existe un PreBSc (año preparatorio de inglés y STEM, 3.000 EUR/semestre no EEE) para quien no esté seguro de su nivel: https://uni-obuda.hu/preparatory-undergraduate-program-prebsc/. Se solicita en mobility.uni-obuda.hu. Mínimo B2. Se puede eximir si los estudios previos fueron completamente en inglés con títulos emitidos originalmente en inglés. Además hay entrevista oral en línea en inglés. Para obtener el título se exige un examen de idioma extranjero B2 reconocido (https://nik.uni-obuda.hu/en/computer-science-engineering-bsc/)."
+  },
+  "becas": [
+    {
+      "nombre": "Student Excellence Award by OU (Óbuda University)",
+      "cobertura": "Descuento de matrícula por un solo semestre: 1.er lugar 2.000 EUR, 2.º 1.000 EUR, 3.º 500 EUR. Solo para estudiantes internacionales autofinanciados YA matriculados en un BSc o MSc en inglés; no sirve para ingresar.",
+      "convocatoria": "Edición 2026: cierre 2026-09-16 (por correo a admission@uni-obuda.hu).",
+      "via_indesgua": false,
+      "url": "https://uni-obuda.hu/?p=79038",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Óbuda University (Óbudai Egyetem) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "riesgo",
+      "texto": "Bachillerato de 11 años: sin confirmar. Sin confirmar. Óbuda pide 'G.C.E. or any equivalent secondary high school diploma' (https://uni-obuda.hu/?p=71478) y haber terminado la secundaria (https://uni-obuda.hu/?p=71474); no menciona número de años de escolaridad ni exige que el diploma dé acceso a la universidad en el país de origen. Admite con examen de ingreso propio (Matemáticas + Física/Informática y entrevista), lo que suele bastar, pero no hay regla escrita para un bachillerato de 11 años. Tampoco se encontró la norma húngara para certificados de secundaria extranjeros en 2 búsquedas. Si no lo aceptan, la vía sería el PreBSc de un año. Preguntar a admission@uni-obuda.hu o a la facultad (international@nik.uni-obuda.hu) enviando el título de Bachiller/Perito guatemalteco."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Guatemala NO es país socio de Stipendium Hungaricum (lista oficial de ~100 socios: está El Salvador, Honduras, Costa Rica, Panamá, Belice y México, pero no Guatemala; tampoco está en el grupo SEGIB elegible). Sin esa beca no hay forma de cubrir la matrícula: Paolo tendría que pagar unos 6.400 EUR/año más la vida en Budapest. Fuente: https://stipendiumhungaricum.hu/partners/"
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Regla de 11 años sin confirmar: Óbuda no publica requisito de años de escolaridad. Confirmar por escrito antes de aplicar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No es un BSc de ciberseguridad puro: es Computer Science Engineering con la especialización 'Cloud Service Technologies and IT Security' a partir del 4.º semestre. Óbuda sí tiene un MSc Cyber Security Engineering en inglés para después."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Examen de ingreso propio (Matemáticas + Física o Informática, y entrevista en inglés). Tasa de solicitud de 150 EUR no reembolsable; toda la documentación escolar debe ir notariada y traducida al inglés."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los plazos de 2027 no estaban publicados (el sitio uni-obuda.hu estaba en mantenimiento en diciembre de 2026); los de referencia son de 2025/26 (cierre 15 de junio). La convocatoria de Stipendium Hungaricum 2027/28 cierra el 2027-01-15 pero no aplica a Guatemala."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se encontró tasa de admisión publicada del programa ni de la universidad en uni-obuda.hu ni en nik.uni-obuda.hu en 2 búsquedas (el sitio principal estaba parcialmente en mantenimiento).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "costo_anual.vida": "Óbuda no publica estimación propia de costo de vida (su FAQ remite a studyinhungary.hu, que no se pudo abrir). Referencia: con Stipendium Hungaricum la convocatoria 2027/28 dice que el estipendio de 43.700 HUF/mes no cubre todos los gastos de vida. Usar la cifra de país."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitudes autofinanciadas, ingreso de septiembre (último ciclo publicado: 2025/26)",
+      "fecha": "2025-06-15",
+      "ingreso": "2025",
+      "referencia": true,
+      "fuente": "https://mobility.uni-obuda.hu/en/proposals/admission-to-the-september-2025-26-intake",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo para subir el diploma de secundaria si se aplicó en el último año escolar",
+      "fecha": "2026-08-01",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://uni-obuda.hu/?p=71474",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

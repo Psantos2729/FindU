@@ -1,0 +1,177 @@
+{
+  "id": "jonkoping-university",
+  "nombre": "Jönköping University (Jönköping International Business School, JIBS)",
+  "ciudad": "Jönköping",
+  "pais": "Sweden",
+  "sitio_web": "https://ju.se/en",
+  "carreras": [
+    {
+      "nombre": "Bachelor in International Management (180 créditos, Degree of Bachelor of Science in Business and Economics, major en Business Administration; código HJ-KU101)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://ju.se/imbachelor"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 120000,
+      "fuente": "https://ju.se/imbachelor",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "SEK",
+    "anio_academico": "2028-29",
+    "nota": "La página oficial (ingreso otoño 2028) da SEK 60.000 el primer semestre y SEK 360.000 de total del programa (6 semestres); 120.000 SEK/año es el total dividido entre 3 años. Para el ingreso 2026 era SEK 57.500/semestre y 345.000 en total. Ciudadanos UE/EEE no pagan. Tasa de solicitud aparte: SEK 900 (aprox. 80 EUR) para ciudadanos de fuera de UE/EEE/Suiza (https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors.html). La factura se paga 3 a 5 semanas después de aceptar la oferta.",
+    "vida": {
+      "valor": 127872,
+      "fuente": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "verificado_en": "2026-12-16",
+      "origen": "pais",
+      "nota": "Referencia del país (requisito-visa): 10.656 SEK/mes (solicitudes de 2026) × 12. Baja a 7.920 SEK/mes si la institución da comida gratis, o más si da alojamiento gratis (descuentos de 2.960 y 4.736 SEK/mes)."
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://ju.se/imbachelor",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic, TOEFL iBT, PTE Academic (62, writing 61), Cambridge C1 Advanced (180), Michigan ECPE",
+      "fuente": "https://universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "abierta",
+    "nota": "Requisitos: generales + Mathematics 3b o 3c + Civics 1b (o 1a1+1a2) + English 6. Para Guatemala, la tabla oficial de JU dice: Mathematics 3b = \"Mathematics in the final 2 years of ciencias y letras\"; Civics 1b = \"Business, Economics, Geography, History, or Sociology the final 2 years\"; English 6 no se cubre con la secundaria (examen). Fuente: https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors/specific-country-requirements/south-america.html. Vía recomendada: JU Direct Application (propia de la universidad, tasa SEK 900); también por universityadmissions.se (código HJ-KU101). La página del programa no describe cómo se ordena a los candidatos regulares; la de solicitud dice que puede haber entrevista en línea y que \"programmes may fill up and close before the deadline\" (admisión continua entre elegibles: conviene aplicar pronto). Existe además una \"Special selection\" con cupo limitado para quien tenga años de experiencia con negocio propio y/o 60 ECTS aprobados (no aplica a Paolo). Requisito del programa: English 6 / English level 2. IELTS 6.5 global sin sección menor de 5.5. TOEFL iBT: 90 total con 20 en writing (resultados hasta el 20-01-2026); desde el 21-01-2026 (escala 1-6): 4.5 total sin sección menor de 4. La secundaria de Guatemala NO cumple el requisito de inglés: hay que presentar examen (https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/guatemala/)."
+  },
+  "becas": [
+    {
+      "nombre": "JU Scholarship (Scholarships from Jönköping University)",
+      "cobertura": "10 % a 30 % de la matrícula del programa, por toda la duración del programa (máximo 3 años). Por mérito académico, con énfasis en excelencia. Para mantenerla: estudiar a tiempo completo y aprobar al menos 45 créditos por año. Requisitos: ciudadano de un país que paga matrícula en Suecia, haber solicitado un bachelor/máster presencial a tiempo y enviar el formulario en línea con el número de solicitud, 1 carta de recomendación (máx. 2, en inglés, 1 página) y una declaración personal de máx. 200 palabras. No combinable con algunas becas de organizaciones (p. ej. FIDERH, FUNED, COLFUTURO). Ahorro estimado: SEK 12.000 a 36.000 por año sobre SEK 120.000.",
+      "convocatoria": "Para ingreso otoño 2027: del 16-10-2026 al 02-05-2027; resultado hacia el 5 de mayo. Hay que confirmar la aceptación a tiempo o se revoca. Términos y condiciones: https://hj.se/download/18.415ba30518d3ac5482980c8a/1707731789215/Terms%20and%20conditions%20for%20the%20JU%20scholarship.pdf",
+      "via_indesgua": false,
+      "url": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Jönköping University (Jönköping International Business School, JIBS) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. universityadmissions.se (página de Guatemala): \"Diploma de Bachiller/Perito meets the general requirement.\" Se presenta el diploma y las notas de los últimos tres años de secundaria; no exige año extra, examen ni créditos universitarios. La tabla propia de JU también lista \"Guatemala Diploma de Bachiller/Perito\" + \"Certificado de calificaciones tres últimos años de estudio\" como requisito general, y da Matemáticas de los 2 últimos años de ciencias y letras como equivalente de Mathematics 3b (https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors/specific-country-requirements/south-america.html). La secundaria guatemalteca no cumple el requisito de inglés (hace falta examen)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La única beca para bachelor es la JU Scholarship de 10 % a 30 % de la matrícula, por mérito y no garantizada: aun con el 30 % quedan unos SEK 252.000 de matrícula en 3 años, más ~SEK 10.656/mes de manutención exigida por Migrationsverket."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Hace falta examen de inglés (IELTS 6.5 / TOEFL equivalente); la secundaria de Guatemala no lo cubre."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Requisito de matemáticas: Mathematics 3b se cumple con Matemáticas en los 2 últimos años de ciencias y letras; y Civics 1b con Negocios, Economía, Geografía, Historia o Sociología en los 2 últimos años. Revisar que el pensum de Paolo los tenga."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "JU Direct admite de forma continua y advierte que los programas pueden llenarse antes del 2 de mayo; la beca se pide aparte y su plazo vence el 2 de mayo. Conviene solicitar ambas al abrir (18-10-2027 para ingreso 2028)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula sube cada ciclo (SEK 345.000 para 2026, SEK 360.000 para 2028) y hay que pagar el primer semestre 3 a 5 semanas después de aceptar la oferta, antes del permiso de residencia."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Es un programa de negocios (segundo grupo de interés de Paolo), no de ciberseguridad. Jönköping University no figura en el ranking general QS; según la propia universidad está en THE World University Rankings 601-800 y THE Young University Rankings 201-250, y JIBS tiene acreditaciones AACSB y EQUIS (desde 2015) y figura en QS Masters in Management 2027 en 201+ (https://ju.se/en/about-us/facts-and-figures/accreditations-and-rankings.html, https://www.topuniversities.com/universities/jonkoping-international-business-school)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "No se encontró tasa de admisión publicada del programa ni de la universidad en ju.se ni en universityadmissions.se en 2 búsquedas.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "beca",
+      "nombre": "Cierre de la solicitud de JU Scholarship (ciclo otoño 2027; abre el 16-10-2026)",
+      "fecha": "2027-05-02",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos de apoyo en JU Direct (15 de mayo, la web no indica año)",
+      "fecha": "2027-05-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors.html",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de solicitudes (JU Direct y universityadmissions.se), ingreso otoño 2028",
+      "fecha": "2027-10-18",
+      "ingreso": "2028",
+      "fuente": "https://ju.se/imbachelor",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitudes por universityadmissions.se, ingreso otoño 2028",
+      "fecha": "2028-01-17",
+      "ingreso": "2028",
+      "fuente": "https://ju.se/imbachelor",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de JU Direct Application (vía recomendada), ingreso otoño 2028; el programa puede llenarse antes",
+      "fecha": "2028-05-02",
+      "ingreso": "2028",
+      "fuente": "https://ju.se/imbachelor",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos y tasa de solicitud",
+      "fecha": "2027-02-01",
+      "ingreso": "otoño 2027",
+      "fuente": "https://www.lusem.lu.se/study/application-and-admission/key-dates-and-deadlines-application",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
+}

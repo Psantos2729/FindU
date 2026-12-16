@@ -1,0 +1,170 @@
+{
+  "id": "national-chengchi-university",
+  "nombre": "National Chengchi University (NCCU)",
+  "ciudad": "Taipéi",
+  "pais": "Taiwan",
+  "sitio_web": "https://www.nccu.edu.tw/",
+  "carreras": [
+    {
+      "nombre": "Bachelor of Business Administration, Department of Business Administration (College of Commerce)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "chino, con suficientes cursos en inglés para cumplir los requisitos de graduación (no es totalmente en inglés)",
+      "duracion_anios": 4,
+      "url": "https://ba.nccu.edu.tw/en/programs/CurriculumUndergraduate"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 99560,
+      "fuente": "https://aca.nccu.edu.tw/download/exMain/114/Undergraduate_Programs.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "TWD",
+    "anio_academico": "2025-26",
+    "nota": "Tabla oficial de cuotas del año 114 (2025-26): College of Commerce, extranjeros admitidos desde 2011-12, NT$49.780 por semestre (NT$34.640 de matrícula y NT$15.140 de otras cuotas). El valor anual es 2 × 49.780. Los taiwaneses pagan la mitad (NT$24.890 por semestre). La tabla fija además NT$2.080 por crédito para extranjeros (cuota por crédito cuando corresponde). No se halló la tabla de 2026-27 ni la de 2027-28.",
+    "vida": {
+      "valor": 157240,
+      "fuente": "https://nccuadmission.nccu.edu.tw/Post/216",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": 613,
+      "fuente": "https://www.topuniversities.com/universities/national-chengchi-university",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oic.nccu.edu.tw/Upload/FileManager/ecf8752e-9af9-4bf7-91df-d23221e53223.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Admisión por revisión de documentos del departamento: formulario en línea, prueba de nacionalidad, diploma y notas verificados por la representación de Taiwán (en Guatemala, la Embajada), estado de cuenta bancario de más de NT$200.000 (unos USD 7.000) o prueba de beca completa, y la cuota de solicitud (reglamento de admisión, art. 5). En la lista oficial de programas para Fall 2027, Business Administration aparece solo en la ronda 2 (19 ene a 4 mar 2027), marcado como programa con suficientes cursos en inglés para graduarse; en la ronda 1 (22 sep a 15 oct 2026) no había ningún pregrado del College of Commerce. NCCU no tiene ningún pregrado de negocios totalmente en inglés: International Business, Finance, Accounting y Risk Management son solo en chino. El único pregrado totalmente en inglés es el Bachelor in Global Studies del International College of Innovation (ICI), interdisciplinario y no de negocios, con un énfasis opcional en Global Technology and Innovation Management y 24 créditos obligatorios de chino (https://ici.nccu.edu.tw/eng/PageDoc?fid=14269). En 2023 el departamento ofrecía un International Undergraduate Program en BA, mayormente en inglés, con 128 créditos mínimos, de ellos 24 de chino, y TOCFL nivel 2 para graduarse; no se halló su versión vigente. Ciberseguridad: no aplica; el pregrado de Computer Science de NCCU es solo en chino. El requisito propio de Business Administration está en el folleto de admisión, que está en Google Drive y no se pudo leer. Como el programa es en chino con cursos en inglés, no está claro si se pide el certificado de inglés (B1), el de chino (TOCFL A2) o ambos. En 2023, la guía del International Undergraduate Program en BA (solo para becarios TaiwanICDF) pedía inglés fluido con TOEFL, IELTS o TOEIC, sin puntaje mínimo (https://ba.nccu.edu.tw/uploads/asset/data/63c64b0b311fc87d2001e7c8/2023_Application_Guidelines_for_TaiwanICDF_Applicants_only.pdf). Confirmar con intladm@nccu.edu.tw."
+  },
+  "becas": [
+    {
+      "nombre": "NCCU Foreign New Student Scholarship Incentive Program (外國新生獎助學金), beca completa o media",
+      "cobertura": "Completa: matrícula y cuotas exentas y NT$150.000 de manutención por año académico (incluye NT$10.000 al mes del college y reembolso de boleto aéreo hasta NT$30.000 al año). Media: solo exención de matrícula y cuotas. Hasta 4 años en pregrado. Se renueva con un promedio de 75 o más. 45 becas en toda la universidad, repartidas por college, con prioridad para pregrado. No se combina con otras becas completas ni exenciones de NCCU; el documento no menciona las becas del gobierno de Taiwán.",
+      "convocatoria": "No se solicita por separado: el departamento nomina durante la revisión de admisión y el resultado sale con la lista de admitidos (ronda 2 Fall 2027: resultados el 7 may 2027).",
+      "via_indesgua": false,
+      "url": "https://oic.nccu.edu.tw/Upload/FileManager/7ceda4a6-999e-4b7a-af68-6d7dd2678497.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "NCCU International New Student Tuition Waiver (學雜費減免)",
+      "cobertura": "Matrícula y cuotas por crédito exentas por completo, sin manutención. Hasta 4 años en pregrado. Solo para admitidos que no reciben ninguna otra beca. El número depende del presupuesto anual.",
+      "convocatoria": "Por nominación del college, sin solicitud individual; se anuncia con la lista de admitidos de cada ronda.",
+      "via_indesgua": false,
+      "url": "https://oic.nccu.edu.tw/Post/756",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "MOFA Taiwan Scholarship (Ministerio de Relaciones Exteriores de Taiwán)",
+      "cobertura": "Para ciudadanos de países aliados como Guatemala. Pregrado: NT$33.000 al mes y boleto aéreo de ida y vuelta en clase económica (página de becas de NCCU). La fuente no detalla si cubre la matrícula.",
+      "convocatoria": "Ante la misión de Taiwán en el país del solicitante, normalmente del 1 de febrero al 31 de marzo, según lo que anuncie cada misión. En Guatemala la convocatoria la difunde Segeplan con la Embajada.",
+      "via_indesgua": true,
+      "url": "https://oic.nccu.edu.tw/Post/756",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "National Chengchi University (NCCU) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con 12 créditos extra. El art. 9 del 'Standards for Determining Equivalent Academic Qualifications for University Admission' (入學大學同等學力認定標準) del Ministerio de Educación de Taiwán permite postular al primer año de pregrado a quien se graduó de una escuela extranjera cuyo último año equivale al 2.º año de la secundaria superior de Taiwán, y obliga a la universidad a aumentar los créditos de graduación o alargar los estudios (https://edu.law.moe.gov.tw/EngLawContent.aspx?id=257&lan=C). Los 11 años de Guatemala (6+3+2) frente a los 12 de Taiwán (6+3+3) caen en ese caso. NCCU lo aplica en el art. 20, párrafo 2, de su reglamento académico (學則): esos estudiantes deben aprobar 12 créditos más que el mínimo de graduación, dentro del plazo normal de estudios. Falta confirmar en el folleto de admisión (no se pudo leer) si NCCU pone condiciones extra; preguntar a intladm@nccu.edu.tw."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El pregrado de Business Administration se enseña en chino. Tiene suficientes cursos en inglés para graduarse, pero no es un programa totalmente en inglés, y NCCU no tiene ningún pregrado de negocios en inglés. Es probable que haya chino obligatorio: en 2023 se pedían 24 créditos de chino y TOCFL nivel 2."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay beca TaiwanICDF para este programa. Las vías de financiación son las becas de NCCU (por nominación, 45 en toda la universidad) o la beca MOFA."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para Fall 2027, Business Administration solo admitía internacionales en la ronda 2 (19 ene a 4 mar 2027). Para 2028 la ventana equivalente sería en enero-marzo de 2028; hay que confirmarlo cuando se publique."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Con 11 años de escuela hay que aprobar 12 créditos más que el mínimo para graduarse (reglamento académico de NCCU, art. 20)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Al postular se pide un estado de cuenta de más de NT$200.000 (unos USD 7.000) o una prueba de beca completa, y diploma y notas verificados por la Embajada de Taiwán."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El costo de vida (NT$157.240 al año) suma las cifras oficiales de NCCU por semestre: residencia en campus en su tope (NT$22.000; desde NT$9.000), comida NT$36.000, libros NT$8.000, varios NT$8.000, seguro nacional NT$4.494 y seguro de accidentes NT$126. Con la residencia más barata baja a unos NT$131.240; vivir fuera del campus (NT$45.000 por semestre) lo sube."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula es la tarifa de 2025-26 (NT$49.780 por semestre para extranjeros, el doble que para taiwaneses). No se halló la tabla de 2026-27 ni la de 2027-28."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala mantiene relaciones diplomáticas con Taiwán, por eso las becas se tramitan en la Embajada de Taiwán en Guatemala.",
+      "origen": "pais"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes extranjeros pueden trabajar hasta 20 horas por semana en el semestre (sin límite en vacaciones) solo con permiso de trabajo del Ministerio de Trabajo; trabajar sin permiso se multa con 30.000 a 150.000 TWD. Dato de páginas universitarias, no del ministerio.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "NCCU no publica la tasa de admisión de internacionales al pregrado de Business Administration en las páginas oficiales consultadas (admisión internacional y departamento).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura ronda 2 de admisión internacional Fall 2027 (única ronda con Business Administration)",
+      "fecha": "2027-01-19",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://nccuadmission.nccu.edu.tw/Post/16112",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre ronda 2 Fall 2027, 17:00 hora de Taiwán (resultados 2027-05-07)",
+      "fecha": "2027-03-04",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://nccuadmission.nccu.edu.tw/Post/16112",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Cierre habitual MOFA Taiwan Scholarship (1 feb a 31 mar, según la misión)",
+      "fecha": "2027-03-31",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://oic.nccu.edu.tw/Post/756",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

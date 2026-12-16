@@ -11,7 +11,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DATA = RAIZ / "data"
 AREAS = {"computer-science", "inteligencia-artificial", "software-engineering",
-         "computer-engineering", "data-science", "game-design", "ciberseguridad", "cs-business"}
+         "computer-engineering", "data-science", "game-design", "ciberseguridad", "cs-business", "negocios"}
 TIPOS_PLAZO = {"solicitud", "apertura", "beca", "documentos"}
 NIVELES_ALERTA = {"riesgo", "tomar-en-cuenta"}
 TIPOS_ADMISION = {None, "numerica", "holistica", "prueba-propia", "abierta"}

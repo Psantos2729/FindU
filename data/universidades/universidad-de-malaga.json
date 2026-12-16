@@ -1,0 +1,167 @@
+{
+  "id": "universidad-de-malaga",
+  "nombre": "Universidad de Málaga (UMA)",
+  "ciudad": "Málaga (Andalucía)",
+  "pais": "Spain",
+  "sitio_web": "https://www.uma.es",
+  "carreras": [
+    {
+      "nombre": "Grado en Ciberseguridad e Inteligencia Artificial (E.T.S. de Ingeniería Informática, Campus de Teatinos)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "Español",
+      "duracion_anios": 4,
+      "url": "https://www.uma.es/oferta-de-grado/navegador_de_ficheros/oferta-de-grado-UMA/descargar/Grados/ciberseguridad-inteligencia-artificial.pdf"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 757.2,
+      "fuente": "https://www.juntadeandalucia.es/organismos/universidadinvestigacioneinnovacion/areas/universidad/talento/paginas/guia-99.html",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "EUR",
+    "anio_academico": "2026-27",
+    "nota": "Precio público andaluz de grado: 12,62 EUR por crédito en primera matrícula × 60 créditos = 757,20 EUR por curso (ejemplo literal de la Junta de Andalucía). La UMA cobra este mismo precio a los extranjeros extracomunitarios que acrediten residencia o autorización de estancia por estudios (visado de estudiante) antes de la fecha que fija cada curso (en 2024-25, el 16 de octubre); sin ese documento puede girar una liquidación complementaria de hasta el 100 % del coste real (Anexo C de precios de la UMA, 2024-25: https://www.uma.es/seccion-de-estudiantes/navegador_de_ficheros/Guia-de-Master/descargar/ANEXO_C.pdf; el Decreto 98/2023, art. 3.2, permite a cada universidad fijar ese precio distinto). No incluye apertura de expediente (59,10 EUR) ni tarjeta (5,70 EUR), cifras del Anexo C 2024-25. Al ser admitido se pagan 400 EUR a cuenta, que se descuentan de la matrícula. Desde el segundo curso, la bonificación del 99 % de la Junta puede dejar la matrícula en unos pocos euros (ver becas). Precios congelados desde hace años, pero pueden cambiar para 2028-29.",
+    "vida": {
+      "valor": 7200,
+      "fuente": "https://total.law/es/visado-estudios-espana/",
+      "verificado_en": "2026-12-16",
+      "origen": "pais",
+      "nota": "Referencia del país (estimacion-no-oficial): La exigencia es 100 % del IPREM mensual (600 EUR en 2026) por cada mes de estancia: 600 × 12 = 7.200. Cifra de asesorías; no se pudo ver la página oficial del Ministerio de Exteriores.",
+      "aproximado": true
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "1001-1200",
+      "fuente": "https://topuniversities.com/universities/universidad-de-malaga",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://webacceso.uca.es/wp-content/uploads/2025/12/BOJA-FASE-EXTRANJEROS-26-27.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Admisión por nota a través del Distrito Único Andaluz. Vía recomendada para Paolo: la 'fase de estudiantes extranjeros' (marzo), para quien tenga nacionalidad extranjera y un bachillerato extranjero homologado o con la homologación solicitada; ordena solo por la nota de acceso de la credencial de homologación (máx. 10, sin PCE) y exige que esa nota sea igual o superior a la menor nota de Bachiller de los andaluces matriculados en el grado o a la nota de corte del curso anterior (Resolución de 15-12-2025, BOJA 244 de 19-12-2025: https://webacceso.uca.es/wp-content/uploads/2025/12/BOJA-FASE-EXTRANJEROS-26-27.pdf). Alternativa: fase ordinaria (junio-julio) con acreditación UNEDasiss y PCE, donde se compite con la nota de corte general: 12,069 sobre 14 en 2026-27 (https://www.uma.es/media/files/Nota_de_Corte_UMA_2026-27_primera_adjudicacion.pdf). Grado en español: no se pide inglés para entrar. Para obtener el título hay que acreditar un nivel B1 (MCER) de una lengua extranjera, según el plan de estudios publicado en el BOE."
+  },
+  "becas": [
+    {
+      "nombre": "Bonificación del 99 % de la matrícula (Junta de Andalucía)",
+      "cobertura": "99 % del precio de los créditos aprobados en primera matrícula el curso anterior; se aplica desde el segundo curso (60 créditos aprobados dejan la matrícula siguiente en unos 7,57 EUR más tasas). Sin requisitos económicos. El Decreto 98/2023 (art. 12) y la guía de la Junta no ponen requisito de nacionalidad ni de residencia, pero la guía de matrícula de la UMA la vincula a categorías de la beca general (p. ej., no cumplir sus requisitos o tenerla denegada): confirmar con la Secretaría de la ETSI Informática que un estudiante con estancia por estudios la recibe.",
+      "convocatoria": "Automática en la matrícula de cada curso; en 2026-27 algunos casos debían presentar la declaración responsable (Anexo I) hasta el 31-10-2026. El primer curso se paga completo.",
+      "via_indesgua": false,
+      "url": "https://www.juntadeandalucia.es/organismos/universidadinvestigacioneinnovacion/areas/universidad/talento/paginas/guia-99.html",
+      "verificado_en": "2026-12-16"
+    }
+  ],
+  "fotos_busqueda": "Universidad de Málaga (UMA) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, mediante homologación. La tabla oficial de equivalencias del Ministerio de Educación de España para Guatemala hace equivaler 4.º de secundaria guatemalteca (1.º de diversificado) a 1.º de Bachillerato y 5.º de secundaria (2.º de diversificado) a 2.º de Bachillerato, y el título de 'Bachiller en [especialización]' es homologable al título de Bachiller español (con tasa y legalización). Así, los 11 años guatemaltecos bastan. Matiz: la tabla es informativa y sin valor jurídico, y la guía de UNEDasiss (enero de 2026) dice que se piden 'los mismos años de escolaridad' que en España; la decisión final es la resolución de homologación del Ministerio. Ruta y calendario para entrar en septiembre de 2028: (1) al terminar el bachillerato (octubre-noviembre de 2027), pedir la homologación al Ministerio con título y certificados de los últimos cursos legalizados (apostilla) y pagar la tasa 079; la solicitud da el 'volante de inscripción condicional', que basta para preinscribirse. (2) Preinscribirse en la fase de extranjeros del Distrito Único Andaluz (en 2027 fue del 4 al 18 de marzo); ahí la nota es la de la credencial de homologación, convertida a la escala española (máximo 10), sin PCE ni UNEDasiss; el título debe ser reciente (en 2026-27, obtenido después del 1-1-2023). (3) Adjudicaciones en abril y pago de 400 EUR a cuenta; luego, visado de estudiante. Plan B: pedir a UNEDasiss la acreditación (nota media + modalidad) y hacer las PCE (inscripción febrero-abril, exámenes en mayo-junio) para competir en la fase ordinaria de junio-julio con nota hasta 14. Fuentes: Ministerio https://educacionfpydeportes.gob.es/dam/jcr:ff03cc10-3084-4578-9742-7bc10a2f0b79/guatemala.pdf; BOJA fase de extranjeros https://webacceso.uca.es/wp-content/uploads/2025/12/BOJA-FASE-EXTRANJEROS-26-27.pdf; calendario DUA 2027-28 https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php; UNEDasiss https://qinnova-app.uned.es/archivos_publicos/qweb_paginas/16498/informacionviahomologaciondetallada.pdf"
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Grado muy demandado: nota de corte 12,069 sobre 14 en la fase ordinaria 2026-27 (12,429 en 2025-26) y solo 65 plazas. En la fase de extranjeros basta la nota de la homologación, pero debe igualar al menos la menor nota de Bachiller de los andaluces admitidos (o la nota de corte), y la Universidad de Granada avisa de que en esa fase se ofertan pocas plazas. Planes B con el mismo precio y la misma vía: Ingeniería Informática en la UMA (corte 10,254) o el grado interuniversitario en IA y Ciberseguridad de la Universidad de Jaén y la de Almería."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "La homologación debe estar solicitada antes de marzo de 2028 para la fase de extranjeros. Conviene tener listos (legalizados con apostilla) el título y los certificados de diversificado en cuanto termine el bachillerato, en octubre-noviembre de 2027."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El precio de 757,20 EUR por curso exige presentar la autorización de estancia por estudios (visado de estudiante) en plazo; sin ella la UMA puede cobrar hasta el 100 % del coste real. El primer curso no tiene beca para extracomunitarios; desde el segundo, la bonificación del 99 % de la Junta podría aplicarse (confirmar con la UMA)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Se imparte en español. Para titularse hay que acreditar un B1 de una lengua extranjera (inglés, por ejemplo)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los plazos citados son de la fase de extranjeros 2027-28; los de 2028-29 se publicarán hacia diciembre de 2027. Para negocios, la misma vía sirve para Administración y Dirección de Empresas en la UMA (corte 8,080 en 2026-27)."
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "La UMA no publica tasa de admisión; solo nota de corte (12,069 sobre 14 en la 1.ª adjudicación de la fase ordinaria 2026-27; 12,429 en 2025-26) y 65 plazas.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "UNEDasiss: cierre de la solicitud de exámenes PCE, convocatoria ordinaria (solo para la vía de fase ordinaria; abre el 18 de febrero)",
+      "fecha": "2026-04-28",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://unedasiss.uned.es/archivos_publicos/qweb_paginas/16748/20260113fechasrelevantes.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la preinscripción, fase de extranjeros del Distrito Único Andaluz (curso 2027-28)",
+      "fecha": "2027-03-04",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la preinscripción, fase de extranjeros (curso 2027-28)",
+      "fecha": "2027-03-18",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "1.ª adjudicación de la fase de extranjeros; matrícula o reserva (pago a cuenta de 400 EUR) del 7 al 13 de abril",
+      "fecha": "2027-04-07",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "2.ª adjudicación de la fase de extranjeros; matrícula del 29 de abril al 5 de mayo",
+      "fecha": "2027-04-29",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Límite para acreditar notas y solicitud de homologación si los estudios extranjeros no estaban terminados (plazas sobrantes)",
+      "fecha": "2027-07-16",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_calendario.php",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

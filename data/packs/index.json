@@ -5,6 +5,10 @@
    "archivo": "ciber-11-anios.json"
   },
   {
+   "id": "negocios-11-anios",
+   "archivo": "negocios-11-anios.json"
+  },
+  {
    "id": "computacion-ia",
    "archivo": "computacion-ia.json"
   },

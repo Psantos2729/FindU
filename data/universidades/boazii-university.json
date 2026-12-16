@@ -6,6 +6,15 @@
   "sitio_web": "https://bogazici.edu.tr",
   "carreras": [
     {
+      "nombre": "Management (İşletme), BA, Department of Management, Faculty of Economics and Administrative Sciences (İktisadi ve İdari Bilimler Fakültesi)",
+      "areas": [
+        "negocios"
+      ],
+      "idioma": "Inglés (\"The language of instruction at BU is English\"); el plan incluye TK 221-222 (turco) y HTR 311-312 (Historia de la República Turca), 2 créditos cada una",
+      "duracion_anios": 4,
+      "url": "https://bogazici.edu.tr/tr/pages/isletme-bolumu/53"
+    },
+    {
       "nombre": "Computer Engineering (B.S.), Faculty of Engineering",
       "areas": [
         "computer-science"
@@ -38,11 +47,11 @@
     "matricula": {
       "valor": 10000,
       "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
-      "verificado_en": "2026-11-28"
+      "verificado_en": "2026-12-16"
     },
     "moneda": "USD",
     "anio_academico": "2026-27",
-    "nota": "Facultad de Ingeniería: 10,000 USD por año (5,000 USD por semestre en el PDF oficial de cuotas 2026-2027). Otras facultades 4,000 por semestre."
+    "nota": "Cuota anual de estudiantes internacionales de la Facultad de Economics and Administrative Sciences: 10.000 USD (5.000 USD por semestre en el PDF oficial de cuotas para el ingreso 2026-2027). El año preparatorio de inglés también cuesta 10.000 USD. Tasa de solicitud: 103 USD según la página de cuotas (otra página oficial habla de 100 EUR por programa). Boğaziçi declara que no ofrece becas ni ayuda financiera a internacionales. Con Türkiye Bursları la matrícula queda cubierta."
   },
   "aceptacion": {
     "tasa_pct": {
@@ -72,32 +81,39 @@
       "minimo": null,
       "p25": null,
       "p75": null,
-      "fuente": "https://intl.bogazici.edu.tr/admission-international-students-undergraduate-programs-required-documents",
-      "verificado_en": "2026-11-28"
+      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+      "verificado_en": "2026-12-16"
     },
     "ingles": {
-      "minimo": 4.5,
-      "escala": "1-6",
+      "minimo": 79,
+      "escala": null,
       "minimo_escala_anterior": null,
       "ielts": 6.5,
       "examen": "TOEFL iBT",
-      "aceptados": "TOEFL iBT, IELTS Academic (equivalentes a BÜYES/BUEPT; resultados vigentes 2 años; no se aceptan Home Edition, IELTS Online ni ITP)",
+      "aceptados": "TOEFL iBT 79/120 con Writing 22 (escala anterior); en la escala nueva, 4,5 general y 4,5 en cada sección (o TWE aprobado si Writing es menor); IELTS Academic 6.5 con Writing 6.5 (o TWE aprobado); BÜYES/BUEPT de la universidad. No valen TOEFL Home Edition, ITP ni IELTS Online. Vigencia 2 años.",
       "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/english-proficiency-and-exemption/3020",
-      "verificado_en": "2026-11-28"
+      "verificado_en": "2026-12-16"
     },
     "gpa_referencia": null,
-    "tipo_admision": "numerica",
-    "nota": "Internacionales entran con exámenes internacionales (SAT, IB, A Level, etc.). Ingeniería exige SAT mínimo 700 en Math y 1350 total (Math + EBRW); código SAT 0796; puntajes válidos 2 años. Cupos por programa; plazos y cupo de Computer Engineering 2027 no verificados. IELTS 6.5 general con 6.5 en Writing (o examen TWE). TOEFL nuevo: 4.5 general (escala 1-6) vigente desde 12-jun-2026; la equivalencia en la escala 0-120 no aparece en la página. Quien no cumpla toma el examen de ingreso de la universidad y puede ir a un año preparatorio de inglés."
+    "tipo_admision": "holistica",
+    "nota": "Internacionales entran con exámenes internacionales (SAT, IB, A Level, etc.). Ingeniería exige SAT mínimo 700 en Math y 1350 total (Math + EBRW); código SAT 0796; puntajes válidos 2 años. Cupos por programa; plazos y cupo de Computer Engineering 2027 no verificados. IELTS 6.5 general con 6.5 en Writing (o examen TWE). TOEFL nuevo: 4.5 general (escala 1-6) vigente desde 12-jun-2026; la equivalencia en la escala 0-120 no aparece en la página. Quien no cumpla toma el examen de ingreso de la universidad y puede ir a un año preparatorio de inglés. Hay dos vías. (1) Admisión directa de Boğaziçi para internacionales: numérica, por examen (SAT 1300 o equivalente), estar graduado o por graduarse de una secundaria equivalente a la turca, transcript, diploma o carta de graduación, carta de motivación en inglés y pasaporte; ciclo 2026-27: postulación en línea del 6 de abril al 5 de junio de 2026; se paga matrícula (10.000 USD/año). (2) Türkiye Bursları: evaluación holística (expediente, examen de 30 preguntas de matemáticas, geometría y lógica para pregrado, y entrevista); pregrado: menor de 21 años, promedio mínimo de 70 %, graduado o graduándose antes de agosto; el candidato elige programas en el sistema de la beca y la YTB coloca en universidad y carrera, sin garantía de que sea Boğaziçi. Fuentes: https://adaylar.bogazici.edu.tr/en-EN/Page/Guide/StudentsFromAbroad , https://intl.bogazici.edu.tr/node/100023029 , https://turkiyeburslari.gov.tr/scholarshipsprograms , https://turkiyeburslari.gov.tr/degerlendirmesecimsureci El 79/120 con Writing 22 sale de la página de documentos requeridos (https://intl.bogazici.edu.tr/node/100023029); la página de inglés ya usa la escala nueva 1-6. El inglés se acredita para matricularse, no para postular. Quien no lo acredite cursa el programa preparatorio de inglés (1 a 2 semestres), que puede sumar un año."
   },
   "becas": [
     {
-      "nombre": "Becas Türkiye Burslari (pregrado, pregrado asociado, máster y doctorado)",
-      "cobertura": "Beca del gobierno turco (YTB). El detalle de cobertura (matrícula, alojamiento, estipendio) no se verificó en esta búsqueda.",
-      "convocatoria": "Convocatoria anual de enero a febrero (la de 2026 fue del 10 de enero al 20 de febrero); no se confirmó la fecha de 2027",
+      "nombre": "Türkiye Scholarships (Türkiye Bursları), Bachelor's Scholarship Program",
+      "cobertura": "Matrícula, estipendio mensual de 6.500 TRY en pregrado, alojamiento, seguro médico, pasaje al inicio y al final de los estudios, curso de turco de 1 año y colocación en universidad y carrera.",
+      "convocatoria": "Anual, del 10 de enero al 20 de febrero (ciclo 2026); evaluación de documentos de marzo a abril, entrevistas de abril a junio y resultados a inicios de agosto. Pregrado: menor de 21 años, promedio mínimo de 70 %, graduado o graduándose antes de agosto. El curso de turco de 1 año es obligatorio aunque la carrera sea en inglés, salvo certificado C1. La convocatoria 2027 no estaba publicada al 2026-12-16.",
       "via_indesgua": false,
-      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Türkiye Scholarships, Merit Scholarship / Success Scholarship (Başarı Bursu)",
+      "cobertura": "Misma beca completa con estipendio doble (13.000 TRY al mes en pregrado).",
+      "convocatoria": "Postulación de octubre a noviembre y resultados en noviembre. Pregrado: promedio 90 %, SAT 1350 para carreras que no son ingeniería (o IB 33 con un HL afín), TOEFL iBT 80 o IELTS 6.5, y además estar en el top 10 del examen nacional de su país o tener medalla en una olimpiada científica internacional reconocida.",
+      "via_indesgua": false,
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "Boğaziçi University campus",
@@ -134,6 +150,10 @@
   "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/Bogazici%20University.jpg",
   "alertas": [
     {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Ni Boğaziçi ni Türkiye Bursları exigen 12 años de forma expresa: Boğaziçi admite a quien está graduado o por graduarse de una institución equivalente a la secundaria turca, y la beca pide estar graduado o graduarse antes de agosto. La equivalencia la decide el Reglamento de Equivalencias del Ministerio de Educación turco (MEB Denklik Yönetmeliği, Resmî Gazete 32597 del 9-jul-2024). Su art. 6.1 dice que los documentos se evalúan según el sistema educativo del país de origen. Si las condiciones de acceso a la universidad de ese país no coinciden con la Guía de Equivalencias (Denklik Kılavuzu), manda la Guía. El mismo artículo dice que en los países donde primaria y secundaria suman menos de 12 años, quien está en el último año de su secundaria se evalúa igual que un alumno del último año del liceo turco. Así, un bachillerato guatemalteco completo de 11 años, que da acceso a la universidad en Guatemala, debería recibir la equivalencia sin año extra. Esta frase ya estaba en el texto de 2023 que publica el MEB. Aparte, Boğaziçi no admite por el diploma sino por examen: hace falta SAT 1300 (o ACT 29, etc.). No se pudo leer la ficha de Guatemala de la Denklik Kılavuzu 2025 porque meb.gov.tr no abrió, así que conviene confirmar con la embajada turca o con globalstudents@bogazici.edu.tr. La fuente del texto de 2024 es una base legal privada (https://www.lexpera.com.tr/mevzuat/yonetmelikler/yr801y2024n32597p8)."
+    },
+    {
       "nivel": "riesgo",
       "texto": "SAT obligatorio y alto para Ingeniería (700 Math y 1350 total) con cupos limitados para internacionales."
     },
@@ -142,42 +162,75 @@
       "texto": "Sin becas para internacionales; el año preparatorio de inglés puede alargar la carrera si no se acredita el nivel."
     },
     {
+      "nivel": "riesgo",
+      "texto": "Boğaziçi no da becas ni ayuda financiera a internacionales. Sin Türkiye Bursları hay que pagar 10.000 USD al año (más otros 10.000 USD si toca el año preparatorio de inglés)."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Con Türkiye Bursları la YTB coloca al becario en universidad y carrera según sus preferencias y el expediente: Boğaziçi Management se puede pedir, pero no está garantizado. La beca es muy competitiva y exige ser menor de 21 años al postular."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Pueden sumarse hasta 2 años antes de la carrera: con Türkiye Bursları el curso de turco de 1 año es obligatorio aunque la carrera sea en inglés (salvo C1), y Boğaziçi exige el preparatorio de inglés (1 a 2 semestres) si no se acredita TOEFL o IELTS."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Por la vía directa hace falta SAT 1300 (sin superscore) o ACT 29, IB 36, etc.: el diploma guatemalteco no sirve por sí solo."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El programa se llama Management (İşletme), no Business Administration. Aunque se dicta en inglés, el plan incluye TK 221-222 (turco para hablantes nativos) y HTR 311-312 (Historia de la República Turca); no se confirmó qué cursan los internacionales en su lugar."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para entrar en 2028: graduarse en Guatemala a fines de 2027 y postular a Türkiye Bursları en su ventana habitual (10 de enero a 20 de febrero de 2028) y, si se quiere la vía directa, a Boğaziçi en primavera de 2028 (en 2026 fue del 6 de abril al 5 de junio). Las fechas cargadas son del ciclo 2026."
+    },
+    {
       "nivel": "tomar-en-cuenta",
       "texto": "El permiso de residencia por estudios no autoriza trabajar. En pregrado se puede obtener permiso de trabajo solo a tiempo parcial y después del primer año, y lo solicita el empleador. La fuente es una universidad turca, no la autoridad migratoria.",
       "origen": "pais"
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No se encontró tasa de aceptación publicada por Boğaziçi; el ingreso de internacionales va por cupos por programa.",
+    "aceptacion.tasa_pct": "Boğaziçi no publica tasa de aceptación para internacionales ni para Management; la admisión va por cupos por programa y no se halló la tabla de cupos del ciclo 2026-27.",
     "costo_anual.vida": "Sin cifra del país: Se buscó una cifra oficial en Study in Türkiye y en la web. Solo aparecen estimaciones no oficiales en euros o liras con años distintos (por ejemplo, el perfil de la UE da 400-800 EUR/mes), sin un monto exigido por la visa ni una cifra del gobierno turco."
   },
   "plazos": [
     {
-      "tipo": "beca",
-      "nombre": "Türkiye Scholarships, cierre (convocatoria 2026)",
-      "fecha": "2026-02-20",
-      "ingreso": "septiembre 2026",
+      "tipo": "apertura",
+      "nombre": "Türkiye Bursları: apertura de solicitudes (ciclo 2026)",
+      "fecha": "2026-01-10",
+      "ingreso": "2026",
       "referencia": true,
-      "fuente": "https://turkiyeburslari.gov.tr/duyurular/turkiye-burslari-2026-basvurulari-121",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Türkiye Bursları: cierre de solicitudes (ciclo 2026)",
+      "fecha": "2026-02-20",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "apertura",
-      "nombre": "Apertura de la solicitud (ciclo 2026-2027)",
+      "nombre": "Boğaziçi, admisión de internacionales: apertura de la solicitud en línea (ciclo 2026-27)",
       "fecha": "2026-04-06",
-      "ingreso": "septiembre 2026",
+      "ingreso": "2026",
       "referencia": true,
-      "fuente": "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/StudentsFromAbroad/All",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/how-to-apply/3012",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (ciclo 2026-2027)",
+      "nombre": "Boğaziçi, admisión de internacionales: cierre de la solicitud, 17:00 hora de Turquía (ciclo 2026-27)",
       "fecha": "2026-06-05",
-      "ingreso": "septiembre 2026",
+      "ingreso": "2026",
       "referencia": true,
-      "fuente": "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/StudentsFromAbroad/All",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://globalstudents.bogazici.edu.tr/en/pages/how-to-apply/3012",
+      "verificado_en": "2026-12-16"
     }
   ]
 }

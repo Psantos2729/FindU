@@ -6,13 +6,14 @@
   "sitio_web": "http://www.ntust.edu.tw/home.php?Lang=en",
   "carreras": [
     {
-      "nombre": "Department of Computer Science and Information Engineering (資訊工程系), programa en chino; no hallé versión en inglés",
+      "nombre": "Department of Computer Science and Information Engineering (CSIE, 資訊工程系), bachelor; programa en chino (no hay bachelor de ciberseguridad ni de CS en inglés)",
       "areas": [
+        "ciberseguridad",
         "computer-science"
       ],
       "idioma": "chino (mandarín)",
       "duracion_anios": 4,
-      "url": "https://www.admission.ntust.edu.tw/p/412-1052-8758.php?Lang=en"
+      "url": "https://csie-r.ntust.edu.tw/p/412-1038-10472.php?Lang=en"
     },
     {
       "nombre": "Ingeniería eléctrica y electrónica (QS EEE) (programa exacto por confirmar)",
@@ -27,20 +28,16 @@
   "costo_anual": {
     "matricula": {
       "valor": 110360,
-      "fuente": "https://iatp.ntust.edu.tw/p/404-1041-68774.php",
-      "verificado_en": "2026-12-04",
-      "aproximado": true
+      "fuente": "https://www.admission.ntust.edu.tw/p/450-1052-83426,c0.php?Lang=en",
+      "verificado_en": "2026-12-16"
     },
     "moneda": "TWD",
-    "anio_academico": "2026-27",
-    "nota": "Calculado como 55.180 TWD por semestre x 2 (tarifa publicada para el programa IATP de ingeniería; el CSIE está en otra facultad y su tarifa exacta no la encontré). Incluye cuotas varias.",
+    "anio_academico": "2025-26",
+    "nota": "Tarifa oficial para internacionales de pregrado en el College of Electrical and Computer Engineering (incluye CSIE): NT$34.680 de matrícula + NT$20.500 de cuotas varias = NT$55.180 por semestre (vigente desde el 1 ago 2025, año 114). La página de IATP confirma que los NT$55.180 son por semestre; el anual es 2 x 55.180. Aparte, por semestre: dormitorio NT$7.000 (5 meses), seguro médico NT$4.956, seguro estudiantil NT$380 e internet NT$600. La tarifa 2027-28 aún no está publicada.",
     "vida": {
-      "valor": 100000,
-      "fuente": "https://oia.ntu.edu.tw/en/internationalstudents/allyouneedtoknow/fees/costofliving",
-      "verificado_en": "2026-12-04",
-      "origen": "pais",
-      "nota": "Referencia del país (estimacion-no-oficial): La Universidad Nacional de Taiwán (Taipei) estima 50.000 TWD de gastos de vida por semestre × 2 semestres. No hay cifra nacional oficial de Study in Taiwan. Fuera de Taipei es menor (universidades de Taichung y Kaohsiung reportan 7.000 a 15.000 TWD/mes). El estipendio de la beca MOE es 15.000 TWD/mes (180.000/año).",
-      "aproximado": true
+      "valor": 200400,
+      "fuente": "https://iatp.ntust.edu.tw/p/404-1041-68774.php",
+      "verificado_en": "2026-12-16"
     }
   },
   "aceptacion": {
@@ -66,11 +63,27 @@
     }
   },
   "requisitos": {
-    "sat": {},
-    "ingles": {},
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 42,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 4.0,
+      "examen": "TOEFL iBT",
+      "aceptados": "CEFR B1: TOEFL iBT 42, TOEFL ITP 433, IELTS 4, TOEIC L&R 550 (solo los exámenes de la tabla de la guía)",
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
+    },
     "gpa_referencia": null,
     "tipo_admision": "holistica",
-    "nota": "Solicitud del 1 enero al 11 marzo 2026 (el ciclo 2027 aún no estaba publicado en lo que vi). Exigen 12 años de educación completos, diploma y notas en inglés, 2 cartas de recomendación, plan de estudio de 2 páginas, declaración financiera y entrevista en línea corta (IATP). No hallé SAT. No pude verificar si aceptan el bachillerato guatemalteco. El CSIE se imparte en chino. En lugar de inglés se exige chino (guía de 2023: TOCFL B1 hacia el segundo año). No pude confirmar el requisito vigente. Programa en chino: exige TOCFL nivel 3 como mínimo. Piden además inglés CEFR B1 como mínimo (sin tabla de equivalencias en TOEFL/IELTS). Guía de ingreso otoño 2027."
+    "nota": "Solicitud del 1 enero al 11 marzo 2026 (el ciclo 2027 aún no estaba publicado en lo que vi). Exigen 12 años de educación completos, diploma y notas en inglés, 2 cartas de recomendación, plan de estudio de 2 páginas, declaración financiera y entrevista en línea corta (IATP). No hallé SAT. No pude verificar si aceptan el bachillerato guatemalteco. El CSIE se imparte en chino. En lugar de inglés se exige chino (guía de 2023: TOCFL B1 hacia el segundo año). No pude confirmar el requisito vigente. Programa en chino: exige TOCFL nivel 3 como mínimo. Piden además inglés CEFR B1 como mínimo (sin tabla de equivalencias en TOEFL/IELTS). Guía de ingreso otoño 2027. Guía Fall 2027 (pregrado internacional): revisión de documentos por comité; algunos departamentos hacen entrevista oral; no hay examen de ingreso. Documentos: diploma y notas de bachillerato en inglés o chino (o con traducción certificada), pasaporte, certificado de idioma (CSIE: TOCFL 3 + inglés B1), 2 cartas de recomendación en línea, plan de estudio en chino o inglés, declaración financiera. Para confirmar la matrícula hay que subir un estado de cuenta en inglés con al menos USD 4.000 (o certificado de Beca Taiwán o de patrocinio de gobierno). Ciberseguridad: no hay carrera propia; dentro del CSIE existe el grupo de electivas 'Information Security and Cloud Computing' (Introduction to Information Security, Network Security, Introduction to Cryptography, Intrusion Detection and Prevention, Web Security) (https://csie-r.ntust.edu.tw/p/412-1038-10472.php?Lang=en). El único bachelor en inglés de NTUST es el International Advanced Technology Program (IATP), de ingeniería (mecánica, química, materiales, civil), sin computación (https://iatp.ntust.edu.tw/p/404-1041-68769.php). El International Bachelor's Degree Program in ICT (資通科技) también se imparte en chino (TOCFL 2). Negocios: Business Administration NO abre plazas para internacionales en Fall 2027; Industrial Management (TOCFL 2) e Information Management (TOCFL 5) sí, ambos en chino. Para CSIE el requisito principal es el chino: TOCFL nivel 3 al postular, más inglés CEFR B1. Exento de chino solo quien estudió su título previo en chino o se especializó en chino."
   },
   "becas": [
     {
@@ -82,13 +95,20 @@
       "verificado_en": "2026-12-04"
     },
     {
-      "nombre": "Becas MOFA Taiwan Fellowship e ICDF de pregrado",
-      "cobertura": "Beca completa: estipendio mensual, colegiatura, alojamiento y boleto aéreo. MOFA incluye un año de mandarín y cuatro de pregrado. ICDF ofrece programas de pregrado en universidades socias (la lista de carreras es del 2021).",
-      "convocatoria": "Segeplan recibe los expedientes junto con la Embajada de Taiwán en Guatemala; ICDF 2026 se cerró el 15 de marzo de 2026, la de 2027 aún no se halló INDESGUA: Convocatoria abierta del 1 dic 2026 al 15 mar 2027 (catálogo 2027). Licenciatura solo para países con relaciones diplomáticas con Taiwán; Guatemala figura elegible. Principalmente ingeniería y ciencias, en inglés. Beca completa. (https://indesgua.org.gt/taiwan-programa-de-becas-icdf/)",
+      "nombre": "Beca Taiwán del Ministerio de Relaciones Exteriores (MOFA) para Guatemala",
+      "cobertura": "Beca completa para licenciatura: año opcional de mandarín más 4 años de carrera, estipendio mensual de NT$28.000 (año de mandarín) a NT$33.000 (carrera), que debe cubrir matrícula, cuotas, alojamiento y seguro, más boleto aéreo de ida y vuelta. Montos según INDESGUA y la guía MOFA 2026 de otras sedes; la página de Segeplan no los da. Admite programas en mandarín o en inglés, por lo que podría financiar el CSIE de NTUST tras el año de mandarín. Hay que postular por separado a la universidad.",
+      "convocatoria": "Ciclo 2026: expedientes ante Segeplan (punto focal en Guatemala) junto con la Embajada de Taiwán, de enero al 1 abr 2026; el ciclo 2027 aún no se publicó. Requiere título y notas legalizados (Mineduc, Minex y Embajada de Taiwán), certificado de inglés (TOEFL, Michigan o Versant), 2 cartas, plan de estudios y carta de compromiso.",
       "via_indesgua": true,
-      "url": "https://agn.gt/abren-convocatoria-para-estudiar-en-la-republica-de-china-taiwan",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "url": "https://portal.segeplan.gob.gt/segeplan/?p=11682",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "TaiwanICDF International Higher Education Scholarship (pregrado, solo vía IATP en NTUST)",
+      "cobertura": "Beca completa: matrícula y cuotas, residencia estudiantil, boleto aéreo de ida y vuelta, seguro médico, libros y estipendio mensual (monto de pregrado no hallado en fuente oficial). En NTUST solo participa el bachelor IATP de ingeniería en inglés (lista ICDF 2026), NO el CSIE. Guatemala es elegible para licenciatura por tener relaciones diplomáticas con Taiwán. Ojo: IATP exige 12 años de escolaridad.",
+      "convocatoria": "Ciclo 2027: solicitud en el sistema TaiwanICDF del 1 dic 2026 al 15 mar 2027 (según INDESGUA), más la admisión aparte en NTUST (1 ene a 9 mar 2027). Solo se puede pedir un programa del catálogo ICDF.",
+      "via_indesgua": true,
+      "url": "https://www.roc-taiwan.org/uploads/sites/178/2026/01/Lista-de-Universidades-ICDF.pdf",
+      "verificado_en": "2026-12-16"
     }
   ],
   "fotos_busqueda": "National Taiwan University of Science and Technology campus",
@@ -125,12 +145,32 @@
   "fotos_enlace": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E7%A0%94%E6%8F%9A%E5%A4%A7%E6%A8%93.JPG",
   "alertas": [
     {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con créditos extra. El art. 9, párr. 2, de los 'Standards for Recognition of Equivalent Educational Levels for University Admission' del Ministerio de Educación de Taiwán (enmienda 2015) permite que egresados de secundaria extranjera cuyo último año equivale al 2.º año de la secundaria superior de Taiwán (11.º grado, como el diversificado guatemalteco de 2 años) entren a la licenciatura, pero obliga a la universidad a aumentar los créditos de graduación o alargar la carrera (https://edu.law.moe.gov.tw/EngLawContent.aspx?id=248&lan=E). NTUST lo aplica en su guía de pregrado Fall 2027: quien tenga ese nivel debe aprobar 16 créditos adicionales a los normales (posible semestre extra; la carrera puede durar de 4 a 6 años). Excepción: el IATP (único bachelor en inglés y el que participa en ICDF) exige 'al menos 12 años de educación primaria y secundaria', así que con 11 años no se puede entrar a IATP. Conviene confirmar con la Oficina de Admisión (tel. +886-2-2733-3141) cómo evalúan el diploma guatemalteco."
+    },
+    {
       "nivel": "riesgo",
-      "texto": "CS e Ingeniería Informática (CSIE) de NTUST es programa en chino para internacionales. El único programa de pregrado en inglés (IATP) es de ingeniería (mecánica, química, civil, materiales), sin CS. Exige dominar chino."
+      "texto": "El CSIE se imparte en chino y exige TOCFL nivel 3 ya al postular. No hay licenciatura de ciberseguridad ni de computación en inglés en NTUST."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "El único bachelor en inglés (IATP, ingeniería sin computación) exige 12 años de escolaridad: con el bachillerato guatemalteco de 11 años queda fuera, y con él la beca ICDF de NTUST."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "NTUST no da becas propias de licenciatura. Sin Beca Taiwán MOFA el costo es de unos NT$110.000 de matrícula más NT$200.000-250.000 de vida al año."
     },
     {
       "nivel": "tomar-en-cuenta",
-      "texto": "Matrícula y costo de vida son del IATP de ingeniería, no del CSIE; la matrícula del CSIE puede diferir."
+      "texto": "La Beca MOFA incluye un año de mandarín antes de la carrera: es la vía realista para llegar al nivel de chino del CSIE, pero NTUST pide el TOCFL al postular, por lo que habría que coordinar las fechas (postular a la universidad tras el año de idioma)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Negocios: Business Administration no abre plazas para internacionales en Fall 2027; Industrial Management e Information Management sí, en chino (TOCFL 2 y 5)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Para confirmar la plaza hay que mostrar un estado de cuenta con al menos USD 4.000 en efectivo (o certificado de beca del gobierno de Taiwán)."
     },
     {
       "nivel": "tomar-en-cuenta",
@@ -144,48 +184,62 @@
     }
   ],
   "sin_dato": {
-    "aceptacion.tasa_pct": "No hallé cifras de aceptación para extranjeros en admission.ntust.edu.tw."
+    "aceptacion.tasa_pct": "NTUST no publica tasa de aceptación; la guía Fall 2027 solo da un cupo total de 86 plazas de pregrado para internacionales, sin cupo por departamento."
   },
   "plazos": [
     {
-      "tipo": "apertura",
-      "nombre": "Apertura de la solicitud (ciclo fall 2026)",
-      "fecha": "2026-01-01",
-      "ingreso": "septiembre 2026",
+      "tipo": "beca",
+      "nombre": "Cierre Beca Taiwán MOFA (Taiwan Scholarship) en Guatemala (ciclo 2026; el de 2027 no publicado)",
+      "fecha": "2026-04-01",
+      "ingreso": "2026",
       "referencia": true,
-      "fuente": "https://www.admission.ntust.edu.tw/p/412-1052-8758.php?Lang=en",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://indesgua.org.gt/taiwan-programa-de-becas-de-mofa-de-la-republica-de-china-taiwan/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud en línea (pregrado internacional, Fall 2027)",
+      "fecha": "2027-01-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "solicitud",
-      "nombre": "Cierre de la solicitud (ciclo fall 2026)",
-      "fecha": "2026-03-11",
-      "ingreso": "septiembre 2026",
+      "nombre": "Cierre de la solicitud y pago (USD 30 por departamento), 12:00 hora de Taiwán",
+      "fecha": "2027-03-09",
+      "ingreso": "2027",
       "referencia": true,
-      "fuente": "https://www.admission.ntust.edu.tw/p/412-1052-8758.php?Lang=en",
-      "verificado_en": "2026-12-05"
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
     },
     {
       "tipo": "beca",
-      "nombre": "Beca TaiwanICDF (ciclo 2026)",
-      "fecha": "2026-03-15",
-      "ingreso": "septiembre 2026",
+      "nombre": "Cierre beca TaiwanICDF (ciclo 2027, solo IATP en NTUST)",
+      "fecha": "2027-03-15",
+      "ingreso": "2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.taiwanembassy.org/gt_es/post/22062.html",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://indesgua.org.gt/taiwan-programa-de-becas-icdf/",
+      "verificado_en": "2026-12-16"
     },
     {
-      "tipo": "beca",
-      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
-      "fecha": "2026-03-31",
-      "ingreso": "septiembre 2026",
+      "tipo": "documentos",
+      "nombre": "Límite de documentos complementarios (solo si NTUST los pide)",
+      "fecha": "2027-04-08",
+      "ingreso": "2027",
       "referencia": true,
-      "aproximado": true,
-      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
-      "verificado_en": "2026-12-04",
-      "origen": "pais"
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Respuesta de matrícula y estado de cuenta (USD 4.000), tras resultados del 26 may",
+      "fecha": "2027-06-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/863709906.pdf",
+      "verificado_en": "2026-12-16"
     }
   ]
 }

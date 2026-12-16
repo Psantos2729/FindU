@@ -1,0 +1,144 @@
+{
+  "id": "linnaeus-university",
+  "nombre": "Linnaeus University (Linnéuniversitetet)",
+  "ciudad": "Växjö",
+  "pais": "Sweden",
+  "sitio_web": "https://lnu.se/en/",
+  "carreras": [
+    {
+      "nombre": "Network Security Programme (Bachelor of Science, especialización en Network Security, 180 créditos, código LNU-F3537)",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 3,
+      "url": "https://www.lnu.se/en/programme/network-security-programme/vaxjo-international-autumn/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": 175000,
+      "fuente": "https://www.lnu.se/en/programme/network-security-programme/vaxjo-international-autumn/",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "SEK",
+    "anio_academico": "2027-28",
+    "nota": "La página del programa (otoño 2027, Växjö) da SEK 87.500 por semestre y SEK 525.000 en total por los 3 años (6 semestres). 175.000 SEK/año coincide con la categoría B (Natural sciences, Engineering) de la tabla de matrícula de Linnaeus vigente desde otoño 2026 (https://lnu.se/en/education/study-at-linnaeus-university/tuition-fees/). Ciudadanos UE/EEE/Suiza no pagan. Tasa de solicitud aparte: SEK 900 (https://universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/).",
+    "vida": {
+      "valor": 127872,
+      "fuente": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "posicion": null
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://www.lnu.se/en/programme/network-security-programme/vaxjo-international-autumn/",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {
+      "minimo": 90,
+      "escala": null,
+      "minimo_escala_anterior": null,
+      "ielts": 6.5,
+      "examen": "TOEFL iBT",
+      "aceptados": "IELTS Academic (incl. Online, UKVI Academic, One Skill Retake), TOEFL iBT, PTE Academic (62, writing 61), Cambridge C1 Advanced (180), Michigan ECPE",
+      "fuente": "https://universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "verificado_en": "2026-12-16"
+    },
+    "gpa_referencia": null,
+    "tipo_admision": "numerica",
+    "nota": "Requisitos generales (diploma de secundaria que dé acceso a la universidad en el país de origen + English 6 + Mathematics 1a/1b/1c) y requisito específico del programa: Mathematics 3c (o Mathematics further level 1c). Selección: 60% notas de secundaria y 40% Swedish Scholastic Aptitude Test (högskoleprovet, opcional y solo en sueco), así que un candidato internacional compite por notas. Se solicita en universityadmissions.se (código LNU-F3537, campus Växjö, inicio 30-08-2027). Plan de estudios: matemáticas, programación, bases de datos y seguridad informática (año 1); criptografía, sistemas operativos, ethical hacking y pentesting, redes, seguridad en Internet y administración de sistemas (año 2); seguridad móvil e inalámbrica, virtualización y nube, informática forense, desarrollo web y tesis de 15 créditos (año 3). Requisito general English 6 / English Level 2. IELTS 6.5 global sin sección menor de 5.5. TOEFL iBT: 90 total con 20 en writing (resultados hasta el 20-01-2026); nueva escala 1-6 (resultados desde el 21-01-2026): 4.5 total sin sección menor de 4. La secundaria de Guatemala NO cumple el requisito de inglés: hace falta examen."
+  },
+  "becas": [],
+  "fotos_busqueda": "Linnaeus University (Linnéuniversitetet) campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. universityadmissions.se (página de Guatemala): \"Diploma de Bachiller/Perito meets the general requirement.\" Se presentan el diploma y las notas de los últimos tres años de secundaria (en español no hace falta traducción). No pide años extra ni estudios universitarios. Pero la secundaria guatemalteca no cumple el requisito de inglés (hace falta examen) y el programa pide además Mathematics 3c, que se evalúa caso por caso."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No hay beca ni rebaja de matrícula para quien entra a un bachelor siendo de fuera de la UE: costo SEK 525.000 de matrícula por 3 años, más ~SEK 10.656/mes de manutención exigida por Migrationsverket. La beca de 75% para estudiantes ya matriculados (bachelor incluido) se suspendió en 2026 por falta de fondos."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "Requisito específico Mathematics 3c (nivel sueco con introducción al cálculo). universityadmissions.se avisa que, aunque se hayan cursado los mismos años de matemáticas, puede no cumplirse; se evalúa caso por caso. Conviene preguntar al Support Centre de University Admissions con el programa de matemáticas del colegio."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Hace falta examen de inglés (IELTS 6.5 / TOEFL equivalente); la secundaria de Guatemala no cumple el requisito."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "No aparece en el ranking QS mundial (solo en QS Sustainability 2026, puesto 1501+). En ARWU 2024 está en 901-1000 según la propia universidad (https://www.lnu.se/en/meet-linnaeus-university/This-is-linnaeus-university/ranking-and-accreditation/)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Las fechas son del ciclo otoño 2027; para ingreso 2028 la ronda debería abrir a mediados de octubre de 2027 y cerrar el 15 de enero de 2028 (por confirmar)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en bachelor o máster (permisos concedidos desde el 11 de junio de 2026), con excepciones como junio, julio y agosto."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Permiso de trabajo durante los estudios: máximo 15 horas por semana en pregrado o máster (permisos concedidos desde el 11 de junio de 2026). Hay excepciones, como junio, julio y agosto. Trabajar más puede costar el permiso.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "aceptacion.tasa_pct": "Ni lnu.se ni universityadmissions.se publican tasa de admisión del programa o de la universidad (2 búsquedas).",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados.",
+    "becas": "Linnaeus no tiene beca ni exención de matrícula para quien entra a un bachelor desde fuera de la UE. La Linnaeus University Scholarship (hasta 75%) y la IKEA and Södra Scholarship (100% + manutención) son solo para máster, igual que las becas del Swedish Institute. La única que admite bachelor, 'Scholarships for Current Students' (75% de la matrícula, para estudiantes ya matriculados con al menos 30 créditos aprobados), no se ofrece en 2026 por falta de fondos, según la universidad. Fuente: https://lnu.se/en/education/study-at-linnaeus-university/scholarships/",
+    "rankings.mundial": "No aparece en el ranking QS mundial consultado."
+  },
+  "plazos": [
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la ronda internacional (otoño 2027) en universityadmissions.se",
+      "fecha": "2026-10-16",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de solicitudes, ronda internacional (otoño 2027)",
+      "fecha": "2027-01-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "documentos",
+      "nombre": "Plazo de documentos y pago de la tasa de solicitud (SEK 900), otoño 2027",
+      "fecha": "2027-02-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "verificado_en": "2026-12-16"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ export const AREAS = [
   { valor: 'game-design', texto: 'Game Design' },
   { valor: 'ciberseguridad', texto: 'Ciberseguridad' },
   { valor: 'cs-business', texto: 'CS + Business' },
+  { valor: 'negocios', texto: 'Negocios' },
 ];
 
 export const EXAMENES_INGLES = ['TOEFL iBT', 'IELTS', 'Duolingo English Test', 'Cambridge'];

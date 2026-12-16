@@ -1,0 +1,212 @@
+{
+  "id": "national-dong-hwa-university",
+  "nombre": "National Dong Hwa University",
+  "ciudad": "Hualien",
+  "pais": "Taiwan",
+  "sitio_web": "https://www.ndhu.edu.tw/",
+  "carreras": [
+    {
+      "nombre": "International Bachelor Program of Computer Science and Information Engineering (資訊工程學系國際組), en inglés, con plazas de beca TaiwanICDF",
+      "areas": [
+        "ciberseguridad",
+        "computer-science"
+      ],
+      "idioma": "inglés",
+      "duracion_anios": 4,
+      "url": "https://www.csie.ndhu.edu.tw/en/resources-en/icdf-scholarship-en/taiwanicdf-scholarship-program/"
+    }
+  ],
+  "costo_anual": {
+    "matricula": {
+      "valor": null,
+      "fuente": "https://oia.ndhu.edu.tw/var/file/27/1027/img/4756/293724183.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "moneda": "TWD",
+    "anio_academico": "2025-26",
+    "nota": "Rango general de pregrado del folleto oficial: 48.000 a 55.580 TWD por semestre (matrícula y cuotas varias, con seguro estudiantil e internet) x 2 semestres. Hay además un cobro de 3.060 TWD por crédito. Las cifras son del año académico 114 (2025-26) y pueden cambiar. No hay cifra separada para CSIE. Con la beca TaiwanICDF o la NDHU Scholarship completa, la matrícula queda cubierta.",
+    "matricula_rango": {
+      "min": 96000,
+      "max": 111160,
+      "nota": "Rango general de pregrado del folleto oficial: 48.000 a 55.580 TWD por semestre (matrícula y cuotas varias, con seguro estudiantil e internet) x 2 semestres. Hay además un cobro de 3.060 TWD por crédito. Las cifras son del año académico 114 (2025-26) y pueden cambiar. No hay cifra separada para CSIE. Con la beca TaiwanICDF o la NDHU Scholarship completa, la matrícula queda cubierta."
+    },
+    "vida": {
+      "valor": 90000,
+      "fuente": "https://oia.ndhu.edu.tw/var/file/27/1027/img/4756/293724183.pdf",
+      "verificado_en": "2026-12-16"
+    }
+  },
+  "aceptacion": {
+    "tasa_pct": {
+      "valor": null
+    },
+    "ambito": null
+  },
+  "rankings": {
+    "mundial": {
+      "sistema": "QS WUR",
+      "anio": 2027,
+      "posicion": "1401+",
+      "fuente": "https://www.topuniversities.com/node/294961",
+      "verificado_en": "2026-12-16"
+    },
+    "especialidad": {
+      "posicion": null
+    }
+  },
+  "requisitos": {
+    "sat": {
+      "requerido": false,
+      "minimo": null,
+      "p25": null,
+      "p75": null,
+      "fuente": "https://oia.ndhu.edu.tw/var/file/27/1027/img/4756/293724183.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    "ingles": {},
+    "gpa_referencia": null,
+    "tipo_admision": "holistica",
+    "nota": "Revisión de expediente: título y notas de secundaria (emitidos o traducidos al inglés), certificado de inglés, autobiografía, plan de estudio, 2 cartas de recomendación, comprobante de nacionalidad y carta bancaria oficial (o comprobante de beca). El título debe autenticarlo una oficina de Taiwán en el exterior (en Guatemala, la Embajada). Cuota de solicitud de NDHU: 1.200 TWD, no reembolsable. Por la vía ICDF se llenan dos solicitudes separadas: el sistema en línea de TaiwanICDF y el sistema de admisión de NDHU. No se pide SAT ni entrevista según las páginas consultadas. Para negocios, NDHU también ofrece en inglés el Bachelor Program of Accounting and Information Management, el International Bachelor Program of Management Science and Finance y el Bachelor Program of Digital Marketing and Service Innovation (sin plaza ICDF; con NDHU Scholarship). El folleto no da una tabla de puntajes TOEFL o IELTS, solo el nivel CEFR B1. TaiwanICDF no pide examen propio; aplica el requisito de la universidad."
+  },
+  "becas": [
+    {
+      "nombre": "TaiwanICDF International Higher Education Scholarship, plaza de pregrado en NDHU CSIE",
+      "cobertura": "Beca completa del gobierno de Taiwán para el bachelor de CSIE en inglés (4 años). El pregrado ICDF es solo para países con relaciones diplomáticas con Taiwán; Guatemala figura como elegible en la guía oficial ICDF 2025. Según esa guía (maestría y doctorado), la beca cubre boleto aéreo de ida y vuelta, dormitorio, matrícula, créditos, seguro, libros y un estipendio mensual (NT$18.000 en maestría). No se halló en fuente oficial el estipendio de pregrado. No se combina con becas MOE o MOFA el mismo año.",
+      "convocatoria": "Ciclo 2027 (ingreso sept. 2027): sistema en línea de TaiwanICDF del 1 dic 2026 al 15 mar 2027 y sistema de admisión de NDHU del 25 ene al 10 mar 2027. En Guatemala el expediente pasa por la Embajada de Taiwán y Segeplan. Según la guía 2025, los becarios se anuncian a más tardar el 10 de junio. Para ingreso 2028 se espera el mismo calendario un año después (dic 2027 a mar 2028). Contacto: Minwen Huang, mwhuang@gms.ndhu.edu.tw.",
+      "via_indesgua": true,
+      "url": "https://www.csie.ndhu.edu.tw/resources-zh/icdf-scholarship-zh/2027-taiwan-icdf-scholarship-admission-procedure/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "NDHU Scholarship para estudiantes internacionales",
+      "cobertura": "Exención total de matrícula y cuotas varias y/o un estipendio de 20.000 a 40.000 TWD por semestre (4.000 a 8.000 TWD al mes). Hasta 8 semestres en pregrado. Se vuelve a pedir cada semestre y exige notas aprobatorias y no tener sanciones. No se combina con becas del gobierno de Taiwán (ICDF, MOE, MOFA). Depende del presupuesto anual; el reglamento vigente es del 6 may 2026.",
+      "convocatoria": "Los nuevos estudiantes la piden marcando 'Yes' en la solicitud de admisión en línea, sin documentos extra; el resultado sale con la admisión. Los estudiantes inscritos la renuevan cada semestre (otoño 2026: del 7 al 21 sep 2026).",
+      "via_indesgua": false,
+      "url": "https://oia.ndhu.edu.tw/var/file/27/1027/img/775538217.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "nombre": "Taiwan Scholarship del Ministerio de Educación (MOE) de pregrado",
+      "cobertura": "Estipendio de 15.000 TWD/mes para pregrado, matrícula y cuotas hasta 40.000 TWD por semestre; hasta 4 años de pregrado. No cubre alojamiento, seguro ni internet.",
+      "convocatoria": "Solicitudes del 1 de febrero al 30 de abril de cada año, vía la misión de Taiwán en el país del solicitante (no se confirmó que Guatemala sea elegible)",
+      "via_indesgua": false,
+      "url": "https://www.roc-taiwan.org/uploads/sites/16/2022/01/2025-updated-Taiwan-Scholarship-Guidelines.pdf",
+      "verificado_en": "2026-12-16",
+      "origen": "pais"
+    }
+  ],
+  "fotos_busqueda": "National Dong Hwa University campus",
+  "fotos": [],
+  "alertas": [
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Bachillerato de 11 años: se acepta. Sí, con 12 créditos extra. El art. 9, párrafo 2, de los 'Standards for Determining Equivalent Academic Qualifications for University Admission' (入學大學同等學力認定標準) del Ministerio de Educación de Taiwán, en su versión del 25 ene 2022 (https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008644), permite entrar al primer año del pregrado a los graduados de escuelas extranjeras cuyo último año equivale al 2.º año de secundaria superior de Taiwán. La universidad debe aumentar los créditos de graduación o alargar los estudios. Los 11 años de Guatemala (6 de primaria, 3 de básico y 2 de diversificado) equivalen a ese grado. NDHU lo aplica así: la nota 5 del folleto de admisión 2026 acepta a esos graduados y les exige al menos 12 créditos extra que no cuentan para la graduación. El plan de estudios 2026-27 (año 115) del bachelor internacional de CSIE pide 128 créditos, y 140 a quien terminó 'Form 5 of Secondary School'. Ojo: el folleto en chino dice '二年級' (2.º grado) y en inglés 'grade 5'; NDHU no nombra a Guatemala. Conviene confirmarlo con admission@gms.ndhu.edu.tw antes de aplicar."
+    },
+    {
+      "nivel": "riesgo",
+      "texto": "No es una carrera de ciberseguridad: es Computer Science en inglés. Entre las universidades revisadas no se halló ningún pregrado de ciberseguridad en inglés en Taiwán. El plan tiene electivas de redes y sistemas ('Network and System', 'Information Technology and Intelligent Systems'). En NDHU, la ciberseguridad aparece como área solo en la maestría (International Master Program in AI and Innovative Applications)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La plaza ICDF de pregrado existe solo para países con relaciones diplomáticas con Taiwán. Guatemala es elegible hoy; si cambiaran las relaciones, se perdería esta vía y quedaría solo la NDHU Scholarship."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La vía con beca ICDF exige dos solicitudes separadas (TaiwanICDF y NDHU) y pasar por la Embajada de Taiwán y Segeplan, que puede pedir copias en papel. Para entrar en sept. 2028, hay que aplicar entre dic 2027 y mar 2028."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La NDHU Scholarship se renueva cada semestre, depende del presupuesto y no se combina con ICDF, MOE ni MOFA."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "El campus está en Shoufeng (condado de Hualien), en la costa este, lejos de Taipei. El costo de vida oficial es menor: 30.000 a 45.000 TWD por semestre."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "La matrícula es un rango general de pregrado del año 2025-26. No hay cifra separada para CSIE y se cobra aparte por crédito (3.060 TWD)."
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Guatemala mantiene relaciones diplomáticas con Taiwán, por eso las becas se tramitan en la Embajada de Taiwán en Guatemala.",
+      "origen": "pais"
+    },
+    {
+      "nivel": "tomar-en-cuenta",
+      "texto": "Los estudiantes extranjeros pueden trabajar hasta 20 horas por semana en el semestre (sin límite en vacaciones) solo con permiso de trabajo del Ministerio de Trabajo; trabajar sin permiso se multa con 30.000 a 150.000 TWD. Dato de páginas universitarias, no del ministerio.",
+      "origen": "pais"
+    }
+  ],
+  "sin_dato": {
+    "costo_anual": "No hay cifra única; rango oficial 96000–111160 TWD.",
+    "aceptacion.tasa_pct": "NDHU no publica la tasa de admisión del programa internacional de CSIE ni de la beca ICDF. No se halló en 2 intentos.",
+    "rankings.especialidad": "No aparece en los rankings QS por especialidad consultados."
+  },
+  "plazos": [
+    {
+      "tipo": "solicitud",
+      "nombre": "Admisión general de internacionales, 1.ª ronda (ingreso otoño 2026; la guía 2027 aún no se publica)",
+      "fecha": "2026-03-15",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://oia.ndhu.edu.tw/var/file/27/1027/img/4756/293724183.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Admisión general de internacionales, 2.ª ronda (ingreso otoño 2026)",
+      "fecha": "2026-04-14",
+      "ingreso": "2026",
+      "referencia": true,
+      "fuente": "https://oia.ndhu.edu.tw/var/file/27/1027/img/4756/293724183.pdf",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Solicitud de beca en el sistema en línea de TaiwanICDF (apertura, ciclo 2027)",
+      "fecha": "2026-12-01",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.csie.ndhu.edu.tw/resources-zh/icdf-scholarship-zh/2027-taiwan-icdf-scholarship-admission-procedure/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "apertura",
+      "nombre": "Apertura de la solicitud de admisión en NDHU por la vía ICDF (ciclo 2027)",
+      "fecha": "2027-01-25",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.csie.ndhu.edu.tw/resources-zh/icdf-scholarship-zh/2027-taiwan-icdf-scholarship-admission-procedure/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "solicitud",
+      "nombre": "Cierre de la solicitud de admisión en NDHU por la vía ICDF (ciclo 2027)",
+      "fecha": "2027-03-10",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.csie.ndhu.edu.tw/resources-zh/icdf-scholarship-zh/2027-taiwan-icdf-scholarship-admission-procedure/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Cierre de la solicitud de beca TaiwanICDF (ciclo 2027)",
+      "fecha": "2027-03-15",
+      "ingreso": "2027",
+      "referencia": true,
+      "fuente": "https://www.csie.ndhu.edu.tw/resources-zh/icdf-scholarship-zh/2027-taiwan-icdf-scholarship-admission-procedure/",
+      "verificado_en": "2026-12-16"
+    },
+    {
+      "tipo": "beca",
+      "nombre": "Beca Taiwan Scholarship MOFA (ciclo 2026)",
+      "fecha": "2026-03-31",
+      "ingreso": "septiembre 2026",
+      "referencia": true,
+      "aproximado": true,
+      "fuente": "https://www.roc-taiwan.org/uk_en/post/11314.html",
+      "verificado_en": "2026-12-04",
+      "origen": "pais"
+    }
+  ]
+}
